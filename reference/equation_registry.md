@@ -2,16 +2,16 @@
 
 Auto-generated from `equation_registry.json` — do not edit manually.
 
-**Last scan:** 2026-11-24T09:21:42.112419+00:00
+**Last scan:** 2026-12-09T00:15:34.834936+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|------:|
 | Total equations | 104 |
-| Verified | 89 |
+| Verified | 90 |
 | Unverified | 0 |
-| Stale | 15 |
+| Stale | 14 |
 | Critical impact | 11 |
 | High impact | 34 |
 | Medium impact | 38 |
@@ -170,7 +170,7 @@ Auto-generated from `equation_registry.json` — do not edit manually.
 |---|---|---|---|---|---|
 | EQ-061 | `analyze_pdn_impedance` | Z = ESR + j(2πfL - 1/(2πfC)) per cap, branches in parallel | filter_design | high | **verified** |
 | EQ-062 | `analyze_pdn_impedance` | \|Z\| = √(ESR²+(ωL-1/ωC)²) swept over frequency | impedance | high | **verified** |
-| EQ-063 | `analyze_protocol_compliance` | t_rise = 0.8473 × R × C (I2C rise time estimation) | filter_design | high | **stale** |
+| EQ-063 | `analyze_protocol_compliance` | t_rise = 0.8473 × R × C (I2C rise time estimation) | filter_design | high | **verified** |
 
 ## skills/kicad/scripts/signal_detectors.py
 
