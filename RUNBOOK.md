@@ -3210,7 +3210,13 @@ locate and judge every moved record. The current tools are in `results/v303_w12d
    the commit and key but not the record kind or field. Report it separately.
 4. `audit_paths.py ANALYZER OUT.json`: lists the strict claims that match a class only by top-level
    key, and groups the loose tier by step and field. Read every group. A 0-residual judge is not
-   the verdict until those groups are read.
+   the verdict until those groups are read. The audit must read the budget's `added_at_close`
+   classes too, and treat `<rail>` / `<net>` / `*` path segments as wildcards (rail names hold dots).
+5. The standard profile pairs plain PCB snaps, so cross checks that need track data (TW-001, DP-005,
+   CC-001, NR-001) never run there. When the product's chained A/B used `--full` PCB outputs, measure
+   cross the same way: the gate's schematic snaps + the corpus `results/outputs/pcb/` outputs on
+   the moved schematic units (12d-2: `results/v303_w12d2_gate_aux/cross_full_ab.py`). Units with no
+   PCB stay in the std lane. Approximate-count emc SEED locks also move with the PCB input mode.
 
 Map the budget's task numbers to integrated SHAs by subject (`task_commits.py`) when lanes were
 cherry-picked without `-x`.
