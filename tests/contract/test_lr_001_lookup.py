@@ -23,9 +23,10 @@ def test_lr_001_falls_back_to_heuristic_when_no_facts(tmp_path):
     from kicad_types import build_analysis_context
     import validation_detectors
 
-    # Minimal LED: no series resistor, no transistor/IC driver.
-    # The LED is on n1="VCC_3V3" (power) and n2="LED_NET" (non-power).
-    # detect path: no series resistors found → emits "no current-limiting resistor" at severity=error.
+    # Minimal LED straight across a rail: anode on the power rail VCC_3V3, cathode on GND,
+    # no series resistor and no transistor/IC driver. LR-001 judges only a string shown
+    # straight from a rail to ground; here it emits "no current-limiting resistor" at
+    # severity=error.
     ref = "D1"
     led = {
         "reference": ref,
@@ -39,10 +40,10 @@ def test_lr_001_falls_back_to_heuristic_when_no_facts(tmp_path):
         components=[led],
         nets={
             "VCC_3V3": {"pins": [{"component": ref, "pin_number": "A", "pin_name": "A", "x": 0, "y": 0}]},
-            "LED_NET": {"pins": [{"component": ref, "pin_number": "K", "pin_name": "K", "x": 0, "y": 0}]},
+            "GND": {"pins": [{"component": ref, "pin_number": "K", "pin_name": "K", "x": 0, "y": 0}]},
         },
         lib_symbols={},
-        known_power_rails={"VCC_3V3"},
+        known_power_rails={"VCC_3V3", "GND"},
         source="test",
     )
     setattr(ctx, "cache_dir", tmp_path)
