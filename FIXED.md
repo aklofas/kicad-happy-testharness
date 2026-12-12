@@ -11,6 +11,40 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-11 — KH-1277: a placed symbol with no `(unit)` and no instance unit reads every unit's pins; KiCad uses unit 1
+
+**Severity:** LOW-MEDIUM (phantom pins on wrong nets in standalone KiCad 6 sub-sheets)
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (Track H survey `survey-H-lane-triage.md` section 3, `KH-NEW-H1`; ruled RULINGS-12b section 4); checked by the harness at `7ed10f3e`
+**File:** `skills/kicad/scripts/schematic/reader.py:869` (`unit_num = None`), `:291` and `:276` (`compute_pin_positions` falls back to all pins), at `de28149d`. KiCad: `sch_symbol.cpp:839`.
+**Symptom:** Sunrise-clock `Storage.kicad_sch` puts U8 (4066) pins 2/3/9/10 on one net; the upgrade (which writes `(unit 1)`) and kicad-cli give pin 2 only.
+**Reach (measured, prototype):** 20 files / 9 repos change nets; NT-001 −74, RC-DET +16 (all 16 false: op-amp feedback caps whose "ground" is the op-amp output; land with a KH-1108-family guard or budget them), DO-DET +1, RS-001 −2, DC-DET −1.
+**Fix:** default unit 1. Gate: kicad-cli netlist parity on the 20 files.
+**Harness check (`7ed10f3e`):** schematic/reader.py:869 at 7ed10f3 still unit_num = None when no (unit); instance overrides at :914/:936/:952 only when present; compute_pin_positions falls to all pins (:291, body>=3 branch :272-276). No dup.
+
+- **Closed:** fixed; product `023e591d` (v3.0.3 Wave 12d, `f88a78e7..a9d11680`, unreleased; recorded there under KH-1308, class `e1-unit-default`); closed at the Wave 12d-3 acceptance.
+- **Product disposition:** close (12h survey): a symbol placed without a unit reads as unit 1 (`schematic/reader.py`, `compute_pin_positions`), confirmed at `16113275`. Residue for v3.0.4, to be filed with the 12h list: `components[].unit` stays null, and the instance-collision check that a unit default would defeat.
+- **Verification:** harness at `16113275` vs v3.0.2 (`6b9767e1`): `schematic/reader.py:264-266` defaults a missing unit to 1. atoomnetmarc Sunrise-clock `Storage.kicad_sch` read alone (`--no-hierarchy`, as the corpus runs it), U8 4066 ×5 placements with no unit: at v3.0.2 each of `DAT3` / `CMD` / `CLK` / `DAT0` carries U8 pins 2 / 3 / 9 / 10 (every unit's pins); at the tip each carries pin 2 only, as the upgrade (`(unit 1)`) and kicad-cli give. `components[].unit` is `null` at the tip. The RC-DET additions the fix brought (op-amp feedback caps) are false: recorded on KH-1108.
+- **Gate:** v3.0.3 Wave 12d gate `f88a78e7..a9d11680` (92 commits; analyzer output = `547f00a9`) vs `product_ea5f7fd` (ledger `ea5f7fd.json`, `CLAUDECODE=1`), 2026-11-24: standard 171,434 compared units (moved: schematic 18,085 / pcb 0 / gerber 0 / emc 130 / thermal 2 / cross 3) + full-chain 29,873 (3,184 / 0 / 0 / 9 / 0 / 0), 0 candidate failures, ledgered skips only; every moved record located to its range commit by a 92-step stepwise run (step 92 = the gate candidate on every unit) and claimed by a `budget-wave12d.json` class of that commit's task (schematic: 119,278 strict, 190 of them by top-level key only, + 12,044 loose kind / field gaps of the right class), 0 residual; spice-offline 567 / 8,677 moved, all downstream of a moved schematic; text oracle = the declared 171 JSON deltas / 23 files + 205 text lines; `--schema` x6 and distributor-offline (0 / 310) identical; tiers 3,810 / 0 / 11 / 3 vs `a9d11680` after the scan re-key (5 lost / 47 grew, as declared) and the `test_vm_001_lookup` patch (`results/v303_w12d_gate_aux/w12d_verdict.json`).
+
+---
+
+## 2026-12-11 — KH-1469: the level-shifter exemption skips under-drive through a level-shifted net (`shifted-net-underdrive`)
+
+**Severity:** LOW
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` A item 16 `shifted-net-underdrive`); checked by the harness at `16113275`
+**Target:** v3.0.4
+
+Under-drive through a level-shifted net is skipped by the shifter exemption: 89Mods SN74LV1T34 at 3.3 V into a 74HC74 at 5 V (1 missed). Addendum (controller "Declared limit" 1): single-supply `SN74LVC` / `SN74AVC` buffers' nets are left out (running the check there widens the rule past its measured reach); Schmitt inputs are judged at 0.7 · VCC, not VT+ (cited VT+ rows exist only for `74LVC1G(17|57|58|97|98|99)`).
+
+**Harness check (`16113275`):** The one example is not an under-drive. 89Mods/LVDC KiCad_GPIO_GPIO.kicad_sch net ~{IOW} (global label) = U28 SN74LV1T34DCK pin A (typed input) + J4 Conn_01x01 + U15 74HC74 D (input). U28 reads the off-board ~{IOW} signal and buffers it down to the CPLD (U28 Y -> U1 EPM240T100 IO1_3 on __unnamed_9). It does not drive the 74HC74, and no driver of ~{IOW} is on the sheet. cross_domain_signals at the tip: ~{IOW} needs_level_shifter false, level_translators [U28]. The 12d oracle row (wave12d oracle-scripts/M1/underdrive-142.tsv: '~{IOW} 74HC74 5.0V / 3.3V') was a candidate, not a read. The sheet's real under-drive, ~{SID_CE} (CPLD U1 IO -> U15 D), is already a VM-001 warning at the tip. So the measured reach is 0. The two 'declared limits' (single-supply SN74LVC / SN74AVC nets left out; Schmitt inputs at 0.7 VCC) are design notes with unmeasured reach. The first sits near the open KH-1449 (single-supply buffer as a level shifter, 3.1). **Correction:** If filed at all: drop the 89Mods example (U28 is a reader of ~{IOW}, not the 74HC74's driver). Keep it as a design note with reach 0 / unmeasured, or fold the single-supply LVC / AVC part into KH-1449.
+
+- **Closed:** not reproduced; product none (not reproduced) (v3.0.3 Wave 12d-3 acceptance, unreleased).
+- **Product disposition:** close as not reproduced: U28 SN74LV1T34 pin A only reads `~{IOW}` (checked at the tip) and nothing on the sheet drives it. The single-supply SN74LVC / SN74AVC note moves to KH-1449, the Schmitt VT+ note to KH-1348.
+- **Verification:** the harness check above (`16113275`): the one example is a reader, not an under-drive; measured reach 0.
+- **Gate:** v3.0.3 Wave 12d-3 gate `1974fa1d..16113275` (55 commits; `1974fa1d` = `02768499` + CI pin) vs `product_0276849` (ledger `0276849.json`, `CLAUDECODE=1`), 2026-12-11: standard 171,434 compared units (moved: schematic 3,524 / pcb 0 / gerber 0 / emc 17 / thermal 11 / cross 103) + full-chain 29,873 (650 / 0 / 0 / 3 / 0 / 10), 0 candidate failures, ledgered skips only, no debt resolved or reshaped; every moved record located to its range commit by a 55-step stepwise run and claimed by a `budget-wave12d-3.json` class of that commit (schematic: 49,400 strict + 10,452 loose kind / field gaps of the right class; 27,855 of the strict claims by top-level key only, in 293 groups, each read), 0 unclaimed (the 10 DC-DET records / 2 u at `61b7d850` drop caps whose Value marks them not fitted, = reconcile "DC-DET ~5"); cross std 103 + the `--full` PCB A/B 26 = the product's 110; emc 17 and thermal 11 = the product's; spice-offline quick_200 16 / 8,677 and the moved-unit A/B 68 / 3,760 (= the product's 64 + LT3514 x4; 0 of 200 controls), all downstream of a moved schematic, model caches unchanged; text oracle = the declared Task 16 fixture delta (68 JSON deltas in 4 files + 45 text lines); `--schema` x6 and distributor-offline (0 / 310) identical; tiers 3,812 / 0 / 9 / 3 (tools off PATH) vs `16113275` after the §1 scan re-key and the §6 LR-001 re-key (`results/v303_w12d3_gate_aux/w12d3_verdict.json`).
+
+---
+
 ## 2026-12-11 — KH-1411: a part marked not fitted only in its Value is read as fitted (`nofit-value-words`)
 
 **Severity:** LOW-MEDIUM
