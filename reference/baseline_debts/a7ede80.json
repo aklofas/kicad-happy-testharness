@@ -6,6 +6,24 @@
   },
   "contract": [
     {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_group_member_pairs_with_vector_by_index[grp3_vs_vec2_nonames]",
+      "kind": "xfailed",
+      "reason": "KH-689: a group bus member whose name the vector side lacks is not paired by index, as KiCad's matchBusMember pairs it"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_group_member_pairs_with_vector_by_index[h10_undef_group_vs_vector]",
+      "kind": "xfailed",
+      "reason": "KH-689: a group bus member whose name the vector side lacks is not paired by index, as KiCad's matchBusMember pairs it"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_root_hier_label_keeps_root_labels_off_the_sheet_bus",
+      "kind": "xfailed",
+      "reason": "KH-1512: a root-sheet hierarchical label P{DATA} makes KiCad keep the root labels P.D0 / P.D1 off the sheet-pin bus; we join them"
+    },
+    {
       "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
       "identity": "tests/contract/test_noise_budget.py::test_error_findings_have_provenance[ascii_display_module]",
       "kind": "xfailed",
@@ -70,6 +88,24 @@
       "identity": "tests/contract/test_phase4_exercise.py::test_review_annotations_validates_against_schema",
       "kind": "skipped",
       "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_rule_area_flags_oracle.py::test_bom_marks_a_reference_dnp_when_any_unit_is",
+      "kind": "xfailed",
+      "reason": "KH-1503: KiCad's BOM marks U2 DNP (unit 2 in a dnp area); bom_manager keeps unit 1's flag"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_rule_area_flags_oracle.py::test_field_text_crossing_an_area_counts",
+      "kind": "xfailed",
+      "reason": "KH-1131: a field's text crossing a rule area does not count (R3: Reference text crosses area A, body outside)"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_rule_area_flags_oracle.py::test_sweep_field_text_rows_count",
+      "kind": "xfailed",
+      "reason": "KH-1131: a field's text crossing a rule area does not count (sweep rows F0, F1: Value text only)"
     }
   ],
   "crash_units": [
@@ -137,7 +173,7 @@
   "sources": {
     "carry_accepted_from": "reference/baseline_debts/206403e.json",
     "checks": "results/v302_regen2/checks_final.json (run_checks --json at 365aea94 after the v3.0.2 regen 2)",
-    "contract_junit": "results/v232_gate_aux/contract_4701c26.xml (carried; the 2.x contract tier is unchanged by v3 rounds)",
+    "contract_junit": "results/v232_gate_aux/contract_4701c26.xml (carried; the 2.x contract tier is unchanged by v3 rounds); + the 6 fixture-lock strict xfails from results/v303_w12h_gate_aux/contract_a7ede80_tools.xml (tests/contract at a7ede805, tools on PATH; check rc 0)",
     "derived_from": "reference/baseline_debts/1611327.json carried (product_sha re-pointed; the 2 KH-1133 PCB timeout debts dropped)",
     "full_chain": "results/v3_round9_fc_oracle/ (300/300 rc 0 vs results/v3_baseline/a0df172/full-chain/, identical 1200/1200)",
     "issues": "ISSUES.md",
