@@ -2,16 +2,16 @@
 
 *Auto-generated from `constants_registry.json` — do not edit manually.*
 
-**Last scan:** 2026-12-12T04:23:30.312780+00:00
+**Last scan:** 2026-12-13T17:36:03.996409+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Total constants | 1248 |
-| Verified | 201 |
-| Unverified | 1009 |
-| Stale (changed since verification) | 38 |
+| Total constants | 1254 |
+| Verified | 202 |
+| Unverified | 1010 |
+| Stale (changed since verification) | 42 |
 | Critical risk | 8 |
 | High risk | 15 |
 
@@ -835,7 +835,6 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
-| CONST-1167 | `_SHEET_ID_PATH` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1244 | `_BRACKETED` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1087 | `_COMMA_DECIMAL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1088 | `_P_DECIMAL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -981,6 +980,14 @@
 |---|---|---|---|---|---|---|---|
 | CONST-528 | `SEVERITY_ALIASES` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
+## skills/kicad/scripts/kicad_core/rule_areas.py
+
+| ID | Name | Category | # | Status | Impact | Overfit | Risk |
+|---|---|---|---|---|---|---|---|
+| CONST-1269 | `PIN_END_RADIUS` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
+| CONST-1270 | `_EPS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1271 | `_ANGLE_TRANSFORM` | keyword_classification | 4 | verified | 0.3 | 0.0 | **low** (0.0) |
+
 ## skills/kicad/scripts/kicad_core/sexp.py
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
@@ -990,6 +997,7 @@
 | CONST-845 | `_KICAD_UNESCAPE` | keyword_classification | 14 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-850 | `_C_ESCAPES` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-851 | `_C_ESCAPE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1272 | `_NET_CODE` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-1069 | `_POINT_HEADS` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1007 | `_MAX_NESTING` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
@@ -1176,12 +1184,14 @@
 | CONST-080 | `pad_info` | keyword_classification | 3 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-763 | `arc_pts` | unknown | 3 | unverified | 0.0 | 0.0 | **low** (0.0) |
 | CONST-081 | `fp_entry` | keyword_classification | 11 | verified | 0.3 | 0.0 | **low** (0.0) |
-| CONST-101 | `seg_info` | keyword_classification | 7 | verified | 0.3 | 0.0 | **low** (0.0) |
-| CONST-102 | `arc_info` | keyword_classification | 6 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-101 | `seg_info` | keyword_classification | 7 | stale | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-102 | `arc_info` | keyword_classification | 6 | stale | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-882 | `_FILL_ON` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-883 | `_DEFAULT_LINE_WIDTH` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
-| CONST-082 | `via_info` | keyword_classification | 6 | verified | 0.3 | 0.0 | **low** (0.0) |
-| CONST-083 | `zone_info` | keyword_classification | 10 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-082 | `via_info` | keyword_classification | 6 | stale | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-083 | `zone_info` | keyword_classification | 10 | stale | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1273 | `_FP_EDGE_SHAPES` | keyword_classification | 8 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1274 | `probe` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-084 | `bbox` | keyword_classification | 6 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-214 | `rev_pattern` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-107 | `extract_silkscreen:kw1` | keyword_classification | 4 | unverified | 0.3 | 0.2 | **medium** (0.3) |
@@ -1396,6 +1406,7 @@
 | CONST-013 | `_MOUSER_KEYS` | keyword_classification | 5 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-016 | `_LCSC_KEYS` | keyword_classification | 8 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-017 | `_ELEMENT14_KEYS` | keyword_classification | 11 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1275 | `_STACKED_ESCAPES` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
 | CONST-865 | `parsed` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-338 | `_ANGLE_TRANSFORM` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-866 | `_MANDATORY_FIELDS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |

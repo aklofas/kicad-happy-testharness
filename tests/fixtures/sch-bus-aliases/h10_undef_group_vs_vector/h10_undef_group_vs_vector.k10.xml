@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/claude-1000/w12h-sch-SN/fix/bus/h10_undef_group_vs_vector/h10_undef_group_vs_vector.kicad_sch</source>
+    <date>2026-12-10T21:00:43</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>h10_undef_group_vs_vector.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/A/" tstamps="/1ff9ab9d-49a5-5bbc-8671-19a1ce67de52/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>a.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/B/" tstamps="/fe550f68-b6b9-57f6-84d6-b99827447401/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>b.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="TPA1">
+      <value>SYNTH_TERMINAL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="" part="SYNTH_TERMINAL" description=""/>
+      <property name="Sheetname" value="A"/>
+      <property name="Sheetfile" value="a.kicad_sch"/>
+      <sheetpath names="/A/" tstamps="/1ff9ab9d-49a5-5bbc-8671-19a1ce67de52/"/>
+      <tstamps>d931c8ac-ad42-5eb1-aef9-49b3bf01d67c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TPB1">
+      <value>SYNTH_TERMINAL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="" part="SYNTH_TERMINAL" description=""/>
+      <property name="Sheetname" value="B"/>
+      <property name="Sheetfile" value="b.kicad_sch"/>
+      <sheetpath names="/B/" tstamps="/fe550f68-b6b9-57f6-84d6-b99827447401/"/>
+      <tstamps>f854810e-0f6f-5a3d-9d6d-85da613cd926</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TPB2">
+      <value>SYNTH_TERMINAL</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="" part="SYNTH_TERMINAL" description=""/>
+      <property name="Sheetname" value="B"/>
+      <property name="Sheetfile" value="b.kicad_sch"/>
+      <sheetpath names="/B/" tstamps="/fe550f68-b6b9-57f6-84d6-b99827447401/"/>
+      <tstamps>a022e85d-6245-5513-8dd6-fcbdf68cb57c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="" part="SYNTH_TERMINAL">
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">SYNTH_TERMINAL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="/A/X" class="Default">
+      <node ref="TPA1" pin="1" pinfunction="~_1" pintype="passive"/>
+      <node ref="TPB1" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/B/X1" class="Default">
+      <node ref="TPB2" pin="1" pinfunction="~_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

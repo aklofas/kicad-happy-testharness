@@ -71,3 +71,14 @@ def test_spice_bool_to_int_flip_is_a_difference(tmp_path):
         (tmp_path / side / "x.json").write_text('{"simulation_results": [{"pass": %s}]}' % val)
     rep = compare_spice_offline.compare(tmp_path / "a", tmp_path / "b")
     assert list(rep["differences"]) == ["changed /simulation_results/*/pass"]
+
+
+def test_spice_unit_named_with_leading_underscore_is_compared(tmp_path):
+    # A design under `_old/` flattens to a report named `_old_<stem>.json`; only the run-level
+    # `_aggregate.json` / `_timing.json` at the tree root are skipped.
+    for side, n in (("a", 1), ("b", 2)):
+        (tmp_path / side / "o" / "r").mkdir(parents=True)
+        (tmp_path / side / "o" / "r" / "_old_x.sch.json").write_text('{"total": %d}' % n)
+        (tmp_path / side / "_aggregate.json").write_text('{"files": %d}' % n)
+    rep = compare_spice_offline.compare(tmp_path / "a", tmp_path / "b")
+    assert rep["compared"] == 1 and list(rep["differences"]) == ["changed /total"]

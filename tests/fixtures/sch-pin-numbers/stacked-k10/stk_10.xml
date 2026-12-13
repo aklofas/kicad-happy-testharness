@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/tmp/claude-1000/w12h-sch-SK/stk/stk.kicad_sch</source>
+    <date>2026-12-10T21:05:20</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>stk.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="U1">
+      <value>STK</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Test" part="STK" description="stacked pin escapes"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="stk.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b2c0055-0000-4000-8000-000000000055</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1\"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="[A\-1,B]"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="X\\"/>
+            <pin num="Y"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Test" part="STK">
+      <description>stacked pin escapes</description>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">STK</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">stacked pin escapes</field>
+      </fields>
+      <pins>
+        <pin num="1\" name="P1" type="passive"/>
+        <pin num="2" name="P1" type="passive"/>
+        <pin num="3" name="P1" type="passive"/>
+        <pin num="7" name="P3" type="passive"/>
+        <pin num="8" name="P3" type="passive"/>
+        <pin num="9" name="P3" type="passive"/>
+        <pin num="[A\-1,B]" name="P2" type="passive"/>
+        <pin num="X\\" name="P4" type="passive"/>
+        <pin num="Y" name="P4" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries/>
+  <nets>
+    <net code="1" name="/U1_P1" class="Default">
+      <node ref="U1" pin="1\" pinfunction="P1_1\" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="P1_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="P1_3" pintype="passive"/>
+    </net>
+    <net code="2" name="/U1_P2" class="Default">
+      <node ref="U1" pin="[A\-1,B]" pinfunction="P2_[A\-1,B]" pintype="passive"/>
+    </net>
+    <net code="3" name="/U1_P3" class="Default">
+      <node ref="U1" pin="7" pinfunction="P3_7" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="P3_8" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="P3_9" pintype="passive"/>
+    </net>
+    <net code="4" name="/U1_P4" class="Default">
+      <node ref="U1" pin="X\\" pinfunction="P4_X\\" pintype="passive"/>
+      <node ref="U1" pin="Y" pinfunction="P4_Y" pintype="passive"/>
+    </net>
+  </nets>
+</export>
