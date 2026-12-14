@@ -11,6 +11,14 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-13 — KH-1522: under a variant, the rule-area test uses the base symbol's body; KiCad uses the alternate's (`variant-rule-area-alternate-body`)
+
+**Severity:** LOW
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 22 `variant-rule-area-alternate-body`; Task 12, T12-M M2; pre-existing, corpus 0); checked by the harness at `a7ede805`
+**Closed:** Merged into KH-1131 (its open residue; product 12h acceptance, `reply-12h-accept.md` §4, 2026-12-13; target stays v3.0.4).
+
+- **Evidence:** one fix with KH-1131's field-text half: test the rule area against the geometry KiCad's `GetBoundingBox` uses (visible fields, and the variant's effective symbol). The harness check at `a7ede805` (corpus 0) moved to KH-1131 as its 2026-12-13 addendum.
+
 ## 2026-12-13 — TH-124: the offline SPICE comparator skipped every unit report whose file name starts with `_`
 
 **Severity:** MEDIUM (the spice-offline lane dropped about 1 % of its unit reports, uncounted)
