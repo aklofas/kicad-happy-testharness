@@ -2906,6 +2906,22 @@ the fact.
 **Exception:** leave the most recent pre-tag gate intact until its tag
 ships — it is the standing evidence for the tag-candidate SHA.
 
+**Wave gates with an aux dir** (`results/<label>_gate_aux/`): prune after the product accepts
+the wave and the user says so. Build the path list explicitly, assert it has no duplicates,
+dry-run it with `du` sizes, then delete, and write the list and the result to
+`<label>_gate_aux/cleanup_<date>.log`.
+- Remove: `<label>_gate{,_fc}/{baseline,candidate}`; the step trees `step/sNN` with
+  `step/out*` and `step/probe*`; the spice-offline mirrors `so/{base,cand}` and
+  `so_moved/{base,cand}` with their fakegate / lockgate dirs; any `--full` A/B output dirs
+  (`cross_full`, `emc_full`, `thermal_full`) and their fakegate dirs; the wave's baseline clone
+  under `results/v3_baseline/` (once the next baseline exists).
+- Keep: `units.jsonl` and `units_tipside_*`, rollups, field reports, `diff/`, manifests, the
+  step lists (`step/*.jsonl`, `commits.txt`), judge / audit outputs, lock previews, the
+  verdict, A/B summaries and logs, `exports/`, and `<label>_gate_do/`.
+- Before deleting a clone, run `git worktree list` in it and in the kept clones, so no kept
+  clone is left with a stale worktree entry. Symlinks inside the trees point into the live
+  repo (`reference/cross_sections.json`); `rm -rf` removes the link only.
+
 The trees are reproducible from the pinned SHAs (~35 min full corpus,
 §26g), but §26g's raw `snap.json` per-rule dives need them — so prune
 only after adjudication is fully closed. Rationale: eight retained gates
