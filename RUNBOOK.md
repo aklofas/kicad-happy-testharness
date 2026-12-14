@@ -3192,12 +3192,20 @@ required tiers after the summary prints. A tool-gated test must be listed in
 must not depend on a tool being present (TH-097). A pin that re-keys baselines (scan coverage,
 test adoptions) is valid only for product bases at or after the gated candidate.
 
+A pin that adds strict-xfail or skipping contract tests needs them in the next ledger's `contract`
+group (kind `xfailed` / `skipped`): run `tests/contract` with `--junitxml` against the candidate
+**with tools on PATH** (tools off PATH adds tool-gated skips, which are not debts) and check
+`tools/baseline_ledger.py check --ledger <new> --junit <xml>` exits 0. A pin that adds files under
+`tests/fixtures/` also grows the product's fixture oracle (`check_refactor.py` reads the whole
+pinned tree): run `check_refactor.py quick --fixtures <git archive of the pin's tests/fixtures>`
+from an export of the candidate and expect rc 0 before naming the pin.
+
 ### 26q. Multi-commit output-changing waves: commit-bound judge
 
 A product budget is path-level and first-match, so it cannot show that a moved record belongs to
 the commit that claims it. Run the gate with an empty draft budget (`--kind output-changing`), then
-locate and judge every moved record. The current tools are in `results/v303_w12d_gate_aux/` (Wave
-12d; earlier versions in the 12b / 12c aux dirs):
+locate and judge every moved record. The current tools are in `results/v303_w12h_gate_aux/` (Wave
+12h, `judge12h.py`; earlier versions in the 12b / 12c / 12d / 12d-3 aux dirs):
 
 1. `step/sKK/skills` = `git archive <commit> skills` per range commit, `step/commits.txt` = `k sha`.
 2. `moved_units.py ANALYZER OUT.jsonl` per analyzer, then `stepwise.py ANALYZER OUT.jsonl --jobs 16`:
@@ -3217,6 +3225,13 @@ locate and judge every moved record. The current tools are in `results/v303_w12d
    cross the same way: the gate's schematic snaps + the corpus `results/outputs/pcb/` outputs on
    the moved schematic units (12d-2: `results/v303_w12d2_gate_aux/cross_full_ab.py`). Units with no
    PCB stay in the std lane. Approximate-count emc SEED locks also move with the PCB input mode.
+6. Lock previews: measure them yourself on the gate's moved units at the tip (`lock_preview.py`,
+   emc / thermal keyed by the schematic unit), then attribute each flip to its step
+   (`lock_by_step.py`, which evaluates the assertion on the stepwise snapshots). A product preview
+   made at an intermediate commit misses later commits' flips, and one keyed by board finds no emc
+   sets (12h: 2,108 std / 572 fc BE-002 flips at the last fix commit, reported as 0). Product-only
+   rows on units the base -> tip gate does not move are usually transients: evaluate them at the
+   step the product measured (`probe_prefix.py`).
 
 Map the budget's task numbers to integrated SHAs by subject (`task_commits.py`) when lanes were
 cherry-picked without `-x`.
