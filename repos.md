@@ -88,8 +88,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/llegoff/MySensorsPiGw @ d9b4ca7665d6f26fa2afadd7f69cefda914f85eb
 - https://github.com/mikelawrence/RPi-pHat-Thermocouple @ ba511bb87da64ceba8ca60854aa3fef892094a7a
 - https://github.com/red-scorp/RP2040-DebugProbe @ 302820b1aaaf44b060c53cdf5be97941464c229c
-- https://github.com/mikelawrence/RPi-pHat-Thermocouple @ ba511bb87da64ceba8ca60854aa3fef892094a7a
-- https://github.com/red-scorp/RP2040-DebugProbe @ 302820b1aaaf44b060c53cdf5be97941464c229c
 - https://github.com/h7ga40/rp2040_trackball_mouse_pcb @ 434e5679232e30da1ac35df7cd60d7097d9f3235
 - https://github.com/madworx/raspi-ic-tester @ 66ddeab5894257a435fc6057eded6f818c325a74
 - https://github.com/codeThatThinks/oven-controller-hw @ 59ab1dd632aceab7a39ff2324c18773214586f89
@@ -321,10 +319,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/asukiaaa/esp32stack @ a29c037a609503f1c381e05b932e96790165f8da
 - https://github.com/brainsmoke/aluball @ 720b916fff6368bdfe8c8c0846da112d88687463
 - https://github.com/JochiSt/ESP32_GRBL_SUBD @ 0b5f50062b5fc2e7a0d410ffc5bada1eaf000394
-- https://github.com/emertcakir/OpenAirScope @ 5f2a5a5f266dfa9453adc052701bfd575aa871a9
-- https://github.com/alicjamusial/meteo-station-pcb @ 44a360248f1350fe2561df6c50292b77767185e2
-- https://github.com/papricasix/kicad-esp8266-led-shld @ c1d7ddccd0583500c7de4549bd3eabec8af02258
-- https://github.com/ProZSolutions/ESP32_Dev_Board @ 1e3b156dab905047bb71a855b6841b7a2ddde8a3
 - https://github.com/emertcakir/OpenAirScope @ 5f2a5a5f266dfa9453adc052701bfd575aa871a9
 - https://github.com/alicjamusial/meteo-station-pcb @ 44a360248f1350fe2561df6c50292b77767185e2
 - https://github.com/papricasix/kicad-esp8266-led-shld @ c1d7ddccd0583500c7de4549bd3eabec8af02258
@@ -598,7 +592,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/m47812/Custom-3D-Printer-Controller @ 8778e1f8db380bab6183f357a5ad9d2eb4879539
 - https://github.com/bmo/tuning-knob-pcboard @ c8ea0b18a85ed4f052a02e56a4944da788403141
 - https://github.com/JordanAceto/micro_ox @ 8c989e44a92d1bf01970913a6cc7df114396f295
-- https://github.com/JordanAceto/micro_ox @ 8c989e44a92d1bf01970913a6cc7df114396f295
 - https://github.com/elevendroids/stm32l010-breakout @ ba5b458d414b3785f4ce641c70cf1e857d7531df
 - https://github.com/lactobacil/DALI_STM32 @ eaa38ab9a4ed8849c129cad5955a2338d1985ec0
 - https://github.com/JochiSt/OpenFlowMeter @ 34cd53a113a4911234ae1d617d1d013f2a3cc1cb
@@ -794,8 +787,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/mikelawrence/WiFi-Gate-Controller @ 3de961bfdf104f7d35e095849b208e97532e09bf
 - https://github.com/mikelawrence/WiFi-Septic-Controller @ 86239ecfd667af9d8345c7e77a2316a49139ffce
 - https://github.com/hutscape/cactus @ 595319a0719a1398b885a3109345d6a9d405f070
-- https://github.com/megasaturnv/arduino-gps-tracker @ 09216b6fcdd9975af1f807b3cbd930e1c1b70bbd
-- https://github.com/radioelf/OpenPlc @ 1f2e0b8991fab845ab40e8943b13185c4d3404eb
 - https://github.com/megasaturnv/arduino-gps-tracker @ 09216b6fcdd9975af1f807b3cbd930e1c1b70bbd
 - https://github.com/radioelf/OpenPlc @ 1f2e0b8991fab845ab40e8943b13185c4d3404eb
 - https://github.com/red-scorp/RP2040-ProMini @ 65cc0dc6c4f12337dd27c8e5a4d181c9daf7a5d9
@@ -3069,7 +3060,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/0xCB-dev/SL-060-PCB @ ea07df57cd2088d62e8bc309213711be0e909257
 - https://github.com/dlhextall/aek65 @ e14061fd1dcfe73205858ae043b8dbf583319c78
 - https://github.com/rarepotato8de/Candy87 @ 6b222bb6b7e8bcf78107a3c9f3f9e6bc270018c9
-- https://github.com/rarepotato8de/Candy87 @ 6b222bb6b7e8bcf78107a3c9f3f9e6bc270018c9
 - https://github.com/0xCB-dev/0xCB-TutelPad @ c9ca86768c84ba5c660bed4a6550224e006e830f
 - https://github.com/Allorx/PCB-Design @ 5eb2e13673be02b884d650bd2ca624eadf09a704
 - https://github.com/dingyifei/NHW68 @ e82074417bde5cd61809a1d05213d5674e50ff07
@@ -3982,7 +3972,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/OLIMEX/BB-ADS1262 @ 9f6355028bd39f561dc8089305e6606508a35c3a
 - https://github.com/polykit/kosmo-multitool @ ed10e37f531b6a0513e66c29e9029d48fdb8ecde
 - https://github.com/ohdsp/ADC-PCM4202 @ 1da0ffab5333614c6c76d620e0c50d918e528aa0
-- https://github.com/ohdsp/ADC-PCM4202 @ 1da0ffab5333614c6c76d620e0c50d918e528aa0
 - https://github.com/ohdsp/ADC-PCM4202-SE @ 5b98f7a6590ad4403dd6a5e75eea8fc109cff144
 - https://github.com/kelu124/DAC2932 @ 342db6b903218e704e9c0046bf502a73d67faa6a
 - https://github.com/gpgreen/chart_plotter_hat @ b21a2febf9ac687ee1f1baaa566c5ecfaa64ad19
@@ -4507,8 +4496,6 @@ Format: `- URL @ commit_hash`
 - https://github.com/glennlopez/PCBusinessCard.EDA @ 4e200fc13302eb7819f186f1c3755b4c92933076
 - https://github.com/jensma-de/MM58167-ISA-RTC @ 094ae23b46bc5d642e9e5bd8f5ffbc81bfdf7203
 - https://github.com/LifeOnAFarm/SAO-PCB-Art @ 4ad89717f21254ffe6e04d38b16d8a03ceda76e4
-- https://github.com/pdp7/art @ 9590ce4bc7130aa0c8fb8163897e883b6141e322
-- https://github.com/polykit/lfo @ 8b4a4f34c02ba5ed84f2c8afb9dd2649545a2bb7
 - https://github.com/pdp7/art @ 9590ce4bc7130aa0c8fb8163897e883b6141e322
 - https://github.com/polykit/lfo @ 8b4a4f34c02ba5ed84f2c8afb9dd2649545a2bb7
 - https://github.com/Smartech-git/PowerBank-PCB @ 610ce993d94741144fb96a05269aaca18b139421

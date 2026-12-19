@@ -27,6 +27,7 @@ from pathlib import Path
 
 HARNESS_DIR = Path(__file__).resolve().parent.parent
 CATALOG_FILE = HARNESS_DIR / "reference" / "repo_catalog.json"
+REPOS_MD = HARNESS_DIR / "repos.md"
 SCHEMA_FILE = HARNESS_DIR / "reference" / "schema_inventory.json"
 BUGFIX_FILE = HARNESS_DIR / "regression" / "bugfix_registry.json"
 HEALTH_LOG = HARNESS_DIR / "reference" / "health_log.jsonl"
@@ -194,12 +195,16 @@ def _unit_claims(path):
     return {u: (frozenset(c), r) for u, (c, r) in claims.items()}
 
 
-def _attribute_gate(units_path, budget_report_path):
+def _attribute_gate(units_path, budget_report_path, resolved_debts=()):
     """Per gate counter: its total in units.jsonl, the units each budget class covers, and
-    the units nothing covers (a residual delta, or no field delta recorded for the unit)."""
+    the units nothing covers (a residual delta, or no field delta recorded for the unit).
+    A ledgered debt the candidate resolves (the rollup's `resolved_debts`: failed on the
+    baseline side only, so never compared) counts under `resolved baseline debt`."""
     if not Path(units_path).exists():
         raise FileNotFoundError(f"gate units not found: {units_path}")
     claims = _unit_claims(budget_report_path)
+    for unit in resolved_debts:
+        claims.setdefault(unit, (frozenset({"resolved baseline debt"}), 0))
     out = {k: {"total": 0, "units": 0, "classes": Counter(), "unattributed": 0} for k in _COUNTER_FIELDS}
     for line in Path(units_path).read_text(encoding="utf-8").splitlines():
         if not line.strip():
@@ -341,8 +346,14 @@ def _load_catalog_stats():
         for prefix in ("SEED", "STRUCT", "FND", "BUGFIX"):
             assertion_by_type[prefix] += a.get(prefix, 0)
 
+    # The corpus is what repos.md lists: the catalog walks repos/ directories,
+    # which a flat-layout clone splits into one entry per subfolder.
+    sys.path.insert(0, str(HARNESS_DIR))
+    from checkout import entry_name, parse_repos_md
+    total_repos = len({entry_name(e) for e in parse_repos_md(REPOS_MD)})
+
     return {
-        "total_repos": len(catalog),
+        "total_repos": total_repos,
         "categories": categories,
         "versions": versions,
         "multi_version_repos": multi_version_repos,
@@ -710,7 +721,8 @@ def main():
         check_results = _load_check_results(args.check_results)
         gate_rollup = _load_gate_rollup(args.gate_rollup)
         ledger = _load_ledger(args.ledger)
-        attribution = (_attribute_gate(args.gate_units, args.gate_budget_report)
+        resolved = ((gate_rollup or {}).get("gate_pass") or {}).get("resolved_debts") or ()
+        attribution = (_attribute_gate(args.gate_units, args.gate_budget_report, resolved)
                        if args.gate_units else None)
         budget = (json.loads(args.gate_budget.read_text(encoding="utf-8"))
                   if args.gate_budget else None)

@@ -411,3 +411,35 @@ def test_bugfix_guard_sentence_counts_the_guarded_issues(tmp_path, monkeypatch):
     assert ("2 of the 3 closed analyzer issues have a bugfix regression guard "
             "(3 guard entries in `regression/bugfix_registry.json`)") in md
     assert "| Bugfix guards | 3 |" in md
+
+
+def test_corpus_size_counts_repos_md_entries_not_catalog_directories(tmp_path, monkeypatch):
+    # A flat-layout clone adds one catalog entry per subfolder; the corpus is repos.md.
+    catalog = [{"repo": "kicad/board-a"}, {"repo": "kicad/board-b"}, {"repo": "alice/widget"}]
+    (tmp_path / "repo_catalog.json").write_text(json.dumps(catalog))
+    (tmp_path / "repos.md").write_text(
+        "## Misc\n\n"
+        "- https://github.com/alice/widget @ 1111111111111111111111111111111111111111\n"
+        "- https://github.com/alice/widget @ 2222222222222222222222222222222222222222"
+        " (as alice/widget@2222222)\n")
+    monkeypatch.setattr(gvm, "CATALOG_FILE", tmp_path / "repo_catalog.json")
+    monkeypatch.setattr(gvm, "REPOS_MD", tmp_path / "repos.md")
+    md = gvm.generate_markdown(check_results=_check_results())
+    assert "| Repos in corpus | 2 |" in md
+    assert "contains 2 open-source KiCad projects" in md
+
+
+def test_a_resolved_baseline_debt_is_attributed_not_left_unexplained(tmp_path):
+    # Baseline timed out (a ledgered debt), candidate ran: WARN, never compared, so no claim row.
+    up, bp, _ = _gate_files(tmp_path)
+    with up.open("a") as f:
+        f.write(json.dumps({"analyzer": "pcb", "unit_id": "o/r/t.kicad_pcb", "verdict": "WARN",
+                            "reason": "baseline failed; not comparable"}) + "\n")
+    rollup = _budgeted_rollup()
+    rollup["totals"]["WARN"] = 2
+    md = gvm.generate_markdown(check_results=_results(1), gate_rollup=rollup, gate_verdict="NOT CLEAN",
+                               gate_attribution=gvm._attribute_gate(up, bp, ["pcb/o/r/t.kicad_pcb"]))
+    assert "| WARN | 2 | attributed to `EMC-x` (1 unit), `resolved baseline debt` (1 unit) |" in md
+    md = gvm.generate_markdown(check_results=_results(1), gate_rollup=rollup, gate_verdict="NOT CLEAN",
+                               gate_attribution=gvm._attribute_gate(up, bp))
+    assert "| WARN | 2 | attributed to `EMC-x` (1 unit), 1 unit unattributed |" in md
