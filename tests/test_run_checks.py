@@ -245,6 +245,36 @@ def test_stray_project_dir_is_skipped_with_warning():
             f"Expected 'stray project dir' warning on stderr; got {result.stderr[:500]}")
 
 
+def test_bugfix_guard_in_stray_project_dir_is_a_load_error():
+    """A stray dir's SEED / STRUCT leftovers are skipped, but a BUGFIX guard lives only
+    where the registry points: skipping it would switch the guard off unseen."""
+    with tempfile.TemporaryDirectory() as tmpdir:
+        stray = Path(tmpdir) / "reference" / _REPO / "stray_proj" / "assertions" / "gerber"
+        stray.mkdir(parents=True)
+        (stray / "Production_bugfix.json").write_text(json.dumps({
+            "file_pattern": "Production", "analyzer_type": "gerber",
+            "generated_by": "generate_bugfix_assertions.py",
+            "assertions": [{"id": "BUGFIX-KH-900-01", "description": "guard",
+                            "check": {"path": "layer_count", "op": "equals", "value": 4}}],
+        }), encoding="utf-8")
+        (stray / "Production.json").write_text(json.dumps({
+            "file_pattern": "Production", "analyzer_type": "gerber",
+            "assertions": [{"id": "SEED-001", "description": "leftover seed",
+                            "check": {"path": "layer_count", "op": "equals", "value": 4}}],
+        }), encoding="utf-8")
+
+        env = os.environ.copy()
+        env["KICAD_HAPPY_TESTHARNESS_DATA_DIR"] = str(tmpdir)
+        result = subprocess.run(
+            [sys.executable, str(RUN_CHECKS), "--json", "--repo", _REPO, "--allow-errors"],
+            capture_output=True, text=True, env=env, timeout=30,
+        )
+        out = json.loads(result.stdout.strip())
+        assert out["load_errors"] == 1, out
+        assert out["total"] == 0, out
+        assert result.returncode == 1
+
+
 def test_exit_0_when_errors_with_allow_flag():
     """Output file missing, --allow-errors → exit 0 (errors tolerated)."""
     with tempfile.TemporaryDirectory() as tmpdir:

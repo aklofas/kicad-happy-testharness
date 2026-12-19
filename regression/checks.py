@@ -410,6 +410,19 @@ def load_assertions(data_dir, analyzer_type=None, file_pattern=None, repo_name=N
                     f"and unresolvable project_path: {proj_dir}",
                     file=sys.stderr,
                 )
+                # A BUGFIX guard lives only where bugfix_registry.json points, so
+                # skipping it would switch the guard off unseen (TH-126).
+                for f in sorted(assertions_dir.glob(f"{analyzer_type or '*'}/*_bugfix.json")):
+                    if file_pattern and not fnmatch.fnmatch(f.name[:-len("_bugfix.json")], file_pattern):
+                        continue
+                    all_assertions.append({
+                        "_load_error": "BUGFIX guard in a stray project dir: re-point its "
+                                       "bugfix_registry.json entry to the project's folder",
+                        "_repo": repo_key, "_project": proj_dir.name,
+                        "_project_path": None, "_source_file": str(f),
+                        "analyzer_type": f.parent.name, "file_pattern": f.name,
+                        "assertions": [],
+                    })
                 continue
 
             type_dirs = []
