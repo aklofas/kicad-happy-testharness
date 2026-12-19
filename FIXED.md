@@ -11,6 +11,26 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-19 — TH-126: 4 BUGFIX guards sat in stray project folders that run_checks skips — KH-073-02 / -03 and KH-169-01 / -02 were never evaluated
+
+**Severity:** LOW (regression guards silently off; same shape as TH-035 / TH-036)
+**File:** `regression/bugfix_registry.json` (KH-073 and KH-169 entries); `regression/checks.py` (`load_assertions`); `tests/test_run_checks.py`
+**Discovered:** 2026-12-19, v3.0.3 regen final checks (stray-dir warnings, also in the v3.0.2 regen 2 log)
+
+- **Root cause:** the registry named project folders that a layout restructure had renamed (`HARDWARE_ESP32-DevKit-LiPo-Rev.C`, `Hardware_GNSSDO`). `generate_bugfix_assertions.py` writes wherever the registry points, so the guards landed in folders with no `baselines/`. `load_assertions` skips such a folder with a warning (the TH-035 guard), so the 4 guards never ran, the totals left them out, and a run of only those guards exited 0 with "No assertions found". The warning was read past in two regens.
+- **Fixed:** KH-073-02 / -03 now point at `HARDWARE_ESP32-DevKit-LiPo-Rev.C_ESP32-DevKit-Lipo_Rev_C`. KH-169-01 points at `Hardware_GNSSDO_SparkPNT_GPSDO` `Production`, and KH-169-02 at the Plus board's own folder, `Hardware_GNSSDO_Plus_SparkPNT_GNSSDO_Plus` `Production`, which resolves to the same output, `Hardware_GNSSDO_Plus_Production`. `generate_bugfix_assertions.py --issue KH-073 / KH-169 --apply` moved the records and deleted the 3 orphaned files; the empty stray folders are gone. `load_assertions` now reports a `*_bugfix.json` in a stray folder as a load error, which fails run_checks even with `--allow-errors`. SEED / STRUCT leftovers keep the warning: a reseed regenerates them in the right folder, but a BUGFIX guard lives only where the registry points.
+- **Verification:** run_checks on OLIMEX/ESP32-DevKit-LiPo 684 / 684 (was 682) and sparkfun/SparkFun_GNSSDO 2,752 / 2,752 (was 2,750), rc 0, no stray warning; BUGFIX-KH-169-01 / -02 `layer_count` 4. Before the data fix, the new loader branch made both repos exit 1 (1 and 2 load errors). No stray folder is left in reference/. The full generator dry run shows only the standing KH-015 / KH-116 pair. New unit test `test_bugfix_guard_in_stray_project_dir_is_a_load_error`; the TH-035 skip test still passes. The 4 guards add 4 evaluated, passing BUGFIX assertions (BUGFIX 237 → 241; corpus total 3,380,568 + 4 = 3,380,572 from the two per-repo runs, no full-corpus run); the v3.0.3 release figures were taken at harness `0983da3bb43`, before this fix.
+
+## 2026-12-19 — KH-496: docs/text leftovers from the review-period bug hunt — corpus-size wording, `what_if` sweep labels, datasheets SKILL line, offline `lifecycle_audit`
+
+**Severity:** LOW (documentation and `--text` wording)
+**File:** product README, CONTRIBUTING, VALIDATION, how-it-works, `skills/kicad/scripts/README.md`, CHANGELOG, llms.txt; `skills/kicad/scripts/what_if.py`; `skills/datasheets/SKILL.md`; `skills/kicad/scripts/lifecycle_audit.py`
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 item 17 (review C leftovers)
+
+- **Root cause:** each document carried its own corpus count (`5,800+`, `5,829`, `5,857`), with no single source; the rest were small wording and label leftovers.
+- **Fixed:** the `what_if` labels and the SKILL line in v3.0.2 Wave 11a (`6e4d9202`; see the 2026-11-06 addendum). The corpus number is the repos.md entry count at the v3.0.3 regen, 6,130, with `generate_validation_md.py` reading it from repos.md. Product release commit `f0ef3927` (release: v3.0.3) carries 6,130 at README :470, CONTRIBUTING :239 / :291, VALIDATION :13 / :229, how-it-works :173 and `skills/kicad/scripts/README.md` :350 / :360, and 6,100+ where the text rounds (README :464, CHANGELOG :5, how-it-works :213, llms.txt :14). The offline `lifecycle_audit` run is recorded (`12k/runs/kh496-lifecycle-offline/README.md`), reproduced by the harness at `52746413` (`results/v303_regen/lifecycle_offline/`).
+- **Verification:** harness re-read of each line above at `f0ef3927`. The other repo counts left in CHANGELOG / release-notes are entries for older releases, and VALIDATION :37's 1,437 is a version-row count. VALIDATION.md at `f0ef3927` equals the harness draft apart from thousands separators (3 lines).
+
 ## 2026-12-19 — TH-123: BUGFIX-KH-098-01 anchor lost — the 74th test-lipo_battery Q3 is a P-channel power-path FET, and Wave 12d-2 credits a drain-source diode only on a bridge leg
 
 **Severity:** LOW (regression guard for a fixed detection bug)
