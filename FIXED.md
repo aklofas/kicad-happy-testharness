@@ -11,6 +11,28 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-19 — TH-123: BUGFIX-KH-098-01 anchor lost — the 74th test-lipo_battery Q3 is a P-channel power-path FET, and Wave 12d-2 credits a drain-source diode only on a bridge leg
+
+**Severity:** LOW (regression guard for a fixed detection bug)
+**File:** `regression/bugfix_registry.json` (KH-098 entry); the BUGFIX assertion files below
+**Discovered:** 2026-12-08, v3.0.3 Wave 12d-2 gate lock preview (product `harness-asks-wave12d-2.md` §3)
+
+- **Root cause:** BUGFIX-KH-098-01 pinned Q3 IRLML6402 `has_flyback_diode` true, which held only through the drain-source branch. Q3 is a P-channel power-path FET, and since Wave 12d-2 (`851848c9`, ruling R-C2-1) that branch counts only on a bridge leg. The KH-098 fix (an N-FET low-side switch whose diode returns the drain to the supply) is not regressed.
+- **Fixed:** at the v3.0.3 regen the lock moved to crice009/toolauth-hardware `V1.3_mh-custom-v1.3` T3 AO3400A: an N-FET relay driver, drain on `read-bypass`, with D3 K on `+5V` and A on the drain (product acceptance of 12d-2, 2026-12-08). The registry entry was re-anchored; `generate_bugfix_assertions.py --issue KH-098 --apply` removed the 74th file and wrote the toolauth one.
+- **Verification:** BUGFIX-KH-098-01 passes on the regen outputs at `52746413` (run_checks on crice009/toolauth-hardware).
+
+## 2026-12-19 — TH-122: BUGFIX-KH-307-02 / -03 anchor lost — the bluepylons Thinkpad keyboard U8 TS-003 / TS-004 findings are gone at Wave 12c
+
+**Severity:** LOW (regression guard for a fixed evidence-source bug)
+**File:** `regression/bugfix_registry.json` (KH-307 entry); the BUGFIX assertion files below
+**Discovered:** 2026-11-19, v3.0.3 Wave 12c gate lock preview (`results/v303_w12c_gate_aux/lock_preview_thermal.json`)
+
+- **Root cause:** BUGFIX-KH-307-02 (TS-004 `evidence_source` `geometry`) and -03 (TS-003 `evidence_source` `heuristic_rule`) matched the unit's only TS-003 / TS-004, on U8. Since Wave 12c (`125b0a02` / `c336e6a5`, class `b4-thermal`) thermal takes the regulator load from the power budget, U8 no longer gets either finding, and the locks had nothing to match. The KH-307 fix is not regressed.
+- **Fixed:** at the v3.0.3 regen both locks moved to AL-255/Flora2 `hardware_base` (`base_thermal`), which carries TS-003 and TS-004 at the tip (product ruling, 12c acceptance 2026-11-19: re-anchor, or retire if no unit shows the behaviour). The registry entries were re-anchored, and `generate_bugfix_assertions.py --issue KH-307 --apply` moved the two records. BUGFIX-KH-307-01 (no thermal finding with `deterministic` / `heuristic`) stays on the bluepylons unit.
+- **Verification:** BUGFIX-KH-307-02 / -03 pass on the regen outputs at `52746413` (run_checks on AL-255/Flora2).
+
+---
+
 ## 2026-12-13 — KH-1522: under a variant, the rule-area test uses the base symbol's body; KiCad uses the alternate's (`variant-rule-area-alternate-body`)
 
 **Severity:** LOW
