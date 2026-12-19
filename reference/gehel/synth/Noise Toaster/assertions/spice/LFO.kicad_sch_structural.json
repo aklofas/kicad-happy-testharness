@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 lc_filter simulation(s)",
+      "description": "Exactly 1 opamp_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
+        "pattern": "^opamp_circuit$",
         "value": 1
       }
     },
@@ -98,22 +98,12 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "LFO_RATE1 simulated as lc_filter",
+      "description": "U2 simulated as opamp_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bLFO_RATE1\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "C19 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC19\\b"
+        "pattern": "\\bU2\\b"
       }
     }
   ]

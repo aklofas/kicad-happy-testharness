@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T21:28:58Z",
+        "tagged_at": "2026-12-19T21:20:16Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -62,7 +62,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:28:58Z",
+        "tagged_at": "2026-12-19T21:20:16Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -109,38 +109,6 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "Exactly 4 detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "equals",
-        "value": 4
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "L15 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L15$"
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
-      "description": "L14 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L14$"
-      }
-    },
-    {
-      "id": "STRUCT-00000013",
       "description": "Exactly 5 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -150,7 +118,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000011",
       "description": "R16 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -161,7 +129,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000012",
       "description": "R17 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -172,7 +140,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000013",
       "description": "R15 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -183,7 +151,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000014",
       "description": "R18 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -194,7 +162,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000015",
       "description": "Exactly 2 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -204,7 +172,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000016",
       "description": "Q4 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -215,7 +183,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000017",
       "description": "Q5 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -226,7 +194,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000018",
       "description": "Exactly 1 validate_pullups",
       "check": {
         "path": "findings",

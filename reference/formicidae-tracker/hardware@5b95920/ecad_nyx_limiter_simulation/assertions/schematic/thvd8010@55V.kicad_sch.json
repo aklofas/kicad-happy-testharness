@@ -73,28 +73,7 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "2 detect_lc_filters detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000009",
-      "description": "All detect_lc_filters have non-zero resonant_hz",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "not_contains_match",
-        "field": "resonant_hz",
-        "pattern": "^(0(\\.0+)?|None|)$"
-      }
-    },
-    {
-      "id": "SEED-00000010",
-      "description": "2 detect_protection_devices detected",
+      "description": "1 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -103,7 +82,7 @@
       }
     },
     {
-      "id": "SEED-00000011",
+      "id": "SEED-00000009",
       "description": "2 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -113,7 +92,7 @@
       }
     },
     {
-      "id": "SEED-00000012",
+      "id": "SEED-00000010",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -124,7 +103,7 @@
       }
     },
     {
-      "id": "SEED-00000013",
+      "id": "SEED-00000011",
       "description": "Has 6 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

@@ -133,8 +133,9 @@
           "has_pullup": "^true$"
         }
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"line\": \"SDA\", \"has_pullup\": false}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"line\": \"^SDA$\", \"has_pullup\": \"^true$\"}} (SDA pull-up via R5 -> JP4 -> 3.3V should be found; the analyzer still reports has_pullup=false. Positive form so a vanished observation also fails.)"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"line\": \"SDA\", \"has_pullup\": false}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"line\": \"^SDA$\", \"has_pullup\": \"^true$\"}} (SDA pull-up via R5 -> JP4 -> 3.3V should be found; the analyzer still reports has_pullup=false. Positive form so a vanished observation also fails.); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d",
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12d; the check asserts the corrected reading."
     },
     {
       "id": "FND-00001505-AST-11",

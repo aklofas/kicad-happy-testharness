@@ -1,0 +1,343 @@
+{
+  "file_pattern": "power_supply.kicad_sch",
+  "analyzer_type": "spice",
+  "generated_by": "seed_structural.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "STRUCT-00000001",
+      "description": "Exactly 3 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "Exactly 3 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "Exactly 5 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 5
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "Exactly 2 regulator_feedback simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^regulator_feedback$",
+        "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "Exactly 3 voltage_divider simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^voltage_divider$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "R501 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR501\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "C501 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC501\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "C502 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC502\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "R508 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR508\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "C507 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC507\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "C509 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC509\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "R509 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR509\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "C514 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC514\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
+      "description": "R504 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR504\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "R503 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR503\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
+      "description": "R505 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR505\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "R506 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR506\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "R510 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR510\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "R511 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR511\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000020",
+      "description": "C504 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC504\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "C511 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC511\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000022",
+      "description": "C508 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC508\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000023",
+      "description": "C510 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC510\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000024",
+      "description": "C516 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC516\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000025",
+      "description": "R504 simulated as regulator_feedback",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR504\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000026",
+      "description": "R503 simulated as regulator_feedback",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR503\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000027",
+      "description": "R505 simulated as regulator_feedback",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR505\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000028",
+      "description": "R506 simulated as regulator_feedback",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR506\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000029",
+      "description": "C516 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC516\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000030",
+      "description": "C508 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC508\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000031",
+      "description": "C510 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC510\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000032",
+      "description": "C504 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC504\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000033",
+      "description": "C511 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC511\\b"
+      }
+    }
+  ]
+}

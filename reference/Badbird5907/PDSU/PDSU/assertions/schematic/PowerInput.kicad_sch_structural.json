@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -72,7 +72,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -98,12 +98,12 @@
     },
     {
       "id": "STRUCT-00000009",
-      "description": "Exactly 7 detect_design_observations",
+      "description": "Exactly 8 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 7
+        "value": 8
       }
     },
     {
@@ -118,16 +118,37 @@
     },
     {
       "id": "STRUCT-00000011",
-      "description": "Exactly 4 detect_protection_devices",
+      "description": "Exactly 1 detect_power_regulators",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_protection_devices",
+        "detector_filter": "detect_power_regulators",
         "op": "equals",
-        "value": 4
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000012",
+      "description": "VR2 in detect_power_regulators",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_regulators",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^VR2$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "Exactly 3 detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "equals",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
       "description": "D5 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -138,7 +159,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000015",
       "description": "D7 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -149,7 +170,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000016",
       "description": "D8 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -160,18 +181,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
-      "description": "VR2 in detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "contains_match",
-        "field": "ref",
-        "pattern": "^VR2$"
-      }
-    },
-    {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000017",
       "description": "Exactly 1 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -181,7 +191,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000018",
       "description": "R31 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -192,7 +202,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000019",
       "description": "Exactly 2 validate_i2c_bus",
       "check": {
         "path": "findings",
@@ -203,18 +213,18 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (PR-001; 4 sites)"
       }
     },
     {
-      "id": "STRUCT-00000019",
-      "description": "Exactly 4 validate_pullups",
+      "id": "STRUCT-00000020",
+      "description": "Exactly 5 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 4
+        "value": 5
       }
     }
   ]

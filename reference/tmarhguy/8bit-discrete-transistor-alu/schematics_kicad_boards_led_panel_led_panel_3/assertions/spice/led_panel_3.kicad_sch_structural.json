@@ -6,28 +6,17 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 bridge_circuit simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^bridge_circuit$",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000002",
-      "description": "Exactly 10 transistor_circuit simulation(s)",
+      "description": "Exactly 14 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 10
+        "value": 14
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000002",
       "description": "Q203 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -37,7 +26,27 @@
       }
     },
     {
+      "id": "STRUCT-00000003",
+      "description": "Q204 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ204\\b"
+      }
+    },
+    {
       "id": "STRUCT-00000004",
+      "description": "Q205 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ205\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
       "description": "Q208 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -47,7 +56,7 @@
       }
     },
     {
-      "id": "STRUCT-00000005",
+      "id": "STRUCT-00000006",
       "description": "Q301 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -57,7 +66,7 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000007",
       "description": "Q303 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -67,7 +76,7 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000008",
       "description": "Q304 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -77,7 +86,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000009",
       "description": "Q306 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -87,7 +96,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000010",
       "description": "Q401 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -97,7 +106,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000011",
       "description": "Q403 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -107,7 +116,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000012",
       "description": "Q404 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -117,7 +126,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000013",
       "description": "Q502 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -127,23 +136,23 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
-      "description": "Q204 simulated as bridge_circuit",
+      "id": "STRUCT-00000014",
+      "description": "Q602 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bQ204\\b"
+        "pattern": "\\bQ602\\b"
       }
     },
     {
-      "id": "STRUCT-00000014",
-      "description": "Q205 simulated as bridge_circuit",
+      "id": "STRUCT-00000015",
+      "description": "Q603 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bQ205\\b"
+        "pattern": "\\bQ603\\b"
       }
     }
   ]

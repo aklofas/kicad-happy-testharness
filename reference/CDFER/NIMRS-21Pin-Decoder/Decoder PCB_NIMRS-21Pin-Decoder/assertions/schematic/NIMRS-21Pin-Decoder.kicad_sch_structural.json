@@ -66,7 +66,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -133,12 +133,12 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 2 detect_lc_filters",
+      "description": "Exactly 3 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 2
+        "value": 3
       }
     },
     {
@@ -154,6 +154,17 @@
     },
     {
       "id": "STRUCT-00000015",
+      "description": "L3 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L3$"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
       "description": "Exactly 2 detect_power_regulators",
       "check": {
         "path": "findings",
@@ -163,7 +174,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000017",
       "description": "U60 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -174,7 +185,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000018",
       "description": "U70 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -185,7 +196,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000019",
       "description": "Exactly 1 detect_rf_matching",
       "check": {
         "path": "findings",
@@ -195,7 +206,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000020",
       "description": "Exactly 5 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -205,7 +216,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000021",
       "description": "R4 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -216,7 +227,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000022",
       "description": "R6 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -227,7 +238,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000023",
       "description": "R61 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -238,7 +249,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000024",
       "description": "R71 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -249,7 +260,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000025",
       "description": "R8 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -260,7 +271,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000026",
       "description": "Exactly 1 detect_wireless_modules",
       "check": {
         "path": "findings",
@@ -270,7 +281,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000027",
       "description": "Exactly 1 suggest_certifications",
       "check": {
         "path": "findings",

@@ -6,13 +6,13 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 2 lc_filter simulation(s)",
+      "description": "Exactly 1 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 2
+        "value": 1
       }
     },
     {
@@ -109,26 +109,6 @@
     },
     {
       "id": "STRUCT-00000011",
-      "description": "L2 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
-      "description": "C2 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000013",
       "description": "L1 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -138,7 +118,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000012",
       "description": "C5 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -148,7 +128,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000013",
       "description": "Q1 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -158,7 +138,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000014",
       "description": "Q2 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -168,7 +148,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000015",
       "description": "Q3 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",

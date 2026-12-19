@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~134 (tolerance 10%)",
+      "description": "Simulation count ~139 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 127,
-        "max": 141
+        "min": 132,
+        "max": 146
       }
     },
     {
@@ -58,13 +58,13 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "6 protection_device simulation(s)",
+      "description": "10 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^protection_device$",
-        "value": 6
+        "value": 10
       }
     },
     {
@@ -80,24 +80,24 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "24 transistor_circuit simulation(s)",
+      "description": "29 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 24
+        "value": 29
       }
     },
     {
       "id": "SEED-00000009",
-      "description": "30 voltage_divider simulation(s)",
+      "description": "26 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^voltage_divider$",
-        "value": 30
+        "value": 26
       }
     }
   ]

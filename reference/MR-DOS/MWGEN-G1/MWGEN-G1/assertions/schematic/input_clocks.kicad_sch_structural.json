@@ -66,7 +66,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -218,12 +218,12 @@
     },
     {
       "id": "STRUCT-00000021",
-      "description": "Exactly 6 detect_voltage_dividers",
+      "description": "Exactly 4 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 6
+        "value": 4
       }
     },
     {
@@ -250,17 +250,6 @@
     },
     {
       "id": "STRUCT-00000024",
-      "description": "R237 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R237$"
-      }
-    },
-    {
-      "id": "STRUCT-00000025",
       "description": "R253 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -271,7 +260,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000025",
       "description": "R255 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -279,17 +268,6 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R255$"
-      }
-    },
-    {
-      "id": "STRUCT-00000027",
-      "description": "R503 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R503$"
       }
     }
   ]

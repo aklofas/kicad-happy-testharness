@@ -1,14 +1,21 @@
 {
   "bmc-reference-carrier-board.kicad_sch.json": {
     "by_type": {
+      "crystal_circuit": 4,
+      "current_sense": 1,
+      "decoupling": 26,
+      "inrush": 5,
       "protection_device": 5,
-      "transistor_circuit": 5
+      "rc_filter": 7,
+      "regulator_feedback": 3,
+      "transistor_circuit": 5,
+      "voltage_divider": 12
     },
     "fail": 0,
-    "pass": 5,
-    "pass_rate": 50.0,
+    "pass": 51,
+    "pass_rate": 75.0,
     "skip": 0,
-    "total_sims": 10,
+    "total_sims": 68,
     "warn": 0
   },
   "dc-scm-connector.kicad_sch.json": {
@@ -21,21 +28,27 @@
     "warn": 0
   },
   "espi-qspi-mux.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "decoupling": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
     "warn": 0
   },
   "eth-phy.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 6,
+      "inrush": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 6,
+    "pass_rate": 75.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 8,
     "warn": 0
   },
   "front-panel-ethernet.kicad_sch.json": {
@@ -49,73 +62,33 @@
   },
   "front-panel-usb.kicad_sch.json": {
     "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 9,
+      "inrush": 1,
       "protection_device": 3,
       "transistor_circuit": 1
     },
     "fail": 0,
-    "pass": 3,
-    "pass_rate": 75.0,
+    "pass": 12,
+    "pass_rate": 80.0,
     "skip": 0,
-    "total_sims": 4,
+    "total_sims": 15,
     "warn": 0
   },
   "front-panel-video.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "rc_filter": 3
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 3,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 3,
     "warn": 0
   },
   "ftdi_level_shifters.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "i2c_conn.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "i2c_level_shifters.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "ltpi-voltage-bias.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "lvds-to-dp-converter.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "osm-l.kicad_sch.json": {
     "by_type": {
-      "protection_device": 2
+      "decoupling": 2
     },
     "fail": 0,
     "pass": 2,
@@ -124,64 +97,135 @@
     "total_sims": 2,
     "warn": 0
   },
-  "pcie-sgmii-mux.kicad_sch.json": {
+  "i2c_conn.kicad_sch.json": {
     "by_type": {
-      "transistor_circuit": 1
+      "decoupling": 1
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
     "total_sims": 1,
     "warn": 0
   },
-  "pcie-usb-mux.kicad_sch.json": {
+  "i2c_level_shifters.kicad_sch.json": {
     "by_type": {
-      "transistor_circuit": 1
+      "decoupling": 2
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
-    "skip": 0,
-    "total_sims": 1,
-    "warn": 0
-  },
-  "pcie-x4-connector.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "peci.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "power.kicad_sch.json": {
-    "by_type": {
-      "transistor_circuit": 2
-    },
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 2,
+    "pass_rate": 100.0,
     "skip": 0,
     "total_sims": 2,
     "warn": 0
   },
-  "stby_level_shifters.kicad_sch.json": {
-    "by_type": {},
+  "ltpi-voltage-bias.kicad_sch.json": {
+    "by_type": {
+      "voltage_divider": 6
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 6,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 6,
+    "warn": 0
+  },
+  "lvds-to-dp-converter.kicad_sch.json": {
+    "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 2
+    },
+    "fail": 0,
+    "pass": 2,
+    "pass_rate": 66.7,
+    "skip": 0,
+    "total_sims": 3,
+    "warn": 0
+  },
+  "osm-l.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1,
+      "protection_device": 2,
+      "rc_filter": 2
+    },
+    "fail": 0,
+    "pass": 5,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 5,
+    "warn": 0
+  },
+  "pcie-sgmii-mux.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1,
+      "transistor_circuit": 1
+    },
+    "fail": 0,
+    "pass": 1,
+    "pass_rate": 50.0,
+    "skip": 0,
+    "total_sims": 2,
+    "warn": 0
+  },
+  "pcie-usb-mux.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1,
+      "transistor_circuit": 1
+    },
+    "fail": 0,
+    "pass": 1,
+    "pass_rate": 50.0,
+    "skip": 0,
+    "total_sims": 2,
+    "warn": 0
+  },
+  "pcie-x4-connector.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1
+    },
+    "fail": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 1,
+    "warn": 0
+  },
+  "peci.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 2
+    },
+    "fail": 0,
+    "pass": 2,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 2,
+    "warn": 0
+  },
+  "power.kicad_sch.json": {
+    "by_type": {
+      "current_sense": 1,
+      "decoupling": 11,
+      "inrush": 3,
+      "regulator_feedback": 3,
+      "transistor_circuit": 2,
+      "voltage_divider": 6
+    },
+    "fail": 0,
+    "pass": 18,
+    "pass_rate": 69.2,
+    "skip": 0,
+    "total_sims": 26,
+    "warn": 0
+  },
+  "stby_level_shifters.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 2
+    },
+    "fail": 0,
+    "pass": 2,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 2,
     "warn": 0
   },
   "tpm.kicad_sch.json": {
@@ -194,21 +238,27 @@
     "warn": 0
   },
   "tpm_spi_mux.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "decoupling": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
     "warn": 0
   },
   "usb-hub.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 1,
+      "rc_filter": 2
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 3,
+    "pass_rate": 75.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 4,
     "warn": 0
   }
 }

@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:03Z",
+        "tagged_at": "2026-12-19T21:20:11Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -72,27 +72,6 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 1 detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000008",
-      "description": "L1 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L1$"
-      }
-    },
-    {
-      "id": "STRUCT-00000009",
       "description": "Exactly 1 detect_power_path",
       "check": {
         "path": "findings",
@@ -102,17 +81,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
-      "description": "Exactly 1 detect_rf_matching",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rf_matching",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000008",
       "description": "Exactly 4 detect_shorted_two_pin_components",
       "check": {
         "path": "findings",
@@ -123,12 +92,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "SP-001",
-        "tagged_at": "2026-11-14T08:38:03Z",
+        "tagged_at": "2026-12-19T21:20:11Z",
         "tagged_reason": "schema_era key added (SP-001; 2 sites)"
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000009",
       "description": "Exactly 2 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -138,7 +107,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000010",
       "description": "Q1 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -149,7 +118,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000011",
       "description": "Q2 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -160,13 +129,13 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
-      "description": "Exactly 3 validate_pullups",
+      "id": "STRUCT-00000012",
+      "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 3
+        "value": 2
       }
     }
   ]

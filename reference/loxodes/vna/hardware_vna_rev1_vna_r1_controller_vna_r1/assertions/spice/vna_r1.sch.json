@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~158 (tolerance 10%)",
+      "description": "Simulation count ~38 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 150,
-        "max": 166
+        "min": 34,
+        "max": 42
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 124 passing simulation(s)",
+      "description": "At least 28 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 124
+        "value": 28
       }
     },
     {
@@ -36,17 +36,6 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "104 current_sense simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^current_sense$",
-        "value": 104
-      }
-    },
-    {
-      "id": "SEED-00000005",
       "description": "3 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,18 +46,18 @@
       }
     },
     {
-      "id": "SEED-00000006",
-      "description": "24 lc_filter simulation(s)",
+      "id": "SEED-00000005",
+      "description": "8 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 24
+        "value": 8
       }
     },
     {
-      "id": "SEED-00000007",
+      "id": "SEED-00000006",
       "description": "20 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -79,7 +68,7 @@
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000007",
       "description": "5 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

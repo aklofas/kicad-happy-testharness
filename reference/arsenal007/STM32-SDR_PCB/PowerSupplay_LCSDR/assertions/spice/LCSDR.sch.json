@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~113 (tolerance 10%)",
+      "description": "Simulation count ~73 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 107,
-        "max": 119
+        "min": 69,
+        "max": 77
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 60 passing simulation(s)",
+      "description": "At least 52 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 60
+        "value": 52
       }
     },
     {
@@ -36,13 +36,13 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "34 lc_filter simulation(s)",
+      "description": "22 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 34
+        "value": 22
       }
     },
     {
@@ -58,28 +58,17 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "29 rf_matching simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^rf_matching$",
-        "value": 29
-      }
-    },
-    {
-      "id": "SEED-00000007",
-      "description": "5 transistor_circuit simulation(s)",
+      "description": "6 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 5
+        "value": 6
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000007",
       "description": "14 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

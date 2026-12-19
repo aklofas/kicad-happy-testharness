@@ -30,15 +30,16 @@
     },
     {
       "id": "FND-00000289-AST-06",
-      "description": "LC input filters for buck regulators (47uH/10nF, 232kHz) correct",
+      "description": "No LC filter on L101 / L102: each 47 uH / 10 nF pair (232 kHz) is a buck's inductor with its bootstrap capacitor (C103 / C109 between VSW and CB), a series element, not an input filter (v3.0.3 Wave 12d).",
       "created_from": "FND-00000289",
       "check": {
         "path": "findings",
-        "op": "min_count",
-        "value": 1,
+        "op": "not_contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L10[12]$",
         "detector_filter": "detect_lc_filters"
       },
-      "migration_note": "Path migrated from: signal_analysis.lc_filters"
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask): was min_count 1 LC filter; was {\"path\":\"findings\",\"op\":\"min_count\",\"value\":1,\"detector_filter\":\"detect_lc_filters\"}"
     },
     {
       "id": "FND-00000289-AST-08",

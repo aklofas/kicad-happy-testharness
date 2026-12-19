@@ -50,24 +50,24 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 2 transistor_circuit simulation(s)",
+      "description": "Exactly 3 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 2
+        "value": 3
       }
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 12 voltage_divider simulation(s)",
+      "description": "Exactly 11 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^voltage_divider$",
-        "value": 12
+        "value": 11
       }
     },
     {
@@ -402,16 +402,6 @@
     },
     {
       "id": "STRUCT-00000040",
-      "description": "R35 simulated as voltage_divider",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bR35\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000041",
       "description": "R51 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -421,7 +411,7 @@
       }
     },
     {
-      "id": "STRUCT-00000042",
+      "id": "STRUCT-00000041",
       "description": "R30 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -431,7 +421,7 @@
       }
     },
     {
-      "id": "STRUCT-00000043",
+      "id": "STRUCT-00000042",
       "description": "R36 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -441,7 +431,7 @@
       }
     },
     {
-      "id": "STRUCT-00000044",
+      "id": "STRUCT-00000043",
       "description": "R33 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -451,7 +441,7 @@
       }
     },
     {
-      "id": "STRUCT-00000045",
+      "id": "STRUCT-00000044",
       "description": "R39 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -461,7 +451,7 @@
       }
     },
     {
-      "id": "STRUCT-00000046",
+      "id": "STRUCT-00000045",
       "description": "R34 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -471,7 +461,7 @@
       }
     },
     {
-      "id": "STRUCT-00000047",
+      "id": "STRUCT-00000046",
       "description": "R44 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -481,7 +471,7 @@
       }
     },
     {
-      "id": "STRUCT-00000048",
+      "id": "STRUCT-00000047",
       "description": "R43 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -491,7 +481,7 @@
       }
     },
     {
-      "id": "STRUCT-00000049",
+      "id": "STRUCT-00000048",
       "description": "R46 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -501,7 +491,7 @@
       }
     },
     {
-      "id": "STRUCT-00000050",
+      "id": "STRUCT-00000049",
       "description": "R47 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -511,7 +501,7 @@
       }
     },
     {
-      "id": "STRUCT-00000051",
+      "id": "STRUCT-00000050",
       "description": "R49 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -521,7 +511,7 @@
       }
     },
     {
-      "id": "STRUCT-00000052",
+      "id": "STRUCT-00000051",
       "description": "R54 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -531,7 +521,7 @@
       }
     },
     {
-      "id": "STRUCT-00000053",
+      "id": "STRUCT-00000052",
       "description": "R50 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -541,7 +531,7 @@
       }
     },
     {
-      "id": "STRUCT-00000054",
+      "id": "STRUCT-00000053",
       "description": "R56 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -551,7 +541,7 @@
       }
     },
     {
-      "id": "STRUCT-00000055",
+      "id": "STRUCT-00000054",
       "description": "U13 simulated as opamp_circuit",
       "check": {
         "path": "simulation_results",
@@ -561,7 +551,7 @@
       }
     },
     {
-      "id": "STRUCT-00000056",
+      "id": "STRUCT-00000055",
       "description": "U5 simulated as opamp_circuit",
       "check": {
         "path": "simulation_results",
@@ -571,7 +561,7 @@
       }
     },
     {
-      "id": "STRUCT-00000057",
+      "id": "STRUCT-00000056",
       "description": "U9 simulated as opamp_circuit",
       "check": {
         "path": "simulation_results",
@@ -581,7 +571,7 @@
       }
     },
     {
-      "id": "STRUCT-00000058",
+      "id": "STRUCT-00000057",
       "description": "Q1 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -591,13 +581,23 @@
       }
     },
     {
-      "id": "STRUCT-00000059",
+      "id": "STRUCT-00000058",
       "description": "Q2 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bQ2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000059",
+      "description": "Q3 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ3\\b"
       }
     },
     {

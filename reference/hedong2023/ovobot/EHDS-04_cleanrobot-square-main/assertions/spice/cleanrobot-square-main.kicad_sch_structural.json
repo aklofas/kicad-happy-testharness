@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 1 inrush simulation(s)",
+      "description": "Exactly 2 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^inrush$",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -506,16 +506,6 @@
     },
     {
       "id": "STRUCT-00000050",
-      "description": "C17 simulated as decoupling",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC17\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000051",
       "description": "C19 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -525,7 +515,7 @@
       }
     },
     {
-      "id": "STRUCT-00000052",
+      "id": "STRUCT-00000051",
       "description": "C62 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -535,7 +525,7 @@
       }
     },
     {
-      "id": "STRUCT-00000053",
+      "id": "STRUCT-00000052",
       "description": "C27 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -545,13 +535,23 @@
       }
     },
     {
-      "id": "STRUCT-00000054",
+      "id": "STRUCT-00000053",
       "description": "C32 simulated as decoupling",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC32\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000054",
+      "description": "C18 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC18\\b"
       }
     },
     {
@@ -746,16 +746,36 @@
     },
     {
       "id": "STRUCT-00000074",
-      "description": "C17 simulated as inrush",
+      "description": "C50 simulated as inrush",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC17\\b"
+        "pattern": "\\bC50\\b"
       }
     },
     {
       "id": "STRUCT-00000075",
+      "description": "C33 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC33\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000076",
+      "description": "C22 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC22\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000077",
       "description": "C19 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -765,7 +785,7 @@
       }
     },
     {
-      "id": "STRUCT-00000076",
+      "id": "STRUCT-00000078",
       "description": "C62 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -775,7 +795,7 @@
       }
     },
     {
-      "id": "STRUCT-00000077",
+      "id": "STRUCT-00000079",
       "description": "C27 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -785,13 +805,23 @@
       }
     },
     {
-      "id": "STRUCT-00000078",
+      "id": "STRUCT-00000080",
       "description": "C32 simulated as inrush",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC32\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000081",
+      "description": "C18 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC18\\b"
       }
     }
   ]

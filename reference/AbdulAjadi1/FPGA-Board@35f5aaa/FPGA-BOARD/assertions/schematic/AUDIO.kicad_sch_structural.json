@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T03:30:36Z",
+        "tagged_at": "2026-12-19T21:20:05Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -72,7 +72,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T03:30:36Z",
+        "tagged_at": "2026-12-19T21:20:05Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -129,6 +129,16 @@
     },
     {
       "id": "STRUCT-00000012",
+      "description": "Exactly 1 detect_power_path",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
       "description": "Exactly 1 detect_protection_devices",
       "check": {
         "path": "findings",
@@ -138,7 +148,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000014",
       "description": "U30 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -149,7 +159,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000015",
       "description": "Exactly 9 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -159,7 +169,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000016",
       "description": "R12 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -170,7 +180,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000017",
       "description": "R194 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -181,7 +191,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000018",
       "description": "R195 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -192,7 +202,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000019",
       "description": "R196 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -203,7 +213,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000020",
       "description": "R199 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -214,7 +224,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000021",
       "description": "Exactly 2 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -224,7 +234,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000022",
       "description": "R11 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -235,7 +245,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000023",
       "description": "R9 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -246,7 +256,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000024",
       "description": "Exactly 2 validate_usb_bus",
       "check": {
         "path": "findings",
@@ -257,7 +267,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-16T03:30:36Z",
+        "tagged_at": "2026-12-19T21:20:05Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     }

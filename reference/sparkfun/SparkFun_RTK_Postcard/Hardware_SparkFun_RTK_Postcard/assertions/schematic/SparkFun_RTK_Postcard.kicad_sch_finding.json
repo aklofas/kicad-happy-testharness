@@ -81,20 +81,19 @@
     },
     {
       "id": "FND-00001481-AST-06",
-      "description": "The lc_filters section identifies L1 (68nH) with C6 (100pF) with a resonant frequency of 61.03 MHz. This is a valid GNSS band RF supply filter (GPS L1 at 1575.42 MHz requires careful supply filtering; the LC values tune to the GNSS frequency range).",
+      "description": "L1 (68 nH) with C6 (100 pF) is not an LC filter: C6 is the series DC-block from the antenna node into RF_IN, and L1 the bias-T choke to the antenna supply (v3.0.3 Wave 12d).",
       "created_from": "FND-00001481",
       "check": {
         "path": "findings",
-        "op": "contains_match",
+        "op": "not_contains_match",
         "field": "inductor.ref",
         "pattern": "^L1$",
         "where": {
-          "capacitor.ref": "^C6$",
-          "resonant_hz": "^610\\d{5}(\\.|$)"
+          "capacitor.ref": "^C6$"
         },
         "detector_filter": "detect_lc_filters"
       },
-      "migration_note": "Path migrated from: signal_analysis.lc_filters; TH-109 triage: {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"inductor\": {\"ref\": \"L1\"}, \"capacitor\": {\"ref\": \"C6\"}}, \"detector_filter\": \"detect_lc_filters\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"inductor.ref\", \"pattern\": \"^L1$\", \"where\": {\"capacitor.ref\": \"^C6$\", \"resonant_hz\": \"^610\\\\d{5}(\\\\.|$)\"}, \"detector_filter\": \"detect_lc_filters\"} (L1 with C6 on one lc_filters item, resonance 61.0 MHz (resonant_hz).)"
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; TH-109 triage: {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"inductor\": {\"ref\": \"L1\"}, \"capacitor\": {\"ref\": \"C6\"}}, \"detector_filter\": \"detect_lc_filters\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"inductor.ref\", \"pattern\": \"^L1$\", \"where\": {\"capacitor.ref\": \"^C6$\", \"resonant_hz\": \"^610\\\\d{5}(\\\\.|$)\"}, \"detector_filter\": \"detect_lc_filters\"} (L1 with C6 on one lc_filters item, resonance 61.0 MHz (resonant_hz).); v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask): was contains L1 + C6 at 61.03 MHz; was {\"path\":\"findings\",\"op\":\"contains_match\",\"field\":\"inductor.ref\",\"pattern\":\"^L1$\",\"where\":{\"capacitor.ref\":\"^C6$\",\"resonant_hz\":\"^610\\\\d{5}(\\\\.|$)\"},\"detector_filter\":\"detect_lc_filters\"}"
     },
     {
       "id": "FND-00001481-AST-07",
@@ -178,8 +177,8 @@
         "assert_field": "has_pull_up",
         "assert_value": true
       },
-      "aspirational": true,
-      "migration_note": "TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect"
+      "aspirational": false,
+      "migration_note": "TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: product-declared \"graduate / re-shape\" (survey B ask 1)"
     },
     {
       "id": "FND-00001481-AST-13",

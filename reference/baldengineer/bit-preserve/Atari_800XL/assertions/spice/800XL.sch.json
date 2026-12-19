@@ -6,54 +6,54 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~81 (tolerance 10%)",
+      "description": "Simulation count ~80 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
         "min": 76,
-        "max": 86
+        "max": 84
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 56 passing simulation(s)",
+      "description": "At least 55 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 56
+        "value": 55
       }
     },
     {
       "id": "SEED-00000003",
-      "description": "7 decoupling simulation(s)",
+      "description": "6 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^decoupling$",
-        "value": 7
+        "value": 6
       }
     },
     {
       "id": "SEED-00000004",
-      "description": "17 lc_filter simulation(s)",
+      "description": "16 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 17
+        "value": 16
       }
     },
     {
       "id": "SEED-00000005",
-      "description": "39 rc_filter simulation(s)",
+      "description": "40 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
-        "value": 39
+        "value": 40
       }
     },
     {

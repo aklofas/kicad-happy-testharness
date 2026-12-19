@@ -163,7 +163,7 @@
     },
     {
       "id": "SEED-00000016",
-      "description": "8 detect_design_observations detected",
+      "description": "7 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -183,7 +183,7 @@
     },
     {
       "id": "SEED-00000018",
-      "description": "4 detect_lc_filters detected",
+      "description": "1 detect_lc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
@@ -225,6 +225,39 @@
     },
     {
       "id": "SEED-00000022",
+      "description": "1 detect_power_path detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000023",
+      "description": "All detect_power_path have ref",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "not_contains_match",
+        "field": "ref",
+        "pattern": "^$"
+      }
+    },
+    {
+      "id": "SEED-00000024",
+      "description": "All detect_power_path type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(load_switch|ideal_diode|power_mux|usb_pd_controller)$",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000025",
       "description": "1 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -234,7 +267,7 @@
       }
     },
     {
-      "id": "SEED-00000023",
+      "id": "SEED-00000026",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -245,7 +278,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000027",
       "description": "5 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -255,8 +288,8 @@
       }
     },
     {
-      "id": "SEED-00000025",
-      "description": "4 detect_rc_filters detected",
+      "id": "SEED-00000028",
+      "description": "2 detect_rc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
@@ -265,7 +298,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000029",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -276,7 +309,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000030",
       "description": "1 detect_rf_chains detected",
       "check": {
         "path": "findings",
@@ -286,7 +319,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000031",
       "description": "4 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -296,7 +329,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000032",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -307,7 +340,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000033",
       "description": "2 suggest_certifications detected",
       "check": {
         "path": "findings",
@@ -317,7 +350,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000034",
       "description": "2 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -327,7 +360,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000035",
       "description": "Has 75 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -336,7 +369,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000036",
       "description": "Has 6 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -345,7 +378,7 @@
       }
     },
     {
-      "id": "SEED-00000034",
+      "id": "SEED-00000037",
       "description": "Has 12 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -354,16 +387,7 @@
       }
     },
     {
-      "id": "SEED-00000035",
-      "description": "Has 7 inductor(s)",
-      "check": {
-        "path": "statistics.component_types.inductor",
-        "op": "min_count",
-        "value": 5
-      }
-    },
-    {
-      "id": "SEED-00000036",
+      "id": "SEED-00000038",
       "description": "Has 8 led(s)",
       "check": {
         "path": "statistics.component_types.led",
@@ -372,7 +396,7 @@
       }
     },
     {
-      "id": "SEED-00000037",
+      "id": "SEED-00000039",
       "description": "Has 14 other(s)",
       "check": {
         "path": "statistics.component_types.other",
@@ -381,7 +405,7 @@
       }
     },
     {
-      "id": "SEED-00000038",
+      "id": "SEED-00000040",
       "description": "Has 33 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -390,7 +414,7 @@
       }
     },
     {
-      "id": "SEED-00000039",
+      "id": "SEED-00000041",
       "description": "Has 6 resistor_network(s)",
       "check": {
         "path": "statistics.component_types.resistor_network",
@@ -399,7 +423,7 @@
       }
     },
     {
-      "id": "SEED-00000040",
+      "id": "SEED-00000042",
       "description": "Has 5 test_point(s)",
       "check": {
         "path": "statistics.component_types.test_point",

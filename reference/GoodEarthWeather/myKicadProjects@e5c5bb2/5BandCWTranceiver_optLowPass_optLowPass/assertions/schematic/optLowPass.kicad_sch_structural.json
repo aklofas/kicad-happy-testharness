@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:42:07Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -92,38 +92,16 @@
     },
     {
       "id": "STRUCT-00000009",
-      "description": "Exactly 35 detect_lc_filters",
+      "description": "Exactly 25 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 35
+        "value": 25
       }
     },
     {
       "id": "STRUCT-00000010",
-      "description": "L9 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L9$"
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "L15 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L15$"
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
       "description": "L4 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -134,7 +112,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000011",
       "description": "L6 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -145,7 +123,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000012",
       "description": "L11 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -156,18 +134,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
-      "description": "L17 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L17$"
-      }
-    },
-    {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000013",
       "description": "L12 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -178,7 +145,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000014",
       "description": "L1 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -189,7 +156,18 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000015",
+      "description": "L9 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L9$"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
       "description": "L2 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -200,7 +178,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000017",
       "description": "L14 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -211,7 +189,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000018",
       "description": "L5 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -222,7 +200,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000019",
       "description": "L3 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -233,7 +211,18 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000020",
+      "description": "L15 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L15$"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
       "description": "L10 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -244,7 +233,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000022",
       "description": "L16 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -252,6 +241,17 @@
         "op": "contains_match",
         "field": "inductor.ref",
         "pattern": "^L16$"
+      }
+    },
+    {
+      "id": "STRUCT-00000023",
+      "description": "L17 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L17$"
       }
     },
     {
@@ -343,16 +343,6 @@
     },
     {
       "id": "STRUCT-00000032",
-      "description": "Exactly 5 detect_rf_matching",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rf_matching",
-        "op": "equals",
-        "value": 5
-      }
-    },
-    {
-      "id": "STRUCT-00000033",
       "description": "Exactly 5 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -362,7 +352,7 @@
       }
     },
     {
-      "id": "STRUCT-00000034",
+      "id": "STRUCT-00000033",
       "description": "Q1 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -373,7 +363,7 @@
       }
     },
     {
-      "id": "STRUCT-00000035",
+      "id": "STRUCT-00000034",
       "description": "Q2 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -384,7 +374,7 @@
       }
     },
     {
-      "id": "STRUCT-00000036",
+      "id": "STRUCT-00000035",
       "description": "Q3 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -395,7 +385,7 @@
       }
     },
     {
-      "id": "STRUCT-00000037",
+      "id": "STRUCT-00000036",
       "description": "Q4 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -406,7 +396,7 @@
       }
     },
     {
-      "id": "STRUCT-00000038",
+      "id": "STRUCT-00000037",
       "description": "Q5 in detect_transistor_circuits",
       "check": {
         "path": "findings",

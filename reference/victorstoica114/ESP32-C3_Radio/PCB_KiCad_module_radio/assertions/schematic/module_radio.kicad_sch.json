@@ -63,7 +63,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-16T21:29:29Z",
+        "tagged_at": "2026-12-19T21:19:57Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -189,7 +189,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:29:29Z",
+        "tagged_at": "2026-12-19T21:19:57Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -258,16 +258,6 @@
     },
     {
       "id": "SEED-00000024",
-      "description": "1 detect_isolation_barriers detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_isolation_barriers",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000025",
       "description": "2 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -277,7 +267,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000025",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -285,6 +275,16 @@
         "op": "not_contains_match",
         "field": "ref",
         "pattern": "^(None|\\?|)$"
+      }
+    },
+    {
+      "id": "SEED-00000026",
+      "description": "6 detect_protection_devices detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "min_count",
+        "value": 1
       }
     },
     {
@@ -360,7 +360,7 @@
     },
     {
       "id": "SEED-00000034",
-      "description": "129 validate_voltage_levels detected",
+      "description": "117 validate_voltage_levels detected",
       "check": {
         "path": "findings",
         "detector_filter": "validate_voltage_levels",

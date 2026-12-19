@@ -17,13 +17,13 @@
     },
     {
       "id": "STRUCT-00000002",
-      "description": "Exactly 3 inrush simulation(s)",
+      "description": "Exactly 4 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^inrush$",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -615,6 +615,26 @@
     },
     {
       "id": "STRUCT-00000061",
+      "description": "C67 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC67\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000062",
+      "description": "C74 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC74\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000063",
       "description": "C68 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -624,7 +644,7 @@
       }
     },
     {
-      "id": "STRUCT-00000062",
+      "id": "STRUCT-00000064",
       "description": "C37 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -634,7 +654,7 @@
       }
     },
     {
-      "id": "STRUCT-00000063",
+      "id": "STRUCT-00000065",
       "description": "C75 simulated as inrush",
       "check": {
         "path": "simulation_results",

@@ -118,7 +118,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:52Z",
+        "tagged_at": "2026-12-19T21:19:58Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -144,6 +144,39 @@
     },
     {
       "id": "SEED-00000014",
+      "description": "1 detect_power_path detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000015",
+      "description": "All detect_power_path have ref",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "not_contains_match",
+        "field": "ref",
+        "pattern": "^$"
+      }
+    },
+    {
+      "id": "SEED-00000016",
+      "description": "All detect_power_path type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(load_switch|ideal_diode|power_mux|usb_pd_controller)$",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000017",
       "description": "1 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -153,7 +186,28 @@
       }
     },
     {
-      "id": "SEED-00000015",
+      "id": "SEED-00000018",
+      "description": "1 detect_voltage_dividers detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000019",
+      "description": "All detect_voltage_dividers have non-zero ratio",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "not_contains_match",
+        "field": "ratio",
+        "pattern": "^(0(\\.0+)?|None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000020",
       "description": "2 validate_usb_bus detected",
       "check": {
         "path": "findings",
@@ -164,12 +218,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:37:52Z",
+        "tagged_at": "2026-12-19T21:19:58Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     },
     {
-      "id": "SEED-00000016",
+      "id": "SEED-00000021",
       "description": "Has 5 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -178,7 +232,7 @@
       }
     },
     {
-      "id": "SEED-00000017",
+      "id": "SEED-00000022",
       "description": "Has 7 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

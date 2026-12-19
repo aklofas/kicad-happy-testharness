@@ -16,13 +16,16 @@
   },
   "5V_regulator.sch.json": {
     "by_type": {
-      "transistor_circuit": 1
+      "decoupling": 2,
+      "regulator_feedback": 1,
+      "transistor_circuit": 1,
+      "voltage_divider": 1
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 3,
+    "pass_rate": 60.0,
     "skip": 0,
-    "total_sims": 1,
+    "total_sims": 5,
     "warn": 0
   },
   "Avionics.kicad_sch.json": {
@@ -42,14 +45,17 @@
   },
   "Avionics.sch.json": {
     "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 1,
       "lc_filter": 1,
-      "rc_filter": 4
+      "rc_filter": 2,
+      "voltage_divider": 1
     },
     "fail": 0,
     "pass": 5,
-    "pass_rate": 100.0,
+    "pass_rate": 83.3,
     "skip": 0,
-    "total_sims": 5,
+    "total_sims": 6,
     "warn": 0
   },
   "Blank-Card-Default.kicad_sch.json": {
@@ -158,45 +164,47 @@
     "warn": 0
   },
   "IMU.sch.json": {
-    "by_type": {},
+    "by_type": {
+      "decoupling": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
     "warn": 0
   },
   "Power.kicad_sch.json": {
     "by_type": {
       "decoupling": 2,
       "inrush": 1,
-      "lc_filter": 3,
+      "lc_filter": 1,
       "rc_filter": 3,
       "regulator_feedback": 1,
       "transistor_circuit": 1,
       "voltage_divider": 2
     },
     "fail": 0,
-    "pass": 9,
-    "pass_rate": 69.2,
+    "pass": 7,
+    "pass_rate": 63.6,
     "skip": 1,
-    "total_sims": 13,
+    "total_sims": 11,
     "warn": 0
   },
   "Power.sch.json": {
     "by_type": {
       "decoupling": 2,
-      "lc_filter": 3,
+      "lc_filter": 1,
       "rc_filter": 3,
       "regulator_feedback": 1,
       "transistor_circuit": 1,
       "voltage_divider": 2
     },
     "fail": 0,
-    "pass": 9,
-    "pass_rate": 75.0,
+    "pass": 7,
+    "pass_rate": 70.0,
     "skip": 1,
-    "total_sims": 12,
+    "total_sims": 10,
     "warn": 0
   },
   "RF_and_GPS.kicad_sch.json": {
@@ -213,23 +221,23 @@
   },
   "RF_and_GPS.sch.json": {
     "by_type": {
+      "decoupling": 2,
       "rf_chain": 1
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 2,
+    "pass_rate": 66.7,
     "skip": 1,
-    "total_sims": 1,
+    "total_sims": 3,
     "warn": 0
   },
   "SLI-Backplane-Blank-Card-KiCad.kicad_sch.json": {
     "by_type": {
-      "bridge_circuit": 1,
       "decoupling": 2,
       "inrush": 1,
       "regulator_feedback": 1,
       "snubber_circuit": 2,
-      "transistor_circuit": 12,
+      "transistor_circuit": 13,
       "voltage_divider": 1
     },
     "fail": 0,
@@ -241,8 +249,7 @@
   },
   "SLI-Backplane-Blank-Card-KiCad.sch.json": {
     "by_type": {
-      "bridge_circuit": 1,
-      "transistor_circuit": 14
+      "transistor_circuit": 15
     },
     "fail": 0,
     "pass": 0,
@@ -255,69 +262,68 @@
     "by_type": {
       "current_sense": 1,
       "decoupling": 1,
-      "lc_filter": 1,
       "regulator_feedback": 1,
       "voltage_divider": 2
     },
     "fail": 0,
-    "pass": 5,
-    "pass_rate": 83.3,
+    "pass": 4,
+    "pass_rate": 80.0,
     "skip": 0,
-    "total_sims": 6,
+    "total_sims": 5,
     "warn": 0
   },
   "Solar Charge Regulator.sch.json": {
     "by_type": {
       "current_sense": 1,
-      "lc_filter": 1,
-      "rc_filter": 1
+      "decoupling": 1,
+      "regulator_feedback": 1,
+      "voltage_divider": 2
     },
     "fail": 0,
-    "pass": 2,
-    "pass_rate": 66.7,
-    "skip": 1,
-    "total_sims": 3,
+    "pass": 4,
+    "pass_rate": 80.0,
+    "skip": 0,
+    "total_sims": 5,
     "warn": 0
   },
   "mainboard.kicad_sch.json": {
     "by_type": {
-      "bridge_circuit": 1,
       "crystal_circuit": 1,
       "current_sense": 1,
       "decoupling": 7,
       "inrush": 3,
-      "lc_filter": 5,
+      "lc_filter": 2,
       "rc_filter": 8,
       "regulator_feedback": 4,
       "rf_chain": 1,
       "snubber_circuit": 2,
-      "transistor_circuit": 19,
+      "transistor_circuit": 25,
       "voltage_divider": 9
     },
     "fail": 0,
-    "pass": 29,
-    "pass_rate": 47.5,
+    "pass": 26,
+    "pass_rate": 41.3,
     "skip": 2,
-    "total_sims": 61,
+    "total_sims": 63,
     "warn": 2
   },
   "mainboard.sch.json": {
     "by_type": {
-      "bridge_circuit": 1,
+      "crystal_circuit": 1,
       "current_sense": 1,
-      "decoupling": 2,
-      "lc_filter": 5,
-      "rc_filter": 11,
-      "regulator_feedback": 1,
+      "decoupling": 7,
+      "lc_filter": 2,
+      "rc_filter": 8,
+      "regulator_feedback": 4,
       "rf_chain": 1,
-      "transistor_circuit": 21,
-      "voltage_divider": 4
+      "transistor_circuit": 27,
+      "voltage_divider": 9
     },
     "fail": 0,
-    "pass": 21,
-    "pass_rate": 44.7,
-    "skip": 3,
-    "total_sims": 47,
+    "pass": 26,
+    "pass_rate": 43.3,
+    "skip": 2,
+    "total_sims": 60,
     "warn": 0
   }
 }

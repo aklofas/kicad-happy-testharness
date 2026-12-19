@@ -6,13 +6,13 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 decoupling simulation(s)",
+      "description": "Exactly 2 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^decoupling$",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -33,6 +33,56 @@
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC12\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "SC1 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "SC2 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "SC3 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "SC4 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC4\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "SC5 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC5\\b"
       }
     }
   ]

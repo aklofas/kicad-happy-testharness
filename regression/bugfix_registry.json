@@ -2540,9 +2540,9 @@
         "description": "KH-307: no thermal finding has invalid evidence_source 'deterministic' or 'heuristic' (confidence values, not evidence_source enums)"
       },
       {
-        "repo": "bluepylons/A-Thinkpad-USB-keyboard",
-        "project": "PCB_Thinkpad-USB-keyboard-PCB",
-        "source_file": "Thinkpad-USB-keyboard-PCB_thermal",
+        "repo": "AL-255/Flora2",
+        "project": "hardware_base",
+        "source_file": "base_thermal",
         "analyzer_type": "thermal",
         "check": {
           "path": "findings",
@@ -2552,12 +2552,12 @@
           "assert_field": "evidence_source",
           "assert_value": "geometry"
         },
-        "description": "KH-307: TS-004 finding uses evidence_source='geometry' (was 'deterministic' before fix)"
+        "description": "KH-307: TS-004 finding uses evidence_source='geometry' (was 'deterministic' before fix). Re-anchored at the v3.0.3 regen (2026-12-19) from bluepylons Thinkpad U8, whose TS-003 / TS-004 pair is gone since 3.0.x Wave 12c; Flora2 base carries one of each"
       },
       {
-        "repo": "bluepylons/A-Thinkpad-USB-keyboard",
-        "project": "PCB_Thinkpad-USB-keyboard-PCB",
-        "source_file": "Thinkpad-USB-keyboard-PCB_thermal",
+        "repo": "AL-255/Flora2",
+        "project": "hardware_base",
+        "source_file": "base_thermal",
         "analyzer_type": "thermal",
         "check": {
           "path": "findings",
@@ -2567,7 +2567,7 @@
           "assert_field": "evidence_source",
           "assert_value": "heuristic_rule"
         },
-        "description": "KH-307: TS-003 finding uses a valid evidence_source enum, not a confidence string (was 'deterministic' before fix; expected value 'datasheet'->'heuristic_rule' at v2.2.0 per PR #37 — package_table rtheta is a generic package average, not per-MPN datasheet data)"
+        "description": "KH-307: TS-003 finding uses a valid evidence_source enum, not a confidence string (was 'deterministic' before fix; expected value 'datasheet'->'heuristic_rule' at v2.2.0 per PR #37 — package_table rtheta is a generic package average, not per-MPN datasheet data). Re-anchored at the v3.0.3 regen (2026-12-19) from bluepylons Thinkpad U8, whose TS-003 / TS-004 pair is gone since 3.0.x Wave 12c; Flora2 base carries one of each"
       }
     ]
   },
@@ -3135,25 +3135,19 @@
     "summary": "Feedback divider pair-ordering corrected in signal_detectors.py:274-280 — r_top/r_bottom now assigned by net topology (FB side vs GND side), not arbitrary first-seen order",
     "assertions": [
       {
-        "repo": "EPFLXplore/Power_HW",
-        "project": "GEODE_rev1_SMPS_Motherboard_smps_legged_robot",
-        "source_file": "smps_legged_robot.kicad_sch",
+        "repo": "Nxe5/Modular_Macropad_Hardware_Kicad",
+        "project": "Macropad_Mini_Module",
+        "source_file": "Macropad_Mini_Module.kicad_sch",
         "analyzer_type": "schematic",
         "check": {
           "path": "findings",
-          "op": "field_equals",
+          "op": "contains_match",
           "detector_filter": "detect_power_regulators",
-          "match_field": "ref",
-          "match_value": "U802",
-          "assert_field": "feedback_divider",
-          "assert_value": {
-            "r_top": {"ref": "R805", "ohms": 37000.0, "value": "37k"},
-            "r_bottom": {"ref": "R804", "ohms": 10700.0, "value": "10.7k"},
-            "ratio": 0.224319,
-            "topology": "fb_at_top"
-          }
+          "field": "ref",
+          "pattern": "^U7$",
+          "where": {"feedback_divider.r_top.ref": "^R17$", "feedback_divider.r_bottom.ref": "^R16$"}
         },
-        "description": "KH-238: U802 feedback_divider correctly orders r_top=R805 (37k, FB side) and r_bottom=R804 (10.7k, GND side); pre-fix the pair could swap producing ratio ~4.46 instead of 0.224"
+        "description": "KH-238: U7 (LTC3536) feedback_divider orders r_top=R17 (1000k, output side) and r_bottom=R16 (221k, GND side), estimated_vout 3.315 V; pre-fix the pair could swap. Re-anchored at the v3.0.3 regen (2026-12-19) from EPFLXplore GEODE U802, which reads a fixed 5.0 V part with no divider since 3.0.x Wave 12b (R805 / R804 belong to U801)"
       }
     ]
   },
@@ -4001,20 +3995,20 @@
     "summary": "MOSFET flyback detector now also checks drain→power-rail topology (was drain→source only) — low-side switches with diode to supply rail now correctly marked has_flyback_diode=true",
     "assertions": [
       {
-        "repo": "74th/74th-oshw-projects",
-        "project": "TEST-test-lipo_battery_test-lipo_battery",
-        "source_file": "test-lipo_battery.kicad_sch",
+        "repo": "crice009/toolauth-hardware",
+        "project": "V1.3_mh-custom-v1.3",
+        "source_file": "mh-custom-v1.3.kicad_sch",
         "analyzer_type": "schematic",
         "check": {
           "path": "findings",
           "op": "field_equals",
           "detector_filter": "detect_transistor_circuits",
           "match_field": "reference",
-          "match_value": "Q3",
+          "match_value": "T3",
           "assert_field": "has_flyback_diode",
           "assert_value": true
         },
-        "description": "KH-098: Q3 (drain=VBAT, flyback=D5 to power rail) has has_flyback_diode=true (pre-fix only drain→source flyback topology was detected)"
+        "description": "KH-098: T3 (AO3400A low-side switch, D3 K on +5V, A on the drain) has has_flyback_diode=true (pre-fix only drain→source flyback topology was detected). Re-anchored at the v3.0.3 regen (2026-12-19) from 74th test-lipo_battery Q3, a P-channel power-path FET whose drain-source diode is credited only on a bridge leg since 3.0.x Wave 12d-2"
       }
     ]
   },
@@ -4329,6 +4323,26 @@
           "pattern": "^SDAT$"
         },
         "description": "KH-099: No PR-001 / I2C bus finding includes SDAT net (U3 has SDAT in pin_nets but it's correctly excluded from I2C SDA detection by the (?!T) lookahead)"
+      }
+    ]
+  },
+  {
+    "issue": "KH-1263",
+    "type": "false_positive_fix",
+    "summary": "LD-DET no longer credits an LED on a P-FET's drain rail when that rail has its own source (a power-path FET switches nothing)",
+    "assertions": [
+      {
+        "repo": "AerospaceNU/bms-pcb-design",
+        "project": "bms-kicad-project_bms-board",
+        "source_file": "bms-board.kicad_sch",
+        "analyzer_type": "schematic",
+        "check": {
+          "path": "findings",
+          "op": "equals",
+          "value": 0,
+          "detector_filter": "detect_led_drivers"
+        },
+        "description": "KH-1263: no LED-driver entry on bms-board: Q13 (BSS308PE, gate VBUS, drain +5V) is a power-path FET, not the driver of the +5V power LED LED13. Added at the v3.0.3 regen (2026-12-19) as the inverted SEED-00000027 ('2 detect_led_drivers detected'), which the reseed would regenerate"
       }
     ]
   }

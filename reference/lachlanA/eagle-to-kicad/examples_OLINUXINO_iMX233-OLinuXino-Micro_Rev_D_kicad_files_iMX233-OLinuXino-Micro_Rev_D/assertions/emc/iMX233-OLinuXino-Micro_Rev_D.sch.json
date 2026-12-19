@@ -6,32 +6,32 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Finding count ~190 (tolerance 10%)",
+      "description": "Finding count ~188 (tolerance 10%)",
       "check": {
         "path": "summary.total_findings",
         "op": "range",
-        "min": 180,
-        "max": 200
+        "min": 178,
+        "max": 198
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "by_severity.error ~133",
+      "description": "by_severity.error ~132",
       "check": {
         "path": "summary.by_severity.error",
         "op": "range",
-        "min": 126,
-        "max": 140
+        "min": 125,
+        "max": 139
       }
     },
     {
       "id": "SEED-00000003",
-      "description": "by_severity.warning ~38",
+      "description": "by_severity.warning ~37",
       "check": {
         "path": "summary.by_severity.warning",
         "op": "range",
-        "min": 34,
-        "max": 42
+        "min": 33,
+        "max": 41
       }
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "EMC risk score ~0 (+-10)",
+      "description": "EMC risk score ~4.0 (+-10)",
       "check": {
         "path": "summary.emc_risk_score",
         "op": "range",
         "min": 0,
-        "max": 10
+        "max": 14.0
       }
     },
     {
@@ -89,13 +89,13 @@
     },
     {
       "id": "SEED-00000009",
-      "description": "3 esd_path finding(s)",
+      "description": "1 esd_path finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^esd_path$",
-        "value": 3
+        "value": 1
       }
     },
     {

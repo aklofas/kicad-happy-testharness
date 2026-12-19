@@ -83,7 +83,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:37:48Z",
+        "tagged_at": "2026-12-19T21:19:52Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -120,23 +120,23 @@
     },
     {
       "id": "SEED-00000012",
-      "description": "2 detect_current_sense detected",
+      "description": "3 detect_rc_filters detected",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_current_sense",
+        "detector_filter": "detect_rc_filters",
         "op": "min_count",
         "value": 1
       }
     },
     {
       "id": "SEED-00000013",
-      "description": "All detect_current_sense have shunt ref present",
+      "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_current_sense",
+        "detector_filter": "detect_rc_filters",
         "op": "not_contains_match",
-        "field": "shunt.ref",
-        "pattern": "^(None|)$"
+        "field": "cutoff_hz",
+        "pattern": "^(0(\\.0+)?|None|)$"
       }
     }
   ]

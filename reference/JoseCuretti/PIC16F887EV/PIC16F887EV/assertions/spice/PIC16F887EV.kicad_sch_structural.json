@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 4 transistor_circuit simulation(s)",
+      "description": "Exactly 6 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 4
+        "value": 6
       }
     },
     {
@@ -170,6 +170,26 @@
     },
     {
       "id": "STRUCT-00000017",
+      "description": "QP1 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQP1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "QP2 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQP2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
       "description": "CP4 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -179,7 +199,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000020",
       "description": "CP6 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -189,7 +209,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000021",
       "description": "CP5 simulated as decoupling",
       "check": {
         "path": "simulation_results",

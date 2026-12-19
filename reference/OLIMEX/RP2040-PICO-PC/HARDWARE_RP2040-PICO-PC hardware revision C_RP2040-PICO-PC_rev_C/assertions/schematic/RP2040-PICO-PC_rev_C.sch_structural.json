@@ -26,28 +26,22 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 1 audit_lifecycle_skipped",
+      "description": "Exactly 1 audit_led_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_lifecycle_skipped",
+        "detector_filter": "audit_led_circuits",
         "op": "equals",
         "value": 1
       }
     },
     {
       "id": "STRUCT-00000004",
-      "description": "Exactly 1 audit_rail_sources",
+      "description": "Exactly 1 audit_lifecycle_skipped",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_rail_sources",
+        "detector_filter": "audit_lifecycle_skipped",
         "op": "equals",
         "value": 1
-      },
-      "schema_era": {
-        "era": "v3.0",
-        "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
-        "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
@@ -103,16 +97,6 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "Exactly 2 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 2
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
       "description": "Exactly 2 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -122,7 +106,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "R16 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -133,7 +117,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "R21 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -141,6 +125,16 @@
         "op": "contains_match",
         "field": "resistor.ref",
         "pattern": "^R21$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "Exactly 2 detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "equals",
+        "value": 2
       }
     },
     {
@@ -187,7 +181,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:09Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     }

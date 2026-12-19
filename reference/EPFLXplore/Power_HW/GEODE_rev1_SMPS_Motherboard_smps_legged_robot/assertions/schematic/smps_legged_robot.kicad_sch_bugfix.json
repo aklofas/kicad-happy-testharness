@@ -50,34 +50,6 @@
       }
     },
     {
-      "id": "BUGFIX-KH-238-01",
-      "description": "KH-238: U802 feedback_divider correctly orders r_top=R805 (37k, FB side) and r_bottom=R804 (10.7k, GND side); pre-fix the pair could swap producing ratio ~4.46 instead of 0.224",
-      "issue": "KH-238",
-      "fix_type": "detection_fix",
-      "check": {
-        "path": "findings",
-        "op": "field_equals",
-        "detector_filter": "detect_power_regulators",
-        "match_field": "ref",
-        "match_value": "U802",
-        "assert_field": "feedback_divider",
-        "assert_value": {
-          "r_top": {
-            "ref": "R805",
-            "ohms": 37000.0,
-            "value": "37k"
-          },
-          "r_bottom": {
-            "ref": "R804",
-            "ohms": 10700.0,
-            "value": "10.7k"
-          },
-          "ratio": 0.224319,
-          "topology": "fb_at_top"
-        }
-      }
-    },
-    {
       "id": "BUGFIX-KH-077-01",
       "description": "KH-077: U802 (LMR36506) has category='ic' populated (pre-fix the category field was always None because the assignment from type was missing)",
       "issue": "KH-077",

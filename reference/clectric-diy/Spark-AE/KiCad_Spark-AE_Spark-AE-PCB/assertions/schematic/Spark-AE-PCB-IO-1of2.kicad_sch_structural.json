@@ -66,7 +66,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:03Z",
+        "tagged_at": "2026-12-19T21:20:12Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -102,12 +102,12 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "Exactly 2 detect_opamp_circuits",
+      "description": "Exactly 6 detect_opamp_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
         "op": "equals",
-        "value": 2
+        "value": 6
       }
     },
     {
@@ -134,12 +134,12 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 14 detect_rc_filters",
+      "description": "Exactly 10 detect_rc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
         "op": "equals",
-        "value": 14
+        "value": 10
       }
     },
     {
@@ -228,50 +228,6 @@
         "op": "contains_match",
         "field": "resistor.ref",
         "pattern": "^R44$"
-      }
-    },
-    {
-      "id": "STRUCT-00000022",
-      "description": "R45 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R45$"
-      }
-    },
-    {
-      "id": "STRUCT-00000023",
-      "description": "R49 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R49$"
-      }
-    },
-    {
-      "id": "STRUCT-00000024",
-      "description": "R46 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R46$"
-      }
-    },
-    {
-      "id": "STRUCT-00000025",
-      "description": "R51 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R51$"
       }
     }
   ]

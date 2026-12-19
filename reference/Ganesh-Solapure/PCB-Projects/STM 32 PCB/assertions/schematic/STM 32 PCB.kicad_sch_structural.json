@@ -26,18 +26,18 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 7 audit_connector_ground_distribution",
+      "description": "Exactly 6 audit_connector_ground_distribution",
       "check": {
         "path": "findings",
         "detector_filter": "audit_connector_ground_distribution",
         "op": "equals",
-        "value": 7
+        "value": 6
       }
     },
     {
@@ -92,23 +92,23 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
     {
       "id": "STRUCT-00000009",
-      "description": "Exactly 7 audit_rail_sources",
+      "description": "Exactly 6 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 7
+        "value": 6
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -144,22 +144,22 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 4 detect_design_observations",
+      "description": "Exactly 1 detect_decoupling",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_design_observations",
+        "detector_filter": "detect_decoupling",
         "op": "equals",
-        "value": 4
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Exactly 1 detect_label_aliases",
+      "description": "Exactly 6 detect_design_observations",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_label_aliases",
+        "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 1
+        "value": 6
       }
     },
     {
@@ -174,16 +174,27 @@
     },
     {
       "id": "STRUCT-00000016",
-      "description": "Exactly 1 detect_protection_devices",
+      "description": "Exactly 2 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 1
+        "value": 2
       }
     },
     {
       "id": "STRUCT-00000017",
+      "description": "D1 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D1$"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
       "description": "D3 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -194,24 +205,13 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
-      "description": "Exactly 5 detect_rc_filters",
+      "id": "STRUCT-00000019",
+      "description": "Exactly 4 detect_rc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
         "op": "equals",
-        "value": 5
-      }
-    },
-    {
-      "id": "STRUCT-00000019",
-      "description": "R3 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R3$"
+        "value": 4
       }
     },
     {
@@ -259,6 +259,27 @@
     },
     {
       "id": "STRUCT-00000024",
+      "description": "Exactly 1 detect_voltage_dividers",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000025",
+      "description": "R3 in detect_voltage_dividers",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "contains_match",
+        "field": "r_top.ref",
+        "pattern": "^R3$"
+      }
+    },
+    {
+      "id": "STRUCT-00000026",
       "description": "Exactly 1 validate_can_bus",
       "check": {
         "path": "findings",
@@ -269,12 +290,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-003",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (PR-003; 1 site)"
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000027",
       "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",

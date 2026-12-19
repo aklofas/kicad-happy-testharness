@@ -47,6 +47,17 @@
     },
     {
       "id": "SEED-00000005",
+      "description": "1 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000006",
       "description": "3 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -54,17 +65,6 @@
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
         "value": 3
-      }
-    },
-    {
-      "id": "SEED-00000006",
-      "description": "1 regulator_feedback simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^regulator_feedback$",
-        "value": 1
       }
     },
     {

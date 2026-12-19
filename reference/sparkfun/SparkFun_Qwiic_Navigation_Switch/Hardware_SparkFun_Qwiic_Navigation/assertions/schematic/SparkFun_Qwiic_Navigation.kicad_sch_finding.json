@@ -51,8 +51,9 @@
         },
         "value": 2
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"count_matches\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"has_pullup\": \"^true$\"}, \"value\": 2} (SDA and SCL are pulled up through JP6; the OLD check asserted no has_pullup=true (pinned the defect). Fails today: 0 of 2.)"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"count_matches\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"has_pullup\": \"^true$\"}, \"value\": 2} (SDA and SCL are pulled up through JP6; the OLD check asserted no has_pullup=true (pinned the defect). Fails today: 0 of 2.); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d",
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12d; the check asserts the corrected reading."
     }
   ]
 }

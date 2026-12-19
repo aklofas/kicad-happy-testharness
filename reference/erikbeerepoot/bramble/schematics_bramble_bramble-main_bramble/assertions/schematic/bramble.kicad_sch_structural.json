@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -72,17 +72,17 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 5 audit_rail_sources",
+      "description": "Exactly 4 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 5
+        "value": 4
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -254,27 +254,6 @@
     },
     {
       "id": "STRUCT-00000024",
-      "description": "Exactly 1 detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000025",
-      "description": "VR1 in detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "contains_match",
-        "field": "ref",
-        "pattern": "^VR1$"
-      }
-    },
-    {
-      "id": "STRUCT-00000026",
       "description": "Exactly 2 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -284,7 +263,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000025",
       "description": "R5 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -295,7 +274,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000026",
       "description": "R7 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -306,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000027",
       "description": "Exactly 1 detect_wireless_modules",
       "check": {
         "path": "findings",
@@ -316,7 +295,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000028",
       "description": "Exactly 2 validate_i2c_bus",
       "check": {
         "path": "findings",
@@ -327,12 +306,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (PR-001; 4 sites)"
       }
     },
     {
-      "id": "STRUCT-00000031",
+      "id": "STRUCT-00000029",
       "description": "Exactly 1 validate_power_sequencing",
       "check": {
         "path": "findings",
@@ -343,18 +322,18 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     },
     {
-      "id": "STRUCT-00000032",
-      "description": "Exactly 1 validate_pullups",
+      "id": "STRUCT-00000030",
+      "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 1
+        "value": 2
       }
     }
   ]

@@ -56,12 +56,12 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 2 detect_opamp_circuits",
+      "description": "Exactly 3 detect_opamp_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
         "op": "equals",
-        "value": 2
+        "value": 3
       }
     },
     {
@@ -77,16 +77,27 @@
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 6 detect_rc_filters",
+      "description": "U7 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "equals",
-        "value": 6
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U7$"
       }
     },
     {
       "id": "STRUCT-00000009",
+      "description": "Exactly 4 detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "equals",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
       "description": "R56 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -97,7 +108,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000011",
       "description": "R57 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -105,17 +116,6 @@
         "op": "contains_match",
         "field": "resistor.ref",
         "pattern": "^R57$"
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "R58 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R58$"
       }
     },
     {

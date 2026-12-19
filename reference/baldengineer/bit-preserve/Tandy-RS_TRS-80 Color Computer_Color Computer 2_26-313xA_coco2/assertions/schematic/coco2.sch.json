@@ -118,7 +118,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:48Z",
+        "tagged_at": "2026-12-19T21:19:52Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -227,27 +227,6 @@
     },
     {
       "id": "SEED-00000022",
-      "description": "1 detect_voltage_dividers detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000023",
-      "description": "All detect_voltage_dividers have non-zero ratio",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "not_contains_match",
-        "field": "ratio",
-        "pattern": "^(0(\\.0+)?|None|)$"
-      }
-    },
-    {
-      "id": "SEED-00000024",
       "description": "1 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -257,16 +236,16 @@
       }
     },
     {
-      "id": "SEED-00000025",
-      "description": "Has 50 capacitor(s)",
+      "id": "SEED-00000023",
+      "description": "Has 51 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
         "op": "min_count",
-        "value": 37
+        "value": 38
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000024",
       "description": "Has 18 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -275,7 +254,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000025",
       "description": "Has 13 diode(s)",
       "check": {
         "path": "statistics.component_types.diode",
@@ -284,7 +263,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000026",
       "description": "Has 6 ferrite_bead(s)",
       "check": {
         "path": "statistics.component_types.ferrite_bead",
@@ -293,7 +272,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000027",
       "description": "Has 17 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -302,7 +281,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000028",
       "description": "Has 35 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

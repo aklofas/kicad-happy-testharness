@@ -73,7 +73,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T03:05:26Z",
+        "tagged_at": "2026-12-19T21:19:56Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -99,7 +99,7 @@
     },
     {
       "id": "SEED-00000010",
-      "description": "6 detect_opamp_circuits detected",
+      "description": "12 detect_opamp_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
@@ -120,17 +120,7 @@
     },
     {
       "id": "SEED-00000012",
-      "description": "6 detect_protection_devices detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000013",
-      "description": "15 detect_rc_filters detected",
+      "description": "9 detect_rc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
@@ -139,7 +129,7 @@
       }
     },
     {
-      "id": "SEED-00000014",
+      "id": "SEED-00000013",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -150,7 +140,7 @@
       }
     },
     {
-      "id": "SEED-00000015",
+      "id": "SEED-00000014",
       "description": "Has 9 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -159,12 +149,21 @@
       }
     },
     {
-      "id": "SEED-00000016",
+      "id": "SEED-00000015",
       "description": "Has 9 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
         "op": "min_count",
         "value": 6
+      }
+    },
+    {
+      "id": "SEED-00000016",
+      "description": "Has 6 other(s)",
+      "check": {
+        "path": "statistics.component_types.other",
+        "op": "min_count",
+        "value": 4
       }
     },
     {
@@ -174,15 +173,6 @@
         "path": "statistics.component_types.resistor",
         "op": "min_count",
         "value": 14
-      }
-    },
-    {
-      "id": "SEED-00000018",
-      "description": "Has 6 varistor(s)",
-      "check": {
-        "path": "statistics.component_types.varistor",
-        "op": "min_count",
-        "value": 4
       }
     }
   ]

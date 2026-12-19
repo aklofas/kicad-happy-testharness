@@ -36,61 +36,84 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
       "id": "STRUCT-00000004",
-      "description": "Exactly 4 detect_design_observations",
+      "description": "Exactly 9 detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_design_observations",
+        "detector_filter": "detect_opamp_circuits",
         "op": "equals",
-        "value": 4
+        "value": 9
       }
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 3 detect_rc_filters",
+      "description": "U1 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "equals",
-        "value": 3
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U1$"
       }
     },
     {
       "id": "STRUCT-00000006",
-      "description": "R284 in detect_rc_filters",
+      "description": "U28 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R284$"
+        "field": "reference",
+        "pattern": "^U28$"
       }
     },
     {
       "id": "STRUCT-00000007",
-      "description": "R289 in detect_rc_filters",
+      "description": "U29 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R289$"
+        "field": "reference",
+        "pattern": "^U29$"
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "R290 in detect_rc_filters",
+      "description": "U30 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R290$"
+        "field": "reference",
+        "pattern": "^U30$"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "U31 in detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U31$"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "U32 in detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U32$"
       }
     }
   ]

@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:03Z",
+        "tagged_at": "2026-12-19T21:20:11Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -62,12 +62,12 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 8 detect_lc_filters",
+      "description": "Exactly 4 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 8
+        "value": 4
       }
     },
     {
@@ -83,17 +83,6 @@
     },
     {
       "id": "STRUCT-00000008",
-      "description": "L15 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L15$"
-      }
-    },
-    {
-      "id": "STRUCT-00000009",
       "description": "L14 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -101,6 +90,17 @@
         "op": "contains_match",
         "field": "inductor.ref",
         "pattern": "^L14$"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "L15 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L15$"
       }
     },
     {

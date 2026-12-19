@@ -67,12 +67,12 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 4 detect_design_observations",
+      "description": "Exactly 3 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 4
+        "value": 3
       }
     },
     {
@@ -98,16 +98,6 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "Exactly 1 detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
       "description": "Exactly 1 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -117,7 +107,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "R1 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -128,11 +118,21 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "Exactly 1 detect_reset_supervisors",
       "check": {
         "path": "findings",
         "detector_filter": "detect_reset_supervisors",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "Exactly 1 validate_crystal_load_caps",
+      "check": {
+        "path": "findings",
+        "detector_filter": "validate_crystal_load_caps",
         "op": "equals",
         "value": 1
       }

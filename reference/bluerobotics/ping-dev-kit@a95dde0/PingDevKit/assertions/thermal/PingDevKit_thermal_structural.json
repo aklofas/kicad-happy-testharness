@@ -1,0 +1,30 @@
+{
+  "file_pattern": "PingDevKit_thermal",
+  "analyzer_type": "thermal",
+  "generated_by": "seed_structural.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "STRUCT-00000001",
+      "description": "U1301 in thermal assessments",
+      "check": {
+        "path": "assessments",
+        "detector_filter": "analyze_thermal",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U1301$"
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "U801 in thermal assessments",
+      "check": {
+        "path": "assessments",
+        "detector_filter": "analyze_thermal",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U801$"
+      }
+    }
+  ]
+}

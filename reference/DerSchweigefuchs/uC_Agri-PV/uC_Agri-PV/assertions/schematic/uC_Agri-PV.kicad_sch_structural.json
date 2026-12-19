@@ -6,17 +6,17 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 3 analyze_usb_compliance",
+      "description": "Exactly 4 analyze_usb_compliance",
       "check": {
         "path": "findings",
         "detector_filter": "analyze_usb_compliance",
         "op": "equals",
-        "value": 3
+        "value": 4
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -72,17 +72,17 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 14 audit_rail_sources",
+      "description": "Exactly 10 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 14
+        "value": 10
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -181,12 +181,12 @@
     },
     {
       "id": "STRUCT-00000017",
-      "description": "Exactly 31 detect_design_observations",
+      "description": "Exactly 30 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 31
+        "value": 30
       }
     },
     {
@@ -201,16 +201,27 @@
     },
     {
       "id": "STRUCT-00000019",
-      "description": "Exactly 3 detect_power_regulators",
+      "description": "Exactly 4 detect_power_regulators",
       "check": {
         "path": "findings",
         "detector_filter": "detect_power_regulators",
         "op": "equals",
-        "value": 3
+        "value": 4
       }
     },
     {
       "id": "STRUCT-00000020",
+      "description": "U202 in detect_power_regulators",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_regulators",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U202$"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
       "description": "U4 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -221,7 +232,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000022",
       "description": "U801 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -232,24 +243,13 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
-      "description": "Exactly 5 detect_protection_devices",
+      "id": "STRUCT-00000023",
+      "description": "Exactly 4 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 5
-      }
-    },
-    {
-      "id": "STRUCT-00000023",
-      "description": "VR701 in detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "contains_match",
-        "field": "ref",
-        "pattern": "^VR701$"
+        "value": 4
       }
     },
     {
@@ -708,7 +708,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     }

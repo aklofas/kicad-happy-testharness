@@ -42,9 +42,9 @@
         "field": "has_pull_up",
         "pattern": "^false$"
       },
-      "aspirational": true,
-      "incorrect_review": "rewrite (TH-105, 2026-11-06): lock vacuous; SDA/SCL still has_pull_up False; R7/R8 4.7k reach 3.3V through closed JP2 -> should be true",
-      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"has_pull_up\": false}})"
+      "aspirational": false,
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12d; the check asserts the corrected reading.",
+      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"has_pull_up\": false}}); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     },
     {
       "id": "FND-00001514-AST-04",

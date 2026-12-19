@@ -6,32 +6,32 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Finding count ~239 (tolerance 10%)",
+      "description": "Finding count ~241 (tolerance 10%)",
       "check": {
         "path": "summary.total_findings",
         "op": "range",
-        "min": 231,
-        "max": 247
+        "min": 233,
+        "max": 249
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "by_severity.error ~108",
+      "description": "by_severity.error ~109",
       "check": {
         "path": "summary.by_severity.error",
         "op": "range",
-        "min": 102,
-        "max": 114
+        "min": 103,
+        "max": 115
       }
     },
     {
       "id": "SEED-00000003",
-      "description": "by_severity.warning ~69",
+      "description": "by_severity.warning ~70",
       "check": {
         "path": "summary.by_severity.warning",
         "op": "range",
-        "min": 65,
-        "max": 73
+        "min": 66,
+        "max": 74
       }
     },
     {
@@ -111,13 +111,13 @@
     },
     {
       "id": "SEED-00000011",
-      "description": "139 ground_plane finding(s)",
+      "description": "141 ground_plane finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^ground_plane$",
-        "value": 139
+        "value": 141
       }
     },
     {
@@ -200,11 +200,11 @@
     },
     {
       "id": "SEED-00000020",
-      "description": "~148 net(s) with EMC scores",
+      "description": "~149 net(s) with EMC scores",
       "check": {
         "path": "per_net_scores",
         "op": "min_count",
-        "value": 140
+        "value": 141
       }
     }
   ]

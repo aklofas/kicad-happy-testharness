@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~22 (tolerance 10%)",
+      "description": "Simulation count ~23 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 19,
-        "max": 25
+        "min": 20,
+        "max": 26
       }
     },
     {
@@ -25,17 +25,28 @@
     },
     {
       "id": "SEED-00000003",
-      "description": "10 rc_filter simulation(s)",
+      "description": "2 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "5 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
-        "value": 10
+        "value": 5
       }
     },
     {
-      "id": "SEED-00000004",
+      "id": "SEED-00000005",
       "description": "12 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -43,6 +54,17 @@
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
         "value": 12
+      }
+    },
+    {
+      "id": "SEED-00000006",
+      "description": "4 voltage_divider simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^voltage_divider$",
+        "value": 4
       }
     }
   ]

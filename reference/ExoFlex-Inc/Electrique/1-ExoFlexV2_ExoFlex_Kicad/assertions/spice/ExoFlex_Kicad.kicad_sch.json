@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~208 (tolerance 10%)",
+      "description": "Simulation count ~207 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 201,
-        "max": 215
+        "min": 200,
+        "max": 214
       }
     },
     {
@@ -80,13 +80,13 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "3 regulator_feedback simulation(s)",
+      "description": "2 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^regulator_feedback$",
-        "value": 3
+        "value": 2
       }
     },
     {

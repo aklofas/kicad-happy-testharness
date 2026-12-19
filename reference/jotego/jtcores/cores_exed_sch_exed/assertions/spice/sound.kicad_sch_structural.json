@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 3 transistor_circuit simulation(s)",
+      "description": "Exactly 4 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -309,6 +309,16 @@
     },
     {
       "id": "STRUCT-00000031",
+      "description": "PST518 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bPST518\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000032",
       "description": "TR1 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -318,7 +328,7 @@
       }
     },
     {
-      "id": "STRUCT-00000032",
+      "id": "STRUCT-00000033",
       "description": "TR2 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -328,7 +338,7 @@
       }
     },
     {
-      "id": "STRUCT-00000033",
+      "id": "STRUCT-00000034",
       "description": "TR3 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -338,7 +348,7 @@
       }
     },
     {
-      "id": "STRUCT-00000034",
+      "id": "STRUCT-00000035",
       "description": "CP143 simulated as decoupling",
       "check": {
         "path": "simulation_results",

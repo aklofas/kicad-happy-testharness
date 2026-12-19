@@ -38,11 +38,9 @@
       "label_shape_warnings",
       "labels",
       "missing_info",
-      "net_classifications",
       "nets",
       "no_connects",
       "placement_analysis",
-      "power_budget",
       "power_sequencing_validation",
       "power_symbols",
       "project_settings",
@@ -68,9 +66,7 @@
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
       "audit_sourcing_gate": 1,
-      "detect_design_observations": 1,
       "detect_lc_filters": 1,
-      "detect_power_regulators": 1,
       "detect_rc_filters": 8,
       "detect_voltage_dividers": 1
     },
@@ -82,8 +78,8 @@
   "clkgen.kicad_sch.json": {
     "bom_lines": 9,
     "component_types": {
-      "capacitor": 7,
-      "connector": 4,
+      "capacitor": 8,
+      "connector": 3,
       "crystal": 2,
       "oscillator": 1,
       "resistor": 2
@@ -161,7 +157,7 @@
   "fpga.kicad_sch.json": {
     "bom_lines": 3,
     "component_types": {
-      "connector": 4,
+      "capacitor": 4,
       "ic": 5,
       "test_point": 5
     },
@@ -197,6 +193,7 @@
       "missing_info",
       "nets",
       "no_connects",
+      "pdn_impedance",
       "placement_analysis",
       "power_budget",
       "power_sequencing_validation",
@@ -224,6 +221,7 @@
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
       "audit_sourcing_gate": 1,
+      "detect_decoupling": 1,
       "detect_design_observations": 2
     },
     "total_components": 7,
@@ -234,8 +232,7 @@
   "gb.kicad_sch.json": {
     "bom_lines": 8,
     "component_types": {
-      "capacitor": 2,
-      "connector": 6,
+      "capacitor": 8,
       "crystal": 2,
       "ic": 3,
       "resistor": 1
@@ -303,8 +300,7 @@
       "audit_rail_sources": 3,
       "audit_sourcing_gate": 1,
       "detect_crystal_circuits": 2,
-      "detect_design_observations": 5,
-      "validate_voltage_levels": 4
+      "detect_design_observations": 5
     },
     "total_components": 8,
     "total_labels": 0,
@@ -314,8 +310,8 @@
   "gbcon.kicad_sch.json": {
     "bom_lines": 24,
     "component_types": {
-      "capacitor": 7,
-      "connector": 7,
+      "capacitor": 9,
+      "connector": 5,
       "diode": 1,
       "ic": 3,
       "other": 4,
@@ -387,8 +383,7 @@
       "audit_sourcing_gate": 1,
       "detect_decoupling": 1,
       "detect_design_observations": 1,
-      "detect_rc_filters": 6,
-      "validate_pullups": 1
+      "detect_rc_filters": 5
     },
     "total_components": 35,
     "total_labels": 0,
@@ -398,7 +393,7 @@
   "mem.kicad_sch.json": {
     "bom_lines": 5,
     "component_types": {
-      "connector": 5,
+      "capacitor": 5,
       "ic": 3,
       "resistor": 1
     },
@@ -434,6 +429,7 @@
       "missing_info",
       "nets",
       "no_connects",
+      "pdn_impedance",
       "placement_analysis",
       "power_budget",
       "power_sequencing_validation",
@@ -461,7 +457,9 @@
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
       "audit_sourcing_gate": 1,
-      "detect_design_observations": 4
+      "detect_decoupling": 1,
+      "detect_design_observations": 2,
+      "detect_shorted_two_pin_components": 1
     },
     "total_components": 5,
     "total_labels": 0,
@@ -471,7 +469,7 @@
   "n64chips.kicad_sch.json": {
     "bom_lines": 5,
     "component_types": {
-      "connector": 3,
+      "capacitor": 3,
       "ic": 3,
       "resistor": 1
     },
@@ -507,6 +505,7 @@
       "missing_info",
       "nets",
       "no_connects",
+      "pdn_impedance",
       "placement_analysis",
       "power_budget",
       "power_sequencing_validation",
@@ -534,7 +533,8 @@
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
       "audit_sourcing_gate": 1,
-      "detect_design_observations": 6
+      "detect_decoupling": 1,
+      "detect_design_observations": 4
     },
     "total_components": 5,
     "total_labels": 0,
@@ -616,8 +616,7 @@
   "power.kicad_sch.json": {
     "bom_lines": 7,
     "component_types": {
-      "capacitor": 3,
-      "connector": 6,
+      "capacitor": 9,
       "diode": 3,
       "ic": 3,
       "resistor": 4
@@ -698,8 +697,8 @@
   "wideboy.kicad_sch.json": {
     "bom_lines": 58,
     "component_types": {
-      "capacitor": 36,
-      "connector": 37,
+      "capacitor": 63,
+      "connector": 10,
       "crystal": 4,
       "diode": 4,
       "ic": 21,
@@ -777,15 +776,15 @@
       "audit_sourcing_gate": 1,
       "detect_crystal_circuits": 5,
       "detect_decoupling": 5,
-      "detect_design_observations": 19,
+      "detect_design_observations": 18,
       "detect_label_aliases": 17,
       "detect_lc_filters": 1,
       "detect_memory_interfaces": 2,
-      "detect_power_regulators": 4,
-      "detect_rc_filters": 15,
+      "detect_power_regulators": 3,
+      "detect_rc_filters": 14,
+      "detect_shorted_two_pin_components": 1,
       "detect_voltage_dividers": 3,
-      "validate_power_sequencing": 1,
-      "validate_voltage_levels": 4
+      "validate_power_sequencing": 1
     },
     "total_components": 117,
     "total_labels": 0,

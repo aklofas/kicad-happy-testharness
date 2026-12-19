@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~6 (tolerance 10%)",
+      "description": "Simulation count ~1 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 5,
-        "max": 7
+        "min": 0,
+        "max": 2
       }
     },
     {
@@ -32,17 +32,6 @@
         "field": "subcircuit_type",
         "pattern": "^decoupling$",
         "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000004",
-      "description": "5 rf_matching simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^rf_matching$",
-        "value": 5
       }
     }
   ]

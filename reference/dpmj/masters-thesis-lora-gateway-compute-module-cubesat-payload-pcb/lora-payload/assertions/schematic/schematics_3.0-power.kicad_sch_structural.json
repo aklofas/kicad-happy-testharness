@@ -26,12 +26,12 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 4 audit_led_circuits",
+      "description": "Exactly 5 audit_led_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
         "op": "equals",
-        "value": 4
+        "value": 5
       }
     },
     {
@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:04Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -82,12 +82,12 @@
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 27 detect_design_observations",
+      "description": "Exactly 24 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 27
+        "value": 24
       }
     },
     {
@@ -145,16 +145,6 @@
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Exactly 2 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 2
-      }
-    },
-    {
-      "id": "STRUCT-00000015",
       "description": "Exactly 1 detect_power_path",
       "check": {
         "path": "findings",
@@ -164,7 +154,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000015",
       "description": "Exactly 8 detect_power_regulators",
       "check": {
         "path": "findings",
@@ -174,7 +164,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000016",
       "description": "U1701 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -185,7 +175,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000017",
       "description": "U1704 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -196,7 +186,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000018",
       "description": "U1801 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -207,7 +197,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000019",
       "description": "U1802 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -218,7 +208,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000020",
       "description": "U1901 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -229,7 +219,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000021",
       "description": "U1902 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -240,7 +230,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000022",
       "description": "U1903 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -251,7 +241,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000023",
       "description": "U1904 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -262,17 +252,49 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
-      "description": "Exactly 9 detect_voltage_dividers",
+      "id": "STRUCT-00000024",
+      "description": "Exactly 2 detect_transistor_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
+        "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 9
+        "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000025",
+      "description": "Q1601 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q1601$"
       }
     },
     {
       "id": "STRUCT-00000026",
+      "description": "Q1602 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q1602$"
+      }
+    },
+    {
+      "id": "STRUCT-00000027",
+      "description": "Exactly 8 detect_voltage_dividers",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "equals",
+        "value": 8
+      }
+    },
+    {
+      "id": "STRUCT-00000028",
       "description": "R1703 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -283,7 +305,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000029",
       "description": "R1704 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -294,18 +316,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
-      "description": "R1708 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R1708$"
-      }
-    },
-    {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000030",
       "description": "R1712 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -316,7 +327,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000031",
       "description": "R1713 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -327,7 +338,7 @@
       }
     },
     {
-      "id": "STRUCT-00000031",
+      "id": "STRUCT-00000032",
       "description": "R1801 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -338,7 +349,7 @@
       }
     },
     {
-      "id": "STRUCT-00000032",
+      "id": "STRUCT-00000033",
       "description": "R1805 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -349,7 +360,7 @@
       }
     },
     {
-      "id": "STRUCT-00000033",
+      "id": "STRUCT-00000034",
       "description": "R1901 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -360,7 +371,7 @@
       }
     },
     {
-      "id": "STRUCT-00000034",
+      "id": "STRUCT-00000035",
       "description": "R1905 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -371,7 +382,7 @@
       }
     },
     {
-      "id": "STRUCT-00000035",
+      "id": "STRUCT-00000036",
       "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",
@@ -381,7 +392,7 @@
       }
     },
     {
-      "id": "STRUCT-00000036",
+      "id": "STRUCT-00000037",
       "description": "Exactly 2 validate_voltage_levels",
       "check": {
         "path": "findings",

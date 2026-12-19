@@ -72,13 +72,13 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "13 io_filtering finding(s)",
+      "description": "12 io_filtering finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^io_filtering$",
-        "value": 13
+        "value": 12
       }
     },
     {
@@ -145,12 +145,12 @@
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Rule ES-001 present",
+      "description": "Rule ES-002 present",
       "check": {
         "path": "findings",
         "op": "contains_match",
         "field": "rule_id",
-        "pattern": "^ES\\-001$"
+        "pattern": "^ES\\-002$"
       }
     },
     {
@@ -275,16 +275,6 @@
     },
     {
       "id": "STRUCT-00000027",
-      "description": "ANALOGICI1 in EMC findings",
-      "check": {
-        "path": "findings",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bANALOGICI1\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000028",
       "description": "Digitali1 in EMC findings",
       "check": {
         "path": "findings",
@@ -294,7 +284,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000028",
       "description": "Digitali2 in EMC findings",
       "check": {
         "path": "findings",
@@ -304,7 +294,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000029",
       "description": "Power1 in EMC findings",
       "check": {
         "path": "findings",
@@ -314,13 +304,23 @@
       }
     },
     {
-      "id": "STRUCT-00000031",
-      "description": "VR1 in EMC findings",
+      "id": "STRUCT-00000030",
+      "description": "ANALOGICI1 in EMC findings",
       "check": {
         "path": "findings",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bVR1\\b"
+        "pattern": "\\bANALOGICI1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000031",
+      "description": "D6 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bD6\\b"
       }
     }
   ]

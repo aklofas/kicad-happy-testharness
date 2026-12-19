@@ -43,47 +43,47 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "1 audit_esd_protection detected",
+      "description": "3 audit_led_circuits detected",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_esd_protection",
+        "detector_filter": "audit_led_circuits",
         "op": "min_count",
         "value": 1
       }
     },
     {
       "id": "SEED-00000006",
-      "description": "All audit_esd_protection have connector_ref",
+      "description": "All audit_led_circuits have ref",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_esd_protection",
+        "detector_filter": "audit_led_circuits",
         "op": "not_contains_match",
-        "field": "connector_ref",
+        "field": "ref",
         "pattern": "^$"
       }
     },
     {
       "id": "SEED-00000007",
-      "description": "All audit_esd_protection coverage values are valid",
+      "description": "All audit_led_circuits type values are valid",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_esd_protection",
+        "detector_filter": "audit_led_circuits",
         "op": "count_matches",
-        "field": "coverage",
-        "pattern": "^(full|partial|none)$",
-        "value": 1
+        "field": "type",
+        "pattern": "^(indicator_led)$",
+        "value": 3
       }
     },
     {
       "id": "SEED-00000008",
-      "description": "All audit_esd_protection risk_level values are valid",
+      "description": "All audit_led_circuits drive_method values are valid",
       "check": {
         "path": "findings",
-        "detector_filter": "audit_esd_protection",
+        "detector_filter": "audit_led_circuits",
         "op": "count_matches",
-        "field": "risk_level",
-        "pattern": "^(high_risk|medium_risk|low_risk)$",
-        "value": 1
+        "field": "drive_method",
+        "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
+        "value": 3
       }
     },
     {
@@ -108,7 +108,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -242,7 +242,7 @@
     },
     {
       "id": "SEED-00000023",
-      "description": "3 detect_protection_devices detected",
+      "description": "1 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -282,11 +282,11 @@
     },
     {
       "id": "SEED-00000027",
-      "description": "Has 6 connector(s)",
+      "description": "Has 5 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
         "op": "min_count",
-        "value": 4
+        "value": 3
       }
     },
     {

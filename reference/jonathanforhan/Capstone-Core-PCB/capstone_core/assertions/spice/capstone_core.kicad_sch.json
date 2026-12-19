@@ -16,11 +16,11 @@
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 9 passing simulation(s)",
+      "description": "At least 8 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 9
+        "value": 8
       }
     },
     {
@@ -36,28 +36,17 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "5 inrush simulation(s)",
+      "description": "7 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^inrush$",
-        "value": 5
+        "value": 7
       }
     },
     {
       "id": "SEED-00000005",
-      "description": "1 lc_filter simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000006",
       "description": "2 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -68,18 +57,7 @@
       }
     },
     {
-      "id": "SEED-00000007",
-      "description": "1 regulator_feedback simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^regulator_feedback$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000008",
+      "id": "SEED-00000006",
       "description": "1 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

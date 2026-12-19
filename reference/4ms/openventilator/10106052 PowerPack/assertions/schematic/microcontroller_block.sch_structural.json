@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:59Z",
+        "tagged_at": "2026-12-19T21:20:05Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -72,12 +72,12 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 4 detect_protection_devices",
+      "description": "Exactly 5 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 4
+        "value": 5
       }
     },
     {
@@ -126,6 +126,17 @@
     },
     {
       "id": "STRUCT-00000012",
+      "description": "D14 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D14$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
       "description": "Exactly 1 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -135,7 +146,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000014",
       "description": "R48 in detect_voltage_dividers",
       "check": {
         "path": "findings",

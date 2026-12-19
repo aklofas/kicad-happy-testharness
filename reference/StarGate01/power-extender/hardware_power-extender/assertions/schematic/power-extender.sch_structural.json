@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:09Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -62,16 +62,26 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 11 detect_design_observations",
+      "description": "Exactly 1 detect_decoupling",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_design_observations",
+        "detector_filter": "detect_decoupling",
         "op": "equals",
-        "value": 11
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000007",
+      "description": "Exactly 1 detect_design_observations",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_design_observations",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
       "description": "Exactly 2 detect_level_shifters",
       "check": {
         "path": "findings",
@@ -81,7 +91,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000009",
       "description": "Exactly 4 detect_pwm_led_dimming",
       "check": {
         "path": "findings",
@@ -91,7 +101,61 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000010",
+      "description": "Exactly 4 detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "equals",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "R14 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R14$"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "R24 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R24$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "R34 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R34$"
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
+      "description": "R44 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R44$"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
       "description": "Exactly 6 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -101,7 +165,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000016",
       "description": "Q1 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -112,7 +176,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000017",
       "description": "Q11 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -123,7 +187,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000018",
       "description": "Q2 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -134,7 +198,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000019",
       "description": "Q21 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -145,7 +209,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000020",
       "description": "Q31 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -156,7 +220,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000021",
       "description": "Q41 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -167,7 +231,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000022",
       "description": "Exactly 4 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -177,7 +241,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000023",
       "description": "R13 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -188,7 +252,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000024",
       "description": "R23 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -199,7 +263,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000025",
       "description": "R33 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -210,7 +274,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000026",
       "description": "R43 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -221,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000027",
       "description": "Exactly 1 validate_i2c_bus",
       "check": {
         "path": "findings",
@@ -232,7 +296,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:09Z",
         "tagged_reason": "schema_era key added (PR-001; 4 sites)"
       }
     }

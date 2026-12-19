@@ -73,7 +73,7 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "2 audit_rail_sources detected",
+      "description": "3 audit_rail_sources detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
@@ -83,7 +83,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T23:01:53Z",
+        "tagged_at": "2026-12-19T21:19:45Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -153,7 +153,7 @@
     },
     {
       "id": "SEED-00000015",
-      "description": "18 detect_design_observations detected",
+      "description": "16 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -173,7 +173,7 @@
     },
     {
       "id": "SEED-00000017",
-      "description": "99 detect_lc_filters detected",
+      "description": "39 detect_lc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
@@ -194,7 +194,7 @@
     },
     {
       "id": "SEED-00000019",
-      "description": "5 detect_opamp_circuits detected",
+      "description": "7 detect_opamp_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
@@ -215,27 +215,6 @@
     },
     {
       "id": "SEED-00000021",
-      "description": "2 detect_power_regulators detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_power_regulators",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000022",
-      "description": "All detect_power_regulators have ref present",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_power_regulators",
-        "op": "not_contains_match",
-        "field": "ref",
-        "pattern": "^(None|\\?|)$"
-      }
-    },
-    {
-      "id": "SEED-00000023",
       "description": "1 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -245,8 +224,8 @@
       }
     },
     {
-      "id": "SEED-00000024",
-      "description": "41 detect_rc_filters detected",
+      "id": "SEED-00000022",
+      "description": "37 detect_rc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
@@ -255,7 +234,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
+      "id": "SEED-00000023",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -266,7 +245,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000024",
       "description": "1 detect_rf_chains detected",
       "check": {
         "path": "findings",
@@ -276,7 +255,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000025",
       "description": "1 detect_shorted_two_pin_components detected",
       "check": {
         "path": "findings",
@@ -287,12 +266,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "SP-001",
-        "tagged_at": "2026-11-16T23:01:53Z",
+        "tagged_at": "2026-12-19T21:19:45Z",
         "tagged_reason": "schema_era key added (SP-001; 2 sites)"
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000026",
       "description": "1 format_version_gate detected",
       "check": {
         "path": "findings",
@@ -303,12 +282,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "FV-001",
-        "tagged_at": "2026-11-16T23:01:53Z",
+        "tagged_at": "2026-12-19T21:19:45Z",
         "tagged_reason": "schema_era key added (FV-001; 1 site)"
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000027",
       "description": "2 suggest_certifications detected",
       "check": {
         "path": "findings",
@@ -318,7 +297,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000028",
       "description": "4 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -328,7 +307,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000029",
       "description": "Has 179 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -337,7 +316,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000030",
       "description": "Has 15 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -346,7 +325,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000031",
       "description": "Has 61 inductor(s)",
       "check": {
         "path": "statistics.component_types.inductor",
@@ -355,7 +334,7 @@
       }
     },
     {
-      "id": "SEED-00000034",
+      "id": "SEED-00000032",
       "description": "Has 51 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

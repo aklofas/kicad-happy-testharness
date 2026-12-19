@@ -17,6 +17,17 @@
     },
     {
       "id": "STRUCT-00000002",
+      "description": "Exactly 3 opamp_circuit simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^opamp_circuit$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
       "description": "Exactly 2 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -27,7 +38,7 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000004",
       "description": "R312 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -37,7 +48,7 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000005",
       "description": "R313 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -47,7 +58,7 @@
       }
     },
     {
-      "id": "STRUCT-00000005",
+      "id": "STRUCT-00000006",
       "description": "R344 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -57,7 +68,7 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000007",
       "description": "R347 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -67,7 +78,37 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000008",
+      "description": "U44 simulated as opamp_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bU44\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "U50 simulated as opamp_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bU50\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "U51 simulated as opamp_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bU51\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
       "description": "C193 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -77,7 +118,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000012",
       "description": "C192 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -87,7 +128,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000013",
       "description": "C205 simulated as decoupling",
       "check": {
         "path": "simulation_results",

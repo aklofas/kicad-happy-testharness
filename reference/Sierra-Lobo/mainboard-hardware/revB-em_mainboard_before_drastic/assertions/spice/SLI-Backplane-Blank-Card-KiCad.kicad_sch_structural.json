@@ -6,17 +6,6 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 bridge_circuit simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^bridge_circuit$",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000002",
       "description": "Exactly 4 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -27,7 +16,7 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000002",
       "description": "Exactly 1 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -38,7 +27,7 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000003",
       "description": "Exactly 1 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -49,18 +38,18 @@
       }
     },
     {
-      "id": "STRUCT-00000005",
-      "description": "Exactly 13 transistor_circuit simulation(s)",
+      "id": "STRUCT-00000004",
+      "description": "Exactly 14 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 13
+        "value": 14
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000005",
       "description": "Exactly 1 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -71,7 +60,7 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000006",
       "description": "R251 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -81,7 +70,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "R254 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -91,7 +80,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000008",
       "description": "Q10 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -101,7 +90,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000009",
       "description": "Q200 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -111,7 +100,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000010",
       "description": "Q201 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -121,7 +110,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "Q202 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -131,7 +120,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "Q203 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -141,7 +130,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000013",
       "description": "Q207 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -151,13 +140,23 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
-      "description": "Q211 simulated as transistor_circuit",
+      "id": "STRUCT-00000014",
+      "description": "Q212 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bQ211\\b"
+        "pattern": "\\bQ212\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "Q220 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ220\\b"
       }
     },
     {
@@ -352,26 +351,6 @@
     },
     {
       "id": "STRUCT-00000035",
-      "description": "Q220 simulated as bridge_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ220\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000036",
-      "description": "Q212 simulated as bridge_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ212\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000037",
       "description": "C238 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -381,7 +360,7 @@
       }
     },
     {
-      "id": "STRUCT-00000038",
+      "id": "STRUCT-00000036",
       "description": "C239 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -391,7 +370,7 @@
       }
     },
     {
-      "id": "STRUCT-00000039",
+      "id": "STRUCT-00000037",
       "description": "C240 simulated as inrush",
       "check": {
         "path": "simulation_results",

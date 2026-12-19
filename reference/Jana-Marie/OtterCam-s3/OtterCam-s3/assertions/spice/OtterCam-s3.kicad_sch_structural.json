@@ -72,28 +72,17 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 1 regulator_feedback simulation(s)",
+      "description": "Exactly 1 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^regulator_feedback$",
+        "pattern": "^transistor_circuit$",
         "value": 1
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 1 rf_matching simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^rf_matching$",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000009",
       "description": "Exactly 2 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -104,7 +93,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000009",
       "description": "R25 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -114,7 +103,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000010",
       "description": "C18 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -124,7 +113,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "R20 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -134,7 +123,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "C68 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -144,7 +133,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000013",
       "description": "R26 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -154,7 +143,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000014",
       "description": "L4 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -164,7 +153,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000015",
       "description": "C40 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -174,17 +163,17 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
-      "description": "C42 simulated as lc_filter",
+      "id": "STRUCT-00000016",
+      "description": "C41 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC42\\b"
+        "pattern": "\\bC41\\b"
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000017",
       "description": "L5 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -194,7 +183,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000018",
       "description": "C46 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
@@ -204,7 +193,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000019",
       "description": "R29 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -214,7 +203,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000020",
       "description": "R30 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -224,7 +213,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000021",
       "description": "R48 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -234,7 +223,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000022",
       "description": "R49 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -244,7 +233,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000023",
       "description": "Y1 simulated as crystal_circuit",
       "check": {
         "path": "simulation_results",
@@ -254,7 +243,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000024",
       "description": "Y2 simulated as crystal_circuit",
       "check": {
         "path": "simulation_results",
@@ -264,13 +253,23 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000025",
       "description": "Y3 simulated as crystal_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bY3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000026",
+      "description": "Q1 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ1\\b"
       }
     },
     {
@@ -605,56 +604,6 @@
     },
     {
       "id": "STRUCT-00000060",
-      "description": "R29 simulated as regulator_feedback",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bR29\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000061",
-      "description": "R30 simulated as regulator_feedback",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bR30\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000062",
-      "description": "L4 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL4\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000063",
-      "description": "C42 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC42\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000064",
-      "description": "C41 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC41\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000065",
       "description": "C1 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -664,7 +613,7 @@
       }
     },
     {
-      "id": "STRUCT-00000066",
+      "id": "STRUCT-00000061",
       "description": "C17 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -674,7 +623,7 @@
       }
     },
     {
-      "id": "STRUCT-00000067",
+      "id": "STRUCT-00000062",
       "description": "C22 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -684,7 +633,7 @@
       }
     },
     {
-      "id": "STRUCT-00000068",
+      "id": "STRUCT-00000063",
       "description": "C37 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -694,7 +643,7 @@
       }
     },
     {
-      "id": "STRUCT-00000069",
+      "id": "STRUCT-00000064",
       "description": "C45 simulated as inrush",
       "check": {
         "path": "simulation_results",

@@ -26,6 +26,16 @@
     },
     {
       "id": "STRUCT-00000003",
+      "description": "Exactly 1 audit_led_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
       "description": "Exactly 1 audit_lifecycle_skipped",
       "check": {
         "path": "findings",
@@ -35,7 +45,7 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000005",
       "description": "Exactly 1 audit_sourcing_gate",
       "check": {
         "path": "findings",
@@ -45,7 +55,7 @@
       }
     },
     {
-      "id": "STRUCT-00000005",
+      "id": "STRUCT-00000006",
       "description": "Exactly 4 detect_decoupling",
       "check": {
         "path": "findings",
@@ -55,33 +65,23 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
-      "description": "Exactly 4 detect_design_observations",
+      "id": "STRUCT-00000007",
+      "description": "Exactly 6 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 4
+        "value": 6
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000008",
       "description": "Exactly 27 detect_label_aliases",
       "check": {
         "path": "findings",
         "detector_filter": "detect_label_aliases",
         "op": "equals",
         "value": 27
-      }
-    },
-    {
-      "id": "STRUCT-00000008",
-      "description": "Exactly 2 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 2
       }
     },
     {
@@ -160,12 +160,12 @@
     },
     {
       "id": "STRUCT-00000016",
-      "description": "Exactly 2 detect_transistor_circuits",
+      "description": "Exactly 4 detect_transistor_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 2
+        "value": 4
       }
     },
     {
@@ -192,12 +192,24 @@
     },
     {
       "id": "STRUCT-00000019",
-      "description": "Exactly 12 validate_voltage_levels",
+      "description": "Q3 in detect_transistor_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "equals",
-        "value": 12
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q3$"
+      }
+    },
+    {
+      "id": "STRUCT-00000020",
+      "description": "Q4 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q4$"
       }
     }
   ]

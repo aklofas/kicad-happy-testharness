@@ -63,7 +63,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "VD-001",
-        "tagged_at": "2026-11-14T08:37:46Z",
+        "tagged_at": "2026-12-19T21:19:49Z",
         "tagged_reason": "schema_era key added (VD-001, VD-002, VD-003, VD-004; 6 sites)"
       }
     },
@@ -134,7 +134,7 @@
     },
     {
       "id": "SEED-00000013",
-      "description": "16 audit_rail_sources detected",
+      "description": "15 audit_rail_sources detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
@@ -144,7 +144,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:46Z",
+        "tagged_at": "2026-12-19T21:19:49Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -193,7 +193,28 @@
     },
     {
       "id": "SEED-00000018",
-      "description": "6 detect_decoupling detected",
+      "description": "4 detect_current_sense detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_current_sense",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000019",
+      "description": "All detect_current_sense have shunt ref present",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_current_sense",
+        "op": "not_contains_match",
+        "field": "shunt.ref",
+        "pattern": "^(None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000020",
+      "description": "7 detect_decoupling detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_decoupling",
@@ -202,8 +223,8 @@
       }
     },
     {
-      "id": "SEED-00000019",
-      "description": "14 detect_design_observations detected",
+      "id": "SEED-00000021",
+      "description": "17 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -212,34 +233,13 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000022",
       "description": "25 detect_label_aliases detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_label_aliases",
         "op": "min_count",
         "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000021",
-      "description": "3 detect_lc_filters detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000022",
-      "description": "All detect_lc_filters have non-zero resonant_hz",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "not_contains_match",
-        "field": "resonant_hz",
-        "pattern": "^(0(\\.0+)?|None|)$"
       }
     },
     {
@@ -265,7 +265,7 @@
     },
     {
       "id": "SEED-00000025",
-      "description": "11 detect_rc_filters detected",
+      "description": "10 detect_rc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
@@ -307,7 +307,7 @@
     },
     {
       "id": "SEED-00000029",
-      "description": "1 detect_voltage_dividers detected",
+      "description": "2 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
@@ -328,7 +328,7 @@
     },
     {
       "id": "SEED-00000031",
-      "description": "4 validate_pullups detected",
+      "description": "5 validate_pullups detected",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",

@@ -69,8 +69,8 @@
         },
         "detector_filter": "detect_design_observations"
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"net\", \"pattern\": \"^SCL$\", \"where\": {\"category\": \"^i2c_bus$\", \"has_pullup\": \"^true$\"}, \"detector_filter\": \"detect_design_observations\"} (The description says R2 pulls SCL up through bridged jumper JP3 and the analyzer misses it. The old not_contains pinned the defect direction; the intent is has_pullup true on SCL, which fails today (f)"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"net\", \"pattern\": \"^SCL$\", \"where\": {\"category\": \"^i2c_bus$\", \"has_pullup\": \"^true$\"}, \"detector_filter\": \"detect_design_observations\"} (The description says R2 pulls SCL up through bridged jumper JP3 and the analyzer misses it. The old not_contains pinned the defect direction; the intent is has_pullup true on SCL, which fails today (f); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     }
   ]
 }

@@ -75,7 +75,7 @@
     },
     {
       "id": "FND-00001562-AST-06",
-      "description": "U8 (CH340C) is correctly classified as ic, function='USB-UART bridge', with total_pins=16, unconnected_pins=0. The subcircuit includes C13 (decoupling), J1 (USB-C connector), JP1/JP4 (RXD/TXD routing jumpers), and U1 (ESD protection). The 3.3V_P power rail for V3 pin is correctly identified.",
+      "description": "U8 (CH340C) is an ic with function 'USB-UART bridge', total_pins=16 and unconnected_pins=7, its unwired handshake pins (v3.0.3 Wave 12d). The subcircuit includes C13 (decoupling), J1 (USB-C), JP1/JP4 and U1 (ESD).",
       "created_from": "FND-00001562",
       "check": {
         "path": "ic_pin_analysis",
@@ -85,10 +85,10 @@
         "where": {
           "function": "^USB-UART bridge$",
           "total_pins": "^16$",
-          "unconnected_pins": "^0$"
+          "unconnected_pins": "^7$"
         }
       },
-      "migration_note": "TH-109 triage: {\"path\": \"ic_pin_analysis\", \"op\": \"contains_match\", \"value\": {\"reference\": \"U8\", \"function\": \"USB-UART bridge\", \"total_pins\": 16}} -> {\"path\": \"ic_pin_analysis\", \"op\": \"contains_match\", \"field\": \"reference\", \"pattern\": \"^U8$\", \"where\": {\"function\": \"^USB-UART bridge$\", \"total_pins\": \"^16$\", \"unconnected_pins\": \"^0$\"}} (U8 classified USB-UART bridge with 16 pins and 0 unconnected, per the description.)"
+      "migration_note": "TH-109 triage: {\"path\": \"ic_pin_analysis\", \"op\": \"contains_match\", \"value\": {\"reference\": \"U8\", \"function\": \"USB-UART bridge\", \"total_pins\": 16}} -> {\"path\": \"ic_pin_analysis\", \"op\": \"contains_match\", \"field\": \"reference\", \"pattern\": \"^U8$\", \"where\": {\"function\": \"^USB-UART bridge$\", \"total_pins\": \"^16$\", \"unconnected_pins\": \"^0$\"}} (U8 classified USB-UART bridge with 16 pins and 0 unconnected, per the description.); v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask): was unconnected_pins 0; was {\"path\":\"ic_pin_analysis\",\"op\":\"contains_match\",\"field\":\"reference\",\"pattern\":\"^U8$\",\"where\":{\"function\":\"^USB-UART bridge$\",\"total_pins\":\"^16$\",\"unconnected_pins\":\"^0$\"}}"
     },
     {
       "id": "FND-00001562-AST-07",

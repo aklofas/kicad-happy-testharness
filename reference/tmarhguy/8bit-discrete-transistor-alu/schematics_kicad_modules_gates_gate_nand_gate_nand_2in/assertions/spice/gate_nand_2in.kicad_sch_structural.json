@@ -6,18 +6,18 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 bridge_circuit simulation(s)",
+      "description": "Exactly 2 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^bridge_circuit$",
-        "value": 1
+        "pattern": "^transistor_circuit$",
+        "value": 2
       }
     },
     {
       "id": "STRUCT-00000002",
-      "description": "Q3602 simulated as bridge_circuit",
+      "description": "Q3602 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
@@ -27,7 +27,7 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Q3603 simulated as bridge_circuit",
+      "description": "Q3603 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",

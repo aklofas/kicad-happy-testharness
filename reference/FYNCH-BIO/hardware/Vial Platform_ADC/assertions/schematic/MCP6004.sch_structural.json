@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -52,6 +52,27 @@
     },
     {
       "id": "STRUCT-00000005",
+      "description": "Exactly 4 detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "equals",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "U5 in detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U5$"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
       "description": "Exactly 4 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -61,7 +82,7 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000008",
       "description": "R37 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -72,7 +93,7 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000009",
       "description": "R41 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -83,7 +104,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000010",
       "description": "R45 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -94,7 +115,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000011",
       "description": "R49 in detect_rc_filters",
       "check": {
         "path": "findings",

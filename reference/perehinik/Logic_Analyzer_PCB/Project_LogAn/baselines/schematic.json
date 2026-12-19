@@ -6,7 +6,7 @@
       "crystal": 1,
       "ferrite_bead": 2,
       "ic": 2,
-      "inductor": 1,
+      "led": 1,
       "resistor": 11,
       "test_point": 6
     },
@@ -29,6 +29,7 @@
       "kicad_version",
       "labels",
       "legacy_analysis_quality",
+      "net_classifications",
       "nets",
       "no_connects",
       "power_sequencing_validation",
@@ -44,11 +45,14 @@
       "trust_summary"
     ],
     "signal_counts": {
+      "audit_led_circuits": 1,
       "audit_lifecycle_skipped": 1,
       "audit_power_pin_dc_paths": 8,
       "audit_rail_sources": 2,
       "detect_crystal_circuits": 1,
-      "detect_design_observations": 3,
+      "detect_design_observations": 4,
+      "detect_rc_filters": 2,
+      "detect_voltage_dividers": 1,
       "validate_pullups": 1
     },
     "total_components": 36,
@@ -100,7 +104,9 @@
     "signal_counts": {
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
-      "detect_design_observations": 2
+      "detect_decoupling": 1,
+      "detect_design_observations": 2,
+      "detect_voltage_dividers": 1
     },
     "total_components": 28,
     "total_labels": 0,
@@ -112,7 +118,7 @@
     "component_types": {
       "capacitor": 2,
       "ic": 6,
-      "inductor": 1,
+      "led": 1,
       "resistor": 2,
       "switch": 1
     },
@@ -150,9 +156,11 @@
       "trust_summary"
     ],
     "signal_counts": {
+      "audit_led_circuits": 1,
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 2,
-      "detect_design_observations": 3
+      "detect_decoupling": 1,
+      "detect_design_observations": 4
     },
     "total_components": 9,
     "total_labels": 0,
@@ -165,7 +173,7 @@
       "capacitor": 1,
       "diode": 1,
       "ic": 2,
-      "inductor": 1,
+      "led": 1,
       "resistor": 25
     },
     "erc_warning_count": 2,
@@ -202,9 +210,12 @@
       "trust_summary"
     ],
     "signal_counts": {
+      "audit_led_circuits": 1,
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 1,
-      "detect_design_observations": 1
+      "detect_decoupling": 1,
+      "detect_design_observations": 1,
+      "detect_voltage_dividers": 4
     },
     "total_components": 30,
     "total_labels": 0,
@@ -300,7 +311,8 @@
     "signal_counts": {
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 7,
-      "detect_design_observations": 1
+      "detect_decoupling": 6,
+      "detect_design_observations": 6
     },
     "total_components": 40,
     "total_labels": 0,
@@ -398,9 +410,11 @@
     "signal_counts": {
       "audit_lifecycle_skipped": 1,
       "audit_rail_sources": 2,
-      "detect_design_observations": 19,
+      "detect_decoupling": 2,
+      "detect_design_observations": 3,
       "detect_level_shifters": 2,
-      "detect_protection_devices": 16
+      "detect_protection_devices": 16,
+      "detect_voltage_dividers": 16
     },
     "total_components": 113,
     "total_labels": 0,
@@ -417,8 +431,9 @@
       "ferrite_bead": 4,
       "fuse": 2,
       "ic": 35,
-      "inductor": 9,
+      "inductor": 6,
       "jumper": 1,
+      "led": 3,
       "resistor": 180,
       "switch": 1,
       "test_point": 18,
@@ -461,20 +476,24 @@
     "signal_counts": {
       "audit_connector_ground_distribution": 1,
       "audit_esd_protection": 7,
+      "audit_led_circuits": 3,
       "audit_lifecycle_skipped": 1,
       "audit_power_pin_dc_paths": 2,
       "audit_rail_sources": 10,
       "detect_crystal_circuits": 1,
       "detect_debug_interfaces": 1,
-      "detect_design_observations": 37,
+      "detect_decoupling": 11,
+      "detect_design_observations": 22,
       "detect_label_aliases": 1,
       "detect_level_shifters": 2,
       "detect_power_regulators": 3,
       "detect_protection_devices": 19,
+      "detect_rc_filters": 7,
       "detect_solder_jumpers": 1,
       "detect_transistor_circuits": 1,
+      "detect_voltage_dividers": 30,
       "validate_pullups": 2,
-      "validate_voltage_levels": 18
+      "validate_voltage_levels": 1
     },
     "total_components": 366,
     "total_labels": 0,
@@ -529,9 +548,12 @@
       "audit_lifecycle_skipped": 1,
       "audit_power_pin_dc_paths": 2,
       "audit_rail_sources": 7,
-      "detect_design_observations": 9,
+      "detect_decoupling": 9,
+      "detect_design_observations": 16,
       "detect_power_regulators": 3,
+      "detect_rc_filters": 5,
       "detect_transistor_circuits": 1,
+      "detect_voltage_dividers": 8,
       "validate_pullups": 2,
       "validate_voltage_levels": 1
     },

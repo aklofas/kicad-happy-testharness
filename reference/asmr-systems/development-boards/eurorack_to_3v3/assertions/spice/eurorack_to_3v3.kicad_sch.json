@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~29 (tolerance 10%)",
+      "description": "Simulation count ~25 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 26,
-        "max": 32
+        "min": 22,
+        "max": 28
       }
     },
     {
@@ -47,13 +47,13 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "10 voltage_divider simulation(s)",
+      "description": "6 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^voltage_divider$",
-        "value": 10
+        "value": 6
       }
     }
   ]

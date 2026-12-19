@@ -66,17 +66,17 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 3 audit_rail_sources",
+      "description": "Exactly 2 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 3
+        "value": 2
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -218,7 +218,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "SP-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (SP-001; 2 sites)"
       }
     },
@@ -245,12 +245,12 @@
     },
     {
       "id": "STRUCT-00000023",
-      "description": "Exactly 2 detect_voltage_dividers",
+      "description": "Exactly 1 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
@@ -266,17 +266,6 @@
     },
     {
       "id": "STRUCT-00000025",
-      "description": "R13 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R13$"
-      }
-    },
-    {
-      "id": "STRUCT-00000026",
       "description": "Exactly 1 detect_wireless_modules",
       "check": {
         "path": "findings",
@@ -286,7 +275,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000026",
       "description": "Exactly 1 suggest_certifications",
       "check": {
         "path": "findings",
@@ -296,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000027",
       "description": "Exactly 1 validate_power_sequencing",
       "check": {
         "path": "findings",
@@ -307,7 +296,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     }

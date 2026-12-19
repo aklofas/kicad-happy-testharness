@@ -39,17 +39,6 @@
     },
     {
       "id": "STRUCT-00000004",
-      "description": "Exactly 1 lc_filter simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000005",
       "description": "Exactly 2 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,6 +46,17 @@
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
         "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "Exactly 1 rf_matching simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rf_matching$",
+        "value": 1
       }
     },
     {
@@ -101,26 +101,6 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "L3 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL3\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "C13 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC13\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
       "description": "Y1 simulated as crystal_circuit",
       "check": {
         "path": "simulation_results",
@@ -130,7 +110,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000011",
       "description": "C23 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -140,7 +120,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000012",
       "description": "C6 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -150,7 +130,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000013",
       "description": "C10 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -160,7 +140,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000014",
       "description": "C9 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -170,7 +150,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000015",
       "description": "C2 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -180,7 +160,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000016",
       "description": "C16 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -190,7 +170,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000017",
       "description": "C15 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -200,7 +180,57 @@
       }
     },
     {
+      "id": "STRUCT-00000018",
+      "description": "C13 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC13\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "C14 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC14\\b"
+      }
+    },
+    {
       "id": "STRUCT-00000020",
+      "description": "L3 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "L1 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000022",
+      "description": "L2 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000023",
       "description": "C23 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -210,7 +240,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000024",
       "description": "C6 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -220,7 +250,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000025",
       "description": "C10 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -230,7 +260,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000026",
       "description": "C9 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -240,7 +270,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000027",
       "description": "C2 simulated as inrush",
       "check": {
         "path": "simulation_results",

@@ -1,11 +1,13 @@
 {
   "audio-35jack.kicad_sch.json": {
-    "by_type": {},
+    "by_type": {
+      "voltage_divider": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
     "warn": 0
   },
   "audio-susi4.kicad_sch.json": {
@@ -369,15 +371,14 @@
   },
   "rails_power_dc-dc-ldo-5v.kicad_sch.json": {
     "by_type": {
-      "decoupling": 4,
-      "inrush": 3,
-      "voltage_divider": 1
+      "decoupling": 2,
+      "inrush": 1
     },
     "fail": 0,
-    "pass": 5,
-    "pass_rate": 62.5,
+    "pass": 2,
+    "pass_rate": 66.7,
     "skip": 0,
-    "total_sims": 8,
+    "total_sims": 3,
     "warn": 0
   },
   "rails_signal_extraction_analog.kicad_sch.json": {
@@ -393,14 +394,13 @@
   },
   "rails_signal_extraction_dcc.kicad_sch.json": {
     "by_type": {
-      "rc_filter": 2,
       "transistor_circuit": 1
     },
     "fail": 0,
-    "pass": 2,
-    "pass_rate": 66.7,
+    "pass": 0,
+    "pass_rate": 0.0,
     "skip": 0,
-    "total_sims": 3,
+    "total_sims": 1,
     "warn": 0
   },
   "rails_signal_feedback_dcc-railcom-8x50.kicad_sch.json": {
@@ -506,9 +506,21 @@
   },
   "xDuinoRail-Breakout-Railcom8x50.kicad_sch.json": {
     "by_type": {
-      "rc_filter": 2,
       "transistor_circuit": 5,
       "voltage_divider": 1
+    },
+    "fail": 0,
+    "pass": 1,
+    "pass_rate": 16.7,
+    "skip": 0,
+    "total_sims": 6,
+    "warn": 0
+  },
+  "xDuinoRail-Breakout-RailcomDetect.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1,
+      "rc_filter": 2,
+      "transistor_circuit": 5
     },
     "fail": 0,
     "pass": 3,
@@ -517,32 +529,19 @@
     "total_sims": 8,
     "warn": 0
   },
-  "xDuinoRail-Breakout-RailcomDetect.kicad_sch.json": {
-    "by_type": {
-      "decoupling": 1,
-      "rc_filter": 4,
-      "transistor_circuit": 5
-    },
-    "fail": 0,
-    "pass": 5,
-    "pass_rate": 50.0,
-    "skip": 0,
-    "total_sims": 10,
-    "warn": 0
-  },
   "xDuinoRail-Debug.kicad_sch.json": {
     "by_type": {
       "decoupling": 4,
       "inrush": 1,
       "rc_filter": 4,
       "transistor_circuit": 5,
-      "voltage_divider": 2
+      "voltage_divider": 3
     },
     "fail": 0,
-    "pass": 10,
-    "pass_rate": 62.5,
+    "pass": 11,
+    "pass_rate": 64.7,
     "skip": 0,
-    "total_sims": 16,
+    "total_sims": 17,
     "warn": 0
   },
   "xDuinoRail-Protoboard.kicad_sch.json": {

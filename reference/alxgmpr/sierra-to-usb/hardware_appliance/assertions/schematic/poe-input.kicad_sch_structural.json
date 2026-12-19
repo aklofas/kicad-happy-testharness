@@ -36,44 +36,33 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T23:04:01Z",
+        "tagged_at": "2026-12-19T21:20:11Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
       "id": "STRUCT-00000004",
-      "description": "Exactly 2 detect_lc_filters",
+      "description": "Exactly 1 detect_protection_devices",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_lc_filters",
+        "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000005",
-      "description": "L1702 in detect_lc_filters",
+      "description": "D1705 in detect_protection_devices",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_lc_filters",
+        "detector_filter": "detect_protection_devices",
         "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L1702$"
+        "field": "ref",
+        "pattern": "^D1705$"
       }
     },
     {
       "id": "STRUCT-00000006",
-      "description": "L1703 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L1703$"
-      }
-    },
-    {
-      "id": "STRUCT-00000007",
       "description": "Exactly 4 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -83,7 +72,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "R1709 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -94,7 +83,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000008",
       "description": "R1710 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -105,7 +94,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000009",
       "description": "R1711 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -116,7 +105,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000010",
       "description": "R1712 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -127,7 +116,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "Exactly 4 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -137,7 +126,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "Q1701 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -148,7 +137,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000013",
       "description": "Q1702 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -159,7 +148,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000014",
       "description": "Q1703 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -170,7 +159,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000015",
       "description": "Q1704 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -181,7 +170,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000016",
       "description": "Exactly 1 format_version_gate",
       "check": {
         "path": "findings",
@@ -192,7 +181,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "FV-001",
-        "tagged_at": "2026-11-16T23:04:01Z",
+        "tagged_at": "2026-12-19T21:20:11Z",
         "tagged_reason": "schema_era key added (FV-001; 1 site)"
       }
     }

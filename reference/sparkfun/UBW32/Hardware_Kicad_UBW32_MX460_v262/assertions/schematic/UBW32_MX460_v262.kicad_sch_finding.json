@@ -83,7 +83,7 @@
       "id": "FND-00001619-AST-06",
       "description": "INCORRECT: For U2: C12 (10 \u00b5F) is on the 5V input rail and C6\u2013C13 (seven 0.1 \u00b5F/1 \u00b5F caps) are on the 3.3V output rail \u2014 well-decoupled. For U3: C1 (10 \u00b5F) is on the __unnamed_9 input rail and C2 (10 \u00b5F) plus C5 (10 \u00b5F) are on the 5V_ALT output rail. Both regulators have adequate decoupling. The false positive likely occurs because the input rails are unnamed or non-standard ('__unnamed_9' for U3 input, and caps on '5V_ALT' vs the expected '5V' label for U3's output).",
       "created_from": "FND-00001619",
-      "aspirational": true,
+      "aspirational": false,
       "check": {
         "path": "findings",
         "op": "not_contains_match",
@@ -94,7 +94,8 @@
           "component": "^U3$"
         }
       },
-      "migration_note": "TH-109 triage: split from FND-00001619-AST-04"
+      "migration_note": "TH-109 triage: split from FND-00001619-AST-04; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12c: undeclared aspirational FND fail -> pass at 12c",
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12c; the check asserts the corrected reading."
     }
   ]
 }

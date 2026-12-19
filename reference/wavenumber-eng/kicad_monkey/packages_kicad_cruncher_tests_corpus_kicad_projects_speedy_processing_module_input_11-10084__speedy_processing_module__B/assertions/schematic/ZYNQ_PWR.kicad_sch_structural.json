@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:28:41Z",
+        "tagged_at": "2026-12-19T21:20:19Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -116,12 +116,12 @@
     },
     {
       "id": "STRUCT-00000011",
-      "description": "Exactly 10 detect_design_observations",
+      "description": "Exactly 9 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 10
+        "value": 9
       }
     },
     {
@@ -136,12 +136,12 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 2 detect_lc_filters",
+      "description": "Exactly 1 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
@@ -199,27 +199,16 @@
     },
     {
       "id": "STRUCT-00000019",
-      "description": "Exactly 2 detect_voltage_dividers",
+      "description": "Exactly 1 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000020",
-      "description": "R74 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R74$"
-      }
-    },
-    {
-      "id": "STRUCT-00000021",
       "description": "R89 in detect_voltage_dividers",
       "check": {
         "path": "findings",

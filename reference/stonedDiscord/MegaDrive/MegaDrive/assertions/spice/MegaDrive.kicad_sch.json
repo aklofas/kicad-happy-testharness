@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~58 (tolerance 10%)",
+      "description": "Simulation count ~56 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 55,
-        "max": 61
+        "min": 53,
+        "max": 59
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 46 passing simulation(s)",
+      "description": "At least 43 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 46
+        "value": 43
       }
     },
     {
@@ -36,17 +36,28 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "4 lc_filter simulation(s)",
+      "description": "2 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "1 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 4
+        "value": 1
       }
     },
     {
-      "id": "SEED-00000005",
+      "id": "SEED-00000006",
       "description": "1 opamp_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,18 +68,18 @@
       }
     },
     {
-      "id": "SEED-00000006",
-      "description": "41 rc_filter simulation(s)",
+      "id": "SEED-00000007",
+      "description": "40 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
-        "value": 41
+        "value": 40
       }
     },
     {
-      "id": "SEED-00000007",
+      "id": "SEED-00000008",
       "description": "6 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

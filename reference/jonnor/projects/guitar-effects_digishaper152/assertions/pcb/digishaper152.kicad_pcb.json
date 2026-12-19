@@ -1,0 +1,74 @@
+{
+  "file_pattern": "digishaper152.kicad_pcb",
+  "analyzer_type": "pcb",
+  "generated_by": "seed.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "SEED-00000001",
+      "description": "Footprint count ~61 (tolerance 10%)",
+      "check": {
+        "path": "statistics.footprint_count",
+        "op": "range",
+        "min": 57,
+        "max": 65
+      }
+    },
+    {
+      "id": "SEED-00000002",
+      "description": "Net count ~56 (tolerance 10%)",
+      "check": {
+        "path": "statistics.net_count",
+        "op": "range",
+        "min": 53,
+        "max": 59
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "SMD count ~49 (tolerance 10%)",
+      "check": {
+        "path": "statistics.smd_count",
+        "op": "range",
+        "min": 44,
+        "max": 54
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "THT count ~11 (tolerance 10%)",
+      "check": {
+        "path": "statistics.tht_count",
+        "op": "range",
+        "min": 9,
+        "max": 13
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "Routing completeness status",
+      "check": {
+        "path": "statistics.routing_complete",
+        "op": "equals",
+        "value": false
+      }
+    },
+    {
+      "id": "SEED-00000006",
+      "description": "Connectivity analysis present",
+      "check": {
+        "path": "connectivity",
+        "op": "exists"
+      }
+    },
+    {
+      "id": "SEED-00000007",
+      "description": "8 decoupling placement(s) analyzed",
+      "check": {
+        "path": "decoupling_placement",
+        "op": "min_count",
+        "value": 1
+      }
+    }
+  ]
+}

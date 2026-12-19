@@ -109,12 +109,12 @@
     },
     {
       "id": "STRUCT-00000011",
-      "description": "Exactly 4 detect_voltage_dividers",
+      "description": "Exactly 3 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 4
+        "value": 3
       }
     },
     {
@@ -148,17 +148,6 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R2$"
-      }
-    },
-    {
-      "id": "STRUCT-00000015",
-      "description": "R4 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R4$"
       }
     }
   ]

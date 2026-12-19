@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -72,17 +72,17 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 3 audit_rail_sources",
+      "description": "Exactly 1 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 3
+        "value": 1
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -158,12 +158,12 @@
     },
     {
       "id": "STRUCT-00000015",
-      "description": "Exactly 1 detect_power_regulators",
+      "description": "Exactly 2 detect_power_regulators",
       "check": {
         "path": "findings",
         "detector_filter": "detect_power_regulators",
         "op": "equals",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -179,16 +179,27 @@
     },
     {
       "id": "STRUCT-00000017",
-      "description": "Exactly 3 detect_protection_devices",
+      "description": "VR1 in detect_power_regulators",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "equals",
-        "value": 3
+        "detector_filter": "detect_power_regulators",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^VR1$"
       }
     },
     {
       "id": "STRUCT-00000018",
+      "description": "Exactly 2 detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "equals",
+        "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
       "description": "D2 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -199,7 +210,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000020",
       "description": "U9 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -207,17 +218,6 @@
         "op": "contains_match",
         "field": "ref",
         "pattern": "^U9$"
-      }
-    },
-    {
-      "id": "STRUCT-00000020",
-      "description": "VR1 in detect_protection_devices",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "contains_match",
-        "field": "ref",
-        "pattern": "^VR1$"
       }
     },
     {
@@ -328,12 +328,18 @@
     },
     {
       "id": "STRUCT-00000031",
-      "description": "Exactly 5 validate_voltage_levels",
+      "description": "Exactly 1 validate_power_sequencing",
       "check": {
         "path": "findings",
-        "detector_filter": "validate_voltage_levels",
+        "detector_filter": "validate_power_sequencing",
         "op": "equals",
-        "value": 5
+        "value": 1
+      },
+      "schema_era": {
+        "era": "v3.0",
+        "tagged_by_rule": "PS-001",
+        "tagged_at": "2026-12-19T21:20:15Z",
+        "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     }
   ]

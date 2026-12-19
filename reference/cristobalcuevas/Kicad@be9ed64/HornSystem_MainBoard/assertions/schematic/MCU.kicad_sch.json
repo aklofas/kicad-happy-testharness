@@ -163,7 +163,7 @@
     },
     {
       "id": "SEED-00000016",
-      "description": "2 audit_rail_sources detected",
+      "description": "4 audit_rail_sources detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
@@ -173,7 +173,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T03:29:55Z",
+        "tagged_at": "2026-12-19T21:19:51Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -220,7 +220,7 @@
     },
     {
       "id": "SEED-00000021",
-      "description": "9 detect_design_observations detected",
+      "description": "12 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -230,27 +230,39 @@
     },
     {
       "id": "SEED-00000022",
-      "description": "2 detect_power_regulators detected",
+      "description": "2 detect_power_path detected",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_power_regulators",
+        "detector_filter": "detect_power_path",
         "op": "min_count",
         "value": 1
       }
     },
     {
       "id": "SEED-00000023",
-      "description": "All detect_power_regulators have ref present",
+      "description": "All detect_power_path have ref",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_power_regulators",
+        "detector_filter": "detect_power_path",
         "op": "not_contains_match",
         "field": "ref",
-        "pattern": "^(None|\\?|)$"
+        "pattern": "^$"
       }
     },
     {
       "id": "SEED-00000024",
+      "description": "All detect_power_path type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(load_switch|ideal_diode|power_mux|usb_pd_controller)$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000025",
       "description": "4 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -260,7 +272,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
+      "id": "SEED-00000026",
       "description": "3 detect_rc_filters detected",
       "check": {
         "path": "findings",
@@ -270,7 +282,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000027",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -281,7 +293,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000028",
       "description": "1 detect_reset_supervisors detected",
       "check": {
         "path": "findings",
@@ -291,7 +303,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000029",
       "description": "All detect_reset_supervisors type values are valid",
       "check": {
         "path": "findings",
@@ -303,7 +315,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000030",
       "description": "1 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -313,7 +325,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000031",
       "description": "Has 15 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -322,7 +334,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000032",
       "description": "Has 9 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -331,7 +343,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000033",
       "description": "Has 14 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

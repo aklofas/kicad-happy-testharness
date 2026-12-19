@@ -1,0 +1,22 @@
+{
+  "file_pattern": "mh-custom-v1.3.kicad_sch",
+  "analyzer_type": "schematic",
+  "generated_by": "generate_bugfix_assertions.py",
+  "assertions": [
+    {
+      "id": "BUGFIX-KH-098-01",
+      "description": "KH-098: T3 (AO3400A low-side switch, D3 K on +5V, A on the drain) has has_flyback_diode=true (pre-fix only drain\u2192source flyback topology was detected). Re-anchored at the v3.0.3 regen (2026-12-19) from 74th test-lipo_battery Q3, a P-channel power-path FET whose drain-source diode is credited only on a bridge leg since 3.0.x Wave 12d-2",
+      "issue": "KH-098",
+      "fix_type": "detection_fix",
+      "check": {
+        "path": "findings",
+        "op": "field_equals",
+        "detector_filter": "detect_transistor_circuits",
+        "match_field": "reference",
+        "match_value": "T3",
+        "assert_field": "has_flyback_diode",
+        "assert_value": true
+      }
+    }
+  ]
+}

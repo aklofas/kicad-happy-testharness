@@ -17,12 +17,12 @@
     },
     {
       "id": "STRUCT-00000002",
-      "description": "Exactly 1 lc_filter simulation(s)",
+      "description": "Exactly 1 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
+        "pattern": "^inrush$",
         "value": 1
       }
     },
@@ -179,26 +179,6 @@
     },
     {
       "id": "STRUCT-00000018",
-      "description": "L2 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000019",
-      "description": "C34 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC34\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000020",
       "description": "C2 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -208,7 +188,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000019",
       "description": "C3 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -218,7 +198,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000020",
       "description": "C1 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -228,7 +208,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000021",
       "description": "C36 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -238,7 +218,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000022",
       "description": "C23 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -248,7 +228,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000023",
       "description": "C22 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -258,7 +238,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000024",
       "description": "C35 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -268,7 +248,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000025",
       "description": "C24 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -278,7 +258,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000026",
       "description": "C25 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -288,13 +268,53 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000027",
       "description": "C4 simulated as decoupling",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC4\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000028",
+      "description": "C2 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000029",
+      "description": "C3 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000030",
+      "description": "C1 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000031",
+      "description": "C36 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC36\\b"
       }
     }
   ]

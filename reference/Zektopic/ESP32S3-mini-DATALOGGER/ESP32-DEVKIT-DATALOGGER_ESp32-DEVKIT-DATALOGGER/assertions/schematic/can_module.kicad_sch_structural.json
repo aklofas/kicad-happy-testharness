@@ -66,7 +66,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:09Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -112,22 +112,33 @@
     },
     {
       "id": "STRUCT-00000011",
+      "description": "Exactly 1 detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "D401 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D401$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
       "description": "Exactly 2 detect_solder_jumpers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_solder_jumpers",
         "op": "equals",
         "value": 2
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
-      "description": "Exactly 4 validate_voltage_levels",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "equals",
-        "value": 4
       }
     }
   ]

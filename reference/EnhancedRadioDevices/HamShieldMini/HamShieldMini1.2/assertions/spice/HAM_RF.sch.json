@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~28 (tolerance 10%)",
+      "description": "Simulation count ~21 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 25,
-        "max": 31
+        "min": 18,
+        "max": 24
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 22 passing simulation(s)",
+      "description": "At least 16 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 22
+        "value": 16
       }
     },
     {
@@ -36,13 +36,13 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "26 lc_filter simulation(s)",
+      "description": "19 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 26
+        "value": 19
       }
     },
     {

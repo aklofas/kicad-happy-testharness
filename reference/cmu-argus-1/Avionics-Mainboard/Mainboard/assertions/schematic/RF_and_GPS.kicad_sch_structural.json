@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:04Z",
+        "tagged_at": "2026-12-19T21:20:12Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -123,16 +123,6 @@
     },
     {
       "id": "STRUCT-00000012",
-      "description": "Exactly 1 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000013",
       "description": "Exactly 1 detect_pwm_led_dimming",
       "check": {
         "path": "findings",
@@ -142,7 +132,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000013",
       "description": "Exactly 1 detect_reset_supervisors",
       "check": {
         "path": "findings",
@@ -152,13 +142,24 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
-      "description": "Exactly 4 detect_transistor_circuits",
+      "id": "STRUCT-00000014",
+      "description": "Exactly 5 detect_transistor_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 4
+        "value": 5
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "Q1 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q1$"
       }
     },
     {

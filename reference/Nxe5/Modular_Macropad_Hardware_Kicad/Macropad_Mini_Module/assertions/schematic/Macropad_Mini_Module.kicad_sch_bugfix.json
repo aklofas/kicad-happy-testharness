@@ -1,0 +1,24 @@
+{
+  "file_pattern": "Macropad_Mini_Module.kicad_sch",
+  "analyzer_type": "schematic",
+  "generated_by": "generate_bugfix_assertions.py",
+  "assertions": [
+    {
+      "id": "BUGFIX-KH-238-01",
+      "description": "KH-238: U7 (LTC3536) feedback_divider orders r_top=R17 (1000k, output side) and r_bottom=R16 (221k, GND side), estimated_vout 3.315 V; pre-fix the pair could swap. Re-anchored at the v3.0.3 regen (2026-12-19) from EPFLXplore GEODE U802, which reads a fixed 5.0 V part with no divider since 3.0.x Wave 12b (R805 / R804 belong to U801)",
+      "issue": "KH-238",
+      "fix_type": "detection_fix",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "detector_filter": "detect_power_regulators",
+        "field": "ref",
+        "pattern": "^U7$",
+        "where": {
+          "feedback_divider.r_top.ref": "^R17$",
+          "feedback_divider.r_bottom.ref": "^R16$"
+        }
+      }
+    }
+  ]
+}

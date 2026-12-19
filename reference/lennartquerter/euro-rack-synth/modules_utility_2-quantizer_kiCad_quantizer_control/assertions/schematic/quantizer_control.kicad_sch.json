@@ -98,7 +98,7 @@
     },
     {
       "id": "SEED-00000010",
-      "description": "3 audit_led_circuits detected",
+      "description": "4 audit_led_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
@@ -126,7 +126,7 @@
         "op": "count_matches",
         "field": "type",
         "pattern": "^(indicator_led)$",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -138,7 +138,7 @@
         "op": "count_matches",
         "field": "drive_method",
         "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -183,17 +183,7 @@
     },
     {
       "id": "SEED-00000018",
-      "description": "2 detect_led_drivers detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000019",
-      "description": "2 detect_transistor_circuits detected",
+      "description": "4 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
@@ -202,7 +192,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000019",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -213,7 +203,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000020",
       "description": "4 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -223,7 +213,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000021",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -234,7 +224,7 @@
       }
     },
     {
-      "id": "SEED-00000023",
+      "id": "SEED-00000022",
       "description": "1 format_version_gate detected",
       "check": {
         "path": "findings",
@@ -245,12 +235,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "FV-001",
-        "tagged_at": "2026-11-16T23:02:44Z",
+        "tagged_at": "2026-12-19T21:19:56Z",
         "tagged_reason": "schema_era key added (FV-001; 1 site)"
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000023",
       "description": "2 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -260,17 +250,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
-      "description": "6 validate_voltage_levels detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000026",
+      "id": "SEED-00000024",
       "description": "Has 9 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -279,7 +259,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000025",
       "description": "Has 8 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -288,7 +268,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000026",
       "description": "Has 6 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -297,7 +277,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000027",
       "description": "Has 48 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -306,7 +286,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000028",
       "description": "Has 17 switch(s)",
       "check": {
         "path": "statistics.component_types.switch",

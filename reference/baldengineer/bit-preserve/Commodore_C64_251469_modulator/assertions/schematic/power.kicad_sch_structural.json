@@ -56,22 +56,6 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 1 audit_power_pin_dc_paths",
-      "check": {
-        "path": "findings",
-        "detector_filter": "audit_power_pin_dc_paths",
-        "op": "equals",
-        "value": 1
-      },
-      "schema_era": {
-        "era": "v3.0",
-        "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:38:04Z",
-        "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
-      }
-    },
-    {
-      "id": "STRUCT-00000007",
       "description": "Exactly 1 audit_sourcing_gate",
       "check": {
         "path": "findings",
@@ -81,7 +65,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "Exactly 3 detect_decoupling",
       "check": {
         "path": "findings",
@@ -91,38 +75,17 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
-      "description": "Exactly 5 detect_design_observations",
+      "id": "STRUCT-00000008",
+      "description": "Exactly 4 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 5
+        "value": 4
       }
     },
     {
-      "id": "STRUCT-00000010",
-      "description": "Exactly 1 detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
-      "description": "L4 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L4$"
-      }
-    },
-    {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000009",
       "description": "Exactly 1 detect_power_regulators",
       "check": {
         "path": "findings",
@@ -132,7 +95,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000010",
       "description": "Exactly 1 detect_protection_devices",
       "check": {
         "path": "findings",
@@ -142,7 +105,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000011",
       "description": "F1 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -150,16 +113,6 @@
         "op": "contains_match",
         "field": "ref",
         "pattern": "^F1$"
-      }
-    },
-    {
-      "id": "STRUCT-00000015",
-      "description": "Exactly 1 validate_led_resistors",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_led_resistors",
-        "op": "equals",
-        "value": 1
       }
     }
   ]

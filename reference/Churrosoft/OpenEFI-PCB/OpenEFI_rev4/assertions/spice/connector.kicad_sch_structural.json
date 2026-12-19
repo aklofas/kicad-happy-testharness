@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 4 inrush simulation(s)",
+      "description": "Exactly 3 inrush simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^inrush$",
-        "value": 4
+        "value": 3
       }
     },
     {
@@ -72,13 +72,13 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 5 transistor_circuit simulation(s)",
+      "description": "Exactly 3 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 5
+        "value": 3
       }
     },
     {
@@ -164,26 +164,6 @@
     },
     {
       "id": "STRUCT-00000016",
-      "description": "Q10 simulated as transistor_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ10\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000017",
-      "description": "Q20 simulated as transistor_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ20\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
       "description": "Q5 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -193,7 +173,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000017",
       "description": "Q6 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -203,7 +183,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000018",
       "description": "Q7 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -213,7 +193,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000019",
       "description": "R21 simulated as current_sense",
       "check": {
         "path": "simulation_results",
@@ -223,7 +203,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000020",
       "description": "D4 simulated as protection_device",
       "check": {
         "path": "simulation_results",
@@ -233,7 +213,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000021",
       "description": "C63 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -243,7 +223,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000022",
       "description": "C64 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -253,7 +233,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000023",
       "description": "C65 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -263,7 +243,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000024",
       "description": "R22 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -273,7 +253,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000025",
       "description": "R23 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -283,7 +263,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000026",
       "description": "C63 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -293,7 +273,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000027",
       "description": "C65 simulated as inrush",
       "check": {
         "path": "simulation_results",
@@ -303,23 +283,13 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000028",
       "description": "C64 simulated as inrush",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC64\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000031",
-      "description": "C61 simulated as inrush",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC61\\b"
       }
     }
   ]

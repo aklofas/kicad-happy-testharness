@@ -17,18 +17,18 @@
     },
     {
       "id": "STRUCT-00000002",
-      "description": "Exactly 1 rc_filter simulation(s)",
+      "description": "Exactly 1 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^rc_filter$",
+        "pattern": "^voltage_divider$",
         "value": 1
       }
     },
     {
       "id": "STRUCT-00000003",
-      "description": "R13 simulated as rc_filter",
+      "description": "R13 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
@@ -38,12 +38,12 @@
     },
     {
       "id": "STRUCT-00000004",
-      "description": "C7 simulated as rc_filter",
+      "description": "R31 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC7\\b"
+        "pattern": "\\bR31\\b"
       }
     },
     {

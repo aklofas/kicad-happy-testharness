@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~105 (tolerance 10%)",
+      "description": "Simulation count ~99 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 99,
-        "max": 111
+        "min": 94,
+        "max": 104
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 63 passing simulation(s)",
+      "description": "At least 64 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 63
+        "value": 64
       }
     },
     {
@@ -58,13 +58,13 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "5 lc_filter simulation(s)",
+      "description": "2 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 5
+        "value": 2
       }
     },
     {
@@ -80,13 +80,13 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "5 protection_device simulation(s)",
+      "description": "9 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^protection_device$",
-        "value": 5
+        "value": 9
       }
     },
     {
@@ -113,17 +113,6 @@
     },
     {
       "id": "SEED-00000011",
-      "description": "7 rf_matching simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^rf_matching$",
-        "value": 7
-      }
-    },
-    {
-      "id": "SEED-00000012",
       "description": "4 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -134,7 +123,7 @@
       }
     },
     {
-      "id": "SEED-00000013",
+      "id": "SEED-00000012",
       "description": "19 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

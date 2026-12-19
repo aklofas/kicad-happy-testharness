@@ -20,53 +20,70 @@
     "warn": 0
   },
   "interfaces.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "nvme-ssd.kicad_sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "poe.kicad_sch.json": {
     "by_type": {
-      "protection_device": 2
+      "decoupling": 2,
+      "voltage_divider": 1
     },
     "fail": 0,
-    "pass": 2,
+    "pass": 3,
     "pass_rate": 100.0,
-    "skip": 0,
-    "total_sims": 2,
-    "warn": 0
-  },
-  "scalenode-cm4-baseboard.kicad_sch.json": {
-    "by_type": {
-      "protection_device": 2,
-      "transistor_circuit": 1
-    },
-    "fail": 0,
-    "pass": 2,
-    "pass_rate": 66.7,
     "skip": 0,
     "total_sims": 3,
     "warn": 0
   },
-  "supply.kicad_sch.json": {
-    "by_type": {},
+  "nvme-ssd.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
+    "warn": 0
+  },
+  "poe.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 2,
+      "protection_device": 2,
+      "rc_filter": 12
+    },
+    "fail": 0,
+    "pass": 16,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 16,
+    "warn": 0
+  },
+  "scalenode-cm4-baseboard.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 6,
+      "inrush": 1,
+      "protection_device": 2,
+      "rc_filter": 12,
+      "regulator_feedback": 1,
+      "transistor_circuit": 1,
+      "voltage_divider": 2
+    },
+    "fail": 0,
+    "pass": 22,
+    "pass_rate": 88.0,
+    "skip": 0,
+    "total_sims": 25,
+    "warn": 0
+  },
+  "supply.kicad_sch.json": {
+    "by_type": {
+      "decoupling": 2,
+      "inrush": 1,
+      "regulator_feedback": 1,
+      "voltage_divider": 1
+    },
+    "fail": 0,
+    "pass": 3,
+    "pass_rate": 60.0,
+    "skip": 0,
+    "total_sims": 5,
     "warn": 0
   }
 }

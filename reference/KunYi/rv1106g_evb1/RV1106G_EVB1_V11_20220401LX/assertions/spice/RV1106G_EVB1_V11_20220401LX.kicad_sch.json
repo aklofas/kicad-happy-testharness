@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~101 (tolerance 10%)",
+      "description": "Simulation count ~103 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 95,
-        "max": 107
+        "min": 97,
+        "max": 109
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 65 passing simulation(s)",
+      "description": "At least 67 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 65
+        "value": 67
       }
     },
     {
@@ -58,13 +58,13 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "14 protection_device simulation(s)",
+      "description": "16 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^protection_device$",
-        "value": 14
+        "value": 16
       }
     },
     {

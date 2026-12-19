@@ -6,6 +6,17 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
+      "description": "4 emission_estimate finding(s)",
+      "check": {
+        "path": "findings",
+        "op": "count_matches",
+        "field": "category",
+        "pattern": "^emission_estimate$",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
       "description": "1 ground_plane finding(s)",
       "check": {
         "path": "findings",
@@ -16,7 +27,18 @@
       }
     },
     {
-      "id": "STRUCT-00000002",
+      "id": "STRUCT-00000003",
+      "description": "12 switching_emc finding(s)",
+      "check": {
+        "path": "findings",
+        "op": "count_matches",
+        "field": "category",
+        "pattern": "^switching_emc$",
+        "value": 12
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
       "description": "1 via_stitching finding(s)",
       "check": {
         "path": "findings",
@@ -27,7 +49,17 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000005",
+      "description": "Rule EE-002 present",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "rule_id",
+        "pattern": "^EE\\-002$"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
       "description": "Rule GP-001 present",
       "check": {
         "path": "findings",
@@ -37,13 +69,63 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000007",
+      "description": "Rule SW-001 present",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "rule_id",
+        "pattern": "^SW\\-001$"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
       "description": "Rule VS-001 present",
       "check": {
         "path": "findings",
         "op": "contains_match",
         "field": "rule_id",
         "pattern": "^VS\\-001$"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "VR1 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bVR1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "VR2 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bVR2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "VR3 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bVR3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "VR4 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bVR4\\b"
       }
     }
   ]

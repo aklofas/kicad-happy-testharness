@@ -1,6 +1,6 @@
 # Repo Catalog
 
-6180 repos | Generated 2026-11-16
+6180 repos | Generated 2026-12-19
 
 ## KiCad Generations
 
@@ -50,29 +50,29 @@
 | Tag | Count |
 |-----|------:|
 | has_pcb | 6023 |
-| has_emc | 6001 |
-| has_spice | 5024 |
+| has_emc | 6003 |
+| has_spice | 5050 |
 | mixed | 3963 |
 | 2_layer | 3793 |
 | hierarchical | 3674 |
 | medium | 3307 |
-| power | 3253 |
-| has_gerbers | 2336 |
+| power | 3273 |
+| has_gerbers | 2337 |
 | large | 1379 |
 | small | 1197 |
 | 4_layer | 1175 |
-| analog | 813 |
+| analog | 857 |
 | kicad7 | 712 |
-| digital_interfaces | 652 |
+| digital_interfaces | 647 |
 | kicad6 | 627 |
 | kicad5 | 619 |
 | legacy_schematic | 619 |
 | keyboard | 446 |
-| rf | 366 |
 | xlarge | 297 |
+| rf | 273 |
 | 1_layer | 232 |
 | kicad10 | 202 |
-| motor_driver | 155 |
+| motor_driver | 148 |
 | 6_layer | 129 |
 | 3_layer | 53 |
 | kicad9 | 29 |
@@ -105,25 +105,25 @@
 | 0x0c/nrskb_rev_1 | Keyboards | mixed | 166 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 0x23/MicroManipulatorStepper | Motor controllers /  | mixed | 38 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | 0x544D/kuro65 | Keyboards | mixed | 901 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| 0x9ONU/BOREALIS | Miscellaneous KiCad  | mixed | 143 | 2 | 4 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| 0x9ONU/BOREALIS | Miscellaneous KiCad  | mixed | 143 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 0xca01/qmmister-sd-relocate | Miscellaneous KiCad  | mixed | 6 | 2 | 44 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 0xCB-dev/0xCB-micro | Keyboards | kicad6 | 37 | 4 | 46 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| 0xCB-dev/0xCB-Pluto | Arduino recreations | kicad6 | 26 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| 0xCB-dev/0xCB-Static | Keyboards | kicad6 | 236 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| 0xCB-dev/0xCB-TutelPad | Keyboards | kicad6 | 54 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| 0xCB-dev/SL-060-PCB | Keyboards | kicad7 | 604 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| 0xCB-dev/SL-065-PCB | Keyboards | kicad7 | 436 | 2 | 18 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| 0xCB-dev/0xCB-Pluto | Arduino recreations | kicad6 | 26 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| 0xCB-dev/0xCB-Static | Keyboards | kicad6 | 236 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| 0xCB-dev/0xCB-TutelPad | Keyboards | kicad6 | 54 | 2 | 34 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| 0xCB-dev/SL-060-PCB | Keyboards | kicad7 | 604 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| 0xCB-dev/SL-065-PCB | Keyboards | kicad7 | 436 | 2 | 17 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | 0xcharly/enzo | Keyboards | kicad6 | 56 | 2 | 21 | 0 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | 0xFEEDC0DE64/esp-midi-board | ESP32 | kicad7 | 565 | 2 | 11 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 0xjmux/ESP-PROG-Adapter | ESP32 | mixed | 16 | 2 | 18 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| 0xjmux/iot_leddriver_hw | ESP32 | mixed | 134 | 4 | 39 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| 0xjmux/iot_leddriver_hw | ESP32 | mixed | 134 | 4 | 40 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | 0xPolybit/pcb-kicad | Miscellaneous KiCad  | mixed | 36 | 1 | 24 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | 1-Bart-1/STINK | Miscellaneous KiCad  | kicad7 | 77 | - | 2 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | 1-max-1/heli-avionics | CubeSat / aerospace | mixed | 131 | 4 | 7 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | 112-JOEL/4x4-macropad-kicad | Keyboards | mixed | 44 | - | 0 | 40 | 37 | has_pcb, keyboard, medium, mixed |
 | 11philip22/stm32-red-pill | STM32 | mixed | 29 | 2 | 39 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | 11philip22/tja1051-breakout | USB / interface adap | mixed | 10 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| 13022591351/ZhongHangTongFeiHW | Miscellaneous KiCad  | kicad7 | 325 | 4 | 17 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
+| 13022591351/ZhongHangTongFeiHW | Miscellaneous KiCad  | kicad7 | 325 | 4 | 16 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
 | 14chanwa/MiAM_robotics_ESP32 | ESP32 | mixed | 236 | 2 | 46 | 41 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | 1999AZZAR/PID_simple_controll | Arduino recreations | mixed | 44 | - | 14 | 40 | 100 | has_emc, has_pcb, has_spice, medium |
 | 19AJ137/SiliCa | Miscellaneous KiCad  | mixed | 12 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -149,9 +149,9 @@
 | 4869naokichi/Air | Miscellaneous KiCad  | kicad6 | 4 | - | 2 | 40 | 100 | has_emc, has_pcb, kicad6, small |
 | 49thSecurityDivision/CC-Online-2-Badge | LED / display | kicad6 | 3 | 1 | 4 | 100 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | 4f48/gps | Miscellaneous KiCad  | mixed | 21 | 2 | 24 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| 4ms/4ms-kicad-lib | Synthesizers / audio | mixed | 45 | - | 0 | 55 | - | has_emc, has_spice, hierarchical, medium |
-| 4ms/metamodule-wifi-hardware | Networking / radio / | mixed | 60 | 2 | 18 | 100 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| 4ms/openventilator | Motor controllers /  | mixed | 1492 | 6 | 8 | 42 | 87 | 6_layer, analog, has_emc, has_pcb |
+| 4ms/4ms-kicad-lib | Synthesizers / audio | mixed | 45 | - | 0 | 53 | - | has_emc, has_spice, hierarchical, medium |
+| 4ms/metamodule-wifi-hardware | Networking / radio / | mixed | 60 | 2 | 18 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| 4ms/openventilator | Motor controllers /  | mixed | 1492 | 6 | 9 | 42 | 87 | 6_layer, analog, has_emc, has_pcb |
 | 4x1md/phone_rtty_interface | Networking / radio / | kicad5 | 63 | 2 | 30 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 4x1md/rpi_zero_i2c_board | RP2040 / Raspberry P | mixed | 55 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 57maker/headphone_amplifier_v0 | Synthesizers / audio | mixed | 70 | 2 | 13 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
@@ -168,16 +168,16 @@
 | 72ka/OndraMELODIK | Synthesizers / audio | kicad6 | 21 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | 74hc595/Amethyst | Retro computing | mixed | 143 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | 74th/74th-kicad-parts | Miscellaneous KiCad  | mixed | 28 | - | 16 | 40 | 38 | has_emc, has_pcb, has_spice, hierarchical |
-| 74th/74th-oshw-projects | LED / display | mixed | 388 | 2 | 34 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| 74th/74th-oshw-projects | LED / display | mixed | 388 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | 74th/ch32v-dev-boards | Miscellaneous KiCad  | mixed | 223 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| 74th/esp32-dev-boards | ESP32 | mixed | 310 | 2 | 43 | 39 | 95 | 2_layer, has_emc, has_pcb, has_spice |
-| 74th/rp2040-dev-board | RP2040 / Raspberry P | mixed | 158 | 2 | 45 | 48 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| 74th/esp32-dev-boards | ESP32 | mixed | 310 | 2 | 44 | 39 | 95 | 2_layer, has_emc, has_pcb, has_spice |
+| 74th/rp2040-dev-board | RP2040 / Raspberry P | mixed | 158 | 2 | 46 | 48 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | 7654jp/RT08-ProgramBoard | Miscellaneous KiCad  | mixed | 347 | 2 | 0 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | 7kasper/Buzz555 | Miscellaneous KiCad  | kicad5 | 10 | - | 2 | 20 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | 7m4gmh/7seg-panel | LED / display | mixed | 762 | 2 | 23 | 40 | 88 | 2_layer, has_emc, has_pcb, has_spice |
 | 8-Lambda-8/catEars | ESP32 | mixed | 30 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| 8-Lambda-8/ShowControllPCBs | Keyboards | mixed | 380 | 2 | 42 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
-| 8076ducc/robocup-2022 | Networking / radio / | kicad6 | 509 | 2 | 28 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
+| 8-Lambda-8/ShowControllPCBs | Keyboards | mixed | 380 | 2 | 44 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
+| 8076ducc/robocup-2022 | Networking / radio / | kicad6 | 509 | 2 | 27 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 87designer/arduino_wifi_button | Arduino recreations | kicad6 | 19 | 2 | 26 | 40 | 81 | 2_layer, has_emc, has_gerbers, has_pcb |
 | 89Mods/8085SBC | SBCs / carrier board | mixed | 85 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | 89Mods/LVDC | Retro computing | mixed | 914 | 4 | 24 | 40 | 90 | 4_layer, analog, has_emc, has_pcb |
@@ -191,7 +191,7 @@
 | 9bits-Atulkumar/STM32F103C_scematic | STM32 | kicad5 | 34 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | 9elements/spi_isolator_implant_pcb | LED / display | mixed | 24 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | A-Bertelsen/WilCo-C3_PCB | Miscellaneous KiCad  | mixed | 110 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| A-G-O/Orbcitos | Miscellaneous KiCad  | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| A-G-O/Orbcitos | Miscellaneous KiCad  | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | a-little-wifi/Cintiq-Companion-3 | Miscellaneous KiCad  | mixed | 170 | 2 | 7 | 40 | 79 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | A-Potion/split-keyboard | Keyboards | mixed | 117 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | A-Potion/split-keyboard@d9490ab | Keyboards | kicad10 | 171 | - | 14 | 40 | 10 | has_emc, has_pcb, has_spice, hierarchical |
@@ -226,7 +226,7 @@
 | abergerSRS/4wire_test_fixture | ADC / DAC / measurem | mixed | 26 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, medium |
 | abhinav937/SiC-Based-Bi-Directional-Circuit-breaker | Miscellaneous KiCad  | mixed | 203 | 2 | 12 | 80 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Abhishek4452/Jal-sort | Miscellaneous KiCad  | mixed | 16 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, mixed |
-| ABigBright/stm32_schematic | STM32 | mixed | 14 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ABigBright/stm32_schematic | STM32 | mixed | 14 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AbijahKaj/kicanvas-react | Miscellaneous KiCad  | mixed | 232 | 4 | 2 | 58 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | abishek-bupathi/custom-mcu-boards | STM32 | kicad7 | 35 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | absmach/s0 | Networking / radio / | mixed | 783 | 6 | 13 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
@@ -238,7 +238,7 @@
 | acarpm/FabRice | LED / display | mixed | 98 | 1 | 26 | 40 | 60 | 1_layer, has_emc, has_pcb, has_spice |
 | acastles91/lifeSequencer | Keyboards | kicad7 | 803 | 4 | 13 | 35 | 97 | 4_layer, analog, has_emc, has_gerbers |
 | acastles91/menelaos | Motor controllers /  | mixed | 956 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| Acathla-fr/IFTENDO | Miscellaneous KiCad  | kicad7 | 22 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| Acathla-fr/IFTENDO | Miscellaneous KiCad  | kicad7 | 22 | 2 | 10 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | accelerando-consulting/aio-catsquirter | Motor controllers /  | kicad6 | 13 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Accessibilita/recline-controls | Miscellaneous KiCad  | mixed | 536 | 4 | 12 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Accessibilita/USB-HID-Module-Hat | RP2040 / Raspberry P | mixed | 68 | 4 | 8 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
@@ -247,7 +247,7 @@
 | AcheronProject/Alioth | Keyboards | kicad6 | 134 | 2 | 0 | - | 94 | 2_layer, has_emc, has_pcb, hierarchical |
 | AcheronProject/Austin | Keyboards | mixed | 599 | 2 | 53 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | AcheronProject/Jiu | Keyboards | kicad6 | 197 | 2 | 38 | 100 | 64 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| Achicken7301/boxqt | Miscellaneous KiCad  | mixed | 27 | 2 | 30 | 33 | 72 | 2_layer, analog, has_emc, has_gerbers |
+| Achicken7301/boxqt | Miscellaneous KiCad  | mixed | 27 | 2 | 30 | 33 | 72 | 2_layer, has_emc, has_gerbers, has_pcb |
 | achihuahua22/Alex-Harris-Capstone | Miscellaneous KiCad  | mixed | 244 | 2 | 17 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AchmadFachturrohman/Portfolio-for-PCB-Design | Miscellaneous KiCad  | kicad6 | 32 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | achyrocalyx/keyboard | Keyboards | mixed | 352 | 2 | 7 | 40 | 73 | 2_layer, has_emc, has_pcb, has_spice |
@@ -263,8 +263,8 @@
 | ad-astra-et-ultra/R.F.-Transceiver-PCB | STM32 | kicad6 | 38 | 4 | 32 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | adam-dej/uv-lamp | LED / display | kicad5 | 32 | 2 | 24 | 20 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | adam-dev-hub/eausure-v1 | Miscellaneous KiCad  | kicad10 | 106 | 2 | 0 | 40 | 100 | 2_layer, has_gerbers, has_pcb, has_spice |
-| adam-kabbara/RSX-CANSAT-2026 | Networking / radio / | mixed | 146 | 4 | 29 | 45 | 92 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Adam-Simon1/Automatic-Card-Dealer | Motor controllers /  | mixed | 23 | 2 | 40 | 40 | 77 | 2_layer, has_emc, has_pcb, has_spice |
+| adam-kabbara/RSX-CANSAT-2026 | Networking / radio / | mixed | 146 | 4 | 28 | 45 | 92 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| Adam-Simon1/Automatic-Card-Dealer | Motor controllers /  | mixed | 23 | 2 | 39 | 40 | 77 | 2_layer, has_emc, has_pcb, has_spice |
 | adamgreen/rugrover | Miscellaneous KiCad  | kicad6 | 81 | 4 | 8 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | adamgreig/amp | Synthesizers / audio | kicad5 | 26 | 2 | 39 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | adamgreig/bikedar | Miscellaneous KiCad  | mixed | 53 | 4 | 45 | 29 | 100 | 4_layer, analog, has_emc, has_gerbers |
@@ -277,15 +277,15 @@
 | adamm/starman@9ed17e8 | ESP32 | mixed | 453 | 4 | 67 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | adammhaile/CyberPlotter | Miscellaneous KiCad  | mixed | 108 | 2 | 21 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | adammhaile/TeensyHUB75Breakout | USB / interface adap | kicad5 | 2 | 2 | 46 | 0 | 100 | 2_layer, has_emc, has_pcb, kicad5 |
-| adamsa09/robot-dog | Motor controllers /  | mixed | 10 | 2 | 4 | - | 92 | 2_layer, has_emc, has_pcb, mixed |
+| adamsa09/robot-dog | Motor controllers /  | mixed | 10 | 2 | 2 | - | 92 | 2_layer, has_emc, has_pcb, mixed |
 | adamws/kicad-kbplacer | Keyboards | kicad6 | 48 | 2 | 14 | - | 48 | 2_layer, has_emc, has_pcb, keyboard |
 | AdamYoung1234/SNES_RGB_BYPASS_AMP | Retro computing | kicad7 | 16 | 2 | 15 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| adaptableCoder/USB-to-UART-CH340g-PCB | USB / interface adap | mixed | 28 | 2 | 48 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
+| adaptableCoder/USB-to-UART-CH340g-PCB | USB / interface adap | mixed | 28 | 2 | 51 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | adb1011/STM32-based-IR-signaled-12v-actuator | STM32 | kicad9 | 22 | - | 0 | 40 | - | has_spice, kicad9, medium, power |
 | ADBeta/00314S2D-ASCII_Display_Module | LED / display | mixed | 16 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ADBeta/IR_UART | USB / interface adap | kicad10 | 18 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ADBeta/IR_UART | USB / interface adap | kicad10 | 18 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ADBeta/IV-6-VFD-Clock | LED / display | mixed | 159 | - | 3 | 11 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| ADBeta/UT61x-UART-Logger | USB / interface adap | kicad10 | 18 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ADBeta/UT61x-UART-Logger | USB / interface adap | kicad10 | 18 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | adeboni/electronics | Motor controllers /  | mixed | 473 | 2 | 33 | 41 | 100 | 2_layer, analog, digital_interfaces, has_emc |
 | adeboni/eurorack | Synthesizers / audio | mixed | 1211 | 4 | 31 | 41 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | adeboni/laser-projector | Synthesizers / audio | mixed | 693 | 4 | 56 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
@@ -304,8 +304,8 @@
 | Adityasc9/STM32-Custom-PCB | STM32 | mixed | 38 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | adli-syauqi/dagozilla-robocup-ssl-pcb | Motor controllers /  | mixed | 34 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AdmiralAki99/R.I.O | Smartwatches / weara | kicad7 | 35 | 2 | 19 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| Adnanosman9/Smart-Gloves | ESP32 | mixed | 17 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Adnanosman9/Smart-Gloves@490b010 | ESP32 | kicad10 | 16 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad10 |
+| Adnanosman9/Smart-Gloves | ESP32 | mixed | 17 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Adnanosman9/Smart-Gloves@490b010 | ESP32 | kicad10 | 16 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad10 |
 | adnksharp/aks-arduino-module-sensors-shield | Arduino recreations | mixed | 41 | 2 | 9 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
 | adoble/modular-audio | Synthesizers / audio | mixed | 169 | 2 | 26 | 38 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | adoble/rusty-radio | Networking / radio / | mixed | 57 | 2 | 12 | 24 | 80 | 2_layer, has_emc, has_pcb, has_spice |
@@ -316,15 +316,15 @@
 | AdrianR3/qpad | LED / display | mixed | 19 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | adrienles/STMBlueLine | STM32 | mixed | 146 | - | 10 | 40 | 78 | has_emc, has_pcb, has_spice, hierarchical |
 | adunkr/Air-Quality-IoT-UCSD-ECE-196 | Sensor boards / IoT | mixed | 24 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ADVecu/Hellen-PROLT | Miscellaneous KiCad  | kicad7 | 153 | 4 | 12 | 66 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
-| adwaithjayan/1-bit-adder | Miscellaneous KiCad  | mixed | 50 | 2 | 38 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ADVecu/Hellen-PROLT | Miscellaneous KiCad  | kicad7 | 153 | 4 | 11 | 66 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| adwaithjayan/1-bit-adder | Miscellaneous KiCad  | mixed | 50 | 2 | 34 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | adwranovsky/hdmi_pmod | USB / interface adap | mixed | 7 | 4 | 30 | - | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | AdyGCode/ICT50220-InterRIoT-Notes | Sensor boards / IoT | mixed | 11 | - | 2 | 40 | 100 | has_emc, has_pcb, hierarchical, mixed |
 | aeberbach/A600KB | Keyboards | mixed | 165 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | aeg5/The-Fish-Flop | Miscellaneous KiCad  | mixed | 14 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| aeonSolutions/AeonLabs-LDAD-ATOM-For-Temperature | Arduino recreations | kicad6 | 17 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
-| aeonSolutions/AeonLabs-LDAD-Essentials-For-I2C-Sensors | Arduino recreations | kicad6 | 25 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
-| aeonSolutions/AeonLabs-pcb-template-esp32-s3 | ESP32 | kicad7 | 33 | 2 | 98 | - | 98 | 2_layer, has_emc, has_pcb, kicad7 |
+| aeonSolutions/AeonLabs-LDAD-ATOM-For-Temperature | Arduino recreations | kicad6 | 17 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| aeonSolutions/AeonLabs-LDAD-Essentials-For-I2C-Sensors | Arduino recreations | kicad6 | 25 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| aeonSolutions/AeonLabs-pcb-template-esp32-s3 | ESP32 | kicad7 | 33 | 2 | 98 | 40 | 98 | 2_layer, has_emc, has_pcb, kicad7 |
 | aeremin/firefly_zephyr | Networking / radio / | mixed | 204 | 4 | 48 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | aerogull/arctic-video | RISC-V / FPGA | kicad10 | 530 | 8 | 9 | 48 | 100 | 8_layer, digital_interfaces, has_emc, has_pcb |
 | AerospaceNU/bms-pcb-design | Power / battery | kicad7 | 803 | 6 | 10 | 100 | 56 | 6_layer, digital_interfaces, has_emc, has_gerbers |
@@ -337,14 +337,14 @@
 | afbravo/FSAE-Daughter-Board-STM32G4 | STM32 | mixed | 215 | 4 | 11 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | afbravo/worskshop | Miscellaneous KiCad  | mixed | 18 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, mixed |
 | afia-ava/heart-pcb | Miscellaneous KiCad  | mixed | 23 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
-| afiglee/RE3RT4Prog | Test equipment / deb | mixed | 73 | 2 | 54 | 40 | 90 | 2_layer, has_emc, has_pcb, has_spice |
+| afiglee/RE3RT4Prog | Test equipment / deb | mixed | 73 | 2 | 51 | 40 | 90 | 2_layer, has_emc, has_pcb, has_spice |
 | afiskon/clapp-oscillator | Miscellaneous KiCad  | mixed | 23 | 1 | 26 | - | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | afonsus1997/Tamagotchi-thing | Power / battery | mixed | 200 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | afonsus1997/Yet-Another-Nixie-Clock | LED / display | mixed | 272 | 4 | 5 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | AG2048/pcb-business-card | Miscellaneous KiCad  | mixed | 308 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Agathiyan-08/STM32F405rgt6_Development_board | STM32 | mixed | 50 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | agben/Hol-1 | Miscellaneous KiCad  | kicad6 | 144 | 2 | 39 | 0 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| ageppert/SAO_Etch_sAo_Sketch | Sensor boards / IoT | mixed | 95 | 2 | 27 | 100 | 88 | 2_layer, has_emc, has_pcb, has_spice |
+| ageppert/SAO_Etch_sAo_Sketch | Sensor boards / IoT | mixed | 95 | 2 | 29 | 100 | 88 | 2_layer, has_emc, has_pcb, has_spice |
 | AGH-Logic-Unit/PCB_EDU | Miscellaneous KiCad  | kicad10 | 183 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Aghosh993/EE_HWDEV_KiCAD | Sensor boards / IoT | kicad5 | 477 | 4 | 17 | 94 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | agkaminski/emuprom | Miscellaneous KiCad  | mixed | 34 | 2 | 51 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -356,7 +356,7 @@
 | agonix007/Tiny-Solar-Power-Charger | Power / battery | mixed | 17 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AgOpenGPS-Official/Rate_Control | Motor controllers /  | mixed | 431 | 4 | 24 | 48 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | AGordiGuerrero/4MOSFETs_to_positive | Miscellaneous KiCad  | mixed | 38 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| AGordiGuerrero/OpenSoundMeter | Sensor boards / IoT | kicad5 | 52 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| AGordiGuerrero/OpenSoundMeter | Sensor boards / IoT | kicad5 | 52 | 2 | 32 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | agriculturemeshnetwork/KiCad | Sensor boards / IoT | mixed | 47 | 2 | 16 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | agrimsingh/kicad-sch-ts | Miscellaneous KiCad  | kicad9 | 25 | - | 0 | 0 | - | analog, has_spice, hierarchical, kicad9 |
 | agsb/eepromgrammer | Arduino recreations | mixed | 154 | - | 7 | 6 | 68 | digital_interfaces, has_emc, has_pcb, has_spice |
@@ -377,14 +377,14 @@
 | ai03-2725/ai03-keyboard-pcb-guide | Keyboards | mixed | 24 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ai6ym/t41 | Motor controllers /  | mixed | 911 | 4 | 62 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | AIAANortheastern/KarmanSims | Miscellaneous KiCad  | kicad5 | 71 | 2 | 43 | 36 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| aidanaalund/sleep-wearable | ADC / DAC / measurem | mixed | 125 | 4 | 40 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| aidanaalund/sleep-wearable | ADC / DAC / measurem | mixed | 125 | 4 | 38 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | AidanHockey5/Z80_Micro | Retro computing | mixed | 36 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | aidenjcheng/led-chaser-uchiha-crest | Miscellaneous KiCad  | mixed | 18 | 2 | 33 | 20 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | aidtopia/hauntcontrol | Arduino recreations | kicad6 | 74 | 2 | 11 | 13 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | aidtopia/spider_dropper | Miscellaneous KiCad  | mixed | 18 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Aifryz/sensor-hub | Sensor boards / IoT | mixed | 236 | 4 | 11 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | AIML-Group-LTD/Sort-And-Save-KiCAD | Miscellaneous KiCad  | mixed | 144 | 4 | 8 | 40 | 97 | 4_layer, analog, has_emc, has_pcb |
-| aindustriosa/AIndustriosa-Branding | Miscellaneous KiCad  | mixed | 33 | 1 | 20 | 40 | 76 | 1_layer, has_emc, has_pcb, has_spice |
+| aindustriosa/AIndustriosa-Branding | Miscellaneous KiCad  | mixed | 33 | 1 | 18 | 40 | 76 | 1_layer, has_emc, has_pcb, has_spice |
 | airball-aero/airball-hardware | Sensor boards / IoT | mixed | 162 | 4 | 20 | 42 | 95 | 4_layer, has_emc, has_gerbers, has_pcb |
 | AirchipTeknoloji/0011_Distance_Module_TMF8828 | Miscellaneous KiCad  | mixed | 13 | 2 | 16 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AirchipTeknoloji/0021_Current_Module_ACS712 | Miscellaneous KiCad  | mixed | 9 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -410,9 +410,9 @@
 | Akhara9474/pcb-designs | Miscellaneous KiCad  | kicad9 | 29 | - | 0 | 40 | - | has_spice, kicad9, medium, power |
 | akheron/kicad-tool | Sensor boards / IoT | kicad9 | 128 | - | 0 | 40 | - | has_spice, hierarchical, kicad9, medium |
 | akhilnallapati/PCB-design-for-temperature-monitoring | Sensor boards / IoT | mixed | 14 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| akhodeir/Pi-Fly | Motor controllers /  | mixed | 30 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| akhodeir/Pi-Fly | Motor controllers /  | mixed | 30 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | aki237/mybsp32 | Miscellaneous KiCad  | mixed | 9 | 2 | 18 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| akita11/BAVGext | Miscellaneous KiCad  | kicad6 | 5 | 2 | 34 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| akita11/BAVGext | Miscellaneous KiCad  | kicad6 | 5 | 2 | 40 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | akita11/ExtPortESPr32C3 | Miscellaneous KiCad  | mixed | 8 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | akita11/GroveNeoPixel | LED / display | kicad6 | 19 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | akita11/GroveProbe | Test equipment / deb | kicad6 | 4 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
@@ -420,7 +420,7 @@
 | akita11/Moriduino | Arduino recreations | mixed | 42 | 2 | 99 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | akita11/PPGclip | Miscellaneous KiCad  | kicad6 | 5 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, hierarchical |
 | akita11/Quarterduino | Arduino recreations | mixed | 35 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| akita11/ResistorChecker | Miscellaneous KiCad  | kicad6 | 17 | 2 | 17 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| akita11/ResistorChecker | Miscellaneous KiCad  | kicad6 | 17 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | akita11/TD4_OR1 | Miscellaneous KiCad  | kicad6 | 569 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | akita11/TouchUNIT | Miscellaneous KiCad  | kicad6 | 18 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | akita11/USBload3 | Miscellaneous KiCad  | kicad6 | 21 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -432,7 +432,7 @@
 | akrapivniy/remote-robot | Motor controllers /  | mixed | 113 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | akreager/cd_changer_emulator | RP2040 / Raspberry P | mixed | 5 | 2 | 24 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | akreager/Instrument-Cluster-Tester | Test equipment / deb | mixed | 163 | 2 | 33 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| AkshathRaghav/boilernet | Miscellaneous KiCad  | mixed | 142 | 4 | 50 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| AkshathRaghav/boilernet | Miscellaneous KiCad  | mixed | 142 | 4 | 48 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | AkshatSharma05/TinyWatch85 | Miscellaneous KiCad  | mixed | 24 | - | 14 | 40 | 100 | has_emc, has_pcb, medium, mixed |
 | akshayshivkumar/Electric-Feel | Miscellaneous KiCad  | mixed | 70 | 2 | 20 | 40 | 91 | 2_layer, has_emc, has_pcb, has_spice |
 | aksherap1/Kicad-Project | Miscellaneous KiCad  | mixed | 20 | 2 | 13 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -458,7 +458,7 @@
 | Alcyone-0022/hotdoggu_smolSlimeVR | Sensor boards / IoT | mixed | 33 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | alecot907/smartplug | Sensor boards / IoT | kicad7 | 194 | 2 | 7 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | AlecRossCS/SMPS-Board | Power / battery | mixed | 19 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ALeggeUp/current-sink-or-swim | Miscellaneous KiCad  | kicad5 | 21 | 2 | 32 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ALeggeUp/current-sink-or-swim | Miscellaneous KiCad  | kicad5 | 21 | 2 | 32 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
 | alejandrogallo/attiny-led-circle | Arduino recreations | mixed | 15 | - | 27 | 40 | 17 | has_emc, has_pcb, mixed, small |
 | alejandrogallo/avr-breadboard | Arduino recreations | mixed | 10 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | alejandrogallo/barrel-connector-breakout-board | USB / interface adap | mixed | 2 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -484,7 +484,7 @@
 | Alexandre2006/ASR-2024-Electric-Motor | Motor controllers /  | mixed | 56 | - | 0 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | AlexBerryhill/Rocket-Avionics-Control-Board | CubeSat / aerospace | mixed | 22 | 2 | 57 | 80 | 92 | 2_layer, has_emc, has_pcb, medium |
 | AlexCAB/smart-house | Miscellaneous KiCad  | mixed | 331 | - | 0 | 4 | - | hierarchical, large, mixed |
-| alexchunlin/good-flavored-pcb | Miscellaneous KiCad  | mixed | 31 | 2 | 18 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
+| alexchunlin/good-flavored-pcb | Miscellaneous KiCad  | mixed | 31 | 2 | 16 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | alexchunlin/kibot-testing | Miscellaneous KiCad  | mixed | 36 | - | 4 | 40 | 0 | has_emc, has_gerbers, has_pcb, has_spice |
 | AlexColello/discrete-nes | Retro computing | mixed | 1277 | 4 | 2 | 0 | 88 | 4_layer, has_emc, has_pcb, has_spice |
 | alexcrt12/p1-stabilizator-ers-orcad-schematic-kicad-layout | Power / battery | mixed | 37 | 2 | 18 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -509,22 +509,22 @@
 | alg0002/Guard58 | Keyboards | mixed | 406 | 2 | 16 | 40 | 94 | 2_layer, has_emc, has_pcb, hierarchical |
 | alg0002/LetsSwamp | Keyboards | mixed | 104 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Algotech75/Pong-1976 | Miscellaneous KiCad  | kicad6 | 46 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| aliahumanoid/alia-humanoid-core | Motor controllers /  | mixed | 54 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| aliahumanoid/alia-humanoid-core | Motor controllers /  | mixed | 54 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | alicjamusial/meteo-station-pcb | ESP32 | kicad6 | 23 | 2 | 64 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Alignof/Juggernaut | Miscellaneous KiCad  | mixed | 172 | 2 | 17 | 40 | 37 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Alimach/MiniElectronicClock_Hardware | Arduino recreations | mixed | 57 | 2 | 40 | 40 | 72 | 2_layer, has_emc, has_pcb, has_spice |
+| Alimach/MiniElectronicClock_Hardware | Arduino recreations | mixed | 57 | 2 | 39 | 40 | 72 | 2_layer, has_emc, has_pcb, has_spice |
 | Alireza2317/8bit_computer_PCB | Retro computing | mixed | 370 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Alireza2317/EEPROM_programmer | Arduino recreations | mixed | 4 | 2 | 60 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | alisha-develops/plotter | Motor controllers /  | kicad9 | 13 | - | 0 | 40 | - | has_gerbers, has_spice, kicad9, small |
 | all1k/solenoid-kicker-board | ADC / DAC / measurem | kicad6 | 122 | 2 | 0 | 40 | 100 | 2_layer, has_pcb, has_spice, hierarchical |
 | Allegra42/ZEReader-KiCad | Keyboards | mixed | 152 | 2 | 5 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | AllenNeuralDynamics/harp.device.lickety-split | ADC / DAC / measurem | mixed | 492 | 4 | 14 | 40 | 99 | 4_layer, analog, digital_interfaces, has_emc |
-| AllenNeuralDynamics/harp.device.quad-dac | ADC / DAC / measurem | mixed | 510 | 4 | 11 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
+| AllenNeuralDynamics/harp.device.quad-dac | ADC / DAC / measurem | mixed | 510 | 4 | 9 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
 | allisonmb/game-gear | Miscellaneous KiCad  | mixed | 243 | 4 | 30 | 13 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | allogic/FuseBox | LED / display | mixed | 331 | - | 2 | 72 | 100 | analog, has_emc, has_pcb, has_spice |
 | allogic/SIGMAGE | Miscellaneous KiCad  | kicad10 | 1450 | 6 | 10 | 65 | 92 | 6_layer, analog, has_emc, has_gerbers |
 | Allorx/PCB-Design | Keyboards | kicad6 | 262 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| AllStarLink/Voter | Networking / radio / | kicad6 | 418 | - | 0 | 38 | - | analog, digital_interfaces, has_spice, hierarchical |
+| AllStarLink/Voter | Networking / radio / | kicad6 | 418 | - | 0 | 39 | - | analog, digital_interfaces, has_spice, hierarchical |
 | alltheworld/tp4056 | Power / battery | mixed | 40 | 1 | 45 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | aln730/esp32-sensorboard | ESP32 | mixed | 66 | - | 10 | 40 | 75 | digital_interfaces, has_emc, has_pcb, has_spice |
 | alnicomag/kicad-lib-generator | Miscellaneous KiCad  | kicad5 | 22 | - | 26 | - | 0 | has_emc, has_pcb, kicad5, legacy_schematic |
@@ -533,8 +533,8 @@
 | alpauna/WidebandO2One | Miscellaneous KiCad  | kicad6 | 24 | 1 | 3 | 87 | 100 | 1_layer, has_emc, has_pcb, hierarchical |
 | AlpenglowIndustries/Alpenglow_FoxyPride_PCB | CubeSat / aerospace | kicad6 | 30 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AlpenglowIndustries/Alpenglow_HappyRainCloud_PCB | Miscellaneous KiCad  | mixed | 10 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| AlpenglowIndustries/Alpenglow_RadiantRainbow_PCB | Miscellaneous KiCad  | kicad6 | 17 | 2 | 16 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| alperyazar/isoUSBRS422 | USB / interface adap | kicad5 | 62 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| AlpenglowIndustries/Alpenglow_RadiantRainbow_PCB | Miscellaneous KiCad  | kicad6 | 17 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| alperyazar/isoUSBRS422 | USB / interface adap | kicad5 | 62 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | alpha-137-036/RV523 | RISC-V / FPGA | mixed | 198 | 4 | 26 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | alphaarea/RH2288V2_FAN_Controller | Miscellaneous KiCad  | mixed | 9 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | alu-source/open_USAN | Miscellaneous KiCad  | mixed | 466 | 4 | 8 | 70 | 100 | 4_layer, analog, digital_interfaces, has_emc |
@@ -547,12 +547,12 @@
 | alvarop/debugotron | Miscellaneous KiCad  | kicad6 | 175 | 4 | 31 | 100 | 96 | 4_layer, analog, has_emc, has_pcb |
 | alvarop/hp5x21_mods | Miscellaneous KiCad  | mixed | 17 | 2 | 20 | 90 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | alvarop/hp5x21_mods@3536f0e | Miscellaneous KiCad  | mixed | 17 | 2 | 20 | 90 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| alvarop/kicad | Miscellaneous KiCad  | kicad5 | 83 | 2 | 34 | 80 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| alvarop/kicad | Miscellaneous KiCad  | kicad5 | 83 | 2 | 34 | 80 | 100 | 2_layer, analog, has_emc, has_pcb |
 | alvarop/ostur | Sensor boards / IoT | mixed | 89 | 4 | 31 | 70 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | alx-alexpark/AmogusRP2040 | RP2040 / Raspberry P | mixed | 42 | 2 | 62 | 40 | 97 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | ALXCO-Hardware/squareboi | Miscellaneous KiCad  | mixed | 178 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| alxgmpr/moisture-sensor | Miscellaneous KiCad  | kicad10 | 337 | 4 | 54 | 100 | 53 | 4_layer, has_emc, has_pcb, has_spice |
-| alxgmpr/sierra-to-usb | RP2040 / Raspberry P | kicad10 | 1538 | - | 2 | 100 | 56 | digital_interfaces, has_emc, has_pcb, has_spice |
+| alxgmpr/moisture-sensor | Miscellaneous KiCad  | kicad10 | 337 | 4 | 59 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| alxgmpr/sierra-to-usb | RP2040 / Raspberry P | kicad10 | 1538 | - | 3 | 100 | 54 | digital_interfaces, has_emc, has_pcb, has_spice |
 | am-a3/audio_development_board | Synthesizers / audio | mixed | 179 | 4 | 10 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | am009/3key-ble-v2 | Keyboards | kicad6 | 8 | 2 | 34 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AM1NOM/ImageRecognitionGlasses | Miscellaneous KiCad  | mixed | 7 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -568,24 +568,24 @@
 | ambraglow/pinetabv2-ssd-adapter | USB / interface adap | kicad7 | 2 | 4 | 75 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
 | ameeransary/USB-UART-Convertor | USB / interface adap | mixed | 19 | 2 | 27 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | American-Embedded/American_Embedded_KiCad_Repository | Miscellaneous KiCad  | kicad9 | 12 | 2 | 4 | 40 | 40 | 2_layer, has_emc, has_pcb, has_spice |
-| AmericanRework/Pico-2x-BLDC | Motor controllers /  | kicad7 | 208 | 2 | 19 | 60 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| AmericanRework/Pico-2x-BLDC | Motor controllers /  | kicad7 | 208 | 2 | 20 | 60 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | amino47/YAMPad | Keyboards | mixed | 7 | 2 | 20 | 40 | 93 | 2_layer, has_emc, has_pcb, mixed |
 | amirmfk/PIC18F2550-ISPuC | Miscellaneous KiCad  | kicad6 | 20 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AmitBarman99/Mini-rocket-flight-controller | Motor controllers /  | kicad6 | 128 | 4 | 50 | 51 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | AmitBarman99/Soldering-iron-s-pcb | LED / display | kicad6 | 28 | 2 | 62 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| Amitkmr948/ESP32-Home-Automation-System-KiCAD-9.0-Open-Source-Hardware-Project | ESP32 | mixed | 62 | 2 | 84 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Amitkmr948/ESP32-Home-Automation-System-KiCAD-9.0-Open-Source-Hardware-Project | ESP32 | mixed | 62 | 2 | 81 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AMLing2/MAS500_Drone_Arena | Miscellaneous KiCad  | mixed | 876 | 4 | 9 | 41 | 96 | 4_layer, has_emc, has_pcb, has_spice |
 | Ammar-Bin-Amir/Closed_Loop_DC_Motor_Speed_Control | Motor controllers /  | mixed | 60 | 1 | 58 | 40 | 97 | 1_layer, analog, has_emc, has_gerbers |
 | Ammar-Bin-Amir/Open_Loop_DC_Motor_Speed_Control | Motor controllers /  | mixed | 12 | 1 | 20 | 40 | 100 | 1_layer, analog, has_emc, has_gerbers |
 | Ammar-Bin-Amir/Solar_Tracking_System | Power / battery | mixed | 37 | 1 | 38 | 40 | 92 | 1_layer, has_emc, has_gerbers, has_pcb |
 | amonbenson/expresso | Miscellaneous KiCad  | mixed | 196 | 4 | 10 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| amos42/pcbs | Miscellaneous KiCad  | mixed | 96 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| amos42/pcbs | Miscellaneous KiCad  | mixed | 96 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Amoskeag/RoboDojo | Power / battery | mixed | 85 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | amozoss/lifesense-pcb | Miscellaneous KiCad  | kicad5 | 54 | 2 | 33 | 30 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ampnics/GEN-AI-Based-timer-board-PCB | Miscellaneous KiCad  | mixed | 47 | 2 | 40 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | amrelk/projects | Miscellaneous KiCad  | mixed | 176 | 2 | 18 | 40 | 88 | 2_layer, has_emc, has_pcb, has_spice |
 | amrithHN/stm32_minimal_dev | STM32 | kicad6 | 32 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Amronos/pcbbench | Miscellaneous KiCad  | mixed | 2046 | 6 | 23 | 99 | 24 | 6_layer, digital_interfaces, has_emc, has_gerbers |
+| Amronos/pcbbench | Miscellaneous KiCad  | mixed | 2046 | 6 | 22 | 99 | 82 | 6_layer, digital_interfaces, has_emc, has_gerbers |
 | amstan/tr2 | Miscellaneous KiCad  | kicad6 | 366 | 2 | 14 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | anachrocomputer/Hex48 | Miscellaneous KiCad  | mixed | 24 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, medium |
 | anachrocomputer/Igloo64 | Miscellaneous KiCad  | mixed | 56 | 2 | 16 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -599,10 +599,10 @@
 | Anas-hessein/Solder_Anas | Motor controllers /  | mixed | 6 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, mixed |
 | AnaviTechnology/anavi-gardening-controller | ESP32 | mixed | 15 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | AnaviTechnology/anavi-handle | RP2040 / Raspberry P | mixed | 5 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| AnaviTechnology/anavi-miracle-controller | ESP32 | mixed | 221 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| AnaviTechnology/anavi-miracle-controller | ESP32 | mixed | 221 | 2 | 5 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AnaviTechnology/anavi-soil-moisture-sensor | Sensor boards / IoT | kicad5 | 6 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | anchorz/Olivetti_M20_L1_schematics | Miscellaneous KiCad  | mixed | 1371 | 4 | 6 | 38 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Anderman/tombask | LED / display | mixed | 22 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Anderman/tombask | LED / display | mixed | 22 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | anders-bzn/nixie-clock | LED / display | mixed | 120 | 4 | 23 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | AndersBNielsen/abn6502 | Retro computing | mixed | 215 | 2 | 35 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AndFroSwe/binaryClockAVR | Arduino recreations | kicad5 | 39 | - | 20 | 40 | 16 | has_emc, has_pcb, kicad5, legacy_schematic |
@@ -615,14 +615,14 @@
 | AndreasFMueller/Tracker | Motor controllers /  | kicad5 | 16 | 2 | 33 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | andreigerashchenko/ENGS129-Pulse-Oximeter | Miscellaneous KiCad  | mixed | 50 | - | 0 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
 | andreisperid/E-TKT | Motor controllers /  | unknown | 0 | - | - | - | - | small, unknown |
-| AndreiVladescu/LibrePLC32 | Miscellaneous KiCad  | kicad10 | 577 | 4 | 12 | 97 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| AndreiVladescu/LibrePLC32 | Miscellaneous KiCad  | kicad10 | 577 | 4 | 13 | 97 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | andres-garcia-alves/electronics-speaker-upgrade | Synthesizers / audio | mixed | 36 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| andres-perez0/MCU-Datalogger-with-512K-EEPROM-and-Clock | Arduino recreations | mixed | 29 | 2 | 22 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| andres-perez0/MCU-Datalogger-with-512K-EEPROM-and-Clock | Arduino recreations | mixed | 29 | 2 | 24 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | andreschaparro/udemy-learn-kicad-v6-and-stm32-hardware-design | STM32 | mixed | 32 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | andreschaparro/udemy-pcb-design-with-kicad-9 | Miscellaneous KiCad  | mixed | 109 | 2 | 24 | 37 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Andresse2020/NovaDrone-Hardware | Miscellaneous KiCad  | mixed | 1271 | 4 | 12 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
 | AndrewHauck/RDT | CubeSat / aerospace | mixed | 281 | 2 | 13 | 40 | 87 | 2_layer, analog, has_emc, has_gerbers |
-| andrewngai/HomekitKnock | Miscellaneous KiCad  | mixed | 8 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| andrewngai/HomekitKnock | Miscellaneous KiCad  | mixed | 8 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | AndreyUdeneew/_VedroController | Motor controllers /  | mixed | 167 | 2 | 31 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AndreyUdeneew/Fara_4_warriors | Miscellaneous KiCad  | mixed | 136 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | andrimarjonsson/mks-sbase-schematic | Networking / radio / | kicad5 | 524 | - | 0 | 6 | - | digital_interfaces, has_spice, hierarchical, kicad5 |
@@ -642,42 +642,42 @@
 | ANG13T/Give-A-Star | ESP32 | kicad6 | 14 | 2 | 26 | 40 | 90 | 2_layer, has_emc, has_pcb, kicad6 |
 | ANG13T/pcb-soldering-workshop | Miscellaneous KiCad  | kicad7 | 5 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | ANG13T/rgb-cat | LED / display | kicad7 | 13 | 2 | 14 | - | 92 | 2_layer, has_emc, has_pcb, kicad7 |
-| angelisidro/Badges | LED / display | mixed | 16 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| angelisidro/Badges | LED / display | mixed | 16 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AngeloDuenas/Demonstration | Synthesizers / audio | mixed | 10 | - | 38 | 40 | 88 | has_emc, has_pcb, has_spice, mixed |
-| AngeloDuenas/SmartwatchProject | Synthesizers / audio | mixed | 141 | 2 | 14 | 38 | 41 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| AngeloDuenas/SmartwatchProject | Synthesizers / audio | mixed | 141 | 2 | 14 | 39 | 41 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | angst7/stm32-breakout-mk2 | STM32 | kicad5 | 37 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Animal-Crate/Animal-Crate | Miscellaneous KiCad  | mixed | 140 | 2 | 31 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Anirudh069/EPS-Subsystem-ICARUS | Miscellaneous KiCad  | mixed | 9 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | ankurlearner1/tech-diya | Miscellaneous KiCad  | mixed | 9 | 2 | 0 | 40 | 100 | 2_layer, has_gerbers, has_pcb, mixed |
 | anlumo/ESP6288-RS232 | ESP32 | kicad5 | 18 | 2 | 14 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | AnmolS-EE/ESP32-IOT-PCB | ESP32 | kicad10 | 100 | 2 | 4 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| annegautham/IEEE_TechnicalProgram_2026 | Miscellaneous KiCad  | mixed | 1118 | 10 | - | 59 | 82 | 10_layer, analog, has_pcb, hierarchical |
+| annegautham/IEEE_TechnicalProgram_2026 | Miscellaneous KiCad  | mixed | 1118 | 10 | 14 | 59 | 82 | 10_layer, analog, has_emc, has_gerbers |
 | anneosaur/paper-sunshine-clock | Miscellaneous KiCad  | mixed | 131 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | anno73/IoT-Universal-Socket-Strip | ESP32 | mixed | 22 | 2 | 29 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | anobli/pandora-hw | Networking / radio / | mixed | 151 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | AnotherBuildCorner/Relay_Switcher | Synthesizers / audio | kicad7 | 440 | 2 | 30 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AnotherMike-exe/KiCadBlocks | Miscellaneous KiCad  | kicad10 | 404 | 4 | 26 | 100 | 76 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Anothyre/drone | ADC / DAC / measurem | mixed | 183 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| Anothyre/drone | ADC / DAC / measurem | mixed | 183 | 2 | 7 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | anqueue/pcb-mixer | Arduino recreations | kicad7 | 10 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
-| Ans1S/esp32-c3-iot-sensor-board | ESP32 | mixed | 204 | 5 | 17 | 47 | 100 | 5_layer, has_emc, has_gerbers, has_pcb |
+| Ans1S/esp32-c3-iot-sensor-board | ESP32 | mixed | 204 | 5 | 18 | 47 | 100 | 5_layer, has_emc, has_gerbers, has_pcb |
 | Ansel84/BMW-E30-Gauge-Cluster-Early-Model | Miscellaneous KiCad  | mixed | 160 | 2 | 33 | 38 | 84 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ansemjo/luftctl | ESP32 | kicad6 | 41 | 2 | 30 | 52 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | anshitmishra/breadboard_power_supply_kicad | Power / battery | mixed | 17 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Anteater-Electric-Racing/electrical-pcbs | Miscellaneous KiCad  | mixed | 2159 | 4 | 16 | 78 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
-| Antebios/keyboards | Keyboards | kicad7 | 667 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
+| Antebios/keyboards | Keyboards | kicad7 | 667 | 2 | 35 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
 | AnterCreeper/pdaltmode | LED / display | mixed | 174 | 4 | 16 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Anthilla/AnthC | Miscellaneous KiCad  | kicad10 | 239 | 4 | 37 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Anthilla/AnthC | Miscellaneous KiCad  | kicad10 | 239 | 4 | 34 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | anthony-bernaert/ftdi-jtag-programmer | Test equipment / deb | kicad7 | 187 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | anthonydotmoe/68040pc | Synthesizers / audio | mixed | 659 | 4 | 4 | 35 | 88 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| Antigo89/KiCAD-libraries | Power / battery | kicad7 | 64 | - | 0 | 40 | - | has_spice, hierarchical, kicad7, medium |
+| Antigo89/KiCAD-libraries | Power / battery | kicad7 | 64 | - | 4 | 40 | - | has_emc, has_spice, hierarchical, kicad7 |
 | antmicro/cm4-baseboard-lvds-adapter | USB / interface adap | mixed | 306 | 6 | 13 | 100 | 100 | 6_layer, has_emc, has_pcb, has_spice |
 | antmicro/dc-scm-osm-l-carrier-card | Keyboards | mixed | 1122 | 10 | 4 | 98 | 100 | 10_layer, has_emc, has_pcb, has_spice |
 | antmicro/dc-scm-rot-jumper-card | RISC-V / FPGA | mixed | 73 | 2 | 25 | 100 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | antmicro/hdmi-mipi-bridge | Miscellaneous KiCad  | kicad7 | 244 | 4 | 19 | 100 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | antmicro/job-ict-bottom-board | SBCs / carrier board | mixed | 128 | 2 | 34 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| antmicro/kicad-make | Miscellaneous KiCad  | mixed | 486 | 8 | 10 | 45 | 99 | 8_layer, digital_interfaces, has_emc, has_pcb |
-| antmicro/lpddr4-testbed | USB / interface adap | mixed | 132 | 6 | 4 | 100 | 99 | 6_layer, has_emc, has_pcb, hierarchical |
-| antmicro/m2-oculink-adapter | USB / interface adap | mixed | 22 | 4 | 27 | - | 98 | 4_layer, has_emc, has_pcb, medium |
+| antmicro/kicad-make | Miscellaneous KiCad  | mixed | 486 | 8 | 9 | 45 | 99 | 8_layer, digital_interfaces, has_emc, has_pcb |
+| antmicro/lpddr4-testbed | USB / interface adap | mixed | 132 | 6 | 5 | 100 | 99 | 6_layer, has_emc, has_pcb, has_spice |
+| antmicro/m2-oculink-adapter | USB / interface adap | mixed | 22 | 4 | 24 | - | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | antmicro/myra-sip-interposer | Miscellaneous KiCad  | kicad7 | 32 | 4 | 36 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | antmicro/osm-l-bmc-som | Networking / radio / | mixed | 783 | 10 | 2 | 92 | 100 | 10_layer, digital_interfaces, has_emc, has_pcb |
 | antmicro/scalenode-cm4-baseboard | RP2040 / Raspberry P | kicad7 | 290 | 4 | 14 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -712,7 +712,7 @@
 | apedersen00/kicad-projects | Miscellaneous KiCad  | kicad7 | 279 | 2 | 13 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | aperfectcypher/KSP-Launchpad | Motor controllers /  | kicad7 | 131 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | apertus-open-source-cinema/axiom-micro-mainboard | LED / display | mixed | 91 | 4 | 86 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Apex-Ottawa-Team/hardware | ADC / DAC / measurem | mixed | 203 | 4 | 24 | 85 | 96 | 4_layer, has_emc, has_pcb, has_spice |
+| Apex-Ottawa-Team/hardware | ADC / DAC / measurem | mixed | 203 | 4 | 26 | 85 | 96 | 4_layer, has_emc, has_pcb, has_spice |
 | apexsat/CDH_Board | Miscellaneous KiCad  | mixed | 45 | 4 | 36 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | apfaudio/eurorack-pmod | Synthesizers / audio | mixed | 956 | 6 | 18 | 40 | 100 | 6_layer, analog, has_emc, has_pcb |
 | apfaudio/tiliqua-hardware | SBCs / carrier board | mixed | 326 | 6 | 10 | 45 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
@@ -727,7 +727,7 @@
 | apuder/TRS-IO | Networking / radio / | mixed | 1336 | 2 | 61 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | apxco/Kicad | ADC / DAC / measurem | mixed | 1338 | 2 | 28 | 40 | 94 | 2_layer, analog, has_emc, has_gerbers |
 | Aquaflowies/Rotatory-Distribution-System | Miscellaneous KiCad  | kicad7 | 168 | 2 | 5 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| aquintanacriado/graspberry | RP2040 / Raspberry P | mixed | 476 | - | 2 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
+| aquintanacriado/graspberry | RP2040 / Raspberry P | mixed | 476 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | ar13pit/raspberrypi-3-usb-hub | RP2040 / Raspberry P | kicad5 | 17 | 1 | 27 | - | 62 | 1_layer, has_emc, has_pcb, kicad5 |
 | ar1a/shark1by3by2040 | Miscellaneous KiCad  | kicad6 | 34 | 2 | 9 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | ar216-2355/Denjiben_board | Miscellaneous KiCad  | mixed | 100 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -757,7 +757,7 @@
 | Arduino_OpenTherm_shield/production | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | Arduino_OpenTherm_shield/shapes3D | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | AresEnsea/Ares | Motor controllers /  | mixed | 101 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| aresta/MiniSolarMesh | Networking / radio / | mixed | 47 | 4 | 51 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| aresta/MiniSolarMesh | Networking / radio / | mixed | 47 | 4 | 54 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | aresta/Rasp_latch_button | RP2040 / Raspberry P | mixed | 19 | 2 | 34 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ArgonautGit/kicad-projects | Synthesizers / audio | mixed | 181 | 2 | 14 | 37 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | arielcatli/aquabot-hardware | Miscellaneous KiCad  | kicad5 | 21 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -776,13 +776,13 @@
 | armx40/c3rl-xnode-gnss | Sensor boards / IoT | mixed | 318 | 2 | 5 | 48 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | arnarg/f3_backplane | Miscellaneous KiCad  | kicad7 | 76 | 4 | 15 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | arnarg/nanopi-r4s-spi-flash-board | SBCs / carrier board | kicad7 | 6 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| arnaudhe/quadcopter | ESP32 | mixed | 82 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| arnaudhe/quadcopter | ESP32 | mixed | 82 | 2 | 68 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | arnav-kr/AnnovaX75 | Keyboards | mixed | 169 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | arnav-kr/sd_emf | Miscellaneous KiCad  | mixed | 12 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | arnav-kr/SniqxPad | Keyboards | mixed | 22 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | Arne-Berner/RoboMausV2 | ESP32 | mixed | 196 | 4 | 15 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | aroerina/DoroidOscillo-Board | Test equipment / deb | kicad5 | 128 | 4 | 51 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| AronAyub/KICAD | General collections | mixed | 698 | 4 | 29 | 40 | 90 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| AronAyub/KICAD | General collections | mixed | 698 | 4 | 30 | 40 | 90 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Aronnax9000/Vega816 | Retro computing | mixed | 366 | 2 | 6 | 23 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | AronTech1/chord_hardware | Keyboards | mixed | 334 | 4 | 9 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | AronTech1/Creating-a-Keyboard-PCB-with-Diodes | Keyboards | mixed | 86 | 2 | 44 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
@@ -803,7 +803,7 @@
 | ArthorH/ModuCard-backplane | Motor controllers /  | mixed | 195 | 2 | 7 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ArthorH/ModuCard-OrangePie | Synthesizers / audio | mixed | 307 | 4 | 4 | 52 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | arthur-dog/crazy-machine | Motor controllers /  | mixed | 29 | - | 2 | 20 | 100 | has_emc, has_pcb, hierarchical, medium |
-| arthurbenemann/usmd | Miscellaneous KiCad  | mixed | 15 | 2 | 9 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| arthurbenemann/usmd | Miscellaneous KiCad  | mixed | 15 | 2 | 6 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ArthurPalladino/artuino_uno | Arduino recreations | mixed | 37 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, medium |
 | artichoked1/Scrambler | Arduino recreations | kicad6 | 20 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ArticunoFruna/SupaClock_IEE2463 | Power / battery | mixed | 33 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -830,7 +830,7 @@
 | asanza/keithley_199 | Test equipment / deb | kicad5 | 108 | 3 | 27 | 38 | 30 | 3_layer, has_emc, has_gerbers, has_pcb |
 | Asapgiri/kbb-keyboard | Keyboards | kicad7 | 1463 | 2 | 21 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | asciiscry3r/brainmachine | Networking / radio / | mixed | 476 | - | 1 | 18 | 100 | analog, has_emc, has_pcb, has_spice |
-| asciiscry3r/brainmachine@8e7c985 | Networking / radio / | mixed | 523 | - | 1 | 17 | 100 | has_emc, has_pcb, has_spice, hierarchical |
+| asciiscry3r/brainmachine@8e7c985 | Networking / radio / | mixed | 523 | - | 1 | 17 | 100 | analog, has_emc, has_pcb, has_spice |
 | ASDosjani/FPVBeepR_PCB | Power / battery | mixed | 34 | 3 | 39 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | aserebryakov/arduino-fun | Arduino recreations | mixed | 21 | 1 | 8 | 40 | 96 | 1_layer, has_emc, has_pcb, hierarchical |
 | ash6502/az030 | Miscellaneous KiCad  | kicad10 | 205 | 2 | 6 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -839,19 +839,19 @@
 | ashep1337/KiCad_Projects | Miscellaneous KiCad  | mixed | 27 | 2 | 2 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ashikbillah108/Mechanical-Keyboard | Keyboards | mixed | 265 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | ashok-rs/IoT-PCB-Design-using-KiCad-9 | Sensor boards / IoT | mixed | 166 | 4 | 15 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
-| ashpil/Model-M-Type-C | Keyboards | mixed | 22 | 2 | 63 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ashpil/Model-M-Type-C | Keyboards | mixed | 22 | 2 | 60 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ashton6student/ece445 | Miscellaneous KiCad  | mixed | 52 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ashtonchase/portable_impedance_tomography | Miscellaneous KiCad  | mixed | 106 | 4 | 3 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
 | ashwin-kumar-ash-ak47/5V-Power-Supply-AMS1117 | Power / battery | kicad9 | 6 | - | 0 | 40 | - | has_spice, kicad9, power, small |
 | Ashwin-Rajesh/experiment_boards_gect_ece | Miscellaneous KiCad  | mixed | 25 | 1 | 8 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | Asiderr/prototype | Miscellaneous KiCad  | mixed | 16 | 1 | 51 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| asinghani/18224-tapeout-s23-bringup | Miscellaneous KiCad  | mixed | 668 | 4 | 36 | 40 | 90 | 4_layer, has_emc, has_pcb, has_spice |
-| asinghani/ice40-wearable | RISC-V / FPGA | mixed | 120 | 2 | 36 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| asinghani/18224-tapeout-s23-bringup | Miscellaneous KiCad  | mixed | 668 | 4 | 35 | 40 | 90 | 4_layer, has_emc, has_pcb, has_spice |
+| asinghani/ice40-wearable | RISC-V / FPGA | mixed | 120 | 2 | 34 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | asinghani/mpw3-bringup | Miscellaneous KiCad  | kicad7 | 247 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Asinine-Labs/Alius6502_PCB | Retro computing | kicad7 | 212 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | aslak3/MAXI030 | RISC-V / FPGA | kicad6 | 582 | 4 | 12 | 16 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | aslak3/MDFPGA | RISC-V / FPGA | kicad7 | 76 | 4 | 27 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| AsmitKumar321/10-DAYS-of-10-Projects-of-PCB-Design | Motor controllers /  | mixed | 125 | 2 | 35 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| AsmitKumar321/10-DAYS-of-10-Projects-of-PCB-Design | Motor controllers /  | mixed | 125 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | asmr-systems/development-boards | ADC / DAC / measurem | mixed | 897 | 2 | 23 | 86 | 89 | 2_layer, analog, has_emc, has_gerbers |
 | Asnivor/A500-SRAM-Board | Miscellaneous KiCad  | mixed | 110 | 2 | 59 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AsociacionMakerAlicante/Taller_KiCad | Miscellaneous KiCad  | mixed | 60 | 2 | 28 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
@@ -861,10 +861,10 @@
 | asssaf/pwm-breakout-phat | RP2040 / Raspberry P | kicad7 | 23 | 2 | 33 | 20 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | astorguy/kicad2spice | Miscellaneous KiCad  | kicad7 | 102 | - | 0 | 0 | - | analog, has_spice, hierarchical, kicad7 |
 | astralhardik/ESP32-C3-IoT-Development-Board-4-Layer- | ESP32 | mixed | 185 | 4 | 12 | 40 | 99 | 4_layer, analog, digital_interfaces, has_emc |
-| AstraOperatingSystem/hardware | Keyboards | mixed | 123 | 2 | 33 | 47 | 99 | 2_layer, analog, has_emc, has_pcb |
-| AstraOperatingSystem/hardware@8d2a358 | Keyboards | kicad10 | 163 | 4 | 54 | 50 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| AstraOperatingSystem/hardware | Keyboards | mixed | 123 | 2 | 31 | 47 | 99 | 2_layer, analog, has_emc, has_pcb |
+| AstraOperatingSystem/hardware@8d2a358 | Keyboards | kicad10 | 163 | 4 | 52 | 50 | 99 | 4_layer, analog, has_emc, has_pcb |
 | ASTRO7605/schemas_cablage | LED / display | kicad7 | 114 | - | 0 | 0 | - | hierarchical, kicad7, medium |
-| AstroPlant/astroplant-hardware | Networking / radio / | kicad7 | 260 | 2 | 9 | 80 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| AstroPlant/astroplant-hardware | Networking / radio / | kicad7 | 260 | 2 | 8 | 80 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | astuder/dAISy | Miscellaneous KiCad  | mixed | 56 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | astuder/supercon8-sao-adapters | USB / interface adap | mixed | 8 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | asukiaaa/AD5254Breakout | USB / interface adap | kicad6 | 14 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -872,7 +872,7 @@
 | asukiaaa/DentureRS485ForCavityForM5Stack | USB / interface adap | mixed | 15 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | asukiaaa/esp32bb | ESP32 | mixed | 28 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | asukiaaa/esp32stack | ESP32 | kicad5 | 27 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| asukiaaa/halakekit_first_break | Arduino recreations | kicad5 | 22 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| asukiaaa/halakekit_first_break | Arduino recreations | kicad5 | 22 | 2 | 33 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | asukiaaa/MCP25625-breakout | USB / interface adap | kicad7 | 20 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | asukiaaa/RaspiCherryMXKeysHat | RP2040 / Raspberry P | mixed | 13 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | asukiaaa/SideBBForM5Stack | Sensor boards / IoT | kicad7 | 5 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -882,15 +882,15 @@
 | aswinvenu/beaglev-kicad | General collections | kicad6 | 1301 | - | 0 | 0 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | AT4NI/Mini-Sumo | Motor controllers /  | mixed | 16 | 2 | 36 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | aTaylor60/ESC_Frame | Motor controllers /  | mixed | 138 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| atctwo/assorted-breakouts | USB / interface adap | mixed | 9 | 2 | 23 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| atctwo/assorted-breakouts | USB / interface adap | mixed | 9 | 2 | 24 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ATHARVA316-DEV/thor_offroading- | Miscellaneous KiCad  | mixed | 37 | - | 0 | 32 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | atharvap8/PCBProjects | Motor controllers /  | mixed | 1115 | 6 | 24 | 49 | 75 | 6_layer, has_emc, has_gerbers, has_pcb |
 | atklenner/eurorack | Synthesizers / audio | mixed | 260 | 2 | 26 | 37 | 88 | 2_layer, analog, has_emc, has_gerbers |
 | AtlasFPGA/ATLAS_SHIELD_STM32_MULTICORE-MKRbus | STM32 | kicad6 | 38 | 2 | 15 | - | 79 | 2_layer, has_emc, has_pcb, hierarchical |
 | AtlasFPGA/MULTICORE-ESdUDO-ROJO | STM32 | mixed | 94 | 2 | 58 | - | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | AtlasFPGA/PIPICO_RELOCATOR_V03 | Synthesizers / audio | kicad6 | 22 | 2 | 100 | 40 | 98 | 2_layer, has_emc, has_pcb, kicad6 |
-| Atmelfan/pcb-adr1399-vref | Miscellaneous KiCad  | kicad6 | 17 | 2 | 30 | 70 | 100 | 2_layer, analog, has_emc, has_pcb |
-| atom-dispencer/SolenoidEngine4 | Miscellaneous KiCad  | kicad10 | 214 | 4 | 13 | 92 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| Atmelfan/pcb-adr1399-vref | Miscellaneous KiCad  | kicad6 | 17 | 2 | 33 | 70 | 100 | 2_layer, analog, has_emc, has_pcb |
+| atom-dispencer/SolenoidEngine4 | Miscellaneous KiCad  | kicad10 | 214 | 4 | 14 | 92 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | atomic14/esp32-zxspectrum-hardware | ESP32 | mixed | 121 | 4 | 46 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Atomicbeast101/esp-breadboard-expander | ESP32 | kicad7 | 18 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Atomicbeast101/smart-doorbell | ESP32 | mixed | 26 | 4 | 54 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -935,12 +935,12 @@
 | AugustoS97/RPi-accessories | Arduino recreations | mixed | 37 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | augustt198/flipdot | LED / display | kicad5 | 109 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AungChoOo/Multi-Sensor | Sensor boards / IoT | mixed | 63 | 4 | 2 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| ausocean/rig | Synthesizers / audio | mixed | 463 | 4 | 18 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| ausocean/rig | Synthesizers / audio | mixed | 463 | 4 | 17 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | austindriggs/spotify-led-matrix | LED / display | kicad7 | 87 | 2 | 46 | 90 | 68 | 2_layer, has_emc, has_pcb, has_spice |
 | auto-watering/pcb | Miscellaneous KiCad  | mixed | 46 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
 | AutomaticCheeseMaker/CheeseMaker-Circuit | Motor controllers /  | mixed | 35 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Autonomous-Motorsports-Purdue/AMP_PCBv3 | Miscellaneous KiCad  | mixed | 151 | 2 | 8 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Autonomous-OpenHD-OpenCV-RC-plane/Pi-Flight-Sensor-hat | Sensor boards / IoT | mixed | 226 | 4 | 15 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
+| Autonomous-OpenHD-OpenCV-RC-plane/Pi-Flight-Sensor-hat | Sensor boards / IoT | mixed | 226 | 4 | 13 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | AutopilotPi/AutoPilotPi-Hardware | Sensor boards / IoT | kicad6 | 187 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | AvatarSD/sla-box | Sensor boards / IoT | mixed | 64 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | avestra/ownPCB | Miscellaneous KiCad  | mixed | 98 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -952,10 +952,10 @@
 | Avy-Dawgs/receiver-pcb | ADC / DAC / measurem | mixed | 145 | 4 | 10 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | awesomesiddhu/PCB_design_files | Miscellaneous KiCad  | kicad7 | 201 | 2 | 22 | 34 | 99 | 2_layer, analog, has_emc, has_gerbers |
 | awong-dev/pager | Miscellaneous KiCad  | kicad10 | 190 | 2 | 20 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| aws/iot-expresslink | Sensor boards / IoT | kicad6 | 74 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| aws/iot-expresslink | Sensor boards / IoT | kicad6 | 74 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | AX344/Metal-PCB-Business-cards | Miscellaneous KiCad  | mixed | 9 | 1 | 28 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | axello/kicad | Networking / radio / | mixed | 1603 | 4 | 20 | 40 | 97 | 4_layer, analog, has_emc, has_gerbers |
-| AxelVoitier/keebs | LED / display | mixed | 346 | 4 | 20 | 91 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| AxelVoitier/keebs | LED / display | mixed | 346 | 4 | 14 | 91 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | axiopaladin/BC660K-LTE-Breakout | USB / interface adap | kicad6 | 57 | - | 4 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | axoulc/hwboard-bike-computer | Miscellaneous KiCad  | mixed | 82 | 2 | 6 | 70 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | axoulc/hwboard-bike-computer@ac9e0e8 | Miscellaneous KiCad  | mixed | 106 | 2 | 8 | 78 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -968,7 +968,7 @@
 | ayham-1/cassandra | Networking / radio / | mixed | 87 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Aylo6061/PCBHotplate | USB / interface adap | mixed | 155 | 4 | 8 | 97 | 95 | 4_layer, analog, has_emc, has_gerbers |
 | Aylo6061/PCBHotplate@45ef3c3 | USB / interface adap | mixed | 171 | 4 | 10 | 92 | 99 | 4_layer, analog, has_emc, has_pcb |
-| ayoy/kicad-projects | Power / battery | kicad5 | 196 | 2 | 42 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| ayoy/kicad-projects | Power / battery | kicad5 | 196 | 2 | 41 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | Az154za/MPB | Power / battery | mixed | 32 | - | 38 | 40 | 32 | has_emc, has_pcb, has_spice, medium |
 | Az154za/NFC_Key_chain_pcb | Miscellaneous KiCad  | mixed | 5 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Az154za/Zigbee | Networking / radio / | mixed | 35 | 2 | 66 | 60 | 98 | 2_layer, has_emc, has_pcb, has_spice |
@@ -982,23 +982,23 @@
 | AzonInc/Doorman | LED / display | mixed | 90 | 4 | 30 | 76 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | azzamjhd/PID-position | Miscellaneous KiCad  | mixed | 29 | 2 | 42 | 40 | 91 | 2_layer, analog, has_emc, has_pcb |
 | b-wave/PROJECT-27 | Networking / radio / | mixed | 127 | 2 | 22 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
-| b1jam14/Projet-temps-reel | Miscellaneous KiCad  | mixed | 154 | 2 | 20 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
-| B1QUAD/spaceInvaderPCBBadge | LED / display | mixed | 17 | 2 | 28 | 100 | 100 | 2_layer, has_emc, has_pcb, mixed |
-| b1u3-22/LPED | Miscellaneous KiCad  | mixed | 95 | 4 | 13 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| B44ken/ria | Miscellaneous KiCad  | kicad10 | 131 | 4 | 48 | - | 34 | 4_layer, has_emc, has_pcb, hierarchical |
+| b1jam14/Projet-temps-reel | Miscellaneous KiCad  | mixed | 154 | 2 | 19 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
+| B1QUAD/spaceInvaderPCBBadge | LED / display | mixed | 17 | 2 | 26 | 100 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| b1u3-22/LPED | Miscellaneous KiCad  | mixed | 95 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| B44ken/ria | Miscellaneous KiCad  | kicad10 | 131 | 4 | 48 | - | 100 | 4_layer, has_emc, has_pcb, hierarchical |
 | BAbhiraman/Qynth | Miscellaneous KiCad  | mixed | 15 | - | 20 | 40 | 88 | has_emc, has_pcb, mixed, small |
 | bad-alloc-heavy-industries/SPIFlashProgrammer | Test equipment / deb | kicad6 | 128 | 4 | 13 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Badbird5907/PDSU | USB / interface adap | mixed | 175 | - | 1 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
+| Badbird5907/PDSU | USB / interface adap | mixed | 175 | - | 4 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | baden/dc-motor-driver-adapter | Motor controllers /  | mixed | 63 | 2 | 26 | 40 | 88 | 2_layer, analog, has_emc, has_pcb |
-| BadenLab/nTCscope | Miscellaneous KiCad  | mixed | 20 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| badgeteam/anotterwatchHW | Power / battery | mixed | 214 | 4 | 24 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| BadenLab/nTCscope | Miscellaneous KiCad  | mixed | 20 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| badgeteam/anotterwatchHW | Power / battery | mixed | 214 | 4 | 22 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | badgeteam/hdmi2mipi | Synthesizers / audio | mixed | 99 | 4 | 25 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | badgeteam/konsool-zero | Networking / radio / | mixed | 392 | 4 | 7 | 40 | 66 | 4_layer, analog, has_emc, has_pcb |
 | badnat/NuDotCalibrationSystem | Miscellaneous KiCad  | kicad7 | 28 | 2 | 28 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | bagnaram/my-keyboard | Keyboards | kicad6 | 156 | 2 | 39 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bahildebrand/soil-moisture-pcb | Sensor boards / IoT | mixed | 9 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Bakhul123/Kicad-Projects | Miscellaneous KiCad  | mixed | 8 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| BaktiyarBr/Rock_Controller | Sensor boards / IoT | mixed | 269 | 6 | 14 | 38 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
+| Bakhul123/Kicad-Projects | Miscellaneous KiCad  | mixed | 8 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| BaktiyarBr/Rock_Controller | Sensor boards / IoT | mixed | 269 | 6 | 13 | 38 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
 | balamutnypapcio/Wilus_MiniSumo | Motor controllers /  | mixed | 112 | 2 | 1 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | balazsgrill/pcb-relay-board-2 | Sensor boards / IoT | mixed | 45 | 2 | 21 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | balcer/lora-modul | Networking / radio / | kicad5 | 36 | 4 | 51 | 40 | 78 | 4_layer, has_emc, has_pcb, has_spice |
@@ -1012,7 +1012,7 @@
 | balkacer/custom-keyboard | Keyboards | kicad6 | 156 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | balmerdx/RLCMeterH750 | Test equipment / deb | mixed | 735 | 2 | 31 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | balthazar-space/Unifying-PCB | Miscellaneous KiCad  | mixed | 288 | 4 | 15 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| Bamelink/kicad-rfm95-breakout-board | Networking / radio / | kicad6 | 64 | 2 | 86 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Bamelink/kicad-rfm95-breakout-board | Networking / radio / | kicad6 | 64 | 2 | 88 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | banbatakumi/PCB_ruler | Miscellaneous KiCad  | mixed | 21 | 2 | 24 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | bandakkalokka/ParkingSystem-Hardware | Miscellaneous KiCad  | mixed | 45 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | banduccm/kp13 | Keyboards | kicad6 | 84 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -1023,7 +1023,7 @@
 | baochip/dabao | Miscellaneous KiCad  | mixed | 48 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | baoshi/JLink-SWD | Test equipment / deb | kicad5 | 16 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | barafael/airbox-pcb | Miscellaneous KiCad  | mixed | 22 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
-| barafael/attiny-programmer | Arduino recreations | mixed | 5 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| barafael/attiny-programmer | Arduino recreations | mixed | 5 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | barafael/stlink-converter | USB / interface adap | mixed | 6 | 2 | 32 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | barajasalfredo13/32.Channel.Amp | Synthesizers / audio | kicad7 | 24 | 8 | 27 | - | 84 | 8_layer, has_emc, has_gerbers, has_pcb |
 | baranovskiykonstantin/aquarium | Arduino recreations | mixed | 109 | 2 | 21 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1060,30 +1060,30 @@
 | BastaMasta/LumioV2_Hardware | Motor controllers /  | mixed | 79 | 2 | 39 | 40 | 31 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | BastaMasta/ShellDeck | Miscellaneous KiCad  | mixed | 8 | 2 | 31 | 40 | 89 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Bastardkb/Adafruit-KB2040-PCB | Keyboards | kicad6 | 45 | - | 0 | 40 | - | digital_interfaces, has_spice, kicad6, medium |
-| Bastardkb/adapter-blackpill | USB / interface adap | kicad6 | 28 | 2 | 84 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Bastardkb/adapter-blackpill | USB / interface adap | kicad6 | 28 | 2 | 81 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Bastardkb/argos-mouse | Keyboards | mixed | 42 | 2 | 63 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Bastardkb/argos-switches-pcb | Keyboards | mixed | 12 | 2 | 39 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| Bastardkb/Charybdis-EC11 | Keyboards | kicad6 | 20 | 2 | 28 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Bastardkb/Charybdis-nano-tent-glow | Keyboards | kicad6 | 38 | 2 | 33 | - | 95 | 2_layer, has_emc, has_pcb, kicad6 |
-| Bastardkb/Charybdis-PCB-thumbs | Keyboards | mixed | 22 | 2 | 36 | - | 100 | 2_layer, has_emc, has_pcb, medium |
-| Bastardkb/charybdis-pmw-3360-sensor-pcb | Sensor boards / IoT | mixed | 13 | 2 | 46 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Bastardkb/charybdis-pmw3610-breakout | USB / interface adap | kicad7 | 17 | 2 | 28 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Bastardkb/Charybdis-EC11 | Keyboards | kicad6 | 20 | 2 | 38 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Bastardkb/Charybdis-nano-tent-glow | Keyboards | kicad6 | 38 | 2 | 36 | - | 95 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/Charybdis-PCB-thumbs | Keyboards | mixed | 22 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, medium |
+| Bastardkb/charybdis-pmw-3360-sensor-pcb | Sensor boards / IoT | mixed | 13 | 2 | 44 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Bastardkb/charybdis-pmw3610-breakout | USB / interface adap | kicad7 | 17 | 2 | 40 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Bastardkb/Dactyl-Manuform-PCB-Plate | Keyboards | kicad6 | 79 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | Bastardkb/Dactyl-Manuform-PCB-Thumb-cluster | Keyboards | kicad6 | 11 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | Bastardkb/dactyl-pcb-single-col | Keyboards | kicad6 | 28 | 2 | 39 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| Bastardkb/Dilemma | Keyboards | mixed | 945 | 4 | 54 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Bastardkb/dilemma-cirque | Keyboards | kicad6 | 9 | 2 | 18 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
-| Bastardkb/Elite-C-holder | Keyboards | kicad6 | 32 | 2 | 54 | 40 | 96 | 2_layer, has_emc, has_pcb, kicad6 |
-| Bastardkb/holder_daughterboard | Keyboards | kicad6 | 12 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
-| Bastardkb/mcu-imprint-charybdis | Keyboards | kicad6 | 12 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/Dilemma | Keyboards | mixed | 945 | 4 | 53 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| Bastardkb/dilemma-cirque | Keyboards | kicad6 | 9 | 2 | 21 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/Elite-C-holder | Keyboards | kicad6 | 32 | 2 | 51 | 40 | 96 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/holder_daughterboard | Keyboards | kicad6 | 12 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/mcu-imprint-charybdis | Keyboards | kicad6 | 12 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | Bastardkb/PMW3360-pcb | Miscellaneous KiCad  | mixed | 21 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Bastardkb/Scylla-PCB-Plate | Keyboards | kicad6 | 93 | 2 | 40 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| Bastardkb/Scylla-PCB-thumb-cluster | Keyboards | mixed | 31 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| Bastardkb/Skeletyl-PCB-plate | Keyboards | kicad6 | 69 | 2 | 39 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| Bastardkb/splinktegrated | Keyboards | kicad7 | 55 | 2 | 64 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| Bastardkb/Scylla-PCB-Plate | Keyboards | kicad6 | 93 | 2 | 38 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
+| Bastardkb/Scylla-PCB-thumb-cluster | Keyboards | mixed | 31 | 2 | 27 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
+| Bastardkb/Skeletyl-PCB-plate | Keyboards | kicad6 | 69 | 2 | 36 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
+| Bastardkb/splinktegrated | Keyboards | kicad7 | 55 | 2 | 62 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Bastardkb/Splinky | Keyboards | kicad6 | 40 | 2 | 39 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Bastardkb/TBK-Mini-PCB-plate | Keyboards | kicad6 | 81 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Bastardkb/TBK-Mini-PCB-thumb-cluster | Keyboards | kicad6 | 18 | 2 | 36 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| Bastardkb/TBK-Mini-PCB-thumb-cluster | Keyboards | kicad6 | 18 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | bastian2001/LiPo-Charger-Hardware | Power / battery | mixed | 327 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | batteringramattack/batteringram | Miscellaneous KiCad  | mixed | 184 | 4 | 9 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | baxter-barlow/open-mmwave | Miscellaneous KiCad  | mixed | 680 | - | 0 | 40 | 100 | has_emc, has_pcb, hierarchical, large |
@@ -1106,14 +1106,14 @@
 | BEEB0SS/solus | Motor controllers /  | kicad7 | 16 | - | 0 | 40 | - | kicad7, power, small |
 | BeeEvolved/Bittyaxe | Miscellaneous KiCad  | mixed | 201 | 5 | 12 | 95 | 100 | 5_layer, has_emc, has_pcb, has_spice |
 | BeeEvolved/hashdisk | Miscellaneous KiCad  | mixed | 23 | 5 | 0 | 100 | 100 | 5_layer, has_emc, has_pcb, has_spice |
-| Beehive-Engineering/Minibadge-Displays | LED / display | mixed | 127 | 4 | 20 | 33 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| Beehive-Engineering/Minibadge-Displays | LED / display | mixed | 127 | 4 | 19 | 33 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | beekeeb/4p-to-12p-trackpad-i2c | Keyboards | kicad6 | 3 | 2 | 26 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | beekeeb/piantor | Keyboards | kicad6 | 66 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | begemotv2718/attiny_i2c_registers | Miscellaneous KiCad  | kicad5 | 14 | 1 | 26 | 40 | 100 | 1_layer, has_emc, has_pcb, kicad5 |
 | BehrensG/ADC7177M1 | ADC / DAC / measurem | mixed | 1183 | 6 | 7 | 40 | 88 | 6_layer, analog, digital_interfaces, has_emc |
 | BehrensG/ETH1SBATT12 | Networking / radio / | mixed | 258 | - | 8 | 40 | 56 | analog, digital_interfaces, has_emc, has_pcb |
 | bejaouihamza/https-github.com-bejaouihamza-IR-Interruption-Detector | Miscellaneous KiCad  | mixed | 75 | 1 | 58 | 40 | 97 | 1_layer, has_emc, has_gerbers, has_pcb |
-| BelaPlatform/bela-hardware | Synthesizers / audio | mixed | 1658 | 4 | 13 | 44 | 95 | 4_layer, analog, has_emc, has_gerbers |
+| BelaPlatform/bela-hardware | Synthesizers / audio | mixed | 1658 | 4 | 12 | 44 | 95 | 4_layer, analog, has_emc, has_gerbers |
 | BelaPlatform/embelashed-hardware | Miscellaneous KiCad  | mixed | 31 | 2 | 12 | - | 96 | 2_layer, has_emc, has_pcb, hierarchical |
 | belimawr/ESP-01-Programmer | Arduino recreations | mixed | 9 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | bellolongart/google-home-esp | ESP32 | mixed | 7 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, mixed |
@@ -1143,13 +1143,13 @@
 | benmcevoy/xbox360-c64 | Retro computing | mixed | 12 | 2 | 26 | 13 | 95 | 2_layer, analog, has_emc, has_gerbers |
 | BenMullikin/DodgeSeniorDesignProject2025 | Miscellaneous KiCad  | mixed | 110 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | bennoah1216/keyboard-pcb | Keyboards | mixed | 243 | 2 | 20 | 20 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| benoit-lacroix/server-case-fan-regulator | Arduino recreations | mixed | 7 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| benoit-lacroix/server-case-fan-regulator | Arduino recreations | mixed | 7 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | BenRGH/Beurorack | Synthesizers / audio | kicad7 | 61 | - | 14 | 40 | 68 | analog, has_emc, has_pcb, has_spice |
 | BenRoe/atmega328p-standalone-board | Arduino recreations | mixed | 33 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BenSchZA/decawave-trilateration-hardware | Miscellaneous KiCad  | kicad5 | 106 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| benson-z/KB60 | Keyboards | mixed | 131 | 2 | 32 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| benson-z/KB60 | Keyboards | mixed | 131 | 2 | 34 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BenSYZ/blog | Miscellaneous KiCad  | kicad7 | 145 | - | 0 | - | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| bentwire/tube-amp-circuits | Synthesizers / audio | mixed | 49 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| bentwire/tube-amp-circuits | Synthesizers / audio | mixed | 49 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bentwire/USB-C-FUSB302-PI | RP2040 / Raspberry P | kicad7 | 126 | 4 | 18 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | benvonhandorf/minstro | Synthesizers / audio | mixed | 561 | 4 | 4 | 38 | 99 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | BenWilky/USB-C_PD | USB / interface adap | mixed | 3 | - | 32 | 40 | 77 | has_emc, has_pcb, mixed, small |
@@ -1180,8 +1180,8 @@
 | bicknell/DCC-Mobile-Decoder | Miscellaneous KiCad  | kicad6 | 309 | 4 | 28 | 72 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | bigbass1997/PICTAS | Miscellaneous KiCad  | mixed | 122 | 2 | 31 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | BigBrain244466666/BalanceBot | Motor controllers /  | mixed | 35 | 2 | 0 | 40 | 100 | 2_layer, has_pcb, hierarchical, medium |
-| BiggiePete/RTLS_VIC | Sensor boards / IoT | mixed | 92 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| BiggiePete/WateryWrist | LED / display | mixed | 405 | 3 | 40 | 40 | 97 | 3_layer, has_emc, has_pcb, has_spice |
+| BiggiePete/RTLS_VIC | Sensor boards / IoT | mixed | 92 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| BiggiePete/WateryWrist | LED / display | mixed | 405 | 3 | 39 | 40 | 97 | 3_layer, has_emc, has_pcb, has_spice |
 | BigMasterFLu/charlie-s-mouse | Power / battery | mixed | 31 | - | 2 | 55 | 100 | has_emc, has_pcb, has_spice, medium |
 | bijan-dev/KiCad-3PDT-PCB-project | Synthesizers / audio | mixed | 7 | 2 | 22 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bill-chamal/Vault-Security-System | Arduino recreations | mixed | 27 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1210,7 +1210,7 @@
 | bitcraze/crazyflie2-exp-template-electronics | Miscellaneous KiCad  | kicad5 | 3 | - | 14 | - | 0 | has_emc, has_pcb, kicad5, legacy_schematic |
 | bitfieldaudio/otto-hardware | LED / display | mixed | 2317 | 4 | 12 | 99 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | BitKnitting/LadyBugShield | ADC / DAC / measurem | kicad5 | 188 | 2 | 6 | 36 | 100 | 2_layer, analog, has_emc, has_pcb |
-| bitomaxsp/rca-wv98c | Miscellaneous KiCad  | mixed | 124 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| bitomaxsp/rca-wv98c | Miscellaneous KiCad  | mixed | 124 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | bitomaxsp/UNOvx | Arduino recreations | mixed | 37 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | bitraf/bitraf-hydroponics | Miscellaneous KiCad  | kicad5 | 148 | 2 | 39 | 64 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | Bitraxis/KiCAD | Synthesizers / audio | mixed | 239 | 2 | 17 | 30 | 94 | 2_layer, analog, has_emc, has_gerbers |
@@ -1220,14 +1220,14 @@
 | bkp0515/Buzzer-Box | Miscellaneous KiCad  | mixed | 61 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bkshepherd/DaisySeedProjects | LED / display | kicad7 | 400 | 4 | 8 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | bkuhn4/e-ink-picture-frame | Power / battery | mixed | 165 | - | 3 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| bkw777/aDIPters | Retro computing | mixed | 66 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| bkw777/REX_Classic | Miscellaneous KiCad  | mixed | 72 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| bkw777/aDIPters | Retro computing | mixed | 66 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| bkw777/REX_Classic | Miscellaneous KiCad  | mixed | 72 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | bl433/flow-control | Miscellaneous KiCad  | mixed | 115 | 2 | 4 | 40 | 78 | 2_layer, has_emc, has_gerbers, has_pcb |
-| BlaatSchaapCode/party_hat_kicad | Power / battery | mixed | 62 | 2 | 11 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| BlaatSchaapCode/party_hat_kicad | Power / battery | mixed | 62 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Black-FX/RP2040_Mouse_KiCAD | RP2040 / Raspberry P | kicad7 | 80 | 2 | 14 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | blackbit42/MAUreene_8226 | Miscellaneous KiCad  | kicad6 | 114 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Blackcastus/ESP32_A7670 | ESP32 | kicad7 | 378 | 2 | 10 | 49 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| blackforestdev/datum-eda | Miscellaneous KiCad  | kicad7 | 15 | 2 | 0 | 0 | 67 | 2_layer, has_emc, has_pcb, hierarchical |
+| blackforestdev/datum-eda | Miscellaneous KiCad  | kicad7 | 15 | 2 | 1 | 0 | 67 | 2_layer, has_emc, has_pcb, hierarchical |
 | blackjetrock/pico-rom-emulator | RP2040 / Raspberry P | mixed | 21 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | blafr103/pico-numpad | Miscellaneous KiCad  | kicad10 | 226 | 2 | 8 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | blark/rt65b_power_module | Miscellaneous KiCad  | mixed | 9 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1258,21 +1258,21 @@
 | bluerobotics/ping-dev-kit | Networking / radio / | mixed | 1795 | 8 | 4 | 40 | 100 | 8_layer, analog, digital_interfaces, has_emc |
 | bluerobotics/ping-dev-kit@a95dde0 | Networking / radio / | mixed | 1833 | 8 | 4 | 40 | 100 | 8_layer, analog, digital_interfaces, has_emc |
 | bluesatunsw/owr-502 | Motor controllers /  | mixed | 2326 | 6 | 13 | 40 | 99 | 6_layer, analog, digital_interfaces, has_emc |
-| bluesatunsw/rocketry-datasat | CubeSat / aerospace | kicad6 | 92 | 2 | 15 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
+| bluesatunsw/rocketry-datasat | CubeSat / aerospace | kicad6 | 92 | 2 | 16 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bluesatunsw/satellite | CubeSat / aerospace | mixed | 56 | 2 | 23 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | blurpy/esp32-pcb-bitraf | ESP32 | kicad6 | 23 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | blus-audio/hardware | Networking / radio / | mixed | 580 | 4 | 12 | 73 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | bluthen/exposure_timing | Miscellaneous KiCad  | mixed | 24 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
 | bm6t/Sememsterprojekt-grundl-ggende-styring-af-robotter | Sensor boards / IoT | mixed | 431 | 4 | 10 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| bmo/tuning-knob-pcboard | STM32 | mixed | 25 | 2 | 34 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| bmo/tuning-knob-pcboard | STM32 | mixed | 25 | 2 | 32 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bnahill/clock | Miscellaneous KiCad  | kicad5 | 17 | 2 | 36 | 13 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BNoteris/GoG | Networking / radio / | mixed | 230 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | boanjo/poseidon | Miscellaneous KiCad  | kicad5 | 17 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Board-Folk/CPC464-2MINI | Retro computing | mixed | 1621 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Board-Folk/MegaCD-Main-BD | Retro computing | mixed | 454 | 4 | 93 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Board-Folk/MegaCD-Main-BD | Retro computing | mixed | 454 | 4 | 91 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Board-Folk/NeoGeoAES-3.5 | Miscellaneous KiCad  | kicad7 | 646 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Board-Folk/NeoGeoAES-3.5@75ef966 | Miscellaneous KiCad  | kicad10 | 646 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| Board-Folk/Neptune | Retro computing | mixed | 772 | 4 | 11 | 57 | 85 | 4_layer, analog, has_emc, has_gerbers |
+| Board-Folk/Neptune | Retro computing | mixed | 772 | 4 | 12 | 57 | 85 | 4_layer, analog, has_emc, has_gerbers |
 | Board-Folk/Oric-Remix | Synthesizers / audio | mixed | 299 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Board-Folk/PC-Engine | Miscellaneous KiCad  | kicad7 | 247 | 2 | 14 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Boardoza/Boardoza_TPiS_1T_1386_Non_Contact_Temperature_Sensor_Breakout_Board | USB / interface adap | mixed | 18 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1281,21 +1281,21 @@
 | bob-mccarthy/reusable-puzzle | Miscellaneous KiCad  | mixed | 24 | 2 | 14 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bob10042/-State-Variable-Oscillator-with-Frequency-control-by-MDAC. | Synthesizers / audio | mixed | 366 | - | 0 | 0 | - | analog, has_spice, hierarchical, large |
 | bobboteck/GP2Y0D8xxZ0F | Sensor boards / IoT | kicad5 | 9 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| bobbycar-graz/Bobbycar-FOC-hardware | Motor controllers /  | mixed | 536 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| bobbycar-graz/Bobbycar-FOC-hardware | Motor controllers /  | mixed | 536 | 2 | 7 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | bobbycar-reinvented/bobbycar-boardcomputer-reinvented | Arduino recreations | kicad7 | 163 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | BoBoBaSs84/KiCad.Projects | Miscellaneous KiCad  | kicad7 | 16 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| bocabob/LCC-RPi-Pico-Board | RP2040 / Raspberry P | mixed | 181 | 4 | 52 | 84 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| bocabob/LCC-RPi-Pico-Board | RP2040 / Raspberry P | mixed | 181 | 4 | 54 | 84 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | bodgit/A1200-HxC | Retro computing | mixed | 8 | 1 | 26 | - | 88 | 1_layer, has_emc, has_gerbers, has_pcb |
 | BodhiDavis/reef_runners_circuitry | Miscellaneous KiCad  | mixed | 46 | - | 8 | 40 | 75 | has_emc, has_pcb, has_spice, hierarchical |
 | boernerc20/jukebox | ESP32 | mixed | 104 | - | 6 | 34 | 41 | has_emc, has_pcb, has_spice, hierarchical |
 | boert/16M2164-Ersatz | Miscellaneous KiCad  | kicad7 | 40 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| boert/JU-TE-Computer | Miscellaneous KiCad  | mixed | 1325 | 2 | 13 | 38 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| boert/JU-TE-Computer | Miscellaneous KiCad  | mixed | 1325 | 2 | 12 | 38 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | boert/KC85__M037_segmented_ROM | Retro computing | mixed | 51 | 2 | 16 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| boert/KC85__M062.2 | Retro computing | mixed | 72 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| boert/KC85__M062.2 | Retro computing | mixed | 72 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | boert/Melodieklingel | Retro computing | kicad6 | 47 | 2 | 30 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bohlebots/soccer | Miscellaneous KiCad  | mixed | 133 | 2 | 58 | 40 | 98 | 2_layer, has_emc, has_pcb, hierarchical |
-| BoltzRnD/NYSM2_Open_Stepper_Standard | Motor controllers /  | mixed | 19 | 2 | 22 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| bombarie/jaha-koo-eel | Motor controllers /  | mixed | 200 | 4 | 29 | 40 | 73 | 4_layer, has_emc, has_pcb, has_spice |
+| BoltzRnD/NYSM2_Open_Stepper_Standard | Motor controllers /  | mixed | 19 | 2 | 31 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| bombarie/jaha-koo-eel | Motor controllers /  | mixed | 200 | 4 | 28 | 40 | 73 | 4_layer, has_emc, has_pcb, has_spice |
 | bombarie/TENS-Transcendance | Arduino recreations | kicad6 | 92 | 2 | 82 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | bondus/KlipperToolboard | Motor controllers /  | mixed | 740 | 4 | 52 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Bonemind/RSMP | Keyboards | kicad7 | 25 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
@@ -1309,7 +1309,7 @@
 | BornaBiro/Laptop-LCD-STM32 | STM32 | mixed | 3 | 1 | 26 | - | 100 | 1_layer, has_emc, has_pcb, mixed |
 | bornhack/badge2023 | LED / display | kicad7 | 157 | 2 | 14 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | bornhack/badge2024 | LED / display | mixed | 114 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| borzeman/PzbElectronics | ADC / DAC / measurem | mixed | 4096 | 3 | 4 | 40 | 100 | 3_layer, analog, has_emc, has_pcb |
+| borzeman/PzbElectronics | ADC / DAC / measurem | mixed | 4096 | 3 | 5 | 40 | 100 | 3_layer, analog, has_emc, has_pcb |
 | boscoverysat/bsat.sat.pruebas_de_integracion | Power / battery | kicad5 | 22 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | botanicfields/BF-017 | Miscellaneous KiCad  | mixed | 62 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | botanicfields/kicad | LED / display | mixed | 138 | 2 | 45 | 40 | 75 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1320,9 +1320,9 @@
 | BotPyke/Electiva-Mecatronica | Networking / radio / | mixed | 21 | 2 | 30 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | Bouni/WifiPowerbutton | ESP32 | kicad7 | 16 | 2 | 94 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | bowoekren/MechanicalKeyboard-KiCad-Template | Keyboards | kicad5 | 19 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
-| BoySanic/sanic-cpu-32 | Miscellaneous KiCad  | mixed | 34 | 4 | 10 | 67 | 85 | 4_layer, has_emc, has_pcb, hierarchical |
+| BoySanic/sanic-cpu-32 | Miscellaneous KiCad  | mixed | 34 | 4 | 9 | 64 | 85 | 4_layer, has_emc, has_pcb, hierarchical |
 | bpmine/minou_uino | Miscellaneous KiCad  | mixed | 290 | 2 | 28 | 48 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| bquangDinh/telemetry-board-rework | Miscellaneous KiCad  | mixed | 244 | 4 | 17 | 74 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| bquangDinh/telemetry-board-rework | Miscellaneous KiCad  | mixed | 244 | 4 | 20 | 74 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | bradgrantham/m68k-leftovers | Miscellaneous KiCad  | mixed | 230 | 4 | 6 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | bradyte/minimax | Miscellaneous KiCad  | mixed | 116 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | brainelectronics/pcba_helper | Miscellaneous KiCad  | kicad6 | 4 | - | 0 | - | - | kicad6, small |
@@ -1339,7 +1339,7 @@
 | brainstorm/pinha_lora_gateway | Networking / radio / | mixed | 69 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Brammert42/EPKeychain | RP2040 / Raspberry P | mixed | 516 | 2 | 10 | 79 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Brandon2255p/ESP3D-Ramps-Board | ESP32 | kicad5 | 6 | 1 | 26 | 40 | 83 | 1_layer, has_emc, has_pcb, kicad5 |
-| brandonbraun653/HollyJolly | LED / display | mixed | 104 | 4 | 20 | 100 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| brandonbraun653/HollyJolly | LED / display | mixed | 104 | 4 | 18 | 100 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | brandonbraun653/Ichnaea | Motor controllers /  | mixed | 1564 | 4 | 8 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | brandonbraun653/OrbitESC | Motor controllers /  | mixed | 750 | 6 | 7 | 37 | 99 | 6_layer, analog, digital_interfaces, has_emc |
 | brandonbraun653/OrbitESC@02413c6 | Motor controllers /  | mixed | 760 | 6 | 6 | 37 | 99 | 6_layer, analog, digital_interfaces, has_emc |
@@ -1353,28 +1353,28 @@
 | breadboardbasics/Lucid | Miscellaneous KiCad  | kicad5 | 41 | 2 | 69 | 6 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Breezedude/breezedudeWindSensor | Sensor boards / IoT | mixed | 50 | 2 | 50 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
 | brendose/lora_radio_lp | Networking / radio / | mixed | 297 | - | 1 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
-| brenocq/bldc-motor | Motor controllers /  | mixed | 165 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| brenocq/bldc-motor | Motor controllers /  | mixed | 165 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | BrentSeidel/Circuits | Miscellaneous KiCad  | kicad7 | 48 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | brenulevi/Gravitum | Miscellaneous KiCad  | kicad10 | 6 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| brer-rabbit/zoxnoxious | ADC / DAC / measurem | mixed | 1635 | 4 | 18 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
+| brer-rabbit/zoxnoxious | ADC / DAC / measurem | mixed | 1635 | 4 | 17 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
 | bretbouchard/kicad_builder | Miscellaneous KiCad  | mixed | 0 | - | 0 | - | 100 | has_pcb, hierarchical, mixed, small |
-| brettdottech/info-orbs | ESP32 | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| brettdottech/info-orbs | ESP32 | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | BrettHallen/Atari | Retro computing | mixed | 31 | 2 | 13 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | BrettHallen/Conversion_Boards | Miscellaneous KiCad  | mixed | 78 | 2 | 23 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BrettHallen/Sinclair | Keyboards | mixed | 411 | 2 | 21 | 46 | 89 | 2_layer, has_emc, has_pcb, has_spice |
-| BrettZolstick/MicroKey8 | Miscellaneous KiCad  | kicad10 | 26 | 2 | 22 | 40 | 27 | 2_layer, has_emc, has_gerbers, has_pcb |
+| BrettZolstick/MicroKey8 | Miscellaneous KiCad  | kicad10 | 26 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BrianLeishman/jrgbwww24 | ESP32 | mixed | 31 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BrianPeek/EPROMEmu | Arduino recreations | mixed | 12 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | BrianSidebotham/android-dash | Miscellaneous KiCad  | kicad5 | 8 | - | 14 | 0 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | briantate/D21SequansAdapterBoard | USB / interface adap | mixed | 22 | 4 | 27 | - | 100 | 4_layer, has_emc, has_pcb, medium |
 | brianwalczak/ir-led-board | RP2040 / Raspberry P | mixed | 45 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| brico-labs/Raptor | Motor controllers /  | kicad5 | 25 | 2 | 24 | 40 | 71 | 2_layer, has_emc, has_gerbers, has_pcb |
+| brico-labs/Raptor | Motor controllers /  | kicad5 | 25 | 2 | 22 | 40 | 71 | 2_layer, has_emc, has_gerbers, has_pcb |
 | brightcloudy/kicad-pcbs | Miscellaneous KiCad  | kicad5 | 76 | 4 | 12 | 40 | 97 | 4_layer, analog, has_emc, has_gerbers |
 | brimgit/MacroPad-Serial-To-Macros-GUI | LED / display | mixed | 65 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | briskspirit/Sisu_SSE-9 | Miscellaneous KiCad  | kicad10 | 573 | 6 | 16 | 43 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
 | Broitsliterallyme/Omni | Miscellaneous KiCad  | mixed | 15 | 1 | 20 | 40 | 96 | 1_layer, has_emc, has_pcb, hierarchical |
 | broncoracing/cell-tap-pcb | Miscellaneous KiCad  | kicad7 | 205 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| BroncoSpace-Lab/CADENCE | CubeSat / aerospace | mixed | 299 | 4 | 13 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| BroncoSpace-Lab/CADENCE | CubeSat / aerospace | mixed | 299 | 4 | 12 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | Broosky/7Driver | Arduino recreations | mixed | 28 | - | 2 | 16 | 100 | has_emc, has_pcb, medium, mixed |
 | Broosky/7Driver@c7e30b8 | Arduino recreations | mixed | 28 | - | 2 | 16 | 100 | has_emc, has_pcb, medium, mixed |
 | Broosky/Patchworks | Arduino recreations | mixed | 63 | - | 2 | 7 | 100 | has_emc, has_pcb, has_spice, medium |
@@ -1405,9 +1405,9 @@
 | bruceWayne-2005/braille_to_text | Miscellaneous KiCad  | mixed | 14 | 1 | 34 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | bruj0/BFK9000 | Keyboards | mixed | 309 | 2 | 16 | - | 56 | 2_layer, has_emc, has_gerbers, has_pcb |
 | brunob45/megaduino | Miscellaneous KiCad  | mixed | 87 | 2 | 45 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| bryanbendall/Brytec_InputModuleRev2 | Miscellaneous KiCad  | kicad7 | 148 | 4 | 11 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| bryanbendall/Brytec_InputModuleRev2 | Miscellaneous KiCad  | kicad7 | 148 | 4 | 8 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | bryanbendall/Brytec_PowerModuleRev5 | LED / display | kicad7 | 268 | 4 | 8 | 42 | 89 | 4_layer, analog, digital_interfaces, has_emc |
-| bryanbendall/Brytec_SwitchPanelRev1 | Miscellaneous KiCad  | kicad7 | 102 | 4 | 10 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| bryanbendall/Brytec_SwitchPanelRev1 | Miscellaneous KiCad  | kicad7 | 102 | 4 | 8 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | BryanGuan24/Custom-Keyboard-Project | Keyboards | mixed | 24 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bsakatu/split_EC | Keyboards | mixed | 54 | 2 | 27 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
 | bschan9228/Haji-board | Keyboards | kicad6 | 60 | 2 | 57 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1416,8 +1416,8 @@
 | bschwind/tsl4531-module | Miscellaneous KiCad  | kicad5 | 2 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | bsidesorlando/2023-badge | LED / display | kicad7 | 8 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, kicad7 |
 | bsikar/ra8p1-ereader-kicad | Miscellaneous KiCad  | mixed | 1559 | - | 1 | 57 | 100 | analog, has_emc, has_pcb, has_spice |
-| bson/stm32simh | STM32 | mixed | 192 | 4 | 11 | 76 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| bson/stm32simh@cf1fb50 | STM32 | kicad10 | 192 | 4 | 10 | 76 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| bson/stm32simh | STM32 | mixed | 192 | 4 | 10 | 76 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| bson/stm32simh@cf1fb50 | STM32 | kicad10 | 192 | 4 | 9 | 76 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | btb/80ColumnCard | Retro computing | kicad6 | 77 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | btb/DiskII | Miscellaneous KiCad  | kicad7 | 36 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | btb/Telcon-Ambassador | Miscellaneous KiCad  | mixed | 628 | 2 | 8 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1428,7 +1428,7 @@
 | buganini/Kikakuka | CubeSat / aerospace | mixed | 10 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Bugee03/JumpAnalyzer | Miscellaneous KiCad  | mixed | 10 | - | 2 | 27 | 100 | has_emc, has_pcb, mixed, small |
 | bugg-resources/bugg-hardware-led | Miscellaneous KiCad  | mixed | 100 | 6 | 29 | - | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
-| buildbotics/bbctrl-pcb-new | Miscellaneous KiCad  | kicad7 | 507 | 4 | 10 | 43 | 100 | 4_layer, analog, has_emc, has_pcb |
+| buildbotics/bbctrl-pcb-new | Miscellaneous KiCad  | kicad7 | 507 | 4 | 11 | 43 | 100 | 4_layer, analog, has_emc, has_pcb |
 | Builder68/OpenEarlyMacsRAMexpansion | Miscellaneous KiCad  | mixed | 108 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | BUILDS-/liquidpixel | LED / display | kicad5 | 4 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Bulion/MIDI2PWMv2_KiCAD | Miscellaneous KiCad  | mixed | 485 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -1438,14 +1438,14 @@
 | bullestock/lasersaur | LED / display | mixed | 472 | 4 | 13 | 34 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | bullestock/ledpoles | Miscellaneous KiCad  | kicad5 | 15 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | bumcone/pinball_trough_transmitter.A-18617 | Miscellaneous KiCad  | mixed | 8 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| Bunny350/Non-motion-MCU | RP2040 / Raspberry P | mixed | 20 | 2 | 27 | - | 100 | 2_layer, has_emc, has_pcb, medium |
-| BUNPC/NN22-Technical-Documents | Miscellaneous KiCad  | mixed | 241 | 4 | 21 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| BUNPC/NN24_25-Hardware-Firmware | Miscellaneous KiCad  | mixed | 127 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Bunny350/Non-motion-MCU | RP2040 / Raspberry P | mixed | 20 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, medium |
+| BUNPC/NN22-Technical-Documents | Miscellaneous KiCad  | mixed | 241 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| BUNPC/NN24_25-Hardware-Firmware | Miscellaneous KiCad  | mixed | 127 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | buq2/audible_altimeter | Power / battery | kicad5 | 115 | 2 | 8 | 40 | 92 | 2_layer, has_emc, has_pcb, has_spice |
 | burgrp/hw-SSR8A | ESP32 | kicad7 | 50 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | buserror/rf_bridge | Arduino recreations | kicad5 | 16 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Busso04/arduino | Arduino recreations | kicad7 | 14 | - | 2 | 40 | 100 | has_emc, has_pcb, kicad7, small |
-| butchwarns/4201_multiples | Synthesizers / audio | kicad6 | 96 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| butchwarns/4201_multiples | Synthesizers / audio | kicad6 | 96 | 2 | 17 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | butchwarns/Eurorack_Bus_Board | Synthesizers / audio | kicad6 | 44 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | butchwarns/Eurorack_PSU | Synthesizers / audio | kicad6 | 55 | 2 | 36 | 40 | 84 | 2_layer, has_emc, has_pcb, has_spice |
 | butterstick-fpga/butterstick-hardware | Networking / radio / | mixed | 1577 | 8 | 6 | 40 | 100 | 8_layer, digital_interfaces, has_emc, has_pcb |
@@ -1460,11 +1460,11 @@
 | byrantech/byrandev | Keyboards | kicad7 | 65 | 3 | 68 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | byrantech/chua-circuit | Miscellaneous KiCad  | kicad8 | 18 | - | 14 | 0 | 18 | analog, has_emc, has_pcb, has_spice |
 | byronlcollier/gbs-8200-interface | Miscellaneous KiCad  | mixed | 11 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| bytesizedengineering/PCB-tile-based-game | LED / display | mixed | 197 | 2 | 16 | 40 | 82 | 2_layer, has_emc, has_gerbers, has_pcb |
+| bytesizedengineering/PCB-tile-based-game | LED / display | mixed | 197 | 2 | 19 | 40 | 82 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ByteWelder/Decktility | Miscellaneous KiCad  | kicad7 | 6 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | byui-formula-hybrid/legacy-Electrical-Schemetics | Miscellaneous KiCad  | kicad7 | 433 | - | 1 | 27 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | byungyoonc/keyboard-unibody-split | Keyboards | kicad6 | 103 | 2 | 74 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
-| byungyoonc/TrueStrike42 | Keyboards | mixed | 154 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| byungyoonc/TrueStrike42 | Keyboards | mixed | 154 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | c-/weeSpindel | Miscellaneous KiCad  | mixed | 22 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | c-base/db-fallblattanzeige | Miscellaneous KiCad  | kicad5 | 46 | 2 | 16 | 15 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | c-base/flashgordon | Miscellaneous KiCad  | kicad5 | 26 | - | 40 | 40 | 61 | has_emc, has_pcb, has_spice, kicad5 |
@@ -1485,7 +1485,7 @@
 | CabrilloRoboticsClub/LazerSharkCM5Carrier | SBCs / carrier board | mixed | 166 | 6 | 7 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_gerbers |
 | cactorium/UCFBrainStuff | Miscellaneous KiCad  | kicad5 | 86 | 2 | 18 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | caesarakalaeii/ir_racecar | Miscellaneous KiCad  | kicad6 | 20 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| caffeinated-labs/Caffeinated-AFTONSPARV | Miscellaneous KiCad  | kicad7 | 35 | 5 | 62 | 40 | 100 | 5_layer, has_emc, has_pcb, has_spice |
+| caffeinated-labs/Caffeinated-AFTONSPARV | Miscellaneous KiCad  | kicad7 | 35 | 5 | 58 | 40 | 100 | 5_layer, has_emc, has_pcb, has_spice |
 | cafger83/Intersil-6960-sampler-mini | Miscellaneous KiCad  | mixed | 261 | 4 | 16 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | CagriCatik/STM32-HW-Design-with-KiCAD | STM32 | mixed | 16 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, mixed |
 | CaileanMParker/VOLF | Miscellaneous KiCad  | mixed | 33 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -1503,38 +1503,38 @@
 | calphool/JMR-800 | Miscellaneous KiCad  | mixed | 84 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | CalSol/calsol-hw-libs | LED / display | mixed | 127 | - | 12 | 40 | 61 | has_emc, has_pcb, has_spice, hierarchical |
 | calvin-mcd/Infernum-HS | Keyboards | mixed | 399 | 2 | 26 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
-| calvin-mcd/toprevan | Keyboards | mixed | 288 | 4 | 18 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| calvin-mcd/toprevan | Keyboards | mixed | 288 | 4 | 17 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | calvin-mcd/vdf-fullsized-keybored | Keyboards | mixed | 559 | 2 | 33 | 50 | 98 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | camelone49/HishBoard_v1 | Keyboards | mixed | 810 | 4 | 10 | 56 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | CameronBrooks11/PC104-Standard-KiCad | Miscellaneous KiCad  | kicad7 | 4 | 4 | 4 | - | 96 | 4_layer, has_emc, has_pcb, kicad7 |
-| camielverdult/PintApple_PCB | Power / battery | kicad6 | 41 | 2 | 45 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| camielverdult/PintApple_PCB | Power / battery | kicad6 | 41 | 2 | 48 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | camiha/adelie | Keyboards | mixed | 501 | 2 | 16 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CamilleRojas/Carte_Wifi | Networking / radio / | mixed | 97 | 2 | 32 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | campidelli/kicad | Miscellaneous KiCad  | mixed | 25 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| camrbuss/pinci | Keyboards | kicad6 | 29 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| camrbuss/pinci | Keyboards | kicad6 | 29 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | CamSP/cerradura-electronica | Miscellaneous KiCad  | mixed | 82 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | camstillo/Trail_Camera_v1 | Motor controllers /  | kicad7 | 199 | 4 | 5 | 40 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Camsu04/Camila_Fernandez_Microcontroladores_2025_20230111 | Retro computing | mixed | 81 | 2 | 4 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | canardos/bluetooth-wall-player | STM32 | kicad7 | 62 | 2 | 78 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CandyGumdrop/keyswitch-tester | Keyboards | mixed | 14 | 2 | 28 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | candykingdom/firefly2 | LED / display | mixed | 661 | 4 | 44 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
-| candykingdom/firefly2@081164e | LED / display | mixed | 666 | 4 | 43 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| candykingdom/firefly2@081164e | LED / display | mixed | 666 | 4 | 42 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | CanGulmez/EV-Control-System | SBCs / carrier board | mixed | 31 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Cannonball2134/MiniWear | Smartwatches / weara | kicad5 | 9 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cansat-ptl/cubesat-boards | CubeSat / aerospace | mixed | 871 | 4 | 12 | 40 | 82 | 4_layer, analog, digital_interfaces, has_emc |
 | CapableRobot/capable_jetson_carrier | Networking / radio / | kicad6 | 783 | 6 | 10 | 63 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
 | CapaDIY/1979-MINI-GAN-PET-103 | Synthesizers / audio | mixed | 187 | 1 | 19 | 40 | 99 | 1_layer, analog, has_emc, has_pcb |
 | Capibator/hardware | Power / battery | mixed | 313 | 2 | 19 | 35 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| CapnKernel/openkayo | Networking / radio / | kicad7 | 162 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| CapnKernel/openkayo | Networking / radio / | kicad7 | 162 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | capogreco/iso_40 | Keyboards | mixed | 99 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CaptainJaja/Projet_CDF_PAMI_1A | Motor controllers /  | mixed | 50 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | car-hacking-village/DC31_CHV_Badge_Board | LED / display | mixed | 134 | 2 | 33 | 45 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| car-hacking-village/DC32_CHV_Badge_Board | LED / display | mixed | 186 | 4 | 60 | 45 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| car-hacking-village/DC32_CHV_Badge_Board | LED / display | mixed | 186 | 4 | 38 | 45 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | car-kaboomer/ravine | Keyboards | mixed | 179 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | CarAI-FIAP/PCB | Miscellaneous KiCad  | kicad7 | 74 | 2 | 40 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CarbonLattice/test-pcb | Keyboards | mixed | 26 | 2 | 16 | 40 | 88 | 2_layer, has_emc, has_pcb, hierarchical |
 | cardonabits/haxo-hw | Synthesizers / audio | kicad7 | 82 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| carebare47/modular-synth | Synthesizers / audio | mixed | 47 | 2 | 51 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
+| carebare47/modular-synth | Synthesizers / audio | mixed | 47 | 2 | 51 | 40 | 97 | 2_layer, analog, has_emc, has_gerbers |
 | carlansell94/ds4-ext-charger | USB / interface adap | mixed | 10 | 2 | 29 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | carlansell94/wii-u-usb-c-board | USB / interface adap | kicad7 | 11 | 2 | 8 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | CarletonURocketry/hybrid-valve-board | Motor controllers /  | mixed | 52 | 2 | 48 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1545,8 +1545,8 @@
 | CarlRaymond/AnnaxFlipdotDriver | LED / display | kicad5 | 184 | 2 | 86 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | carmamo/Avionics-FYCUS | CubeSat / aerospace | mixed | 279 | 4 | 4 | 84 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | carmisergio/denon-preout-mod | Arduino recreations | mixed | 140 | 2 | 32 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
-| carolparedesf/arroyo-mburicao-estacion-lluvia | ESP32 | mixed | 129 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| carr-james/quad-vca-mixer | Synthesizers / audio | mixed | 238 | 4 | 15 | 40 | 75 | 4_layer, analog, has_emc, has_pcb |
+| carolparedesf/arroyo-mburicao-estacion-lluvia | ESP32 | mixed | 129 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| carr-james/quad-vca-mixer | Synthesizers / audio | mixed | 238 | 4 | 16 | 40 | 75 | 4_layer, analog, has_emc, has_pcb |
 | carrizo93/micarrizo-pad | Keyboards | mixed | 20 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | carrotIndustries/pluto | LED / display | kicad5 | 30 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Casandro/time-marker | Miscellaneous KiCad  | mixed | 77 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1568,7 +1568,7 @@
 | cbr/EQ-lips-schematic | Synthesizers / audio | kicad5 | 231 | - | 0 | 3 | - | analog, has_spice, hierarchical, kicad5 |
 | cbryant6/Acoustic-Dosimeter | LED / display | mixed | 34 | 1 | 2 | 29 | 67 | 1_layer, has_emc, has_gerbers, has_pcb |
 | cbwhickstein/Flipper_Zero_DIY | Miscellaneous KiCad  | kicad7 | 870 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| ccadic/attinyoled | LED / display | kicad5 | 14 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ccadic/attinyoled | LED / display | kicad5 | 14 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ccadic/BlakRPI-Clive | RP2040 / Raspberry P | mixed | 265 | 2 | 25 | 40 | 66 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ccadic/HackZeGarage | ESP32 | mixed | 33 | 4 | 48 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ccadic/TI92-revive | Retro computing | mixed | 346 | 2 | 11 | 40 | 50 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1577,7 +1577,7 @@
 | cdcortesr/CommBoard | Miscellaneous KiCad  | kicad6 | 32 | 2 | 28 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | cddelong6626/audio-dsp-board | Synthesizers / audio | mixed | 118 | 4 | 12 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | cdelmoral/tyrian-distortion | Synthesizers / audio | mixed | 84 | - | 56 | 40 | 3 | has_emc, has_pcb, has_spice, medium |
-| CDFER/Auckland-LED-Train-Map | LED / display | mixed | 568 | 2 | 5 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| CDFER/Auckland-LED-Train-Map | LED / display | mixed | 568 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | CDFER/NIMRS-21Pin-Decoder | Synthesizers / audio | mixed | 85 | 4 | 40 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | cdg66/GMA1-2_SOM | Networking / radio / | mixed | 173 | 2 | 9 | 40 | 83 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | cdint/decoder-breakout | USB / interface adap | kicad7 | 23 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
@@ -1586,8 +1586,8 @@
 | CDRXavier/XpandShield | Power / battery | mixed | 71 | 2 | 23 | 8 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ce-box/outdoor-exploration-system | Sensor boards / IoT | mixed | 1290 | 4 | 14 | 40 | 79 | 4_layer, has_emc, has_gerbers, has_pcb |
 | CEASER2116/Ceaser_Rios_electiva_2025_C2 | Miscellaneous KiCad  | mixed | 352 | 4 | 3 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
-| ceciliahung25/TECHIN514PJ | Synthesizers / audio | kicad7 | 68 | 1 | 23 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
-| cecilwabuti/MK26Z256VLL4 | Networking / radio / | mixed | 18 | 2 | 76 | 40 | 99 | 2_layer, has_emc, has_pcb, mixed |
+| ceciliahung25/TECHIN514PJ | Synthesizers / audio | kicad7 | 68 | 1 | 26 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
+| cecilwabuti/MK26Z256VLL4 | Networking / radio / | mixed | 18 | 2 | 76 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | Ced67/TCKB_Kicad | Keyboards | kicad5 | 618 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CedarGroveStudios/AD9833_FeatherWing | Miscellaneous KiCad  | mixed | 23 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CedarGroveStudios/DRV8830_FeatherWing_PCB | Motor controllers /  | mixed | 120 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1600,7 +1600,7 @@
 | celeritous/STM32F745VE_Module | STM32 | kicad5 | 122 | 4 | 94 | 40 | 60 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | CelestineOverflow/Afterburner_PCB | ADC / DAC / measurem | mixed | 310 | 4 | 9 | 71 | 93 | 4_layer, has_emc, has_pcb, has_spice |
 | cellularmitosis/breadboard-helpers | USB / interface adap | kicad5 | 40 | 2 | 18 | 0 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| cellularmitosis/CSI1802X | ADC / DAC / measurem | kicad5 | 8 | - | 0 | 40 | - | has_spice, kicad5, legacy_schematic, small |
+| cellularmitosis/CSI1802X | ADC / DAC / measurem | kicad5 | 8 | - | 0 | 40 | - | analog, has_spice, kicad5, legacy_schematic |
 | cellularmitosis/lm723-oven | Miscellaneous KiCad  | kicad5 | 22 | - | 14 | 40 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | cellularmitosis/lt1763 | Miscellaneous KiCad  | kicad5 | 12 | 2 | 20 | 0 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cellularmitosis/MarcoPoloTTLSerialTester | Test equipment / deb | kicad5 | 33 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1616,7 +1616,7 @@
 | cgbriggs99/InstrumentController | Motor controllers /  | mixed | 436 | 2 | 7 | 25 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cgnd/rpi-pico-sao-host | RP2040 / Raspberry P | mixed | 29 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
 | Ch-Schilling/NavHat | Sensor boards / IoT | mixed | 345 | 4 | 12 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| ch98-1/PCB-Condenser-Microphone | Miscellaneous KiCad  | mixed | 27 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ch98-1/PCB-Condenser-Microphone | Miscellaneous KiCad  | mixed | 27 | 2 | 10 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | chacal/SPV1050-solar-charger | Motor controllers /  | kicad6 | 29 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | chad3814/16-key | Keyboards | mixed | 36 | 2 | 22 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | chadaustin/wired-sculpt-pcb | Miscellaneous KiCad  | mixed | 39 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1629,7 +1629,7 @@
 | ChaosDarmstadt/esp8266 | ESP32 | kicad5 | 24 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ChaoticRoman/ChaoticRoman.github.io | Miscellaneous KiCad  | kicad5 | 6 | 2 | 10 | - | 50 | 2_layer, has_emc, has_pcb, hierarchical |
 | chapahrroh/LabPowerSupply | ADC / DAC / measurem | kicad7 | 106 | 2 | 2 | 40 | 52 | 2_layer, has_emc, has_pcb, has_spice |
-| Charading/Saturn60 | Power / battery | mixed | 531 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Charading/Saturn60 | Power / battery | mixed | 531 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | charleau/1SH_Veille_Techno | Synthesizers / audio | mixed | 22 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | charlespax/macroprocessor | Miscellaneous KiCad  | mixed | 135 | 4 | 44 | 39 | 84 | 4_layer, has_emc, has_gerbers, has_pcb |
 | CharleyShattuck/Stenomod-Hardware | Keyboards | kicad5 | 304 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1637,9 +1637,9 @@
 | charliemillhollinUST/Diff-Control-Board-REV2 | Sensor boards / IoT | mixed | 98 | 2 | 5 | 40 | 92 | 2_layer, has_emc, has_pcb, has_spice |
 | charliemillhollinUST/TeensyDAQ_Hardware | Sensor boards / IoT | mixed | 210 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | CharlieYu4994/StealthBurner-toolhead-pcb | Miscellaneous KiCad  | kicad6 | 11 | 2 | 30 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| charrupo1/PCBs | Miscellaneous KiCad  | kicad5 | 18 | 2 | 4 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
+| charrupo1/PCBs | Miscellaneous KiCad  | kicad5 | 18 | 2 | 4 | 40 | 89 | 2_layer, analog, has_emc, has_pcb |
 | chatelao/xDuinoRail-Decoder | Motor controllers /  | mixed | 866 | 4 | 7 | 40 | 96 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| chaxaf/Supersonic-Test-Rocket | CubeSat / aerospace | kicad6 | 202 | 4 | 15 | 60 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
+| chaxaf/Supersonic-Test-Rocket | CubeSat / aerospace | kicad6 | 202 | 4 | 14 | 59 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | cheephy/75-keyboard-pcb | Keyboards | kicad7 | 367 | 2 | 2 | 40 | 68 | 2_layer, has_emc, has_pcb, has_spice |
 | Cheng326CTWu/keyboard | Keyboards | mixed | 296 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | chenxuuu/USB-Screen | Miscellaneous KiCad  | mixed | 22 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1661,7 +1661,7 @@
 | chili-chip/vgc-zero-hardware | Miscellaneous KiCad  | mixed | 22 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
 | chili-chip/vgc-zero-hardware@b3bdce6 | Miscellaneous KiCad  | kicad10 | 9 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad10 |
 | chinatsu/keyboards | Keyboards | mixed | 405 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| chindynamics/Delta-Assistance | Miscellaneous KiCad  | kicad7 | 23 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| chindynamics/Delta-Assistance | Miscellaneous KiCad  | kicad7 | 23 | 2 | 36 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | chinesejacklee/3dprintPCB | Synthesizers / audio | mixed | 408 | 2 | 25 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | ChinesePrince07/TI-84-GPT-HACK | Miscellaneous KiCad  | mixed | 8 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ChinmayLonkar/sra-board-hardware-kicad | Miscellaneous KiCad  | mixed | 55 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1670,8 +1670,8 @@
 | chipiki/PXFmini_v2 | Sensor boards / IoT | kicad7 | 294 | - | 1 | 44 | 37 | has_emc, has_pcb, has_spice, hierarchical |
 | chiplet/petstation | Miscellaneous KiCad  | mixed | 38 | 1 | 20 | - | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | CHIRAGWADKAR/STM32_Dev_Board | STM32 | mixed | 64 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| chirimen-oh/accessories | Miscellaneous KiCad  | mixed | 118 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| chithigun23/CustomMechanicalKeyboard | Keyboards | kicad10 | 196 | 4 | 37 | 40 | 14 | 4_layer, has_emc, has_pcb, has_spice |
+| chirimen-oh/accessories | Miscellaneous KiCad  | mixed | 118 | 2 | 25 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| chithigun23/CustomMechanicalKeyboard | Keyboards | kicad10 | 196 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | chivoma/ledChaser | Miscellaneous KiCad  | kicad7 | 7 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | chl33/Dough133 | Arduino recreations | mixed | 79 | 4 | 19 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | chl33/Garage133 | ESP32 | kicad7 | 68 | 4 | 18 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -1680,16 +1680,16 @@
 | chl33/Plant133 | ESP32 | mixed | 69 | 4 | 28 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | chl33/Room133 | ESP32 | mixed | 49 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Chlorophytus/RMoy | Synthesizers / audio | mixed | 20 | 2 | 34 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| Choccy-vr/BeanBike | Motor controllers /  | mixed | 233 | 4 | 9 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Choccy-vr/BeanBike | Motor controllers /  | mixed | 233 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Choccy-vr/BeanPad | Keyboards | mixed | 53 | 4 | 45 | 40 | 100 | 4_layer, has_emc, has_pcb, hierarchical |
 | Chockalingam-M/PCB-Designing | Sensor boards / IoT | mixed | 287 | 4 | 19 | 40 | 99 | 4_layer, analog, digital_interfaces, has_emc |
 | chof747/esp32-s3-dev-board | ESP32 | mixed | 14 | 2 | 36 | 100 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | chof747/kicad-building-blocks | Miscellaneous KiCad  | mixed | 14 | 2 | 8 | 100 | 88 | 2_layer, has_emc, has_pcb, has_spice |
-| choicebuilds/Automatic-Storage-Unit | ESP32 | mixed | 22 | 3 | 40 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
+| choicebuilds/Automatic-Storage-Unit | ESP32 | mixed | 22 | 3 | 39 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | choicebuilds/BumWatch | Smartwatches / weara | mixed | 12 | 2 | 74 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | choicebuilds/Kamii | STM32 | mixed | 59 | 4 | 25 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | chpaxson/Echo-Telepresence | LED / display | mixed | 116 | 6 | 10 | 21 | 100 | 6_layer, analog, digital_interfaces, has_emc |
-| Chris-Johnston/crobagotchi | Arduino recreations | mixed | 11 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Chris-Johnston/crobagotchi | Arduino recreations | mixed | 11 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Chris-Johnston/ornament2025 | Miscellaneous KiCad  | mixed | 36 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Chris-Peil/HARDWARE-KiCad_simulations | Miscellaneous KiCad  | mixed | 28 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Chris-SG/fsr-pcb | Miscellaneous KiCad  | kicad6 | 19 | 2 | 32 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -1710,7 +1710,7 @@
 | christianeisendle/sauerteig-monitor | Sensor boards / IoT | mixed | 33 | 4 | 39 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | ChristianGynnild/half-adder-kicad | Miscellaneous KiCad  | mixed | 105 | 2 | 4 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ChristianHirsch/brewce-cooker-hardware | Miscellaneous KiCad  | kicad6 | 37 | 2 | 19 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| Christopher-Hoag/UV-IR-Flashlight | Miscellaneous KiCad  | mixed | 15 | 3 | 21 | - | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
+| Christopher-Hoag/UV-IR-Flashlight | Miscellaneous KiCad  | mixed | 15 | 3 | 18 | - | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | ChristosChristoforou/Keyboard | Keyboards | mixed | 256 | 4 | 9 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | chriz2600/LVDS2TMDS | RISC-V / FPGA | kicad5 | 26 | 2 | 36 | - | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | chrocket/RocketTrig | Motor controllers /  | mixed | 830 | 2 | 8 | 54 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1725,7 +1725,7 @@
 | cillian64/smalltime | Miscellaneous KiCad  | mixed | 49 | 2 | 70 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cinnamondev/gamepithing | Power / battery | kicad6 | 301 | 4 | 13 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ciprian-stingu/Kicad-486-CPU-interposer | Miscellaneous KiCad  | kicad7 | 5 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Cipulot/EC-Pro-2 | Keyboards | mixed | 298 | 4 | 22 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
+| Cipulot/EC-Pro-2 | Keyboards | mixed | 298 | 4 | 21 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
 | Cipulot/RF_R1_8-9Xu | Keyboards | kicad7 | 387 | 2 | 12 | 100 | 99 | 2_layer, analog, has_emc, has_pcb |
 | circuit-synth/circuit-synth | Synthesizers / audio | mixed | 306 | - | 4 | 54 | 69 | analog, has_emc, has_pcb, has_spice |
 | circuit-synth/kicad-sch-api | Sensor boards / IoT | mixed | 27 | - | 0 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
@@ -1740,7 +1740,7 @@
 | CivicTechTO/tRacket-sensor | Arduino recreations | mixed | 75 | 2 | 24 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ciwhitfill/buffer-pedal | Synthesizers / audio | mixed | 16 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cjheath/esp32lcd | ESP32 | mixed | 25 | 2 | 48 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| cjheath/esp32lcd@5ce9dfc | ESP32 | kicad10 | 30 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| cjheath/esp32lcd@5ce9dfc | ESP32 | kicad10 | 30 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ckarcz/electronics | Synthesizers / audio | mixed | 144 | 2 | 21 | 20 | 83 | 2_layer, analog, has_emc, has_gerbers |
 | Ckath/k8split | Keyboards | mixed | 240 | 2 | 52 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Ckath/k8split@5e26e3b | Keyboards | mixed | 692 | 2 | 39 | 40 | 77 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1752,12 +1752,12 @@
 | clacktronics/EuroClack_BYOM_Modules | Miscellaneous KiCad  | mixed | 304 | 2 | 22 | 40 | 86 | 2_layer, analog, has_emc, has_pcb |
 | clacktronics/Eurorack_KiCAD_templates | Synthesizers / audio | mixed | 3 | - | 14 | - | 93 | has_emc, has_pcb, hierarchical, mixed |
 | clarionut/Pulse_Divider_Boolean_Logic | Miscellaneous KiCad  | kicad7 | 114 | 2 | 38 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| clarionut/TM_LPG-MIX | Miscellaneous KiCad  | mixed | 89 | 2 | 49 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| clectric-diy/Spark-AE | Synthesizers / audio | mixed | 356 | 2 | 14 | 32 | 98 | 2_layer, analog, has_emc, has_pcb |
+| clarionut/TM_LPG-MIX | Miscellaneous KiCad  | mixed | 89 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| clectric-diy/Spark-AE | Synthesizers / audio | mixed | 356 | 2 | 13 | 32 | 98 | 2_layer, analog, has_emc, has_pcb |
 | ClemensElflein/CoverUI | LED / display | mixed | 611 | 2 | 2 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ClemensElflein/OpenMower | Well-known hardware  | mixed | 393 | 2 | 10 | 81 | 100 | 2_layer, analog, has_emc, has_pcb |
 | ClemensElflein/xESC | Motor controllers /  | mixed | 163 | 4 | 12 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| ClemensElflein/xESC@09d183c | Motor controllers /  | kicad10 | 176 | 4 | 15 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| ClemensElflein/xESC@09d183c | Motor controllers /  | kicad10 | 176 | 4 | 17 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | ClementRousseauESO/AERISIII_Hardware | Miscellaneous KiCad  | mixed | 65 | 2 | 93 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cliffanet/sky-meter | Sensor boards / IoT | mixed | 271 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | climbalima/split-pcb-throughole | Keyboards | kicad5 | 51 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1765,15 +1765,15 @@
 | clothbot/PeristalticHallStep | Sensor boards / IoT | kicad5 | 134 | 2 | 8 | 40 | 75 | 2_layer, has_emc, has_pcb, has_spice |
 | clovisf/Keychain-thermometer | Miscellaneous KiCad  | mixed | 18 | 2 | 30 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | clubrobot/Cartes-elec | Miscellaneous KiCad  | mixed | 258 | 2 | 8 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
-| clytle374/Open-T12-Soldering-Station | Miscellaneous KiCad  | mixed | 67 | 2 | 33 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| clytle374/Open-T12-Soldering-Station | Miscellaneous KiCad  | mixed | 67 | 2 | 30 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | CM-IV/cmiv-stm32f103 | STM32 | mixed | 33 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cmcgrath5035/G2core-DUE-External-Interfaces | Miscellaneous KiCad  | kicad5 | 16 | - | 8 | 40 | 99 | has_emc, has_pcb, has_spice, hierarchical |
-| cmcquinn/replicookie | Networking / radio / | mixed | 314 | 6 | 20 | 40 | 77 | 6_layer, digital_interfaces, has_emc, has_pcb |
+| cmcquinn/replicookie | Networking / radio / | mixed | 314 | 6 | 21 | 40 | 77 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | cmdline/esp32.narc | ESP32 | mixed | 26 | 2 | 36 | 55 | 60 | 2_layer, has_emc, has_pcb, has_spice |
 | CmdrZin/Educational-Projects | Miscellaneous KiCad  | mixed | 54 | 2 | 22 | 40 | 90 | 2_layer, has_emc, has_pcb, has_spice |
 | cmerbach/nixos-test | Miscellaneous KiCad  | mixed | 56 | 4 | 14 | 40 | 78 | 4_layer, has_emc, has_pcb, has_spice |
 | cmu-argus-1/Avionics-Mainboard | LED / display | mixed | 470 | 4 | 14 | 74 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| cmu-argus-1/Avionics-SolarPanels | LED / display | mixed | 887 | 4 | 11 | 52 | 96 | 4_layer, has_emc, has_pcb, has_spice |
+| cmu-argus-1/Avionics-SolarPanels | LED / display | mixed | 887 | 4 | 10 | 52 | 96 | 4_layer, has_emc, has_pcb, has_spice |
 | CMU-Robotics-Club/rtk-datalogger | ADC / DAC / measurem | kicad6 | 8 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | cmz97/KiCadUtility | Sensor boards / IoT | kicad7 | 314 | - | 0 | 40 | - | has_spice, hierarchical, kicad7, large |
 | CNCKitchen/CetusMK3_RRF | Networking / radio / | mixed | 13 | 2 | 32 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1790,8 +1790,8 @@
 | coarse/st40 | Keyboards | mixed | 207 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | coastalwarming/Intertidal_chamber | Miscellaneous KiCad  | mixed | 670 | 2 | 12 | 44 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Code-Tomato/Keyboard2x2 | Keyboards | kicad7 | 50 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| CodeClubTeam/ElectricGarden | Sensor boards / IoT | kicad5 | 154 | 4 | 32 | 40 | 83 | 4_layer, has_emc, has_gerbers, has_pcb |
-| codecooker1/keeby | Keyboards | mixed | 297 | 2 | 14 | - | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| CodeClubTeam/ElectricGarden | Sensor boards / IoT | kicad5 | 154 | 4 | 32 | 40 | 83 | 4_layer, analog, has_emc, has_gerbers |
+| codecooker1/keeby | Keyboards | mixed | 297 | 2 | 17 | - | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | CodedSakura/electronics | Sensor boards / IoT | mixed | 275 | 3 | 14 | 38 | 67 | 3_layer, has_emc, has_gerbers, has_pcb |
 | codepainters/e800j | Miscellaneous KiCad  | mixed | 914 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | codepainters/e800j_grafix | Miscellaneous KiCad  | mixed | 9 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1808,7 +1808,7 @@
 | coffee-and-telesense/PicoAPRS | Synthesizers / audio | mixed | 389 | 2 | 38 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | coffeego/CoffeeRoaster | General collections | mixed | 164 | 2 | 0 | 33 | 100 | 2_layer, has_pcb, has_spice, hierarchical |
 | CogniPilot/spinali_mcxn_t1_hub | Sensor boards / IoT | mixed | 416 | 6 | 8 | 100 | 100 | 6_layer, has_emc, has_pcb, has_spice |
-| cognitivegears/PiCoCo | Miscellaneous KiCad  | mixed | 75 | 2 | 30 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| cognitivegears/PiCoCo | Miscellaneous KiCad  | mixed | 75 | 2 | 32 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Coilchain/Coilchain-Hardware | Power / battery | mixed | 176 | 2 | 10 | 86 | 88 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ColareCo/FreeCAD_streaming | Miscellaneous KiCad  | kicad9 | 32 | - | 0 | 40 | - | has_spice, kicad9, medium |
 | colebarach/crt_xy_monitor | Miscellaneous KiCad  | kicad6 | 48 | - | 1 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
@@ -1819,13 +1819,13 @@
 | colorBanded/nmm-fw | Keyboards | mixed | 123 | 2 | 15 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | COLVERTYETY/stm32canProto | STM32 | mixed | 34 | 4 | 45 | 40 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | combs/Hyperdrift | LED / display | mixed | 108 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| commaai/PCBGolf | Miscellaneous KiCad  | kicad10 | 1225 | - | 15 | 100 | 37 | has_emc, has_pcb, has_spice, hierarchical |
+| commaai/PCBGolf | Miscellaneous KiCad  | kicad10 | 1225 | - | 15 | 100 | 37 | analog, has_emc, has_pcb, has_spice |
 | compukidmike/Saintcon2024 | Miscellaneous KiCad  | mixed | 7 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | ComputadorasySensores/Capitulo118 | Sensor boards / IoT | kicad7 | 9 | 2 | 18 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ComputadorasySensores/Capitulo136 | Sensor boards / IoT | kicad7 | 23 | 2 | 40 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | computergeek1507/KiCad_Designs | LED / display | mixed | 854 | 2 | 31 | 58 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | computergeek1507/RP2040_Count | RP2040 / Raspberry P | mixed | 51 | 2 | 35 | 85 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| concretedog/22mm_diameter_pcb_project | Miscellaneous KiCad  | kicad5 | 44 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| concretedog/22mm_diameter_pcb_project | Miscellaneous KiCad  | kicad5 | 44 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | ConDarth/modulin | Miscellaneous KiCad  | mixed | 563 | 2 | 16 | 36 | 100 | 2_layer, analog, has_emc, has_pcb |
 | condevtion/i2c-pps-hw | Motor controllers /  | mixed | 234 | 3 | 6 | 100 | 52 | 3_layer, has_emc, has_pcb, has_spice |
 | ConnectBox/Circuit-Design | Power / battery | mixed | 1408 | 6 | 19 | 88 | 93 | 6_layer, digital_interfaces, has_emc, has_gerbers |
@@ -1836,18 +1836,18 @@
 | ConnorRigby/underglow2 | Networking / radio / | kicad7 | 464 | 4 | 11 | 97 | 94 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | ConnorRigby/underglow3 | Miscellaneous KiCad  | mixed | 480 | 4 | 15 | 100 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | connorwk/Bendix_G-15_Boards | Miscellaneous KiCad  | kicad6 | 361 | 2 | 18 | - | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| conorpeterson/tinytouch | Miscellaneous KiCad  | kicad5 | 11 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| conorpeterson/tinytouch | Miscellaneous KiCad  | kicad5 | 11 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | conr2286/PocketFT8Xcvr | Miscellaneous KiCad  | mixed | 112 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | conroy-cheers/tailwind-bms | Power / battery | mixed | 105 | - | 16 | 40 | 86 | has_emc, has_pcb, has_spice, hierarchical |
 | conservify/fk-testing | Miscellaneous KiCad  | mixed | 4 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | conservify/hardware-library | Miscellaneous KiCad  | kicad5 | 4 | - | 8 | - | 88 | has_emc, has_pcb, hierarchical, kicad5 |
 | conservify/planetary-stewards | Miscellaneous KiCad  | mixed | 3 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| Constellation-destroyer/PCB-design-in-KiCad9.0 | Sensor boards / IoT | mixed | 87 | 2 | 8 | 34 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| Constellation-destroyer/PCB-design-in-KiCad9.0 | Sensor boards / IoT | mixed | 87 | 2 | 10 | 34 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | constral/2-bit_alu | Miscellaneous KiCad  | mixed | 30 | 2 | 0 | 40 | 100 | 2_layer, has_pcb, has_spice, medium |
-| ContextualElectronics/GettingToBlinky | Miscellaneous KiCad  | kicad5 | 7 | 2 | 12 | 0 | 100 | 2_layer, has_emc, has_pcb, kicad5 |
+| ContextualElectronics/GettingToBlinky | Miscellaneous KiCad  | kicad5 | 7 | 2 | 12 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | contrarian-computing/pinky-8 | Retro computing | mixed | 38 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | controlpaths/hackbat | Networking / radio / | kicad7 | 174 | 4 | 9 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| cookiemonsternz/drone | Miscellaneous KiCad  | kicad10 | 340 | 6 | 29 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
+| cookiemonsternz/drone | Miscellaneous KiCad  | kicad10 | 340 | 6 | 24 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | coolbassnik/canhacker | Miscellaneous KiCad  | mixed | 45 | 2 | 28 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cooligula/DIJOUS_4_PORTES | Miscellaneous KiCad  | kicad7 | 124 | 2 | 19 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | CoolNamesAllTaken/slip-ring | Miscellaneous KiCad  | mixed | 12 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1857,20 +1857,20 @@
 | CoreElectronics/CE-PiicoDev-3x-RGB-LED-Module | LED / display | mixed | 24 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | CoreElectronics/CE-PiicoDev-Magnetometer-QMC6310 | Miscellaneous KiCad  | mixed | 50 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cormoran/dya-keyboard | Keyboards | mixed | 436 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| cormoran/PMW3610-breakout | Keyboards | mixed | 46 | 2 | 53 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Cornelius-Sivertsen/Temps_Reel | Miscellaneous KiCad  | mixed | 154 | 2 | 20 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
+| cormoran/PMW3610-breakout | Keyboards | mixed | 46 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Cornelius-Sivertsen/Temps_Reel | Miscellaneous KiCad  | mixed | 154 | 2 | 19 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cornway/TelegaProject-controller-hardware | Motor controllers /  | mixed | 149 | 4 | 9 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| corrados/edrumulus | Miscellaneous KiCad  | mixed | 545 | 4 | 41 | 40 | 90 | 4_layer, has_emc, has_pcb, has_spice |
+| corrados/edrumulus | Miscellaneous KiCad  | mixed | 545 | 4 | 40 | 40 | 90 | 4_layer, has_emc, has_pcb, has_spice |
 | corybuecker/reflow-oven | Miscellaneous KiCad  | mixed | 64 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | corygrant/CANBoard-Base | Miscellaneous KiCad  | mixed | 210 | 4 | 6 | 45 | 100 | 4_layer, analog, has_emc, has_pcb |
 | corygrant/ResistorHelpers | Miscellaneous KiCad  | mixed | 17 | 1 | 18 | - | 100 | 1_layer, has_emc, has_pcb, hierarchical |
 | cosmikwolf/afx-01_hardware | LED / display | kicad5 | 748 | 2 | 5 | 5 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cosmikwolf/Gigalux | Miscellaneous KiCad  | kicad5 | 9 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| cosmosalad/GearSeries | Keyboards | mixed | 733 | 4 | 55 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| costarc/CoCo_FPGA_Hat | RISC-V / FPGA | kicad6 | 21 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| costarc/MSXPi | RP2040 / Raspberry P | mixed | 32 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| cosmosalad/GearSeries | Keyboards | mixed | 733 | 4 | 54 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| costarc/CoCo_FPGA_Hat | RISC-V / FPGA | kicad6 | 21 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| costarc/MSXPi | RP2040 / Raspberry P | mixed | 32 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Couby/OpenBCI_hardware_KiCAD | Sensor boards / IoT | kicad5 | 94 | - | 10 | 0 | 75 | has_emc, has_pcb, has_spice, hierarchical |
-| cpeniche/hardware | Motor controllers /  | mixed | 774 | 4 | 13 | 42 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| cpeniche/hardware | Motor controllers /  | mixed | 774 | 4 | 11 | 42 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | cpresser/haargabeldings | LED / display | kicad7 | 122 | 2 | 33 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Cptscorcher/Excallibur-64 | Keyboards | mixed | 851 | 2 | 16 | 40 | 79 | 2_layer, analog, has_emc, has_pcb |
 | cr1tbit/superhubby | USB / interface adap | kicad6 | 707 | 4 | 53 | 39 | 57 | 4_layer, analog, has_emc, has_pcb |
@@ -1880,7 +1880,7 @@
 | cracked-machine/BassStationSequencerMidiController | Synthesizers / audio | mixed | 849 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | cracked-machine/BigMuffs | Miscellaneous KiCad  | kicad5 | 181 | 2 | 42 | - | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cracked-machine/MidiLedController_hw | LED / display | mixed | 558 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| craig-garvin/PPF-Demo | Synthesizers / audio | kicad5 | 15 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| craig-garvin/PPF-Demo | Synthesizers / audio | kicad5 | 15 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | craigg96/VESC6_OPEN_HARDWARE | Motor controllers /  | mixed | 234 | 4 | 7 | 40 | 95 | 4_layer, analog, has_emc, has_pcb |
 | CrashOverride85/zc95 | Power / battery | kicad6 | 751 | 2 | 24 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
 | Crate3D/stm32f412rxt-stamp | STM32 | mixed | 46 | 4 | 87 | 52 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -1891,7 +1891,7 @@
 | Crem2y/rp2040_test_board | RP2040 / Raspberry P | mixed | 58 | 2 | 44 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | crespum/Line-following-PID-robot | Motor controllers /  | kicad5 | 23 | 2 | 17 | 40 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
 | crgmakes/module-power | Power / battery | mixed | 96 | 4 | 1 | 100 | 90 | 4_layer, has_emc, has_pcb, has_spice |
-| crice009/toolauth-hardware | ESP32 | kicad6 | 415 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| crice009/toolauth-hardware | ESP32 | kicad6 | 415 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | CRImier/MyKiCad | General collections | mixed | 3249 | 6 | 32 | 40 | 94 | 6_layer, analog, digital_interfaces, has_emc |
 | CRImier/NGFF | Miscellaneous KiCad  | mixed | 225 | 4 | 26 | 45 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | CRImier/pcb_logic_probe | Test equipment / deb | kicad5 | 22 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -1910,7 +1910,7 @@
 | CRTified/kicad-hierarchical-blocks | Miscellaneous KiCad  | kicad6 | 59 | - | 0 | 40 | - | has_spice, hierarchical, kicad6, medium |
 | Cryochasm/Wii-Sensor | USB / interface adap | mixed | 70 | 2 | 10 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cryptoAlgorithm/HapticDriver | Synthesizers / audio | mixed | 73 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| csabaala/SHIO88W | ESP32 | mixed | 240 | 2 | 28 | 55 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| csabaala/SHIO88W | ESP32 | mixed | 240 | 2 | 31 | 55 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | csabaala/SHIOGW | ESP32 | mixed | 334 | 3 | 37 | 55 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | csabigee/nobo-pcb | ESP32 | mixed | 11 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | csBlueChip/CPU_HowTo | Motor controllers /  | mixed | 235 | 2 | 16 | - | 97 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1924,10 +1924,10 @@
 | CTDL/museduino | Sensor boards / IoT | mixed | 253 | 4 | 28 | 82 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ctes091x/lm386_amp | Synthesizers / audio | kicad7 | 17 | 1 | 20 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | ctrlShiftBryan/crkbd-ogre | LED / display | mixed | 1028 | 2 | 35 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| CU-High-Altitude-Research/Flight-Computer-IREC25 | Networking / radio / | mixed | 219 | 4 | 12 | 43 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| CU-High-Altitude-Research/Flight-Computer-IREC25 | Networking / radio / | mixed | 219 | 4 | 11 | 43 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Cube-Line/T12_SolderingStation | Networking / radio / | kicad6 | 186 | 2 | 25 | 36 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Cubesat-EPS-Project/Final_EPS_Version2 | Miscellaneous KiCad  | kicad7 | 402 | 4 | 13 | 74 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| cubitel/afm | Miscellaneous KiCad  | kicad5 | 360 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| cubitel/afm | Miscellaneous KiCad  | kicad5 | 360 | 2 | 9 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cuiyujie0113/Infrared-based-Gesture-Recognition | ADC / DAC / measurem | mixed | 76 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cuprice/TypingTrainer | Keyboards | mixed | 243 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Cuprum77/BananaBoard | Miscellaneous KiCad  | mixed | 12 | 2 | 10 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -1943,7 +1943,7 @@
 | cuspaceflight/m2-electronics | Sensor boards / IoT | kicad5 | 949 | 4 | 22 | 30 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | cuspaceflight/royale | ADC / DAC / measurem | mixed | 199 | 4 | 6 | 26 | 92 | 4_layer, has_emc, has_pcb, has_spice |
 | custom-ds/ptSolarHF | Power / battery | mixed | 79 | 4 | 12 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
-| Cutie-Club/Borsdorf | Keyboards | mixed | 286 | 2 | 58 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Cutie-Club/Borsdorf | Keyboards | mixed | 286 | 2 | 55 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cvanelteren/Elanor | ESP32 | mixed | 87 | 2 | 22 | 40 | 79 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cveliz/ESC-Hardware | Motor controllers /  | mixed | 79 | 2 | 39 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cvra/actuator-board | Motor controllers /  | mixed | 86 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -1959,8 +1959,8 @@
 | cyber-murmel/subsch | Miscellaneous KiCad  | kicad6 | 108 | - | 0 | 78 | - | has_spice, hierarchical, kicad6, medium |
 | cyberboy666/_rupture_ | Miscellaneous KiCad  | mixed | 28 | 2 | 21 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | cyberboy666/i_n_c_u_r | ADC / DAC / measurem | mixed | 90 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| cyberboy666/lateral_led_controller | Miscellaneous KiCad  | kicad7 | 35 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| cyberboy666/midi_gesture | Miscellaneous KiCad  | mixed | 86 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| cyberboy666/lateral_led_controller | Miscellaneous KiCad  | kicad7 | 35 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| cyberboy666/midi_gesture | Miscellaneous KiCad  | mixed | 86 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | cybercoad/Zam-s_LAB_PCB | Miscellaneous KiCad  | kicad6 | 32 | 2 | 16 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | cybergear-robotics/cyberboard-usb | Networking / radio / | kicad7 | 90 | 4 | 14 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | cybergear-robotics/cybergear-canbus-pcb | Networking / radio / | mixed | 16 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -1974,7 +1974,7 @@
 | Cyclic007/Split | Keyboards | mixed | 176 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | cycwlr/spring-reverb | Miscellaneous KiCad  | mixed | 28 | - | 2 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | cyfinfaza/dmxdude-mini | LED / display | mixed | 178 | 2 | 16 | 53 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| cyfinfaza/Half-Bridge-Module | Motor controllers /  | kicad10 | 43 | 2 | 15 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| cyfinfaza/Half-Bridge-Module | Motor controllers /  | kicad10 | 43 | 2 | 14 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cyfinfaza/RSC-LV3-Core | Power / battery | mixed | 184 | 2 | 14 | 64 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cyfinfaza/RSC-LV3-Dash | STM32 | mixed | 200 | 2 | 13 | 58 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | cyplo/sunpowered | Miscellaneous KiCad  | kicad5 | 29 | - | 4 | - | 0 | has_emc, has_gerbers, has_pcb, has_spice |
@@ -1989,7 +1989,7 @@
 | d4rkwyng/mrmeeseeks-addon | Miscellaneous KiCad  | kicad5 | 40 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | da-penguin-guy/PiPortable | Motor controllers /  | mixed | 454 | 6 | 4 | 40 | 48 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | DaAwesomeP/prox-sense | Miscellaneous KiCad  | kicad6 | 10 | 2 | 0 | 40 | 94 | 2_layer, has_gerbers, has_pcb, has_spice |
-| dabeslel/updatedhitbox | Miscellaneous KiCad  | mixed | 19 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| dabeslel/updatedhitbox | Miscellaneous KiCad  | mixed | 19 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dabit20/ExpressLRS-SX1280-module | Networking / radio / | mixed | 46 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dabridgham/QSIC | RISC-V / FPGA | mixed | 422 | 6 | 16 | 97 | 70 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | dabridgham/QSIC-verilog | RISC-V / FPGA | mixed | 1250 | 4 | 8 | 60 | 84 | 4_layer, has_emc, has_pcb, has_spice |
@@ -1999,12 +1999,12 @@
 | DADDesign-Projects/OSCAR_AUDIO_01 | Synthesizers / audio | mixed | 257 | 2 | 17 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | DADDesign-Projects/OSCAR_AUDIO_01@6a6d1b3 | Synthesizers / audio | kicad10 | 261 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | DADDesign-Projects/PENDA-Hardware | Synthesizers / audio | mixed | 44 | 2 | 57 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| Dade3e/Flipper_Esp32 | ESP32 | kicad7 | 61 | 2 | 30 | 40 | 89 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Dade3e/Flipper_Esp32 | ESP32 | kicad7 | 61 | 2 | 29 | 40 | 89 | 2_layer, has_emc, has_gerbers, has_pcb |
 | daedalus-ind/icarus-hardware | Sensor boards / IoT | mixed | 204 | 4 | 8 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Daedalus-op/PCB-Designs | Miscellaneous KiCad  | mixed | 29 | 2 | 39 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Daedalus-op/PCB-Designs | Miscellaneous KiCad  | mixed | 29 | 2 | 40 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | daeln-fln-ifsc/uc3525 | Miscellaneous KiCad  | kicad7 | 28 | 1 | 38 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | Daft-Freak/32blit-hardware-kicad | Synthesizers / audio | kicad7 | 214 | 4 | 10 | 40 | 93 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Daft-Freak/pico-gba-cart | RP2040 / Raspberry P | kicad7 | 54 | 2 | 58 | 40 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| Daft-Freak/pico-gba-cart | RP2040 / Raspberry P | kicad7 | 54 | 2 | 61 | 40 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | daftie-zami/fmu | Miscellaneous KiCad  | kicad7 | 113 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | daganlarson/rocketTestStand | CubeSat / aerospace | mixed | 30 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | daglem/reDIP-64 | RISC-V / FPGA | kicad7 | 304 | 6 | 13 | 40 | 100 | 6_layer, has_emc, has_pcb, has_spice |
@@ -2016,7 +2016,7 @@
 | daleking/Amiga_to_VGA_Buffered | Retro computing | kicad5 | 4 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dalton-herriman/i8088-KiCAD | Miscellaneous KiCad  | mixed | 11 | - | 2 | 20 | 100 | digital_interfaces, has_emc, has_pcb, mixed |
 | DaLumberjack/Communifarm-PCB | Motor controllers /  | kicad7 | 317 | - | 6 | 40 | 75 | has_emc, has_pcb, has_spice, hierarchical |
-| damianmoore/wifi-lamp | Arduino recreations | kicad5 | 8 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| damianmoore/wifi-lamp | Arduino recreations | kicad5 | 8 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DamianPodrazaCode/KiCad-PRJ | Miscellaneous KiCad  | mixed | 270 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | damiik/pcb_rev | Miscellaneous KiCad  | mixed | 27 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, medium |
 | dan-lara/GouTupan | Miscellaneous KiCad  | mixed | 69 | 2 | 29 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2026,7 +2026,7 @@
 | danb35/myFocuserPro-PCB | Arduino recreations | kicad6 | 41 | 2 | 26 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | danbsmith/INGRESS-XMP-COLORS | Miscellaneous KiCad  | kicad5 | 14 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, kicad5 |
 | danchouzhou/85RF | Arduino recreations | kicad6 | 23 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| danchouzhou/canShield | Networking / radio / | mixed | 37 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| danchouzhou/canShield | Networking / radio / | mixed | 37 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | danchouzhou/ledCAN | USB / interface adap | mixed | 86 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | danchouzhou/LM386_BTL | Synthesizers / audio | kicad6 | 31 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | danchouzhou/NuDAC | Synthesizers / audio | mixed | 237 | 4 | 10 | 21 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2036,21 +2036,21 @@
 | danderflieger/KiCad | Miscellaneous KiCad  | kicad7 | 80 | 2 | 20 | 80 | 81 | 2_layer, has_emc, has_pcb, hierarchical |
 | danderson/STAN | Keyboards | mixed | 126 | - | 0 | 30 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | dandoore/samdpu | Miscellaneous KiCad  | mixed | 10 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| DaneEvans/Gecko-keyboard | Keyboards | mixed | 433 | 2 | 49 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| DaneEvans/Gecko-keyboard | Keyboards | mixed | 433 | 2 | 47 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | dangiu/PicoMemcard | RP2040 / Raspberry P | kicad6 | 16 | 2 | 62 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dangrie158/AmpStation | Synthesizers / audio | kicad7 | 406 | 2 | 11 | 40 | 49 | 2_layer, analog, has_emc, has_gerbers |
-| dangyogi/midi-expression | Miscellaneous KiCad  | kicad6 | 33 | 2 | 13 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| dangyogi/midi-expression | Miscellaneous KiCad  | kicad6 | 33 | 2 | 15 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | dani-carbonell/LM386-toy-hardware | Synthesizers / audio | mixed | 24 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dani0421/Compostaje | Motor controllers /  | kicad6 | 254 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dani9875/esp_rfid | Miscellaneous KiCad  | kicad7 | 3 | - | 2 | 40 | 100 | has_emc, has_pcb, kicad7, small |
 | dani9875/pmt_divider | Miscellaneous KiCad  | mixed | 15 | 2 | 18 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | Daniel-Abdi/Matter-CO2-AirQuality-Sensor | ESP32 | mixed | 22 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| daniel-bornhorst/GVH-POR-SpaceSuitScanner | LED / display | kicad7 | 49 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| daniel-kaz/keyboard | Keyboards | mixed | 546 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| daniel-bornhorst/GVH-POR-SpaceSuitScanner | LED / display | kicad7 | 49 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| daniel-kaz/keyboard | Keyboards | mixed | 546 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DanielBilo/Fume_extractor | Power / battery | kicad6 | 137 | 2 | 7 | 92 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | danieleatgithub/Hardware | Miscellaneous KiCad  | kicad5 | 55 | - | 4 | 7 | 67 | has_emc, has_pcb, has_spice, hierarchical |
 | danieledep/slowiki-30-keys-keyboard | Keyboards | mixed | 174 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| danielkucera/iec62056-optical | Miscellaneous KiCad  | kicad6 | 5 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| danielkucera/iec62056-optical | Miscellaneous KiCad  | kicad6 | 5 | 2 | 9 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | danielljeon/maze_bot_pcb | Motor controllers /  | mixed | 23 | - | 14 | 80 | 100 | has_emc, has_pcb, has_spice, medium |
 | danielmcmillan/irrigation-system | Arduino recreations | mixed | 241 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | danielpclin/87keyboard | Keyboards | mixed | 419 | 2 | 87 | 52 | 96 | 2_layer, digital_interfaces, has_emc, has_gerbers |
@@ -2068,7 +2068,7 @@
 | DanNixon/CAD-Things | Motor controllers /  | mixed | 130 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | DanNixon/esphome_devices | ESP32 | kicad7 | 74 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | DanNixon/pico-plc | RP2040 / Raspberry P | mixed | 188 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| dannyandreev/TheLittleRascal-Electrical | LED / display | mixed | 813 | 2 | 7 | 73 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| dannyandreev/TheLittleRascal-Electrical | LED / display | mixed | 813 | 2 | 8 | 73 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | danstiner/embedded | Miscellaneous KiCad  | mixed | 324 | 4 | 23 | 78 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | danwerner21/TI99_22-mark2 | Miscellaneous KiCad  | mixed | 703 | 2 | 13 | 40 | 83 | 2_layer, analog, has_emc, has_gerbers |
 | daokoa/SoleSense2026 | Miscellaneous KiCad  | kicad10 | 70 | - | 0 | 40 | 100 | has_emc, has_pcb, hierarchical, kicad10 |
@@ -2094,9 +2094,9 @@
 | davedarko/Simple-Add-ons-SAO | Miscellaneous KiCad  | mixed | 192 | 2 | 23 | 41 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | davedarko/TaschenOper | Keyboards | kicad7 | 121 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | daveho/DIY8bit | Retro computing | mixed | 3432 | 2 | 3 | 27 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| daveismith/holo-video-player | Miscellaneous KiCad  | mixed | 16 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| daveismith/holo-video-player | Miscellaneous KiCad  | mixed | 16 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | daveismith/r2-warpcore-cell-control | Miscellaneous KiCad  | kicad7 | 86 | 4 | 24 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| davek184/CoolerMasterUsbC | USB / interface adap | kicad6 | 6 | 2 | 56 | 40 | 86 | 2_layer, has_emc, has_pcb, kicad6 |
+| davek184/CoolerMasterUsbC | USB / interface adap | kicad6 | 6 | 2 | 52 | 40 | 86 | 2_layer, has_emc, has_pcb, kicad6 |
 | davemuscle/10band_nixie | LED / display | mixed | 426 | 2 | 10 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | daveshah1/pmods | LED / display | mixed | 129 | 4 | 50 | 40 | 93 | 4_layer, analog, has_emc, has_gerbers |
 | DavesKosmoModules/Mix | Miscellaneous KiCad  | mixed | 52 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2105,7 +2105,7 @@
 | DavidBuchanan314/ipod-toslink-mod | Synthesizers / audio | mixed | 20 | 1 | 15 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | DavidEnds/Kicad_symbols | Miscellaneous KiCad  | kicad5 | 162 | - | 0 | 0 | - | hierarchical, kicad5, legacy_schematic, medium |
 | davidholmes1066/HR_Monitor | Miscellaneous KiCad  | mixed | 106 | 4 | 18 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| davidholmes1066/LPM_Production_TT | Miscellaneous KiCad  | mixed | 637 | 4 | 22 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| davidholmes1066/LPM_Production_TT | Miscellaneous KiCad  | mixed | 637 | 4 | 21 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | davidMadueke/Simple-DAW-Transport-Controller | Miscellaneous KiCad  | mixed | 84 | - | 0 | 20 | 100 | has_emc, has_pcb, hierarchical, medium |
 | DavidMFlynn/Rocket-Servo | Motor controllers /  | mixed | 224 | 2 | 44 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | DavidMFlynn/SerialMRRC | Miscellaneous KiCad  | mixed | 168 | 2 | 25 | 40 | 83 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2115,7 +2115,7 @@
 | DavidMFlynn/VideoSelector | Miscellaneous KiCad  | mixed | 117 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | davidmolony/HVDCDC | STM32 | mixed | 36 | 4 | 40 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | DavidMolTor/BatteryModule | Power / battery | mixed | 90 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| DavidoTek/SimpleWLED8266 | ESP32 | mixed | 31 | 2 | 48 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
+| DavidoTek/SimpleWLED8266 | ESP32 | mixed | 31 | 2 | 45 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | davidphilipbarr/34KeySchematic | Keyboards | mixed | 23 | - | 26 | 40 | 4 | has_emc, has_pcb, medium, mixed |
 | davidphilipbarr/36keys | Keyboards | mixed | 1012 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | davidphilipbarr/holy32 | Keyboards | mixed | 46 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -2127,9 +2127,9 @@
 | DavidUzunov/DIY-ARDUINO | Arduino recreations | mixed | 50 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | DawilH/Dawil_Herrera_Micro_2025_C2 | Miscellaneous KiCad  | mixed | 21 | - | 3 | 40 | 100 | has_emc, has_gerbers, has_pcb, has_spice |
 | Dawson-HEP/opentrig | ADC / DAC / measurem | mixed | 903 | 4 | 7 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| dawsonjon/PicoRX | RP2040 / Raspberry P | kicad7 | 201 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| dawsonjon/PicoRX | RP2040 / Raspberry P | kicad7 | 201 | 2 | 5 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | dayangac/Pcb-Designs | Miscellaneous KiCad  | mixed | 72 | 1 | 23 | 40 | 98 | 1_layer, has_emc, has_gerbers, has_pcb |
-| daykin/levelshift-pcb | USB / interface adap | kicad7 | 58 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| daykin/levelshift-pcb | USB / interface adap | kicad7 | 58 | 4 | 7 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | daynardn/HackPadWave | Miscellaneous KiCad  | mixed | 20 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | db-electronics/UMDv2-kicad | Miscellaneous KiCad  | mixed | 220 | 2 | 10 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | db-electronics/UMDv3-kicad | LED / display | kicad7 | 68 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2157,7 +2157,7 @@
 | DebinixTeam/one-sq-inch-protoboard-hardware | Miscellaneous KiCad  | mixed | 9 | - | 14 | - | 100 | has_emc, has_gerbers, has_pcb, mixed |
 | debug-edge/DebugEdge | Test equipment / deb | mixed | 16 | 2 | 24 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | deckori/notes | Miscellaneous KiCad  | mixed | 41 | - | 1 | 0 | 100 | analog, has_emc, has_pcb, hierarchical |
-| ded811/Mega-Uno-2560 | Arduino recreations | mixed | 95 | 2 | 22 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
+| ded811/Mega-Uno-2560 | Arduino recreations | mixed | 95 | 2 | 21 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
 | dededecline/SST60 | Miscellaneous KiCad  | mixed | 572 | 2 | 19 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Dee-24r/Dee-pad_clean | Keyboards | mixed | 17 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | deebot/MorphWatch-STM32 | STM32 | mixed | 64 | 4 | 48 | 52 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -2169,7 +2169,7 @@
 | DeepSOIC/uberamp1 | ESP32 | mixed | 987 | 2 | 9 | 40 | 99 | 2_layer, analog, digital_interfaces, has_emc |
 | Defdist/GrBLDC3 | Motor controllers /  | mixed | 1299 | 5 | 31 | 40 | 100 | 5_layer, has_emc, has_gerbers, has_pcb |
 | DeflateAwning/STM32F411_USB_AUDIO_DAC_PCB | STM32 | mixed | 91 | 2 | 20 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| Dekanova/muon-kbd | LED / display | kicad6 | 56 | 2 | 68 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| Dekanova/muon-kbd | LED / display | kicad6 | 56 | 2 | 70 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Delequesce/GenII_Boards | Miscellaneous KiCad  | mixed | 543 | 4 | 19 | 40 | 99 | 4_layer, analog, has_emc, has_gerbers |
 | Deliciozy/HeartRateDial | Miscellaneous KiCad  | kicad9 | 12 | - | 0 | 24 | - | hierarchical, kicad9, small |
 | Deliciozy/hwsw-lab3 | Miscellaneous KiCad  | mixed | 39 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2192,37 +2192,37 @@
 | Demetrius-Ross/SimMonitor | Miscellaneous KiCad  | mixed | 333 | 2 | 20 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
 | demik/quack | Networking / radio / | mixed | 84 | 2 | 15 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | demik/quack@58f70c6 | Networking / radio / | mixed | 85 | 2 | 15 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| DenBelmans/Buffered-Multiple | Synthesizers / audio | mixed | 35 | 2 | 30 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| denchi-45/SimpleKey | Miscellaneous KiCad  | kicad7 | 98 | 2 | 30 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| DenBelmans/Buffered-Multiple | Synthesizers / audio | mixed | 35 | 2 | 28 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| denchi-45/SimpleKey | Miscellaneous KiCad  | kicad7 | 98 | 2 | 28 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | DeniAr111/MCU-IN | Miscellaneous KiCad  | mixed | 25 | 2 | 0 | 40 | 100 | 2_layer, digital_interfaces, has_pcb, has_spice |
 | denis-jullien/naiadctrl-hardware | Miscellaneous KiCad  | mixed | 346 | 2 | 8 | 41 | 100 | 2_layer, analog, has_emc, has_pcb |
 | denjos007/FlySensei_Stack_ECAD | Miscellaneous KiCad  | kicad6 | 540 | 4 | 10 | 42 | 78 | 4_layer, has_emc, has_gerbers, has_pcb |
-| Dennis960/Blumy | ESP32 | mixed | 242 | 4 | 64 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Dennis960/Blumy | ESP32 | mixed | 242 | 4 | 63 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | dennis9819/diyMA2 | Miscellaneous KiCad  | mixed | 662 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dennis9819/split-flap-controller | LED / display | mixed | 45 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dennistgb/MAPP | Miscellaneous KiCad  | mixed | 52 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dennowiggle/FLEADiP | Retro computing | kicad7 | 309 | 4 | 10 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| denysderihlazov/stm32-nrf24-wireless-node | STM32 | mixed | 4 | 2 | 60 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| denysderihlazov/stm32-nrf24-wireless-node | STM32 | mixed | 4 | 2 | 66 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | deokgonkim/example | Miscellaneous KiCad  | mixed | 8 | 2 | 26 | 40 | 89 | 2_layer, has_emc, has_gerbers, has_pcb |
 | depau/wi-se-hw | ESP32 | mixed | 124 | 4 | 27 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Dephrilibrium/FE-FEAR16v2-PCB-GridReg | Miscellaneous KiCad  | mixed | 142 | 4 | 10 | 40 | 96 | 4_layer, analog, has_emc, has_pcb |
 | der-kollege/My_kicad_hardware | General collections | mixed | 2120 | 4 | 2 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | der-pw/hm_stm32_2ch_dimmer | STM32 | mixed | 37 | 2 | 60 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| derdalaba/leucht-ohrringe | Miscellaneous KiCad  | kicad10 | 88 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| derdalaba/leucht-ohrringe | Miscellaneous KiCad  | kicad10 | 88 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | derekfountain/zx-spectrum-diagnostics | Retro computing | kicad6 | 50 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | derflob/KiCad-espmobe32 | ESP32 | kicad6 | 114 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DerSchweigefuchs/uC_Agri-PV | Miscellaneous KiCad  | mixed | 496 | 4 | 11 | 74 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | DerSpatz/PCB-reflow-solder-heat-plate | Miscellaneous KiCad  | kicad6 | 138 | 2 | 24 | 48 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | derui/wikbd | Keyboards | mixed | 470 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | DesertLizard/LizardBoard | Miscellaneous KiCad  | kicad5 | 11 | 2 | 24 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
-| designer2k2/2d-xmas-tree | Misc quality project | mixed | 32 | 2 | 21 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
+| designer2k2/2d-xmas-tree | Misc quality project | mixed | 32 | 2 | 30 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Despairon/kicad_mic_amp | Synthesizers / audio | mixed | 64 | 2 | 7 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
 | Desval27/FormantKO | Synthesizers / audio | kicad10 | 6895 | 3 | 13 | 41 | 94 | 3_layer, analog, has_emc, has_pcb |
 | deuteros76/co2-detector | Miscellaneous KiCad  | mixed | 10 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | deutzfahrer-luki/RobotikKicad | Motor controllers /  | mixed | 180 | 4 | 10 | 36 | 73 | 4_layer, has_emc, has_pcb, has_spice |
 | dev-campusfab/chessLab | Miscellaneous KiCad  | mixed | 465 | 2 | 15 | 87 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dev1virtuoso/CAD | Miscellaneous KiCad  | mixed | 56 | 2 | 44 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| devan0404/Pcb-Design | Miscellaneous KiCad  | mixed | 21 | 1 | 48 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
+| devan0404/Pcb-Design | Miscellaneous KiCad  | mixed | 21 | 1 | 45 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | devbisme/KiField | LED / display | mixed | 386 | 3 | 1 | 73 | 100 | 3_layer, analog, has_emc, has_pcb |
 | devbisme/skidl | Miscellaneous KiCad  | mixed | 39 | - | 6 | 40 | 0 | has_emc, has_pcb, has_spice, hierarchical |
 | devcristi/smartwatch | Smartwatches / weara | mixed | 29 | - | 8 | 40 | 92 | has_emc, has_pcb, has_spice, hierarchical |
@@ -2238,7 +2238,7 @@
 | devosjoris/teka_hardware | Miscellaneous KiCad  | mixed | 75 | 2 | 75 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | devramsean0/copperkeyboard | Keyboards | mixed | 88 | 2 | 34 | 40 | 77 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | devramsean0/nixieclock | Power / battery | mixed | 120 | - | 0 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
-| devramsean0/train-locs-board | LED / display | mixed | 340 | 3 | 9 | 55 | 99 | 3_layer, has_emc, has_pcb, has_spice |
+| devramsean0/train-locs-board | LED / display | mixed | 340 | 3 | 10 | 55 | 99 | 3_layer, has_emc, has_pcb, has_spice |
 | dewayne57/GPSDO | Miscellaneous KiCad  | mixed | 279 | 2 | 21 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | dexterlb/wled-i-nator | Miscellaneous KiCad  | mixed | 154 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dey-noh/electronics-lab | Miscellaneous KiCad  | mixed | 31 | 2 | 36 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2246,7 +2246,7 @@
 | DG1JAN/UniBalun | Miscellaneous KiCad  | kicad6 | 28 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | DG4RN/SDR_Play_Remote_PCB | Networking / radio / | mixed | 26 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dgarci23/8b-Computer | RISC-V / FPGA | mixed | 158 | - | 2 | 27 | 37 | has_emc, has_pcb, has_spice, hierarchical |
-| dgoodlad/esp8266-mitsubishi-aircon | ESP32 | mixed | 56 | 2 | 20 | 70 | 79 | 2_layer, has_emc, has_pcb, has_spice |
+| dgoodlad/esp8266-mitsubishi-aircon | ESP32 | mixed | 56 | 2 | 20 | 78 | 79 | 2_layer, has_emc, has_pcb, has_spice |
 | dgudenius/guitar_pedals | Synthesizers / audio | mixed | 50 | - | 8 | - | 37 | has_emc, has_pcb, has_spice, hierarchical |
 | Dguto9/modular-amp | Synthesizers / audio | kicad7 | 185 | 2 | 21 | 40 | 86 | 2_layer, has_emc, has_pcb, has_spice |
 | Dh-Van/Theremin | Miscellaneous KiCad  | kicad10 | 186 | 2 | 10 | 40 | 76 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2267,16 +2267,16 @@
 | Diegotrz/RC_racecar | Motor controllers /  | kicad7 | 19 | 2 | 15 | 40 | 94 | 2_layer, has_emc, has_pcb, hierarchical |
 | dieseltravis/travis-ergogen-numpad | Keyboards | mixed | 65 | 2 | 1 | - | 70 | 2_layer, has_emc, has_gerbers, has_pcb |
 | digibird1/ArduinoDueClone | Arduino recreations | kicad5 | 172 | 2 | 7 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| digiC98/syrup-hardware | LED / display | kicad7 | 86 | 2 | 4 | 27 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| digiC98/syrup-hardware | LED / display | kicad7 | 86 | 2 | 3 | 27 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DigiD3ar/fox50 | Keyboards | kicad6 | 97 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| digimap2000/Roberta | Motor controllers /  | mixed | 389 | 4 | 20 | 65 | 70 | 4_layer, has_emc, has_pcb, has_spice |
+| digimap2000/Roberta | Motor controllers /  | mixed | 389 | 4 | 22 | 65 | 70 | 4_layer, has_emc, has_pcb, has_spice |
 | digislateplus/digislateplus.github.io | Power / battery | mixed | 201 | 2 | 25 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dilshan/12v-automatic-ups | Power / battery | mixed | 77 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dilshan/stm8s005-iot-devboard | Sensor boards / IoT | mixed | 174 | 2 | 13 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | dilshan/subwoofer-filter-calc | Synthesizers / audio | mixed | 54 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Dilshansa12/Green_house_circuit_design_Kicad | Miscellaneous KiCad  | mixed | 9 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Dima-Shlenkevitch/Tactile-On-Off-Power-Switch | Miscellaneous KiCad  | mixed | 14 | 2 | 21 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| dimembermatt/mighty-mppt | Power / battery | mixed | 839 | 4 | 5 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| dimembermatt/mighty-mppt | Power / battery | mixed | 839 | 4 | 4 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | diminDDL/PiUPS | Power / battery | mixed | 98 | 2 | 86 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | diminDDL/RP_Nixie | RP2040 / Raspberry P | kicad7 | 122 | - | 2 | 7 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | DimitriG29/hackpad | LED / display | mixed | 9 | 1 | 20 | 40 | 100 | 1_layer, has_emc, has_pcb, mixed |
@@ -2289,14 +2289,14 @@
 | dinhnd-hust/Octopus | Power / battery | mixed | 530 | 2 | 14 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | dinofizz/fnrow-pcb | Keyboards | mixed | 54 | 2 | 68 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | dinoflorenzi/PC128-OLIVETTI-PRODEST-BIGROM | Miscellaneous KiCad  | mixed | 10 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
-| dinuxbg/beaglemic | SBCs / carrier board | mixed | 214 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dinuxbg/beaglemic | SBCs / carrier board | mixed | 214 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | diondokter/induction-heater | Miscellaneous KiCad  | mixed | 75 | 2 | 48 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dipenac/camara-esp32-espidf | ESP32 | mixed | 9 | 2 | 18 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dirkbeer/Helium_Bridge_WS80 | Miscellaneous KiCad  | kicad7 | 4 | 2 | 14 | - | 70 | 2_layer, has_emc, has_pcb, kicad7 |
 | DirkHeinke/esp_toggl | ESP32 | kicad5 | 7 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Disasm/usb-tester | Test equipment / deb | mixed | 43 | 2 | 55 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | disk91/hat-design | Sensor boards / IoT | kicad5 | 14 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| disquisitioner/Supercon-SAO | Miscellaneous KiCad  | mixed | 17 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| disquisitioner/Supercon-SAO | Miscellaneous KiCad  | mixed | 17 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | diva-eng/diva-card | RP2040 / Raspberry P | kicad6 | 188 | 2 | 10 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | divisionind/hackquad | Power / battery | mixed | 196 | 4 | 68 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | DIYSynthMNL/Eurorack-Multi-Saturation-Module | Synthesizers / audio | kicad7 | 129 | 3 | 33 | 40 | 100 | 3_layer, analog, has_emc, has_pcb |
@@ -2324,24 +2324,24 @@
 | dkonigsberg/wallbox-board | USB / interface adap | kicad5 | 50 | 2 | 76 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dkuaegis/aegis-hack-the-badge | Miscellaneous KiCad  | mixed | 420 | 2 | 28 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dl9lj/tuner | Arduino recreations | mixed | 39 | 2 | 30 | 40 | 90 | 2_layer, has_emc, has_pcb, has_spice |
-| DLehenbauer/commodore-pet-clone | Synthesizers / audio | mixed | 803 | 2 | 7 | 44 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| DLehenbauer/commodore-pet-clone | Synthesizers / audio | mixed | 803 | 2 | 8 | 44 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | DLehenbauer/econopet | Retro computing | mixed | 1462 | 2 | 7 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | dlhextall/aek65 | Keyboards | kicad5 | 152 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | dlip/harite-v2 | Keyboards | mixed | 90 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | dltech/rfm69_usb | Miscellaneous KiCad  | mixed | 19 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dltech/stlinkv2 | STM32 | mixed | 226 | 2 | 42 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
-| dlutz52/RTL-Logic-Gates-Solder-Kit | Miscellaneous KiCad  | mixed | 68 | 2 | 13 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dlutz52/RTL-Logic-Gates-Solder-Kit | Miscellaneous KiCad  | mixed | 68 | 2 | 11 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dm2lct/si5351_broadband_comb_generator | Networking / radio / | mixed | 249 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | dmachtey/mpu9150 | ESP32 | kicad7 | 6 | - | 0 | 40 | - | kicad7, small |
 | dmadole/AVI1861 | Miscellaneous KiCad  | kicad6 | 9 | 2 | 82 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dmanla/AccessibilityHeadsetDevkit | Sensor boards / IoT | mixed | 283 | 4 | 11 | 40 | 85 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | dmanla/ModularPSU | Networking / radio / | mixed | 1710 | 2 | 6 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | dmanojlovic/Senior-Design-Dog-Collar | Synthesizers / audio | mixed | 254 | 2 | 11 | 37 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
-| dmcke5/ZenDeck | LED / display | mixed | 136 | 2 | 39 | 40 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| dmcke5/ZenDeck | LED / display | mixed | 136 | 2 | 36 | 40 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | dmitrodem/ibutton | Miscellaneous KiCad  | kicad6 | 7 | 2 | 30 | 40 | 70 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dmitry131131/PumpSystem | Miscellaneous KiCad  | mixed | 74 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| dmitrystu/Nucleo2USB | Miscellaneous KiCad  | mixed | 44 | 2 | 36 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| dmitrystu/nuco-v | STM32 | mixed | 206 | 2 | 20 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| dmitrystu/Nucleo2USB | Miscellaneous KiCad  | mixed | 44 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| dmitrystu/nuco-v | STM32 | mixed | 206 | 2 | 19 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | dmj17b/WS_Wheel_PCB | Miscellaneous KiCad  | mixed | 16 | 4 | 33 | 8 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | DmNosachev/kinbp | Keyboards | kicad7 | 57 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | DNAir-AG/single-sampler-pcb-v2 | Miscellaneous KiCad  | kicad10 | 44 | - | 0 | 40 | - | kicad10, medium, power |
@@ -2349,27 +2349,27 @@
 | doctea/usb_midi_clocker_hardware | ADC / DAC / measurem | mixed | 974 | 2 | 21 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
 | dodgymike/bsidescpt2016badge | Power / battery | kicad5 | 76 | 2 | 19 | 36 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dodgymike/ledpoi | Miscellaneous KiCad  | kicad5 | 76 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Dodokamel2005/EPS- | ADC / DAC / measurem | mixed | 1581 | 6 | 8 | 40 | 91 | 6_layer, has_emc, has_pcb, has_spice |
+| Dodokamel2005/EPS- | ADC / DAC / measurem | mixed | 1581 | 6 | 7 | 40 | 91 | 6_layer, has_emc, has_pcb, has_spice |
 | dodotronix/breakout_pcbs | USB / interface adap | kicad6 | 27 | 1 | 21 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | dodotronix/Haptix | ADC / DAC / measurem | mixed | 208 | 2 | 15 | 33 | 90 | 2_layer, analog, has_emc, has_pcb |
 | dodotronix/kinesis_board | Keyboards | mixed | 136 | 2 | 6 | - | 82 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dodotronix/RemBrake | ADC / DAC / measurem | mixed | 567 | 2 | 17 | 46 | 95 | 2_layer, analog, has_emc, has_gerbers |
-| dodotronix/Sensors | RP2040 / Raspberry P | kicad6 | 19 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dodotronix/Sensors | RP2040 / Raspberry P | kicad6 | 19 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | doflagie/knowledge-base | Motor controllers /  | mixed | 1105 | 2 | 1 | 25 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | doigdaniels/Tiny-Board | RP2040 / Raspberry P | kicad7 | 44 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DoImant/KiCad-ATMega-Board | Miscellaneous KiCad  | kicad6 | 28 | 4 | 48 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | DoImant/TP4056-Power-Path-PCB | Power / battery | kicad6 | 8 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | doitaljosh/gea-interface-board | Networking / radio / | mixed | 40 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dokuhn/openDTU-BreakoutBoard | ESP32 | kicad6 | 9 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Dolganoff/CrossStomp | Synthesizers / audio | kicad5 | 88 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Dolganoff/CrossStomp | Synthesizers / audio | kicad5 | 88 | 2 | 49 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | doludiran/Home-Energy-Management-System- | Miscellaneous KiCad  | mixed | 159 | 2 | 18 | 38 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | DOLUWAMU-TAIWO/TD | RISC-V / FPGA | kicad7 | 525 | 4 | 10 | 38 | 90 | 4_layer, has_emc, has_pcb, has_spice |
 | domesticmouse/eurorack_mixer | Synthesizers / audio | mixed | 54 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | domesticmouse/gemini-cli-exploration | Miscellaneous KiCad  | mixed | 243 | 4 | 2 | 61 | 100 | 4_layer, analog, digital_interfaces, has_emc |
-| dominicbeesley/bbc-keyboard | Keyboards | kicad6 | 309 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dominicbeesley/bbc-keyboard | Keyboards | kicad6 | 309 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dominicfrugoli/sardinia | Miscellaneous KiCad  | kicad7 | 176 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Dominik-Workshop/github-ci-for-kicad | Miscellaneous KiCad  | mixed | 35 | 2 | 8 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Dominik-Workshop/lap-timer | Power / battery | mixed | 133 | 2 | 10 | 52 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Dominik-Workshop/lap-timer | Power / battery | mixed | 133 | 2 | 11 | 52 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DominoTree/ST_to_HDMI | Retro computing | kicad6 | 42 | - | 2 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | Domochip/WPalaControl | Miscellaneous KiCad  | mixed | 18 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Domochip/WPalaControl@e5cdcb9 | Miscellaneous KiCad  | kicad10 | 18 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2384,25 +2384,25 @@
 | doobedoobedo/Huebner_Inverter | Power / battery | mixed | 132 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Doomn00b/AT40M | RISC-V / FPGA | kicad6 | 28 | - | 1 | 40 | 100 | has_emc, has_pcb, hierarchical, kicad6 |
 | doosedev/Altimeter2024 | Sensor boards / IoT | kicad7 | 184 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| dossalab/bluetooth-smart-light-switch | Networking / radio / | mixed | 35 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| dossalab/bluetooth-smart-light-switch | Networking / radio / | mixed | 35 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | DotBots/DotBot-hardware | Motor controllers /  | kicad7 | 91 | 4 | 24 | 40 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | DotBots/TS4231-breakout-board | USB / interface adap | mixed | 6 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dotcypress/whirl | Miscellaneous KiCad  | kicad7 | 21 | 4 | 38 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | dotmote/sapflow | Sensor boards / IoT | mixed | 18 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dotstartech/wall-panel | SBCs / carrier board | mixed | 452 | 6 | 14 | 48 | 98 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | douardda/ESP32-GPIB-pcb | ESP32 | mixed | 17 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| douglaskastle/kicad-examples | Miscellaneous KiCad  | kicad5 | 28 | - | 0 | 40 | - | kicad5, legacy_schematic, medium, power |
+| douglaskastle/kicad-examples | Miscellaneous KiCad  | kicad5 | 28 | - | 0 | 40 | - | has_spice, kicad5, legacy_schematic, medium |
 | douglaslyon/pentester | Networking / radio / | mixed | 23 | 2 | 35 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Dovgalyuk/RelayComputerKit | Miscellaneous KiCad  | mixed | 199 | 2 | 4 | - | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dpapavas/orb-trackball | Miscellaneous KiCad  | mixed | 84 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| dpayno/hw-wps | RP2040 / Raspberry P | mixed | 11 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dpayno/hw-wps | RP2040 / Raspberry P | mixed | 11 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dperezmavro/helldivers-controller | Miscellaneous KiCad  | mixed | 9 | 2 | 44 | 40 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dperezmavro/helldivers-controller@60e35bd | Miscellaneous KiCad  | mixed | 9 | 2 | 44 | 40 | 55 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dpicken/atari-hw | Retro computing | mixed | 216 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | DPIclimate/ag-node | Sensor boards / IoT | mixed | 79 | 2 | 78 | 66 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dpkoch/rosflight_matrice | USB / interface adap | mixed | 41 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dpmj/masters-thesis-lora-gateway-compute-module-cubesat-payload-pcb | CubeSat / aerospace | mixed | 1261 | 6 | 7 | 62 | 99 | 6_layer, has_emc, has_gerbers, has_pcb |
-| dqmcdonald/WaspVCF | Miscellaneous KiCad  | mixed | 63 | - | 34 | 40 | 10 | has_emc, has_pcb, has_spice, medium |
+| dqmcdonald/WaspVCF | Miscellaneous KiCad  | mixed | 63 | - | 34 | 40 | 10 | analog, has_emc, has_pcb, has_spice |
 | dquadros/ChineseBoards | Miscellaneous KiCad  | kicad7 | 144 | - | 1 | 17 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | dr3san/Kivipallur | Keyboards | mixed | 81 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | drabaioli/SdraKb00 | Keyboards | mixed | 77 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2413,13 +2413,13 @@
 | DragonMinded/minidragon | Miscellaneous KiCad  | mixed | 2419 | 2 | 9 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dragonplus-electronics/Atom-Iss5-V001 | Miscellaneous KiCad  | kicad7 | 419 | - | 0 | 40 | - | analog, has_spice, hierarchical, kicad7 |
 | dragonplus-electronics/Atom-Iss5-V002 | Miscellaneous KiCad  | kicad7 | 485 | - | 0 | 40 | - | analog, has_gerbers, has_spice, hierarchical |
-| draklowell/Cpu8 | Miscellaneous KiCad  | mixed | 254 | 4 | 48 | 39 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
+| draklowell/Cpu8 | Miscellaneous KiCad  | mixed | 254 | 4 | 51 | 39 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Dramenia/Puzzles | Miscellaneous KiCad  | mixed | 132 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | drbz-zhou/MoCaPose | Miscellaneous KiCad  | unknown | 0 | - | - | - | - | small, unknown |
 | DreaM117er/Explorer-Keyboard-Blank | Keyboards | mixed | 551 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| DreaM117er/Paicorea | Keyboards | kicad7 | 182 | 2 | 25 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| DreaM117er/Paicorea | Keyboards | kicad7 | 182 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | DreaM117er/Prime52 | Keyboards | kicad7 | 218 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Dreamy-Jy/slack | Keyboards | kicad10 | 762 | 4 | 14 | 80 | 61 | 4_layer, has_emc, has_pcb, has_spice |
+| Dreamy-Jy/slack | Keyboards | kicad10 | 762 | 4 | 14 | 80 | 37 | 4_layer, has_emc, has_pcb, has_spice |
 | dremeier/Kicad-Bluetooth-Feasycom-projekt-library | Synthesizers / audio | kicad7 | 54 | - | 28 | 40 | 35 | has_emc, has_pcb, has_spice, kicad7 |
 | dresco/grblpanel_main_board | Keyboards | kicad7 | 284 | 4 | 7 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | drewsum/Nixie_Clock | LED / display | mixed | 2804 | 4 | 2 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
@@ -2427,7 +2427,7 @@
 | drewsum/Thermal_Camera | Power / battery | mixed | 917 | 8 | 4 | 40 | 100 | 8_layer, digital_interfaces, has_emc, has_gerbers |
 | drewsum/USB_Hub | USB / interface adap | kicad7 | 311 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | drexxymod/solar-battery-charger-pcb | Power / battery | mixed | 4 | 1 | 14 | - | 60 | 1_layer, has_emc, has_pcb, mixed |
-| dridri/bcflight | RP2040 / Raspberry P | mixed | 67 | 4 | 26 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| dridri/bcflight | RP2040 / Raspberry P | mixed | 67 | 4 | 27 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | DrItanium/Atmega1281-Development-Board | Arduino recreations | kicad6 | 26 | 2 | 45 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | drjquang/kicad_bidirectional | Miscellaneous KiCad  | mixed | 32 | 1 | 26 | 40 | 50 | 1_layer, has_emc, has_pcb, hierarchical |
 | drkntz/Dimmer | RP2040 / Raspberry P | mixed | 34 | 2 | 27 | 20 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2444,20 +2444,20 @@
 | Drummersbrother/vanity-electronics | Miscellaneous KiCad  | mixed | 298 | 4 | 7 | 36 | 96 | 4_layer, analog, has_emc, has_gerbers |
 | drvnprgrmr/AnalogLineFollower | Motor controllers /  | kicad10 | 27 | - | 50 | 40 | 0 | has_emc, has_pcb, has_spice, kicad10 |
 | drvnprgrmr/MemoryBlink | Miscellaneous KiCad  | mixed | 45 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, medium |
-| dsaketh/kicad-projects | Miscellaneous KiCad  | mixed | 124 | 4 | 17 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
+| dsaketh/kicad-projects | Miscellaneous KiCad  | mixed | 124 | 4 | 16 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | dschneller/AmigaStereoMixer | Retro computing | mixed | 18 | 2 | 26 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DSchroer/AlarmClock | Arduino recreations | mixed | 18 | 2 | 44 | 40 | 90 | 2_layer, has_emc, has_pcb, mixed |
 | dshearer/lock2025 | Miscellaneous KiCad  | mixed | 16 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | DSM-Interrupt/FLP | Networking / radio / | mixed | 516 | 4 | 14 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Dsmannight/HDD-Payload-ESC | Motor controllers /  | kicad7 | 133 | - | 0 | 6 | - | analog, has_emc, has_spice, hierarchical |
 | dsprenkels/bebb-schematics | Miscellaneous KiCad  | kicad5 | 306 | - | 0 | 1 | - | has_spice, hierarchical, kicad5, large |
-| dstutman/moco | Motor controllers /  | kicad6 | 49 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| dstutman/moco | Motor controllers /  | kicad6 | 49 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | DSuen00/FIOTYBALL | Sensor boards / IoT | kicad7 | 23 | - | 2 | - | 100 | has_emc, has_pcb, kicad7, medium |
 | dtatum7/HackRF-UHF-Front-End | Networking / radio / | mixed | 326 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | dteal/zeitgeist | Motor controllers /  | mixed | 8 | 1 | 7 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | dtnking/PCB-STM32F401CCT6_Development_Board | STM32 | kicad5 | 43 | 2 | 72 | 27 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | dtpisanty/dmx2motion | LED / display | mixed | 107 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| dubnubdubnub/Giris | Keyboards | kicad10 | 581 | 4 | 13 | 62 | 58 | 4_layer, has_emc, has_gerbers, has_pcb |
+| dubnubdubnub/Giris | Keyboards | kicad10 | 581 | 4 | 12 | 62 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Dubzy08/techmice | Miscellaneous KiCad  | mixed | 322 | 1 | 6 | 37 | 44 | 1_layer, digital_interfaces, has_emc, has_pcb |
 | Duckle29/Keyboard-board | Keyboards | kicad5 | 65 | 2 | 17 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Duckle29/testboardio | Keyboards | mixed | 33 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2493,7 +2493,7 @@
 | dylanjacobsun/flight_Controller | CubeSat / aerospace | mixed | 110 | - | 16 | 40 | 66 | has_emc, has_pcb, has_spice, hierarchical |
 | dynamicx-circuit/USB2XXX | Miscellaneous KiCad  | kicad7 | 168 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | dynamium/sbms | Power / battery | kicad7 | 1252 | - | 2 | 39 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| dyu134/ESP-HI-PLUS | Miscellaneous KiCad  | kicad10 | 374 | 4 | 31 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| dyu134/ESP-HI-PLUS | Miscellaneous KiCad  | kicad10 | 374 | 4 | 32 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Dzalex/NeedleDCF77 | Synthesizers / audio | mixed | 94 | 2 | 62 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | dzerzzz/ELSA_Hardware | Sensor boards / IoT | mixed | 171 | 4 | 10 | 60 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | dzhgenti/LargeFileApi | Miscellaneous KiCad  | kicad7 | 9 | - | 0 | 32 | 100 | has_emc, has_pcb, hierarchical, kicad7 |
@@ -2533,11 +2533,11 @@
 | edatki/Antdrive | Motor controllers /  | mixed | 30 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | edatki/e74-cpu | Miscellaneous KiCad  | kicad7 | 143 | 2 | 54 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | edatki/QuectoDrive | Motor controllers /  | kicad7 | 30 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| edatki/Quectowatch | ESP32 | kicad7 | 188 | 2 | 42 | 47 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| edatki/Quectowatch | ESP32 | kicad7 | 188 | 2 | 41 | 47 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | eddcad/3PDT-GenericDaughterboard | Synthesizers / audio | mixed | 10 | 2 | 32 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| eddcad/EnvelopeFollower | Synthesizers / audio | mixed | 92 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| eddcad/EnvelopeFollower | Synthesizers / audio | mixed | 92 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eddcad/Phaser | Synthesizers / audio | mixed | 133 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| eddcad/Tremolo | Synthesizers / audio | mixed | 121 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| eddcad/Tremolo | Synthesizers / audio | mixed | 121 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eddyem/IR-controller | ADC / DAC / measurem | kicad5 | 320 | 2 | 11 | 18 | 79 | 2_layer, has_emc, has_pcb, has_spice |
 | eddyem/scorpio | Motor controllers /  | kicad5 | 98 | 2 | 24 | 40 | 70 | 2_layer, has_emc, has_pcb, has_spice |
 | eddyem/stm32samples | STM32 | mixed | 3776 | 4 | 43 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
@@ -2551,7 +2551,7 @@
 | eduardo-yuji/Desenho-Tecnico | Miscellaneous KiCad  | kicad6 | 22 | 1 | 8 | - | 95 | 1_layer, has_emc, has_pcb, hierarchical |
 | Edward-benjamin/Edward_de_la_Cruz_Electiva_2025_C2 | Miscellaneous KiCad  | mixed | 304 | 4 | 4 | 39 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | EdwardNatasaputra/powerBoard | Miscellaneous KiCad  | kicad10 | 778 | 2 | 9 | 56 | 99 | 2_layer, analog, has_emc, has_pcb |
-| edwin-oetelaar/CP70_preamp | Synthesizers / audio | kicad9 | 250 | 2 | 22 | 36 | 92 | 2_layer, analog, has_emc, has_gerbers |
+| edwin-oetelaar/CP70_preamp | Synthesizers / audio | kicad9 | 250 | 2 | 21 | 36 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | edwindertien/foundscape | Networking / radio / | mixed | 568 | 4 | 20 | 49 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | eegan/albatross_fee | Miscellaneous KiCad  | kicad7 | 474 | 4 | 12 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
 | eekaba/MAX7456_Breakout | USB / interface adap | mixed | 17 | 4 | 34 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2564,8 +2564,8 @@
 | Efe-Cal/OmniDeck | Miscellaneous KiCad  | mixed | 121 | 4 | 54 | 57 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | eflocon/waflocon | Miscellaneous KiCad  | kicad6 | 19 | - | 26 | 40 | 87 | has_emc, has_pcb, has_spice, kicad6 |
 | eflukx/Matrox-LFH60-TV-out | Miscellaneous KiCad  | mixed | 8 | - | 34 | - | 0 | has_emc, has_pcb, mixed, small |
-| efogtech/endgame-trackball-hardware | LED / display | mixed | 285 | 6 | 54 | 40 | 100 | 6_layer, has_emc, has_pcb, has_spice |
-| efogtech/endgame-trackball-hardware@3bdcb82 | LED / display | mixed | 239 | 6 | 44 | 42 | 100 | 6_layer, has_emc, has_pcb, has_spice |
+| efogtech/endgame-trackball-hardware | LED / display | mixed | 285 | 6 | 56 | 40 | 100 | 6_layer, has_emc, has_pcb, has_spice |
+| efogtech/endgame-trackball-hardware@3bdcb82 | LED / display | mixed | 239 | 6 | 46 | 42 | 100 | 6_layer, has_emc, has_pcb, has_spice |
 | efryters/RGB_Breakout_KiCAD | USB / interface adap | mixed | 3 | 2 | 22 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ege-saygili/bldc-tester-hardware | Motor controllers /  | mixed | 164 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ege-turan/smart-plant-pot | Synthesizers / audio | mixed | 66 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -2573,8 +2573,8 @@
 | EgemenBaykan/FilterDesigner | Miscellaneous KiCad  | kicad6 | 36 | 4 | 12 | - | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | eggsampler/12v-2x6-Current-Monitor | Miscellaneous KiCad  | mixed | 252 | 6 | 3 | 40 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
 | ehbc-project/ehbc-proto1-board | Synthesizers / audio | mixed | 471 | 2 | 3 | 39 | 86 | 2_layer, has_emc, has_pcb, has_spice |
-| Ehryk/ehryk.github.com | Miscellaneous KiCad  | mixed | 492 | 2 | 14 | 37 | 87 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Ehryk/ehryk.github.com@fd848c3 | Miscellaneous KiCad  | mixed | 857 | 4 | 19 | 39 | 90 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Ehryk/ehryk.github.com | Miscellaneous KiCad  | mixed | 492 | 2 | 14 | 37 | 87 | 2_layer, analog, has_emc, has_gerbers |
+| Ehryk/ehryk.github.com@fd848c3 | Miscellaneous KiCad  | mixed | 857 | 4 | 19 | 39 | 90 | 4_layer, analog, has_emc, has_gerbers |
 | ehsanmqn/touch-switch-backend | Arduino recreations | kicad6 | 23 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ehsanmqn/touch-switch-frontend | Arduino recreations | kicad6 | 52 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ehsanmqn/zigbee-gateway | Arduino recreations | kicad6 | 17 | 2 | 38 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2583,8 +2583,8 @@
 | eigenco/RPiISA | Retro computing | mixed | 19 | 2 | 19 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | EimyCorcino/Electiva-Dise-o-Mecatr-nico | Networking / radio / | mixed | 61 | 2 | 23 | 40 | 70 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eiten/EWS | USB / interface adap | mixed | 239 | 4 | 17 | 88 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| ejangelico/SSRTeensy | Miscellaneous KiCad  | mixed | 127 | 4 | 11 | 40 | 93 | 4_layer, has_emc, has_gerbers, has_pcb |
-| Ekips-Prime-Pro/Charger | Power / battery | mixed | 22 | 1 | 20 | 55 | 91 | 1_layer, has_emc, has_pcb, hierarchical |
+| ejangelico/SSRTeensy | Miscellaneous KiCad  | mixed | 127 | 4 | 12 | 40 | 93 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Ekips-Prime-Pro/Charger | Power / battery | mixed | 22 | 1 | 20 | 55 | 91 | 1_layer, has_emc, has_pcb, has_spice |
 | Ekter/cluster-jetson | SBCs / carrier board | mixed | 37 | 2 | 34 | 27 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | el-bart/mini | Miscellaneous KiCad  | mixed | 45 | 1 | 15 | 33 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | el-bart/yals | Motor controllers /  | kicad7 | 91 | 2 | 17 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
@@ -2613,15 +2613,15 @@
 | ElectronicCats/CatBellVR | Power / battery | mixed | 27 | - | 14 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | ElectronicCats/MicroBatteryCharger-Croquette | Power / battery | mixed | 28 | 2 | 33 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ElectronicCats/Sam-badge | LED / display | mixed | 11 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ElectronicCats/SolderingChallenge | Miscellaneous KiCad  | mixed | 36 | 2 | 50 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ElectronicCats/SolderingChallenge | Miscellaneous KiCad  | mixed | 36 | 2 | 46 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ElectronicCats/Vein-Finder | Power / battery | mixed | 117 | 2 | 20 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | electronick-co/kicad_basic_keychain | Miscellaneous KiCad  | mixed | 11 | 1 | 14 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | ElectronicsClub-IITK/Swarm-Robotics | Power / battery | mixed | 41 | 1 | 18 | 40 | 60 | 1_layer, has_emc, has_pcb, has_spice |
 | electronut/ElectronutLabs-snapVCC | Power / battery | kicad5 | 101 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Electrooptical/cap-multiplier-tile-3pole | Power / battery | mixed | 61 | 2 | 3 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Electrooptical/cap-multiplier-tile-3pole | Power / battery | mixed | 61 | 2 | 4 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | EleDes/3458A-A3-66533-2021-KS-RoHS-SMD-KiCad | LED / display | mixed | 848 | 4 | 18 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | EleDes/3458A-A3-Schematic-KiCad | Test equipment / deb | kicad9 | 540 | - | 0 | 32 | - | analog, has_spice, hierarchical, kicad9 |
-| EleDes/3458A_A9_REF_PCB_KICAD | Miscellaneous KiCad  | mixed | 40 | 4 | 16 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| EleDes/3458A_A9_REF_PCB_KICAD | Miscellaneous KiCad  | mixed | 40 | 4 | 22 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | elektrojupp/public_transport_map_berlin | LED / display | mixed | 655 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | ElektroNeo/Modular-Development-Board | Arduino recreations | mixed | 132 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Elektronika-u-Petnici/PEP | Miscellaneous KiCad  | mixed | 401 | 2 | 23 | 40 | 91 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2641,17 +2641,17 @@
 | Elisajmj/MECATRONICA-2024-2025 | Miscellaneous KiCad  | mixed | 3 | - | 2 | - | 100 | has_emc, has_pcb, mixed, small |
 | elithper/pocket-reform | Keyboards | mixed | 1377 | 6 | 45 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | elixpo/elixpo_chapter | Miscellaneous KiCad  | mixed | 261 | - | 6 | 37 | 62 | digital_interfaces, has_emc, has_pcb, has_spice |
-| elkel53930/extraice4 | Motor controllers /  | kicad7 | 122 | 2 | 39 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| elkel53930/extraice4 | Motor controllers /  | kicad7 | 122 | 2 | 38 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | ellak-monades-aristeias/KiCad_EDA_Greece | Miscellaneous KiCad  | kicad5 | 12 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ellisgl/analog-multiplexer-8x8 | Miscellaneous KiCad  | kicad5 | 26 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ellisgl/analog-multiplexer-8x8@e5fad86 | Miscellaneous KiCad  | kicad10 | 33 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | eloicote/remote_omnidirectional_droid | ESP32 | kicad7 | 85 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Eltohfa/asme_rover_elec_prog | ADC / DAC / measurem | kicad7 | 275 | 4 | 3 | 37 | 88 | 4_layer, has_emc, has_gerbers, has_pcb |
 | eltorio/leonardo | Arduino recreations | mixed | 56 | 2 | 81 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| eMakerspace/barbot | Motor controllers /  | mixed | 29 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| eMakerspace/barbot | Motor controllers /  | mixed | 29 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Embedded-Systems-Discord/1-Caduceus | Arduino recreations | mixed | 133 | - | 27 | 31 | 25 | digital_interfaces, has_emc, has_pcb, has_spice |
 | embeddedalpha/Digital-Humidity-Gauge | Sensor boards / IoT | mixed | 146 | 2 | 3 | 40 | 65 | 2_layer, has_emc, has_pcb, has_spice |
-| embeddedalpha/IMU_V100 | STM32 | mixed | 200 | 4 | 5 | 49 | 91 | 4_layer, has_emc, has_pcb, has_spice |
+| embeddedalpha/IMU_V100 | STM32 | mixed | 200 | 4 | 8 | 49 | 91 | 4_layer, has_emc, has_pcb, has_spice |
 | embeddedalpha/PCB-Design | General collections | mixed | 1520 | 4 | 12 | 45 | 87 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | EmbeddedDojo/Keyboard01 | Keyboards | mixed | 309 | - | 0 | 25 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | embeddedos-org/www.embeddedos.org | Miscellaneous KiCad  | mixed | 908 | 4 | 52 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
@@ -2666,11 +2666,11 @@
 | emeb/RP2040_Audio | RP2040 / Raspberry P | kicad6 | 199 | 2 | 22 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
 | emeb/rxadc_14 | Miscellaneous KiCad  | kicad5 | 35 | 4 | 33 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | emericarhantdev/micro_ROSbot | Motor controllers /  | mixed | 214 | 2 | 4 | 100 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
-| emern/nixie_tube_hw | LED / display | mixed | 57 | 4 | 43 | 60 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| emern/nixie_tube_hw | LED / display | mixed | 57 | 4 | 41 | 60 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | emertcakir/OpenAirScope | ESP32 | mixed | 563 | 4 | 10 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | emertcakir/uPIC46 | USB / interface adap | mixed | 99 | 2 | 48 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Emeryth/stm32gbcart | STM32 | mixed | 35 | 2 | 58 | 40 | 97 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| EmielV2002/HaptiCAD | LED / display | kicad10 | 307 | 4 | 6 | 40 | 32 | 4_layer, has_emc, has_pcb, has_spice |
+| EmielV2002/HaptiCAD | LED / display | kicad10 | 307 | 4 | 5 | 40 | 32 | 4_layer, has_emc, has_pcb, has_spice |
 | emiirkaya/ThermovitalSync-PCB | Synthesizers / audio | mixed | 66 | 4 | 66 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | Emile666/JC2 | Keyboards | mixed | 262 | 2 | 47 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | EmileBV/MCUEvalBoard_STM32C071G8Ux | STM32 | mixed | 38 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2686,12 +2686,12 @@
 | emoninet2/Kingfisher-DAC16 | Synthesizers / audio | mixed | 284 | 4 | 10 | 85 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | empirephoenix/MegaBot-MK3 | Miscellaneous KiCad  | mixed | 35 | 2 | 31 | - | 96 | 2_layer, has_emc, has_pcb, hierarchical |
 | empriselab/mote-core | Motor controllers /  | mixed | 134 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| emptydave/ecg_teaching_board | Networking / radio / | mixed | 97 | 4 | 51 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| emptydave/ecg_teaching_board | Networking / radio / | mixed | 97 | 4 | 51 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | Emraldoddball100/KiCad | Miscellaneous KiCad  | kicad7 | 11 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Emrecanbl/ESP32_Power_Meter | ESP32 | mixed | 45 | 4 | 72 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | emtpb/pmi-hw-bob2 | Miscellaneous KiCad  | kicad6 | 101 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ENACRobotique/Coupe2022 | Motor controllers /  | mixed | 106 | 2 | 34 | 40 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
-| ENACRobotique/elec | Motor controllers /  | mixed | 488 | 2 | 32 | 41 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ENACRobotique/Coupe2022 | Motor controllers /  | mixed | 106 | 2 | 35 | 40 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ENACRobotique/elec | Motor controllers /  | mixed | 488 | 2 | 34 | 41 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | encratite/TubeAmp | Synthesizers / audio | kicad5 | 79 | - | 0 | - | - | has_spice, kicad5, legacy_schematic, medium |
 | engali94/PAM8301_Circuit | Synthesizers / audio | mixed | 9 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | engemil/engemil_pmw3901mb_hardware | Sensor boards / IoT | mixed | 20 | 2 | 30 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2705,15 +2705,15 @@
 | enochchau/dropout-numpad | Keyboards | mixed | 59 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | enph253-2025-team5/line-following-pcb | Miscellaneous KiCad  | mixed | 18 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | enriquemf15/modular-bms | Power / battery | mixed | 212 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| enriquewph/esp-map | LED / display | mixed | 439 | 2 | 16 | 80 | 77 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| enriquewph/esp-map | LED / display | mixed | 439 | 2 | 17 | 80 | 77 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | entropia/sublimelight-5g | LED / display | mixed | 40 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Envious-Data/Env-KB | Keyboards | mixed | 850 | 4 | 44 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Envious-Data/Env-MCRO | RP2040 / Raspberry P | mixed | 129 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Envious-Data/EnvOpenPico | RP2040 / Raspberry P | mixed | 294 | 2 | 56 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | Envious-Data/EnvOpenTorch | LED / display | mixed | 445 | 2 | 13 | 57 | 87 | 2_layer, has_emc, has_pcb, has_spice |
 | Envious-Data/STM32Pico | STM32 | mixed | 27 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| EnyoYoen/PCB-P2I | Miscellaneous KiCad  | mixed | 36 | 2 | 45 | 100 | 70 | 2_layer, analog, has_emc, has_pcb |
-| EnyoYoen/PCB-P2I@713e4c4 | Miscellaneous KiCad  | kicad10 | 36 | 2 | 50 | 100 | 98 | 2_layer, analog, has_emc, has_pcb |
+| EnyoYoen/PCB-P2I | Miscellaneous KiCad  | mixed | 36 | 2 | 40 | 100 | 70 | 2_layer, analog, has_emc, has_pcb |
+| EnyoYoen/PCB-P2I@713e4c4 | Miscellaneous KiCad  | kicad10 | 36 | 2 | 42 | 100 | 98 | 2_layer, analog, has_emc, has_pcb |
 | EnzoBorrelli/Formula-ESP-archives.---The_lightning...Spanish_version | Motor controllers /  | kicad6 | 46 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | eoommaa/Water-Sump-Pump | Motor controllers /  | kicad9 | 98 | - | 0 | 33 | - | hierarchical, kicad9, medium |
 | eoox77/MCU_Datalogger | ADC / DAC / measurem | mixed | 33 | 2 | 32 | 70 | 97 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -2731,8 +2731,8 @@
 | epietrowicz/particle-somduino | Miscellaneous KiCad  | mixed | 26 | 2 | 72 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | EPSILON0-dev/Raven1106 | RP2040 / Raspberry P | kicad10 | 818 | 4 | 16 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | equipeantares/AvionicaAuroraIII | Miscellaneous KiCad  | mixed | 224 | 2 | 14 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| equipeantares/TelemetriaAuroraIII | Sensor boards / IoT | mixed | 9 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| eranknafo2001/stepper-motor-controller | Motor controllers /  | mixed | 67 | 2 | 20 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| equipeantares/TelemetriaAuroraIII | Sensor boards / IoT | mixed | 9 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| eranknafo2001/stepper-motor-controller | Motor controllers /  | mixed | 67 | 2 | 19 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eraserhd/kb | Keyboards | kicad6 | 7 | 1 | 24 | 40 | 45 | 1_layer, has_emc, has_pcb, hierarchical |
 | ErBWs/WCH-LinkE-Nano | Miscellaneous KiCad  | kicad7 | 25 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ercbb/KiCAD-MCP-Server | Miscellaneous KiCad  | mixed | 31 | 1 | 3 | - | 100 | 1_layer, has_emc, has_pcb, has_spice |
@@ -2740,19 +2740,19 @@
 | ereenke/pirat-metal-detector | Miscellaneous KiCad  | kicad7 | 46 | 2 | 45 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | ERFSEDS/common_modules | Sensor boards / IoT | mixed | 228 | 2 | 6 | 46 | 94 | 2_layer, analog, has_emc, has_pcb |
 | ERFSEDS/nova-ground-station-hw | Miscellaneous KiCad  | mixed | 15 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| ergeha/UG_MKII | ADC / DAC / measurem | mixed | 48 | 2 | 15 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Erhannis/kicad_dependencies | Miscellaneous KiCad  | kicad9 | 454 | 4 | 3 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
-| Erhannis/LaserEthernet | Networking / radio / | mixed | 223 | 2 | 27 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
+| ergeha/UG_MKII | ADC / DAC / measurem | mixed | 48 | 2 | 15 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
+| Erhannis/kicad_dependencies | Miscellaneous KiCad  | kicad9 | 454 | 4 | 4 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
+| Erhannis/LaserEthernet | Networking / radio / | mixed | 223 | 2 | 27 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Erhannis/Optopi | RP2040 / Raspberry P | mixed | 73 | 4 | 28 | 40 | 98 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Erhannis/rf_switchboard | Networking / radio / | mixed | 587 | 4 | 6 | 40 | 99 | 4_layer, analog, digital_interfaces, has_emc |
-| Erhannis/VoltageSwitchboard | Miscellaneous KiCad  | kicad7 | 116 | 4 | 3 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| Erhannis/VoltageSwitchboard | Miscellaneous KiCad  | kicad7 | 116 | 4 | 4 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | eric-wood/macro-pad | Keyboards | mixed | 49 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Eric-wsx/me433 | Miscellaneous KiCad  | mixed | 5 | 1 | 14 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | ericevenchick/secant | Miscellaneous KiCad  | kicad5 | 55 | 2 | 54 | 60 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | erichardy/Misc-Electronic-Projects | Miscellaneous KiCad  | kicad7 | 142 | 2 | 21 | 40 | 64 | 2_layer, analog, has_emc, has_pcb |
 | erichstuder/Light_Installation | Miscellaneous KiCad  | kicad6 | 52 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | ErichStyger/McuLink-Mini | Test equipment / deb | mixed | 247 | 2 | 30 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| ericmullally/power_supply | Power / battery | kicad7 | 84 | 4 | 12 | 88 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| ericmullally/power_supply | Power / battery | kicad7 | 84 | 4 | 11 | 88 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ericrlau/SP56 | Keyboards | kicad6 | 430 | 2 | 20 | 40 | 66 | 2_layer, has_emc, has_gerbers, has_pcb |
 | EricSFR/Simple-Projects | Miscellaneous KiCad  | mixed | 73 | - | 7 | 18 | 91 | has_emc, has_pcb, has_spice, hierarchical |
 | EricYufengWu/SPIKExCM4 | SBCs / carrier board | kicad6 | 121 | 4 | 8 | 55 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -2763,7 +2763,7 @@
 | erikbeerepoot/bramble | Networking / radio / | mixed | 587 | 4 | 19 | 40 | 85 | 4_layer, analog, digital_interfaces, has_emc |
 | ErikMiyoshi/WeatherStation | Sensor boards / IoT | mixed | 79 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ErikOSorensen/crystal_tester | Test equipment / deb | kicad7 | 27 | 2 | 27 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| erikvanzijst/clock | Miscellaneous KiCad  | mixed | 88 | 2 | 30 | 45 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| erikvanzijst/clock | Miscellaneous KiCad  | mixed | 88 | 2 | 28 | 45 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | erikvanzijst/dotmatrix | LED / display | mixed | 20 | 2 | 88 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | erikvanzijst/eeprom | Miscellaneous KiCad  | mixed | 9 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | erikvanzijst/radioclock | Networking / radio / | kicad6 | 78 | 2 | 100 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2785,23 +2785,23 @@
 | Esdras2/dspic30f-devboard-kit | Miscellaneous KiCad  | mixed | 22 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | eshazen/blinky-avr-smt | Arduino recreations | mixed | 235 | 2 | 7 | 40 | 53 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eshazen/epic-boards | Miscellaneous KiCad  | mixed | 149 | 2 | 20 | 33 | 73 | 2_layer, analog, has_emc, has_gerbers |
-| eshazen/ninjanirs-imu | Miscellaneous KiCad  | mixed | 37 | 4 | 19 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| eshazen/ninjanirs-imu | Miscellaneous KiCad  | mixed | 37 | 4 | 18 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | eshim009-ucr/cs122a_p1 | Miscellaneous KiCad  | kicad7 | 19 | - | 2 | 13 | 100 | analog, has_emc, has_pcb, has_spice |
 | EsialRobotik/Electronique | Miscellaneous KiCad  | mixed | 60 | 4 | 69 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | esk8b/bambam-hallsensor-extension | Sensor boards / IoT | kicad5 | 19 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | esl-epfl/VersaSens | Smartwatches / weara | kicad7 | 602 | 4 | 12 | 95 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | esp-rs/esp-rust-board | ESP32 | kicad6 | 55 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| espelho-sonoro/soundmirrors | Motor controllers /  | kicad5 | 57 | - | 2 | 6 | 100 | has_emc, has_pcb, has_spice, kicad5 |
-| espena/dual-button-doorbell | Synthesizers / audio | kicad7 | 79 | 4 | 68 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| espena/light-barrier | Miscellaneous KiCad  | kicad5 | 102 | 2 | 23 | 24 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| espelho-sonoro/soundmirrors | Motor controllers /  | kicad5 | 57 | - | 2 | 6 | 100 | analog, has_emc, has_pcb, has_spice |
+| espena/dual-button-doorbell | Synthesizers / audio | kicad7 | 79 | 4 | 64 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| espena/light-barrier | Miscellaneous KiCad  | kicad5 | 102 | 2 | 21 | 24 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Essenceia/stm32h750-dev-board | STM32 | kicad7 | 48 | 2 | 39 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eswai/7x4x2 | Keyboards | mixed | 84 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | esynr3z/nixie-ps | LED / display | mixed | 17 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Ethancao123/DPS-1200FB-Breakout | USB / interface adap | mixed | 6 | 2 | 21 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Ethancao123/ECE395 | Miscellaneous KiCad  | mixed | 114 | 4 | 13 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Ethancao123/ECE395 | Miscellaneous KiCad  | mixed | 114 | 4 | 14 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ethanharstad/WiFiBalloon | Networking / radio / | kicad5 | 131 | 2 | 14 | 31 | 21 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | EthicalEarth/i2c_relay_PCB_BOARD_actual | Miscellaneous KiCad  | mixed | 13 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| EthicalEarth/Radio_SI4735_v1.0_stable | Networking / radio / | mixed | 113 | 2 | 60 | 47 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| EthicalEarth/Radio_SI4735_v1.0_stable | Networking / radio / | mixed | 113 | 2 | 57 | 47 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Etienne248/Bluetooth_Ultrasonic_Speaker | ESP32 | kicad6 | 43 | 1 | 30 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | EtienneQuarteyPapafio/Schematics-Kicad | Miscellaneous KiCad  | mixed | 38 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | etimou/usbToSerial | Arduino recreations | kicad5 | 15 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2809,10 +2809,10 @@
 | etronicskh/esp8266-addressable-led-strip-controller | ESP32 | mixed | 25 | 2 | 54 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
 | etronicskh/usb-converter-pre-sheet-kicad | USB / interface adap | mixed | 33 | - | 4 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | etti-F/MainPCB | Miscellaneous KiCad  | mixed | 21 | - | 17 | 25 | 89 | has_emc, has_pcb, has_spice, hierarchical |
-| Etto48/GardenEye | Miscellaneous KiCad  | mixed | 17 | 2 | 18 | - | 95 | 2_layer, has_emc, has_pcb, has_spice |
+| Etto48/GardenEye | Miscellaneous KiCad  | mixed | 17 | 2 | 20 | - | 95 | 2_layer, has_emc, has_pcb, has_spice |
 | eugeetcheverry/TP-taller-de-circuitos | Miscellaneous KiCad  | mixed | 363 | 2 | 29 | 39 | 89 | 2_layer, analog, has_emc, has_gerbers |
 | eugenechertikhin/ut88 | Keyboards | mixed | 183 | - | 0 | 32 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| eugenio/zigbee_plant_sensor_solar_node | Networking / radio / | mixed | 216 | 4 | 61 | 0 | 72 | 4_layer, has_emc, has_pcb, has_spice |
+| eugenio/zigbee_plant_sensor_solar_node | Networking / radio / | mixed | 216 | 4 | 61 | 0 | 72 | 4_layer, has_emc, has_pcb, hierarchical |
 | eugeniobaglieri/LoRa1276-breakout-board | Networking / radio / | mixed | 4 | 1 | 16 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | Eurobot-ALan-Team/eurobot_IUT | Motor controllers /  | kicad7 | 161 | 2 | 8 | 69 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | eurovibes/belegt | Miscellaneous KiCad  | mixed | 198 | 4 | 25 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2820,19 +2820,19 @@
 | evanboonie/Clockshift | Miscellaneous KiCad  | mixed | 10 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | EvanDesR/STM32-devBoard | STM32 | kicad6 | 31 | 2 | 24 | 40 | 78 | 2_layer, has_emc, has_pcb, has_spice |
 | EvanKrall/M2-USB3-cm5io | USB / interface adap | mixed | 53 | 4 | 90 | 40 | 91 | 4_layer, has_emc, has_pcb, has_spice |
-| EvanKrall/pipad | RP2040 / Raspberry P | kicad6 | 264 | 4 | 16 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| EvanKrall/pipad | RP2040 / Raspberry P | kicad6 | 264 | 4 | 15 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | evanpeng7/BarsaPad | Keyboards | mixed | 9 | 2 | 44 | 40 | 94 | 2_layer, has_emc, has_pcb, mixed |
 | EVC-Purdue/AutonomousWiring | Miscellaneous KiCad  | mixed | 21 | - | 2 | - | 100 | has_emc, has_pcb, medium, mixed |
 | evdlabs/rpi-pico-button-shield | RP2040 / Raspberry P | mixed | 10 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, mixed |
 | even-notodd/USB-DALI | USB / interface adap | mixed | 43 | 2 | 57 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | everedero/asynth2osc | Synthesizers / audio | mixed | 538 | 4 | 7 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
-| Every-Flavor-Robotics/encoder_go_hardware | Miscellaneous KiCad  | kicad7 | 14 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Every-Flavor-Robotics/motorgo-plink-hardware | Motor controllers /  | mixed | 180 | 4 | 4 | 40 | 96 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Every-Flavor-Robotics/encoder_go_hardware | Miscellaneous KiCad  | kicad7 | 14 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Every-Flavor-Robotics/motorgo-plink-hardware | Motor controllers /  | mixed | 180 | 4 | 3 | 40 | 96 | 4_layer, has_emc, has_gerbers, has_pcb |
 | evetere/eV-LTZ1000 | Miscellaneous KiCad  | kicad5 | 41 | 2 | 0 | 40 | 95 | 2_layer, has_gerbers, has_pcb, has_spice |
-| evolutek/carte-mat-de-balise | Miscellaneous KiCad  | kicad7 | 148 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| evolutek/carte-mat-de-balise | Miscellaneous KiCad  | kicad7 | 148 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | evolutional/zxhardware | Arduino recreations | kicad5 | 29 | - | 0 | 33 | - | analog, has_spice, hierarchical, kicad5 |
 | evoncken/acorn-upurs-pcb | Miscellaneous KiCad  | mixed | 6 | 2 | 26 | - | 89 | 2_layer, has_emc, has_gerbers, has_pcb |
-| EvvL/Alchemy49 | Keyboards | mixed | 203 | 2 | 33 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| EvvL/Alchemy49 | Keyboards | mixed | 203 | 2 | 30 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ewfuentes/egolf_monitor | Miscellaneous KiCad  | mixed | 216 | 4 | 13 | 100 | 99 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | ewyrick-mark-1/Brian_Pedal | Synthesizers / audio | mixed | 81 | - | 2 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | Ex7740/Radio_Mesh | Networking / radio / | mixed | 136 | 4 | 42 | 40 | 92 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2848,7 +2848,7 @@
 | EY4180/Differential-Signal-Generator | ADC / DAC / measurem | kicad5 | 15 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | eyallampel1/remote_control_lcd | LED / display | mixed | 158 | - | 2 | 55 | 100 | has_emc, has_pcb, has_spice, medium |
 | eyallampel1/team_board | Miscellaneous KiCad  | mixed | 629 | - | 1 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
-| eyalo-dev/cad-public | Miscellaneous KiCad  | mixed | 395 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| eyalo-dev/cad-public | Miscellaneous KiCad  | mixed | 395 | 2 | 34 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | eyasusaketa/PCB-of-arduino-mega-with-kicad | Arduino recreations | mixed | 61 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | eylolaycan/stm32-f042f6-board | STM32 | mixed | 49 | 6 | 69 | 40 | 91 | 6_layer, has_emc, has_gerbers, has_pcb |
 | EZam1992/Sumo_Robot_PCBA | Motor controllers /  | mixed | 130 | 4 | 6 | 40 | 38 | 4_layer, has_emc, has_pcb, has_spice |
@@ -2857,9 +2857,9 @@
 | ezxzeng/sweep_squared_rot | Keyboards | kicad7 | 25 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | ezzatisawesome/roamer | Miscellaneous KiCad  | mixed | 215 | 4 | 4 | 86 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | F-Liranzo/Fraian_Liranzo_Electiva_2025_C1 | Miscellaneous KiCad  | mixed | 52 | 2 | 31 | 55 | 97 | 2_layer, has_emc, has_pcb, has_spice |
-| f0reachARR/music-light-stick | Miscellaneous KiCad  | mixed | 46 | 2 | 39 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
+| f0reachARR/music-light-stick | Miscellaneous KiCad  | mixed | 46 | 2 | 37 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
 | f1ac0/Atari2600 | Retro computing | kicad7 | 73 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| f1ac0/C64 | Retro computing | kicad7 | 196 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| f1ac0/C64 | Retro computing | kicad7 | 196 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | f4hpu/tda_bridge | Synthesizers / audio | kicad6 | 171 | 2 | 33 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | f5bmi/Telemaque | Networking / radio / | kicad5 | 163 | 2 | 63 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | F6ITU/145MHz_bpf_filter | Miscellaneous KiCad  | mixed | 6 | 2 | 9 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2878,7 +2878,7 @@
 | F6ITU/Themis | Networking / radio / | mixed | 105 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Fabiancrg/Caelum | Sensor boards / IoT | mixed | 41 | 2 | 42 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | FabianGmeiner/BMW_E30_SI_Board | Miscellaneous KiCad  | mixed | 492 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| fabianjust/classroom-exo | Miscellaneous KiCad  | kicad6 | 144 | 4 | 5 | 93 | 97 | 4_layer, analog, has_emc, has_gerbers |
+| fabianjust/classroom-exo | Miscellaneous KiCad  | kicad6 | 144 | 4 | 5 | 93 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | fabianmolinaEE/Keyboards | Keyboards | mixed | 171 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fabianmuehlberger/TMC_2240_BOB | Miscellaneous KiCad  | kicad7 | 16 | 3 | 51 | 40 | 97 | 3_layer, has_emc, has_pcb, has_spice |
 | Fabien-Chouteau/CE_Getting_To_Blink | Miscellaneous KiCad  | kicad5 | 7 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2887,7 +2887,7 @@
 | fabiobaltieri/zephyr-input-hid | Miscellaneous KiCad  | kicad7 | 40 | - | 0 | - | - | hierarchical, keyboard, kicad7, medium |
 | fabiojmendes/tempsys-hardware | Miscellaneous KiCad  | mixed | 19 | 2 | 24 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | fabiokurti/Laburator-i-integruar-final | Miscellaneous KiCad  | mixed | 48 | 5 | 86 | 40 | 96 | 5_layer, has_emc, has_pcb, has_spice |
-| fablabbcn/smartcitizen-analog-sensor-board | ADC / DAC / measurem | mixed | 121 | 2 | 49 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
+| fablabbcn/smartcitizen-analog-sensor-board | ADC / DAC / measurem | mixed | 121 | 2 | 48 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fablabnk/HagiwoHatNoise_THT | Miscellaneous KiCad  | mixed | 37 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | fablabnk/HeadPho | Synthesizers / audio | mixed | 39 | 2 | 30 | 70 | 100 | 2_layer, analog, has_emc, has_pcb |
 | fabrataz/boards | Miscellaneous KiCad  | kicad5 | 46 | 2 | 14 | 20 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2905,7 +2905,7 @@
 | fadushin/solar-esp32 | ESP32 | mixed | 30 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Faggenza/LR112X-LoRa-RX | Networking / radio / | mixed | 30 | 2 | 33 | 40 | 96 | 2_layer, has_emc, has_pcb, hierarchical |
 | fahsuanlin/arduino | Arduino recreations | mixed | 6 | - | 2 | 10 | 100 | has_emc, has_pcb, mixed, small |
-| faithlky/sheep | Miscellaneous KiCad  | mixed | 21 | 2 | 28 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| faithlky/sheep | Miscellaneous KiCad  | mixed | 21 | 2 | 32 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | fakefred/live-caption-badge | LED / display | mixed | 176 | 4 | 23 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Fal318/RESS | Miscellaneous KiCad  | kicad6 | 32 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | FalcoGer/EdTracker_KiCad | Miscellaneous KiCad  | mixed | 3 | 2 | 6 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2925,7 +2925,7 @@
 | farfalleflickan/nack | Keyboards | mixed | 476 | 2 | 51 | 52 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | farmerbriantee/Ace | Motor controllers /  | mixed | 298 | 2 | 48 | 40 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | FarrenMartinus/EMG | Miscellaneous KiCad  | mixed | 324 | 2 | 7 | 40 | 32 | 2_layer, analog, has_emc, has_gerbers |
-| fastjack/OmegaFloppy | Miscellaneous KiCad  | kicad10 | 25 | 2 | 62 | 100 | 23 | 2_layer, has_emc, has_pcb, has_spice |
+| fastjack/OmegaFloppy | Miscellaneous KiCad  | kicad10 | 25 | 2 | 63 | 100 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | Fat-Zer/kicad-opAmp-test | Miscellaneous KiCad  | kicad5 | 7 | - | 0 | 0 | - | kicad5, legacy_schematic, small |
 | Fausto123f/Fausto_Jimenez_Electiva_2025_C2 | Miscellaneous KiCad  | mixed | 322 | 4 | 3 | 38 | 95 | 4_layer, has_emc, has_pcb, has_spice |
 | fbradasc/G7e | Miscellaneous KiCad  | kicad7 | 26 | - | 0 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -2938,9 +2938,9 @@
 | FEASTorg/Slice_DCMT@e22d915 | Motor controllers /  | mixed | 154 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | FeatureNAB/smart-sensor-battery-pack | Motor controllers /  | mixed | 51 | 2 | 20 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | Febriyandi12/Desain_PCB | Miscellaneous KiCad  | mixed | 458 | - | 4 | 40 | 86 | has_emc, has_pcb, has_spice, hierarchical |
-| fedeboco/current-feedback-amplifier | Synthesizers / audio | mixed | 81 | 2 | 48 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| fedeboco/current-feedback-amplifier | Synthesizers / audio | mixed | 81 | 2 | 48 | 40 | 98 | 2_layer, analog, has_emc, has_pcb |
 | fedecastellaro/AD7124-4-Implementation | ADC / DAC / measurem | mixed | 141 | 2 | 10 | 27 | 98 | 2_layer, analog, has_emc, has_pcb |
-| fedekau/butia_i2c | Motor controllers /  | kicad5 | 403 | 2 | 10 | 10 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
+| fedekau/butia_i2c | Motor controllers /  | kicad5 | 403 | 2 | 10 | 10 | 90 | 2_layer, analog, has_emc, has_gerbers |
 | FEDEVEL/youtube-starting-with-kicad | Miscellaneous KiCad  | mixed | 3 | 2 | 2 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fekerr/20250304_embeddedFm | Miscellaneous KiCad  | mixed | 5 | - | 2 | - | 100 | has_emc, has_pcb, mixed, small |
 | felias-fogg/RescueAVR | Arduino recreations | mixed | 28 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -2950,7 +2950,7 @@
 | felixlu4725/Carte-Diem-PCB-design | Miscellaneous KiCad  | mixed | 394 | 2 | 15 | 46 | 65 | 2_layer, has_emc, has_pcb, has_spice |
 | felixmark/Omamori | LED / display | mixed | 184 | 2 | 40 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | felixstdp/raptor | Motor controllers /  | kicad5 | 14 | - | 14 | - | 81 | has_emc, has_pcb, kicad5, legacy_schematic |
-| felixzero/escrocs | Motor controllers /  | mixed | 577 | 4 | 34 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| felixzero/escrocs | Motor controllers /  | mixed | 577 | 4 | 35 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Feraqc/Mbaretech-PCB | Miscellaneous KiCad  | mixed | 72 | 2 | 31 | 40 | 66 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ferb-ferb/Kicad-First-Project | Miscellaneous KiCad  | mixed | 4 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | FergusInLondon/wifi-sec-monitor | ESP32 | kicad5 | 64 | - | 0 | 23 | - | hierarchical, kicad5, legacy_schematic, medium |
@@ -2965,7 +2965,7 @@
 | Fescron/universal-jlink-adapter | Test equipment / deb | mixed | 74 | 2 | 43 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Festivius/split-keyboard | Keyboards | mixed | 192 | 2 | 13 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | festlv/colorlight-usb-phy-adapter | USB / interface adap | kicad6 | 25 | 4 | 40 | 60 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| festlv/rioctrl-hw | Motor controllers /  | mixed | 1158 | 4 | 14 | 99 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| festlv/rioctrl-hw | Motor controllers /  | mixed | 1158 | 4 | 15 | 99 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | festlv/thc | Miscellaneous KiCad  | kicad5 | 152 | 2 | 22 | 22 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | ffich/ESPRocks_KURT | Miscellaneous KiCad  | kicad6 | 54 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fgallud/kicad | Motor controllers /  | mixed | 152 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -2991,11 +2991,11 @@
 | Finomnis/AirQualitySensor | Sensor boards / IoT | mixed | 88 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fiozera/FZsatellite | CubeSat / aerospace | kicad6 | 584 | 2 | 20 | 49 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fire-h0und/FlatPort | Miscellaneous KiCad  | mixed | 40 | 4 | 54 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| FireBite/cockTag-hw | Miscellaneous KiCad  | kicad6 | 59 | 4 | 13 | 40 | 61 | 4_layer, has_emc, has_gerbers, has_pcb |
+| FireBite/cockTag-hw | Miscellaneous KiCad  | kicad6 | 59 | 4 | 11 | 40 | 61 | 4_layer, has_emc, has_gerbers, has_pcb |
 | firefly/pixie-device | Miscellaneous KiCad  | mixed | 110 | 4 | 14 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | FirstLinkConsutlingService/UniversalKilnController | Miscellaneous KiCad  | kicad6 | 97 | 2 | 12 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Fischer-Andrew/The-SuperCap-Bike-Project | Miscellaneous KiCad  | mixed | 250 | 2 | 23 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Fish-in-a-Barrel/Nixie | LED / display | mixed | 221 | 3 | 9 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
+| Fish-in-a-Barrel/Nixie | LED / display | mixed | 221 | 3 | 8 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | Fish-in-a-Barrel/Nixie@6fdcce2 | LED / display | mixed | 223 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | fiskebolle30/Bachelor_Electronics_hardware | Miscellaneous KiCad  | mixed | 551 | 4 | 10 | 61 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | fitch/SVI-3x8-PicoExpander | RP2040 / Raspberry P | mixed | 14 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3011,7 +3011,7 @@
 | flavian112/weather_station_sensor_board | Sensor boards / IoT | kicad7 | 8 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | FleetOS/fleetos-tracker | Networking / radio / | mixed | 117 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | flinguenheld/chew | Keyboards | mixed | 90 | 2 | 38 | 40 | 96 | 2_layer, has_emc, has_pcb, hierarchical |
-| Flint2082/QCM_temp_comp | Miscellaneous KiCad  | kicad7 | 663 | 4 | 7 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
+| Flint2082/QCM_temp_comp | Miscellaneous KiCad  | kicad7 | 663 | 4 | 10 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | flisat/val01 | Arduino recreations | kicad7 | 14 | 1 | 20 | 40 | 86 | 1_layer, has_emc, has_pcb, has_spice |
 | flisboac/mixlib-kicad | Miscellaneous KiCad  | mixed | 51 | - | 36 | 27 | 77 | analog, has_emc, has_pcb, has_spice |
 | flisboac/mixlib-kicad@84b0953 | Miscellaneous KiCad  | kicad10 | 28 | 1 | 34 | - | 92 | 1_layer, has_emc, has_pcb, has_spice |
@@ -3020,7 +3020,7 @@
 | flo-ride/KibotTest | Miscellaneous KiCad  | kicad6 | 3 | 1 | 2 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | flooklab/Lightning_Detector | Arduino recreations | mixed | 69 | 2 | 15 | 27 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | floookay/olice | Keyboards | kicad10 | 146 | 2 | 46 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| flora495/Sherie | Miscellaneous KiCad  | mixed | 351 | 2 | 41 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| flora495/Sherie | Miscellaneous KiCad  | mixed | 351 | 2 | 43 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | florentdenis/Crimpdeq-Alt | Miscellaneous KiCad  | mixed | 209 | 2 | 13 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | floresacton/bms-carrier | Power / battery | mixed | 74 | - | 0 | - | 100 | has_emc, has_pcb, hierarchical, medium |
 | floresacton/cap-sensor | Sensor boards / IoT | mixed | 47 | 4 | 30 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -3028,8 +3028,8 @@
 | floresacton/led-display | LED / display | mixed | 1291 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | floresacton/tactile-sensing | Miscellaneous KiCad  | mixed | 792 | 4 | 19 | 40 | 93 | 4_layer, has_emc, has_pcb, has_spice |
 | florianmulatz/fsr_bed_occupancy_sensor | Sensor boards / IoT | kicad6 | 5 | 1 | 40 | 40 | 100 | 1_layer, has_emc, has_pcb, kicad6 |
-| FlorianvdDussen/ET_V6 | Miscellaneous KiCad  | mixed | 254 | 2 | 7 | 67 | 97 | 2_layer, has_emc, has_pcb, hierarchical |
-| florolf/apu-m2 | Retro computing | kicad6 | 19 | 4 | 43 | - | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| FlorianvdDussen/ET_V6 | Miscellaneous KiCad  | mixed | 254 | 2 | 8 | 67 | 97 | 2_layer, has_emc, has_pcb, has_spice |
+| florolf/apu-m2 | Retro computing | kicad6 | 19 | 4 | 20 | - | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | flosimn/Cyton-Mod | Miscellaneous KiCad  | mixed | 244 | 4 | 10 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | flowenol/Apple1ExpanderPcb | Miscellaneous KiCad  | mixed | 4 | 2 | 34 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | flpvsk/pt-workshop | Miscellaneous KiCad  | kicad6 | 779 | 4 | 12 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
@@ -3062,14 +3062,14 @@
 | FOME-Tech/Polygonus-Universal-112 | Miscellaneous KiCad  | mixed | 227 | 4 | 7 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | foostan/corneliuskbd | Keyboards | kicad7 | 491 | 2 | 32 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | foostan/crkbd | Keyboards | kicad7 | 393 | 2 | 50 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| Fora888/fully-digital-modular-hardware-synthesizer | Synthesizers / audio | kicad6 | 261 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Forairaaaaa/A-Pocket | Miscellaneous KiCad  | kicad6 | 153 | 4 | 67 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Fora888/fully-digital-modular-hardware-synthesizer | Synthesizers / audio | kicad6 | 261 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Forairaaaaa/A-Pocket | Miscellaneous KiCad  | kicad6 | 153 | 4 | 64 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | fordp2002/MaxRAM | Miscellaneous KiCad  | kicad5 | 15 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fordp2002/ZX21 | Retro computing | mixed | 160 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ForestHubAI/boardsmith | General collections | kicad7 | 537 | - | 0 | 100 | - | digital_interfaces, has_spice, hierarchical, kicad7 |
-| Forestierr/Light_trainer | LED / display | mixed | 86 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Forestierr/Light_trainer | LED / display | mixed | 86 | 2 | 37 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Forge-Media/ai03-macropad-pcb | Keyboards | mixed | 76 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| forGGe/hw_trials | Miscellaneous KiCad  | kicad5 | 28 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| forGGe/hw_trials | Miscellaneous KiCad  | kicad5 | 28 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | formesean/x86-Assembly | Miscellaneous KiCad  | mixed | 49 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | formicidae-tracker/hardware | Sensor boards / IoT | mixed | 1964 | 2 | 12 | 96 | 86 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | formicidae-tracker/hardware@5b95920 | Sensor boards / IoT | mixed | 1966 | 2 | 12 | 96 | 86 | 2_layer, digital_interfaces, has_emc, has_gerbers |
@@ -3082,13 +3082,13 @@
 | fortuna-computers/fortuna-box | Retro computing | kicad7 | 197 | - | 0 | 10 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | fortytwosystems/Mega | Arduino recreations | kicad6 | 119 | 2 | 24 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | fortytwosystems/Uno | Arduino recreations | kicad6 | 109 | 2 | 25 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| FOSHSolderKits/MicroFlux | Miscellaneous KiCad  | mixed | 24 | 2 | 38 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
-| fotherja/EV_Charger | Arduino recreations | mixed | 53 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| FotisRFF/Line_Follower | Miscellaneous KiCad  | mixed | 122 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| FOSHSolderKits/MicroFlux | Miscellaneous KiCad  | mixed | 24 | 2 | 40 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
+| fotherja/EV_Charger | Arduino recreations | mixed | 53 | 2 | 48 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| FotisRFF/Line_Follower | Miscellaneous KiCad  | mixed | 122 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | FoxCutter/486Dev | Miscellaneous KiCad  | kicad6 | 357 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | FoxyIsCoding/knobV0 | Miscellaneous KiCad  | mixed | 3 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | FPGA-Research/FABulous_board | RISC-V / FPGA | mixed | 184 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| fpga-theremin/theremin | RISC-V / FPGA | mixed | 822 | 2 | 33 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| fpga-theremin/theremin | RISC-V / FPGA | mixed | 822 | 2 | 32 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | FPGAbot/HandAssemble_Pmod | RISC-V / FPGA | mixed | 202 | 2 | 36 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | FPGAwars/icezum | RISC-V / FPGA | mixed | 422 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | fpp3/TeoriaDeCircuitos2 | Miscellaneous KiCad  | kicad10 | 107 | 2 | 15 | 34 | 100 | 2_layer, analog, has_emc, has_pcb |
@@ -3104,7 +3104,7 @@
 | frankbartunek/6502puter | Retro computing | mixed | 32 | 2 | 60 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | FrankBuss/beat707 | Synthesizers / audio | mixed | 607 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | FrankBuss/breadboard-modules | Miscellaneous KiCad  | mixed | 12 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| frankplow/ELEC3885 | Miscellaneous KiCad  | mixed | 216 | 4 | 5 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| frankplow/ELEC3885 | Miscellaneous KiCad  | mixed | 216 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | frankyhub/KiCad-Loetuebung-01 | Miscellaneous KiCad  | mixed | 138 | 1 | 21 | 40 | 100 | 1_layer, has_emc, has_pcb, hierarchical |
 | frannyAV/Franny_Almonte_Electiva_2025_C2 | Miscellaneous KiCad  | mixed | 256 | - | 3 | 38 | 39 | has_emc, has_pcb, has_spice, hierarchical |
 | FranPosi/LoRAK | Networking / radio / | kicad7 | 24 | 2 | 14 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3121,7 +3121,7 @@
 | frdfsnlght/NASOdyssey | Miscellaneous KiCad  | kicad6 | 8 | 2 | 16 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | fread/visvitalis | Miscellaneous KiCad  | mixed | 382 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | fred13kim/mapel_keebs | Keyboards | kicad6 | 26 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| freddy6218/ESP32-Reflow-Hardware | ESP32 | kicad6 | 24 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| freddy6218/ESP32-Reflow-Hardware | ESP32 | kicad6 | 24 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | FredericSegard/Fr80 | Retro computing | kicad7 | 267 | 4 | 13 | 38 | 76 | 4_layer, has_emc, has_gerbers, has_pcb |
 | FrederikWolter/FireKey_Hardware | Arduino recreations | kicad6 | 217 | 2 | 4 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Fredovsky/B13B-Nixie-clock | LED / display | mixed | 82 | 2 | 24 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3162,7 +3162,7 @@
 | furukawa1020/kicad-pcb-control-logic | Miscellaneous KiCad  | mixed | 321 | 2 | 14 | 40 | 84 | 2_layer, has_emc, has_gerbers, has_pcb |
 | furukawa1020/tj3b-cstyle-control | Miscellaneous KiCad  | mixed | 7 | 1 | 0 | - | 100 | 1_layer, has_pcb, mixed, small |
 | futureshocked/blank_project_2 | Miscellaneous KiCad  | kicad6 | 13 | - | 14 | - | 100 | has_emc, has_pcb, kicad6, small |
-| futureshocked/KicadLikeAPro-Project-3-BACEE | Arduino recreations | mixed | 21 | 2 | 31 | 55 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| futureshocked/KicadLikeAPro-Project-3-BACEE | Arduino recreations | mixed | 21 | 2 | 29 | 55 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | futureshocked/KLP-5e-Vol1-Projects | Miscellaneous KiCad  | kicad10 | 34 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | futureshocked/KLP4e_CircuitSimulationExample | Miscellaneous KiCad  | mixed | 4 | - | 2 | - | 100 | has_emc, has_pcb, mixed, small |
 | futureshocked/KLP4e_ESP32-Clone-Devkit | ESP32 | mixed | 68 | 4 | 88 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -3172,15 +3172,15 @@
 | fwachsmuth/Clockwork | Miscellaneous KiCad  | mixed | 228 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | FYNCH-BIO/hardware | LED / display | mixed | 1479 | 4 | 13 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | fynnal98/AEROLAB | Miscellaneous KiCad  | mixed | 23 | 1 | 26 | 40 | 88 | 1_layer, has_emc, has_pcb, medium |
-| FyraLabs/suzyqboard | Test equipment / deb | mixed | 6 | 2 | 42 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
+| FyraLabs/suzyqboard | Test equipment / deb | mixed | 6 | 2 | 45 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | g0tMarks/Mechanical-Keyboard-PCB | Keyboards | kicad7 | 286 | - | 1 | 40 | 100 | has_emc, has_pcb, hierarchical, keyboard |
 | g2maurer/Retro_Clock | Synthesizers / audio | mixed | 39 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | gab-k/RP2040-Decoder | RP2040 / Raspberry P | mixed | 125 | 4 | 36 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | gabbla/grippyboi | Miscellaneous KiCad  | mixed | 412 | 4 | 10 | 50 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | gabeak2/KASM_ACTUATOR_PCB_REV2 | Miscellaneous KiCad  | mixed | 690 | 6 | 3 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_gerbers |
 | gabriel202010406/Electiva2023 | Miscellaneous KiCad  | kicad7 | 177 | 2 | 10 | 20 | 67 | 2_layer, has_emc, has_pcb, has_spice |
-| gabrielfbdiniz/BMS-5S-L99BM114 | Miscellaneous KiCad  | kicad10 | 241 | 4 | 9 | 52 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| GabrielMarquesArantes/Lab_Circuitos_Elet_UNIFEI | Miscellaneous KiCad  | kicad7 | 10 | - | 0 | - | - | hierarchical, kicad7, small |
+| gabrielfbdiniz/BMS-5S-L99BM114 | Miscellaneous KiCad  | kicad10 | 241 | 4 | 10 | 52 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| GabrielMarquesArantes/Lab_Circuitos_Elet_UNIFEI | Miscellaneous KiCad  | kicad7 | 10 | - | 0 | - | - | has_spice, hierarchical, kicad7, small |
 | gabrielpgagne/iot-home-automation-hw | Sensor boards / IoT | mixed | 30 | 4 | 58 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | gabs911/Harpia_FC | RP2040 / Raspberry P | mixed | 62 | 2 | 74 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | gabs911/low_cost_robotics | Motor controllers /  | mixed | 19 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3191,7 +3191,7 @@
 | galile0-designs/glyphkbd | Keyboards | kicad7 | 310 | 2 | 4 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | GalloGGMC/PCB_pond | Miscellaneous KiCad  | mixed | 6 | - | 26 | 40 | 91 | has_emc, has_pcb, has_spice, mixed |
 | galopago/adapter-boards | USB / interface adap | kicad6 | 7 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| galopago/din-rail-circuits | Miscellaneous KiCad  | mixed | 96 | 3 | 34 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
+| galopago/din-rail-circuits | Miscellaneous KiCad  | mixed | 96 | 3 | 36 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | galopago/i2c-temp-probe-pcb | Sensor boards / IoT | mixed | 24 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | galopago/iot-badge-legacy | ESP32 | mixed | 259 | 2 | 60 | 40 | 74 | 2_layer, has_emc, has_gerbers, has_pcb |
 | galopago/misistemote | Miscellaneous KiCad  | mixed | 98 | 2 | 19 | - | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3204,7 +3204,7 @@
 | Galvant/gpibusb-pcb | Miscellaneous KiCad  | kicad5 | 34 | - | 0 | 30 | - | has_gerbers, has_spice, kicad5, legacy_schematic |
 | Galvant/usb_isolator-pcb | Miscellaneous KiCad  | kicad5 | 33 | - | 0 | 10 | - | has_gerbers, has_spice, kicad5, legacy_schematic |
 | Galvant/usb_wrapper-pcb | Miscellaneous KiCad  | kicad5 | 19 | 2 | 60 | - | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
-| gameinstance/esp32-audio-player | Synthesizers / audio | mixed | 93 | 2 | 74 | 40 | 91 | 2_layer, analog, has_emc, has_pcb |
+| gameinstance/esp32-audio-player | Synthesizers / audio | mixed | 93 | 2 | 70 | 40 | 91 | 2_layer, analog, has_emc, has_pcb |
 | Gandhi444/Distributed-control-system-using-MQTT- | Miscellaneous KiCad  | kicad6 | 9 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Ganesh-Solapure/PCB-Projects | Miscellaneous KiCad  | mixed | 112 | 2 | 4 | 37 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ganesh-vk/obsidian-01 | Miscellaneous KiCad  | mixed | 51 | 2 | 25 | 40 | 84 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3216,19 +3216,19 @@
 | garoa/KiCAD_LED_Controller_Example | Miscellaneous KiCad  | kicad5 | 18 | - | 14 | 0 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | garretfick/easyeda-importer | Miscellaneous KiCad  | kicad5 | 88 | - | 1 | 16 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | garrettsworkshop/GW28R8128 | Miscellaneous KiCad  | kicad7 | 10 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| garrettsworkshop/GW4301 | Retro computing | kicad6 | 37 | 4 | 8 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| garrettsworkshop/GW4301 | Retro computing | kicad6 | 37 | 4 | 6 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | garrettsworkshop/WarpSE | Miscellaneous KiCad  | mixed | 283 | 4 | 5 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | GaryRudolph/N915SN | Miscellaneous KiCad  | kicad7 | 210 | - | 0 | - | 100 | has_emc, has_pcb, hierarchical, kicad7 |
 | gasiepgodoy/Open-Source-PLC | Miscellaneous KiCad  | mixed | 1112 | 4 | 10 | 89 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | GAsplund/esp32-trip-meter | ESP32 | mixed | 19 | 2 | 15 | 30 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | gatechipdl/BirdAttractor | Miscellaneous KiCad  | kicad5 | 95 | 2 | 44 | 40 | 71 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Gaucho-Rocket-Project/Bola-Flight-Computer | ESP32 | mixed | 45 | 4 | 57 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Gaucho-Rocket-Project/Bola-Flight-Computer | ESP32 | mixed | 45 | 4 | 54 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | GAULAvionique/ABRARACOURCIX_HARD_ware | Motor controllers /  | mixed | 240 | 2 | 22 | 100 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| GAULAvionique2023-2024/Payload-Kicad | CubeSat / aerospace | kicad7 | 237 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| GAULAvionique2023-2024/Payload-Kicad | CubeSat / aerospace | kicad7 | 237 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | gautam-dev-maker/mushak | Miscellaneous KiCad  | kicad6 | 179 | 2 | 8 | 43 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | GauthamRNair/Hackpad | Miscellaneous KiCad  | mixed | 10 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | gav-vdm/G_Pad_Max | Miscellaneous KiCad  | mixed | 603 | 5 | 39 | 51 | 99 | 5_layer, digital_interfaces, has_emc, has_gerbers |
-| gavin4d/dangerDoughnut | Miscellaneous KiCad  | mixed | 190 | 4 | 26 | 40 | 93 | 4_layer, has_emc, has_gerbers, has_pcb |
+| gavin4d/dangerDoughnut | Miscellaneous KiCad  | mixed | 190 | 4 | 25 | 40 | 93 | 4_layer, has_emc, has_gerbers, has_pcb |
 | gavin4d/phase-detector | Miscellaneous KiCad  | mixed | 331 | 4 | 19 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | gblach/HexGateway | Networking / radio / | kicad7 | 178 | 2 | 16 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | gbowne1/macplusschematics | Miscellaneous KiCad  | kicad5 | 69 | - | 2 | 21 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
@@ -3239,7 +3239,7 @@
 | gcormier/esphome-dot | ESP32 | mixed | 146 | - | 26 | 40 | 61 | digital_interfaces, has_emc, has_pcb, has_spice |
 | gcormier/esphome-pressure | ESP32 | mixed | 47 | 4 | 52 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | gcormier/esptemp8c | ESP32 | mixed | 69 | 2 | 18 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| gcormier/megadesk | SBCs / carrier board | mixed | 28 | 2 | 60 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| gcormier/megadesk | SBCs / carrier board | mixed | 28 | 2 | 66 | 70 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | gcormier/megadesk_companion | Miscellaneous KiCad  | mixed | 35 | 5 | 39 | 40 | 98 | 5_layer, has_emc, has_pcb, has_spice |
 | gcrieloue-main/ledClock | Sensor boards / IoT | kicad5 | 19 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | gdut-dynamic-x/rm_USB2CAN | USB / interface adap | kicad6 | 172 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3254,16 +3254,16 @@
 | Gekkio/gb-hardware | Retro computing | kicad7 | 452 | 4 | 22 | 58 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Gekkio/gb-schematics | Retro computing | kicad7 | 1619 | - | 0 | 24 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Gekkio/misc-hardware | USB / interface adap | mixed | 101 | 2 | 13 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Gekkio/moca-hcho | Sensor boards / IoT | kicad6 | 24 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Gekkio/moca-hcho | Sensor boards / IoT | kicad6 | 24 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | GelaCerva/sensor-de-temperatura | Sensor boards / IoT | kicad5 | 6 | 1 | 62 | 70 | 100 | 1_layer, has_emc, has_pcb, kicad5 |
 | gemarcano/snes_controllers_to_usb | Retro computing | mixed | 30 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | GeneralCybernetics/hardware | Miscellaneous KiCad  | mixed | 197 | 4 | 9 | 54 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| GenerateNU/Concrete | Miscellaneous KiCad  | kicad7 | 395 | 4 | 10 | 43 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| GenerateNU/Concrete | Miscellaneous KiCad  | kicad7 | 395 | 4 | 11 | 43 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | GenerateNU/FufuPot-SP24 | Miscellaneous KiCad  | kicad7 | 158 | 2 | 6 | 33 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| GenerateNU/MuscleRecovery-ECAD | Miscellaneous KiCad  | kicad7 | 448 | 4 | 16 | 44 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| GenerateNU/MuscleRecovery-ECAD | Miscellaneous KiCad  | kicad7 | 448 | 4 | 16 | 44 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | GenerateNU/WaveWise-SP24-ECE | Miscellaneous KiCad  | kicad7 | 450 | 4 | 39 | 43 | 98 | 4_layer, analog, has_emc, has_gerbers |
 | genoswitch/software-tools-judging | Miscellaneous KiCad  | kicad7 | 44 | 2 | 76 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| geoffreyplatt/PC-Engine-Turbografx-16-Controller-PCB | Miscellaneous KiCad  | mixed | 26 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| geoffreyplatt/PC-Engine-Turbografx-16-Controller-PCB | Miscellaneous KiCad  | mixed | 26 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | George-Emad31/Pcb | Miscellaneous KiCad  | mixed | 309 | 4 | 40 | 38 | 91 | 4_layer, analog, digital_interfaces, has_emc |
 | george-norton/peacock | Keyboards | kicad7 | 198 | 2 | 16 | 57 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | George-P-1/Gate-Access-Control-PCB | Miscellaneous KiCad  | kicad7 | 20 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3293,7 +3293,7 @@
 | Gherkin/stm32mp2-core | STM32 | mixed | 175 | - | 3 | 40 | 80 | has_emc, has_pcb, has_spice, hierarchical |
 | GiacoBot/ESP32MP3 | ESP32 | mixed | 242 | 2 | 9 | 100 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | gianluca-rainis/Z80DevBoard | RP2040 / Raspberry P | mixed | 170 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| gianluca-rainis/Z80DevBoard@0b01d40 | RP2040 / Raspberry P | kicad10 | 179 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| gianluca-rainis/Z80DevBoard@0b01d40 | RP2040 / Raspberry P | kicad10 | 179 | 4 | 98 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | gianlucarenzi/stalker | STM32 | mixed | 90 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | giannawong/IEEE-Macropad | Keyboards | mixed | 48 | 2 | 28 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | gideonmaina/arduino_clone | Arduino recreations | kicad6 | 21 | 2 | 38 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -3309,14 +3309,14 @@
 | giorossi91/livello_serbatoio | Miscellaneous KiCad  | mixed | 207 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | giovannabarrada/555-regulator-timer | Miscellaneous KiCad  | mixed | 11 | 2 | 0 | 40 | 100 | 2_layer, has_pcb, has_spice, mixed |
 | GiovanniRaseraF/DroneTheory | STM32 | kicad6 | 423 | 5 | 19 | 40 | 98 | 5_layer, has_emc, has_gerbers, has_pcb |
-| GiovanniRaseraF/Vespin2Hardware | Motor controllers /  | mixed | 94 | 2 | 28 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
+| GiovanniRaseraF/Vespin2Hardware | Motor controllers /  | mixed | 94 | 2 | 25 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
 | gipi/electronics-notes | Miscellaneous KiCad  | mixed | 38 | 2 | 21 | 34 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | girishji/amoeba-choc | Miscellaneous KiCad  | kicad6 | 31 | 2 | 13 | - | 99 | 2_layer, has_emc, has_pcb, hierarchical |
-| girishji/choc-keyboard | Keyboards | kicad6 | 295 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| girishji/choc-keyboard | Keyboards | kicad6 | 295 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | girishji/keychron-optical-keyboard | Keyboards | kicad6 | 280 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | girishji/optical-amoeba | Miscellaneous KiCad  | kicad6 | 5 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| girishji/optical-keyboard-mx-old | Keyboards | kicad6 | 550 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| girishji/optical-keyboard-old | Keyboards | kicad6 | 332 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| girishji/optical-keyboard-mx-old | Keyboards | kicad6 | 550 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| girishji/optical-keyboard-old | Keyboards | kicad6 | 332 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | GirishTabaraddi/24Ghz_RADAR_for_Movement_Detection | Miscellaneous KiCad  | kicad7 | 272 | 4 | 27 | 40 | 91 | 4_layer, analog, has_emc, has_gerbers |
 | Git-Narii/Arduino-UNO-R4-Minima-Extension-Board | Arduino recreations | mixed | 13 | - | 20 | 40 | 70 | has_emc, has_pcb, mixed, small |
 | git4dcc/RTB_C02 | Retro computing | mixed | 132 | 4 | 13 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -3366,7 +3366,7 @@
 | glocklueng/BMS | Power / battery | kicad5 | 268 | - | 1 | 40 | 0 | has_emc, has_pcb, has_spice, hierarchical |
 | glocklueng/BQ | Power / battery | kicad5 | 217 | - | 2 | 40 | 0 | has_emc, has_pcb, has_spice, hierarchical |
 | Gloeidraad/AMFM-modulator-with-ESP32-module | ESP32 | mixed | 796 | 2 | 12 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| gmarocco/Arduino_shield_kicad | Arduino recreations | kicad6 | 170 | 2 | 14 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| gmarocco/Arduino_shield_kicad | Arduino recreations | kicad6 | 170 | 2 | 13 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | gmazzucchi/botoni-hw | Miscellaneous KiCad  | mixed | 158 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | GMMan/fake-obd2 | Miscellaneous KiCad  | kicad6 | 83 | - | 0 | 16 | - | analog, has_spice, hierarchical, kicad6 |
 | gmoxon7/Quadruped_Nano_switch | Miscellaneous KiCad  | kicad7 | 5 | 2 | 6 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3377,10 +3377,10 @@
 | goakley/TokiPonaKeyboard | Keyboards | kicad6 | 6 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | goblinrieur/Analog_Battery_Regulator | Power / battery | mixed | 172 | 2 | 32 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | godfreynolan/custom-rc | Miscellaneous KiCad  | mixed | 10 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Goga64/ULK | Keyboards | mixed | 368 | 2 | 43 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| Goga64/ULK | Keyboards | mixed | 368 | 2 | 47 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | going-digital/sdnes | Retro computing | mixed | 10 | 2 | 32 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Gokasimov/STM32-Sensorless-BLDC-Control | STM32 | mixed | 230 | 4 | 10 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
-| goktugh/robotbits | Motor controllers /  | mixed | 1138 | 4 | 26 | 46 | 78 | 4_layer, has_emc, has_gerbers, has_pcb |
+| goktugh/robotbits | Motor controllers /  | mixed | 1138 | 4 | 25 | 46 | 78 | 4_layer, has_emc, has_gerbers, has_pcb |
 | goldenjinjo/stm-mini-breakout | STM32 | mixed | 178 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Golowa70/ESP32-Web-IR-Remote-Control | ESP32 | kicad7 | 38 | - | 4 | 40 | 55 | has_emc, has_pcb, has_spice, hierarchical |
 | gomtuu-net/PM6666_10MHz | Miscellaneous KiCad  | mixed | 45 | 3 | 48 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
@@ -3405,7 +3405,7 @@
 | gou-th/ice40-vga-controller | RISC-V / FPGA | mixed | 35 | 4 | 0 | 40 | 100 | 4_layer, has_gerbers, has_pcb, has_spice |
 | Govish/FusIon-Pack | Power / battery | mixed | 1328 | 4 | 15 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | gpgreen/atmo-monitor | LED / display | mixed | 30 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| gpgreen/avdisplay-cape | LED / display | mixed | 46 | 4 | 36 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| gpgreen/avdisplay-cape | LED / display | mixed | 46 | 4 | 48 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | gpgreen/can-bridge-hardware | USB / interface adap | mixed | 14 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | gpgreen/chart_plotter_hat | ADC / DAC / measurem | mixed | 70 | 4 | 66 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | gpgreen/fuel_capacity_sensor | Sensor boards / IoT | kicad5 | 83 | - | 24 | 40 | 49 | has_emc, has_pcb, has_spice, kicad5 |
@@ -3418,7 +3418,7 @@
 | grahame-white/kicad_automation | Miscellaneous KiCad  | kicad8 | 20 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, kicad8 |
 | grahamseamans/relay_volume | Miscellaneous KiCad  | mixed | 935 | 2 | 11 | 57 | 83 | 2_layer, has_emc, has_pcb, has_spice |
 | granitrocky/3x5_keeb | Keyboards | mixed | 129 | 2 | 20 | 40 | 86 | 2_layer, has_emc, has_pcb, hierarchical |
-| grant-cox/KLON | Synthesizers / audio | kicad5 | 69 | 2 | 38 | 60 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| grant-cox/KLON | Synthesizers / audio | kicad5 | 69 | 2 | 38 | 60 | 100 | 2_layer, analog, has_emc, has_pcb |
 | GrantMaiden/ContactlessPiPoweredDrumkit | Miscellaneous KiCad  | kicad7 | 116 | 2 | 5 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | GravisZro/wv_soft_latch | Miscellaneous KiCad  | mixed | 15 | 2 | 8 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | graycatlabs/uBeagle | Miscellaneous KiCad  | kicad5 | 46 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -3459,7 +3459,7 @@
 | Gregox273/Magic-Mirror | Miscellaneous KiCad  | kicad5 | 10 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | GReX-Telescope/FrontendModule | Networking / radio / | mixed | 497 | 4 | 6 | 69 | 100 | 4_layer, analog, has_emc, has_pcb |
 | greyeey/PE-Keyboard | Keyboards | kicad7 | 68 | - | 0 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
-| greyltc/hardware | ADC / DAC / measurem | mixed | 1058 | 4 | 31 | 39 | 90 | 4_layer, has_emc, has_pcb, has_spice |
+| greyltc/hardware | ADC / DAC / measurem | mixed | 1058 | 4 | 31 | 39 | 90 | 4_layer, analog, has_emc, has_pcb |
 | grezeh/larva | Keyboards | mixed | 290 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | gridbugs/briefcase-synth | Synthesizers / audio | mixed | 274 | 1 | 3 | 16 | 95 | 1_layer, analog, has_emc, has_pcb |
 | grimsteel/homeassistant-rf-bridge | Networking / radio / | mixed | 43 | 2 | 75 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3479,7 +3479,7 @@
 | gsteiert/nfcwchsao | RISC-V / FPGA | mixed | 11 | 2 | 14 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Gt5588/Amiibo-Pixl.js_Kor | Miscellaneous KiCad  | kicad6 | 127 | 4 | 68 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | GTEC-UDC/linuxcnc_testbed | Motor controllers /  | mixed | 42 | - | 0 | 0 | - | hierarchical, medium, mixed |
-| gtumang/ESC-RWPendulum | Motor controllers /  | mixed | 17 | 1 | 34 | 60 | 92 | 1_layer, has_emc, has_gerbers, has_pcb |
+| gtumang/ESC-RWPendulum | Motor controllers /  | mixed | 17 | 1 | 32 | 60 | 92 | 1_layer, has_emc, has_gerbers, has_pcb |
 | guanix/boards | LED / display | kicad5 | 852 | 2 | 17 | 16 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | guatek/KiCAD-Dual-Mag | Power / battery | mixed | 1089 | 4 | 18 | 96 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | GuavTek/eurorack_passives | Synthesizers / audio | mixed | 154 | 2 | 22 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3510,8 +3510,8 @@
 | Gwerr1002/ip_22o | Miscellaneous KiCad  | kicad6 | 6 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | gwilford/KiCad | Miscellaneous KiCad  | kicad6 | 22 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | gxurma/Advanced-Linear-Motor | Motor controllers /  | mixed | 10 | 6 | 48 | - | 0 | 6_layer, has_emc, has_pcb, mixed |
-| gyf304/cfxm2 | Miscellaneous KiCad  | mixed | 8 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| gzweigle/open-hybrid-piano | Miscellaneous KiCad  | mixed | 484 | 2 | 34 | 40 | 94 | 2_layer, analog, digital_interfaces, has_emc |
+| gyf304/cfxm2 | Miscellaneous KiCad  | mixed | 8 | 2 | 28 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| gzweigle/open-hybrid-piano | Miscellaneous KiCad  | mixed | 484 | 2 | 34 | 40 | 94 | 2_layer, analog, has_emc, has_gerbers |
 | h-ALO/h-ALO-kicad-libs | LED / display | mixed | 737 | 4 | 14 | 40 | 89 | 4_layer, analog, has_emc, has_gerbers |
 | h0lad/SolarLoRaBox | Networking / radio / | mixed | 57 | 4 | 48 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | h0lad/SolarMeshtasticNode | ESP32 | mixed | 45 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -3522,7 +3522,7 @@
 | h3430/Matarael | Miscellaneous KiCad  | mixed | 339 | 4 | 13 | 41 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | h4ck3rb0x/HackerBox0089 | Miscellaneous KiCad  | kicad6 | 12 | 2 | 16 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | h4xxel/sensys | Sensor boards / IoT | kicad5 | 37 | 2 | 32 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| h7ga40/rp2040_trackball_mouse_pcb | RP2040 / Raspberry P | kicad6 | 29 | 2 | 48 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| h7ga40/rp2040_trackball_mouse_pcb | RP2040 / Raspberry P | kicad6 | 29 | 2 | 45 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | habatrail/MTG-Table-Counter | RP2040 / Raspberry P | mixed | 20 | 2 | 0 | 40 | 100 | 2_layer, has_pcb, medium, mixed |
 | HackableElectronics/BMI270-Breakout | Arduino recreations | mixed | 16 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | HackableElectronics/LSM6DS3TR-C-Breakout | Arduino recreations | mixed | 16 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3536,7 +3536,7 @@
 | HackerSchool/hswatch | Arduino recreations | mixed | 19 | 2 | 22 | - | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hackerspace-nijmegen/donationbox | Miscellaneous KiCad  | kicad5 | 16 | 2 | 13 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hackerspace-ntnu/6502-macroprocessor | Retro computing | mixed | 30 | - | 0 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| hackerspace/modular | Miscellaneous KiCad  | kicad5 | 58 | 2 | 15 | 30 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| hackerspace/modular | Miscellaneous KiCad  | kicad5 | 58 | 2 | 15 | 30 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | HackerspaceKRK/konwerter-uart | USB / interface adap | kicad5 | 3 | - | 14 | - | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | hackerspacevlc1/pcbs-kicad_7 | General collections | mixed | 629 | 2 | 19 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hacklabkyiv/E-TKT | Miscellaneous KiCad  | unknown | 0 | - | - | - | - | small, unknown |
@@ -3544,7 +3544,7 @@
 | Hackuarium/Avionics | CubeSat / aerospace | kicad6 | 94 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Hackuarium/esp-12e | Power / battery | mixed | 100 | 2 | 10 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hackup/C64ExpansionBreakout | Retro computing | mixed | 10 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| hackup/NeoRAMremix | Retro computing | mixed | 28 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| hackup/NeoRAMremix | Retro computing | mixed | 28 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hackup/Pi1541io | RP2040 / Raspberry P | mixed | 56 | 2 | 82 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hackup/SD2IECplug | Arduino recreations | mixed | 96 | 2 | 51 | 40 | 50 | 2_layer, has_emc, has_pcb, has_spice |
 | hackup/SyncFix64 | Retro computing | mixed | 15 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3552,42 +3552,42 @@
 | haechanpark/GODRICK1000 | Miscellaneous KiCad  | kicad7 | 28 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, kicad7 |
 | hagronnestad/mbus-han-kaifa | Miscellaneous KiCad  | mixed | 4 | - | 14 | 40 | 80 | has_emc, has_pcb, mixed, small |
 | HaHaSDP-UCSC/hahardware | General collections | kicad5 | 463 | 2 | 12 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Haidarazzafran/PCB-CANBUS-CONVERTER | Networking / radio / | mixed | 48 | 4 | 56 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
+| Haidarazzafran/PCB-CANBUS-CONVERTER | Networking / radio / | mixed | 48 | 4 | 57 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | hailrakeqq/nodemcu-rgblight | Miscellaneous KiCad  | kicad7 | 16 | 2 | 23 | 40 | 92 | 2_layer, has_emc, has_pcb, hierarchical |
 | HailStorm32/WEST-Lab-Capstone | Miscellaneous KiCad  | mixed | 150 | 2 | 8 | 40 | 88 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Haimana/MAIANA_BLUE | Miscellaneous KiCad  | mixed | 409 | 4 | 17 | 47 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| Haimana/MAIANA_BLUE | Miscellaneous KiCad  | mixed | 409 | 4 | 16 | 47 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Hal9k-dk/lasersaur | Miscellaneous KiCad  | mixed | 372 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Hal9k-dk/machinetools | Miscellaneous KiCad  | kicad7 | 10 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | halacs/hikvision-infra-panel | Miscellaneous KiCad  | mixed | 42 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
 | halacs/p1-interface | Sensor boards / IoT | mixed | 9 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| halbritt/fome-mc | STM32 | mixed | 9546 | 4 | 20 | 92 | 59 | 4_layer, analog, has_emc, has_gerbers |
+| halbritt/fome-mc | STM32 | mixed | 9546 | 4 | 21 | 92 | 59 | 4_layer, analog, has_emc, has_gerbers |
 | halfburnttoast/TCPU8-Alpha | Miscellaneous KiCad  | mixed | 532 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HalFrgrd/wirelesskeyboard | Keyboards | mixed | 112 | 2 | 58 | 52 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | HalfSweet/SFduino-UNO-S2 | Miscellaneous KiCad  | mixed | 223 | 4 | 21 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | halina20011/ReactionGame | Miscellaneous KiCad  | mixed | 21 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hallmar/Eurorack-Modules | Synthesizers / audio | mixed | 1646 | 2 | 22 | 40 | 96 | 2_layer, analog, has_emc, has_gerbers |
-| HALtheWise/eclectronics-project-1 | Miscellaneous KiCad  | kicad5 | 18 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| HALtheWise/eclectronics-project-1 | Miscellaneous KiCad  | kicad5 | 18 | 2 | 23 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | HALtheWise/esm-kicad | Miscellaneous KiCad  | kicad5 | 37 | 1 | 2 | 40 | 83 | 1_layer, has_emc, has_pcb, has_spice |
 | HAM-Key/Lite-layout | Miscellaneous KiCad  | kicad7 | 44 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hamano/musashi60 | Keyboards | mixed | 396 | 2 | 10 | 40 | 61 | 2_layer, has_emc, has_pcb, hierarchical |
 | HamedMasafi/MeloCar | Miscellaneous KiCad  | mixed | 44 | 2 | 18 | 40 | 92 | 2_layer, has_emc, has_pcb, hierarchical |
 | Hamidrezanobari/STM32-Bluetooth | STM32 | mixed | 48 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | hamityanik/ESP8266-Template-for-ESProg | ESP32 | mixed | 10 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
-| hammadurrehman2006/kicad_lab | Motor controllers /  | mixed | 235 | 4 | 37 | 40 | 95 | 4_layer, has_emc, has_gerbers, has_pcb |
+| hammadurrehman2006/kicad_lab | Motor controllers /  | mixed | 235 | 4 | 36 | 40 | 95 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hamster/DC801-SAINTCON2017-Minibadge | LED / display | kicad5 | 6 | 2 | 28 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hamster/Defcon32-Badge | LED / display | mixed | 48 | - | 15 | 30 | 100 | has_emc, has_pcb, has_spice, medium |
-| hamster/SAINTCON | Miscellaneous KiCad  | mixed | 118 | 2 | 6 | 27 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| hamster/SAINTCON | Miscellaneous KiCad  | mixed | 118 | 2 | 8 | 27 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Hamza-Anver/OmniStimEvalBoard-Hardware | Miscellaneous KiCad  | mixed | 206 | 2 | 6 | 66 | 100 | 2_layer, analog, has_emc, has_pcb |
 | hamza-quresh/Breakout-Board-AD5941 | Arduino recreations | kicad7 | 23 | 4 | 70 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hanaeatsplanes/Boopable | Miscellaneous KiCad  | mixed | 11 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hanaeatsplanes/DanceHat | RP2040 / Raspberry P | mixed | 6 | 1 | 14 | 0 | 90 | 1_layer, has_emc, has_pcb, has_spice |
 | HandHeldLegend/HHL-GameCube-Parts | Retro computing | kicad7 | 35 | 2 | 32 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
-| HandHeldLegend/Latte-Jr-HW | Miscellaneous KiCad  | mixed | 135 | 4 | 46 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| HandHeldLegend/Open-GC-Ultimate | Retro computing | mixed | 130 | 4 | 37 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| HandHeldLegend/Latte-Jr-HW | Miscellaneous KiCad  | mixed | 135 | 4 | 45 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| HandHeldLegend/Open-GC-Ultimate | Retro computing | mixed | 130 | 4 | 36 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hanebefl/wandfernsprecher-hw | Miscellaneous KiCad  | mixed | 147 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hanna-maliszewska/morse_communication | Miscellaneous KiCad  | kicad10 | 14 | - | 2 | - | 100 | has_emc, has_pcb, kicad10, small |
 | hannesweisbach/sensorbox | Sensor boards / IoT | mixed | 21 | - | 32 | 40 | 64 | has_emc, has_pcb, has_spice, medium |
-| Hanqaqa/Easyduino | Arduino recreations | kicad10 | 229 | 4 | 38 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| Hanqaqa/Easyduino | Arduino recreations | kicad10 | 229 | 4 | 26 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Hanra-s-work/cat_feeder | Sensor boards / IoT | mixed | 127 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Hans-Beerman/Deurnode_ESP32-PoE | ESP32 | mixed | 38 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Hans-Beerman/NodeOven-kicad-design | Miscellaneous KiCad  | mixed | 26 | 2 | 48 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3600,14 +3600,14 @@
 | HaoboGu/rmk-ble-keyboard-65 | Keyboards | mixed | 335 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hapiel/workshop_bot | Motor controllers /  | kicad7 | 8 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | har-in-air/VhARIO-ESPC3 | Power / battery | kicad6 | 57 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| hardik1975/UARTStick | Miscellaneous KiCad  | mixed | 25 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| hardik1975/UARTStick | Miscellaneous KiCad  | mixed | 25 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hardware/mainboard | Uncategorized | kicad6 | 25 | 2 | 33 | 40 | 97 | 2_layer, has_emc, has_pcb, kicad6 |
 | hardware/solenoid_driver | Uncategorized | kicad7 | 23 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | hardware/su-pcb | CubeSat / aerospace | mixed | 1878 | 8 | 4 | 98 | 95 | 8_layer, analog, has_emc, has_gerbers |
 | HarexeW/guitar-phantom-power | Synthesizers / audio | mixed | 30 | 2 | 2 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | HarexeW/wled-controller | Miscellaneous KiCad  | mixed | 62 | 2 | 4 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| Hari-Singh-Tanwar/Op-Amp-Training-Kit | Synthesizers / audio | mixed | 308 | 2 | 7 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| harikeshop1989/kicad | Miscellaneous KiCad  | mixed | 52 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Hari-Singh-Tanwar/Op-Amp-Training-Kit | Synthesizers / audio | mixed | 308 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| harikeshop1989/kicad | Miscellaneous KiCad  | mixed | 52 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HarkonenBade/batt | Power / battery | mixed | 46 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HarrisonMauseth/pet-food-tracker | Miscellaneous KiCad  | kicad7 | 0 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | harrymadison297/HW__IoT-Hardware-Design | ESP32 | mixed | 62 | 2 | 27 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3630,15 +3630,15 @@
 | hatlabs/HALPI2-hardware@7718d3a | SBCs / carrier board | mixed | 1811 | 6 | 3 | 43 | 100 | 6_layer, analog, digital_interfaces, has_emc |
 | hatlabs/HALPI2-HDMI-FPC | SBCs / carrier board | mixed | 26 | 2 | 45 | - | 100 | 2_layer, has_emc, has_pcb, medium |
 | hatlabs/HALSPA-hardware | Miscellaneous KiCad  | mixed | 922 | 4 | 2 | 39 | 100 | 4_layer, analog, has_emc, has_pcb |
-| hatlabs/SH-ESP32-hardware | ESP32 | mixed | 474 | 4 | 6 | 40 | 67 | 4_layer, has_emc, has_pcb, has_spice |
+| hatlabs/SH-ESP32-hardware | ESP32 | mixed | 474 | 4 | 7 | 40 | 67 | 4_layer, has_emc, has_pcb, has_spice |
 | hatlabs/SH-wg-hardware | Networking / radio / | kicad6 | 192 | 4 | 3 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | HatOnGithub/TostiReflowV2 | Miscellaneous KiCad  | mixed | 44 | - | 2 | 60 | 100 | has_emc, has_pcb, has_spice, medium |
 | having11/Connector-X | USB / interface adap | kicad7 | 82 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Haxerflaxer/PCB-Kailh | Keyboards | mixed | 145 | 2 | 26 | 40 | 75 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Haxintosh/8bit | Miscellaneous KiCad  | kicad10 | 1129 | - | 2 | 40 | 34 | has_emc, has_pcb, has_spice, hierarchical |
 | haxko/haxko-smd-led-kit | Miscellaneous KiCad  | kicad7 | 12 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Haxous742/KiCAD-CY8CPROTO-063-BLE_PSoC_6 | Networking / radio / | mixed | 218 | 2 | 18 | 48 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| HAYA-Offroading/THOR_VCU | Miscellaneous KiCad  | mixed | 54 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Haxous742/KiCAD-CY8CPROTO-063-BLE_PSoC_6 | Networking / radio / | mixed | 218 | 2 | 16 | 48 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| HAYA-Offroading/THOR_VCU | Miscellaneous KiCad  | mixed | 54 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HayatAhmad05/Keyboard_PCB | Keyboards | mixed | 141 | - | 14 | 40 | 100 | has_emc, has_pcb, keyboard, medium |
 | haydenridd/silvia-pid-board | Miscellaneous KiCad  | mixed | 98 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hazels-garage/bad-wings | Miscellaneous KiCad  | kicad7 | 431 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3652,17 +3652,17 @@
 | HDR/LesPaul_MechanicalFret | Synthesizers / audio | mixed | 7 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | he1k/dtu_unicycle | Miscellaneous KiCad  | mixed | 42 | 2 | 27 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | headblockhead/lightup-namebadge | LED / display | mixed | 22 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| headblockhead/slab-pcb | LED / display | mixed | 496 | 2 | 27 | 40 | 76 | 2_layer, has_emc, has_pcb, has_spice |
+| headblockhead/slab-pcb | LED / display | mixed | 496 | 2 | 26 | 40 | 76 | 2_layer, has_emc, has_pcb, has_spice |
 | hedong2023/ovobot | Miscellaneous KiCad  | mixed | 6046 | 4 | 14 | 40 | 97 | 4_layer, analog, has_emc, has_pcb |
 | HEEV/supermileageHW | Miscellaneous KiCad  | mixed | 1512 | 2 | 3 | 23 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Heimvik/TFE4141_Digital_systems_design | RISC-V / FPGA | mixed | 244 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, large |
 | Heinrich-XIAO/split-kbd | Miscellaneous KiCad  | mixed | 297 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | heitorPB/Kicad-AMS1117 | Miscellaneous KiCad  | kicad5 | 5 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Helios-Rocket/fin-strain-gauge | Miscellaneous KiCad  | mixed | 238 | 4 | 19 | 40 | 87 | 4_layer, analog, has_emc, has_gerbers |
+| Helios-Rocket/fin-strain-gauge | Miscellaneous KiCad  | mixed | 238 | 4 | 19 | 40 | 87 | 4_layer, has_emc, has_gerbers, has_pcb |
 | HelpMeFindAUsername/RoboDog | Motor controllers /  | mixed | 19 | 1 | 20 | 40 | 100 | 1_layer, has_emc, has_pcb, mixed |
 | HelveticaScenario/eurorack-kicad | Synthesizers / audio | mixed | 840 | 3 | 20 | 44 | 86 | 3_layer, analog, has_emc, has_gerbers |
 | Hengy2016/ATtiny85UNOProgrammer | Arduino recreations | kicad7 | 14 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Henning-Klatt/projekt-microcontroller | Miscellaneous KiCad  | kicad7 | 29 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Henning-Klatt/projekt-microcontroller | Miscellaneous KiCad  | kicad7 | 29 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | henrides/bench_psu | Power / battery | mixed | 167 | 2 | 34 | 35 | 100 | 2_layer, analog, has_emc, has_pcb |
 | henriknelson/AidonBoard32 | LED / display | mixed | 37 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | henriknelson/MeterBoard32 | Sensor boards / IoT | mixed | 36 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3673,10 +3673,10 @@
 | henrysg1/solar-car-dcdc | Power / battery | mixed | 62 | 2 | 21 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hephaestushex/HexBoard | Keyboards | mixed | 302 | 4 | 65 | 57 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Herasium/e-ink | LED / display | mixed | 727 | 4 | 8 | 64 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| hermflink/3320VCF | Synthesizers / audio | kicad5 | 75 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| hermflink/3330VCA | Synthesizers / audio | kicad5 | 62 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| hermflink/3320VCF | Synthesizers / audio | kicad5 | 75 | 2 | 46 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| hermflink/3330VCA | Synthesizers / audio | kicad5 | 62 | 2 | 45 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Hexadecimaaal/hexboard | Keyboards | mixed | 310 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| Hexadecimator/MCP3426_Schematic_and_Layout_KiCAD | ADC / DAC / measurem | mixed | 14 | 1 | 32 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
+| Hexadecimator/MCP3426_Schematic_and_Layout_KiCAD | ADC / DAC / measurem | mixed | 14 | 1 | 32 | 40 | 100 | 1_layer, analog, has_emc, has_pcb |
 | hexeguitar/FV1_EEprog | Test equipment / deb | mixed | 8 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HexRx/STM8S001J3_tiny_board | STM32 | mixed | 10 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | heyboiiiii/YPF_KICAD_DESIGNS | Sensor boards / IoT | mixed | 32 | 1 | 30 | 40 | 73 | 1_layer, has_emc, has_pcb, has_spice |
@@ -3689,7 +3689,7 @@
 | hggh/window-handle-sensor | Sensor boards / IoT | mixed | 47 | 2 | 29 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hhansen06/bewegungsmelder | Miscellaneous KiCad  | kicad6 | 17 | 2 | 28 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hhvergara/HV-electronic-projects | Miscellaneous KiCad  | mixed | 205 | - | 2 | 22 | 100 | analog, has_emc, has_pcb, has_spice |
-| hiArthansh/KiCad-Projects | Miscellaneous KiCad  | mixed | 28 | 2 | 30 | 40 | 84 | 2_layer, has_emc, has_pcb, has_spice |
+| hiArthansh/KiCad-Projects | Miscellaneous KiCad  | mixed | 28 | 2 | 28 | 40 | 84 | 2_layer, has_emc, has_pcb, has_spice |
 | Hiawathaflow/Trabbi-schematic | Miscellaneous KiCad  | kicad8 | 199 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, kicad8 |
 | hibiyasleep/cornelike | Keyboards | mixed | 315 | 2 | 27 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
 | hidroel/staj-2024 | Miscellaneous KiCad  | kicad7 | 244 | 2 | 5 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3705,14 +3705,14 @@
 | hirakuni45/RX | Networking / radio / | mixed | 844 | 2 | 3 | 33 | 80 | 2_layer, analog, digital_interfaces, has_emc |
 | hirakuni45/RX@00a4aa0 | Networking / radio / | mixed | 870 | 2 | 3 | 33 | 76 | 2_layer, analog, digital_interfaces, has_emc |
 | hiramrodriguez14/Wind-Turbine-Control-System-Hardware | Miscellaneous KiCad  | mixed | 195 | - | 0 | 32 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| hirata0517masato/RX621-CMouse | Miscellaneous KiCad  | mixed | 152 | 2 | 28 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| hirata0517masato/RX621-CMouse | Miscellaneous KiCad  | mixed | 152 | 2 | 27 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | HisarCS/VariablePitchPropeller | Miscellaneous KiCad  | mixed | 8 | 1 | 22 | - | 100 | 1_layer, has_emc, has_pcb, mixed |
 | hitomi2500/wasca | LED / display | mixed | 171 | 2 | 62 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hitomi2500/wasca@ed5dcbd | LED / display | mixed | 407 | 4 | 49 | 40 | 98 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | hitriy/fliipper-rgb-hardware | LED / display | kicad6 | 3 | 2 | 15 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hixboz/Stm32f103_GenericBoard | STM32 | mixed | 33 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hjalte33/rpi-pcb | RP2040 / Raspberry P | mixed | 5 | 2 | 50 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| hkdnl/osn-simple-light-solar | Power / battery | mixed | 102 | 4 | 19 | 40 | 48 | 4_layer, has_emc, has_pcb, has_spice |
+| hkdnl/osn-simple-light-solar | Power / battery | mixed | 102 | 4 | 18 | 40 | 48 | 4_layer, has_emc, has_pcb, has_spice |
 | hksaperstein/keyboard | Keyboards | mixed | 690 | 4 | 4 | - | 73 | 4_layer, has_emc, has_pcb, has_spice |
 | hkzlab/386DX_QFP_PGA_Adapter | USB / interface adap | mixed | 5 | 2 | 37 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/AppleII_SCSI_RevC_schematics | Retro computing | mixed | 102 | - | 1 | 5 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -3724,13 +3724,13 @@
 | hkzlab/DWAVE_MIDI_Wavetable | Synthesizers / audio | mixed | 28 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/ISA_DualUARTParport | Retro computing | mixed | 70 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/NoCIC | Retro computing | mixed | 15 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| hkzlab/PS1_DatelCheatCart_Clone | Retro computing | mixed | 14 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| hkzlab/PS1_DatelCheatCart_Clone | Retro computing | mixed | 14 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/ROsiM | Miscellaneous KiCad  | mixed | 156 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/supercar_larson_scanner | Miscellaneous KiCad  | kicad7 | 41 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hkzlab/WINK_MSP-MDC_redux | Miscellaneous KiCad  | mixed | 71 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hlord2000/ADS131M08-Arduino | Arduino recreations | mixed | 117 | 4 | 13 | 40 | 96 | 4_layer, analog, has_emc, has_gerbers |
 | hlord2000/ePaperExample-24pin | LED / display | mixed | 23 | 4 | 33 | - | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| hlord2000/feather-nrf7002 | Networking / radio / | kicad7 | 184 | 3 | 10 | 48 | 22 | 3_layer, digital_interfaces, has_emc, has_pcb |
+| hlord2000/feather-nrf7002 | Networking / radio / | kicad7 | 184 | 3 | 6 | 48 | 22 | 3_layer, digital_interfaces, has_emc, has_pcb |
 | hlord2000/MicroIMU | Miscellaneous KiCad  | kicad8 | 12 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hlord2000/Ohmbedded-RP2040-PCB-Template | RP2040 / Raspberry P | kicad7 | 51 | 2 | 35 | 40 | 64 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | hlord2000/PCA20073_Tiny_Board | Miscellaneous KiCad  | mixed | 94 | 4 | 51 | 40 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -3758,12 +3758,12 @@
 | honeyvig/CANtact | Miscellaneous KiCad  | kicad5 | 37 | 2 | 50 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | HongoMCC/ch552t_board | Miscellaneous KiCad  | kicad7 | 10 | 2 | 50 | 40 | 78 | 2_layer, has_emc, has_pcb, hierarchical |
 | HongoMCC/ch552t_tinypad | Keyboards | kicad7 | 22 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| hookprobe/hookprobe | Miscellaneous KiCad  | kicad10 | 1874 | - | 2 | 40 | 52 | digital_interfaces, has_emc, has_pcb, has_spice |
+| hookprobe/hookprobe | Miscellaneous KiCad  | kicad10 | 1874 | - | 3 | 40 | 51 | digital_interfaces, has_emc, has_pcb, has_spice |
 | Hooligan-0/smd-adapter-tqfp32 | USB / interface adap | kicad7 | 37 | 2 | 8 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | horatioPistachio/WashingLineMonitor-P0001 | Miscellaneous KiCad  | mixed | 153 | 2 | 3 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| horatioPistachio/WashingLineMonitor-P0001@5e79df3 | Miscellaneous KiCad  | mixed | 193 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| horatioPistachio/WashingLineMonitor-P0001@5e79df3 | Miscellaneous KiCad  | mixed | 193 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | horazont/hint | Networking / radio / | kicad5 | 137 | 2 | 19 | 40 | 84 | 2_layer, analog, digital_interfaces, has_emc |
-| Horticulture-project/Horticulture-PCB | Miscellaneous KiCad  | mixed | 65 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Horticulture-project/Horticulture-PCB | Miscellaneous KiCad  | mixed | 65 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | horvathgergo/esp8266-for-uppatvind | ESP32 | kicad6 | 27 | 3 | 45 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | horychen/ProjectEureka | Motor controllers /  | kicad7 | 1997 | 4 | 31 | 51 | 94 | 4_layer, has_emc, has_gerbers, has_pcb |
 | HossamVegetaMoghrabi/Ideal-diode-with-switch | Power / battery | mixed | 12 | 2 | 9 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3778,19 +3778,19 @@
 | housey2k/FurModularity | Synthesizers / audio | mixed | 206 | 4 | 21 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | housey2k/ModuMixer-X16 | Synthesizers / audio | mixed | 538 | 2 | 4 | 40 | 83 | 2_layer, analog, has_emc, has_pcb |
 | houshakk39/ADAS_Camera_Emulator | STM32 | mixed | 129 | - | 1 | 72 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| hpalin2/SeniorDesignProject | Miscellaneous KiCad  | mixed | 48 | 2 | 19 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| hpalin2/SeniorDesignProject | Miscellaneous KiCad  | mixed | 48 | 2 | 20 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hpaluch/kicad-examples | Miscellaneous KiCad  | mixed | 11 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hpvdt/Falcon_flight_stick | Miscellaneous KiCad  | mixed | 204 | 4 | 15 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | hpvdt/rolling_resistance_rig | Test equipment / deb | kicad7 | 10 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | hpvdt/typhoon_electronics | Miscellaneous KiCad  | mixed | 174 | 2 | 35 | 45 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | hpware/hackpad | Miscellaneous KiCad  | mixed | 7 | 1 | 20 | 40 | 75 | 1_layer, has_emc, has_pcb, mixed |
-| hringdrifi/bifrost | Miscellaneous KiCad  | kicad10 | 158 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| hringdrifi/bifrost | Miscellaneous KiCad  | kicad10 | 158 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hrithik254/ESP32-LyraT-Mini-V1.2-KiCad-Schematic | ESP32 | kicad7 | 135 | - | 0 | 25 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | hsc-latte/hs32core | Miscellaneous KiCad  | mixed | 18 | 2 | 30 | 40 | 68 | 2_layer, has_emc, has_pcb, has_spice |
 | hsetlik/PolySynth | STM32 | mixed | 3125 | 4 | 7 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | hsgr/shapeoko-endstop-shield | Miscellaneous KiCad  | kicad5 | 12 | 1 | 20 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| hstarmans/firestarter | General collections | mixed | 414 | 4 | 22 | 89 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| hstarmans/firestarter@5e89fab | General collections | mixed | 475 | 4 | 16 | 92 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| hstarmans/firestarter | General collections | mixed | 414 | 4 | 21 | 89 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| hstarmans/firestarter@5e89fab | General collections | mixed | 475 | 4 | 15 | 92 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Huaqiu-Electronics/ecad-viewer | Sensor boards / IoT | mixed | 62 | - | 2 | 50 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | HubertD/candleLight | USB / interface adap | kicad5 | 85 | 2 | 5 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hubertmis/zathome | Sensor boards / IoT | mixed | 300 | 2 | 19 | 41 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3809,7 +3809,7 @@
 | Huqo7/Fpower | Miscellaneous KiCad  | mixed | 51 | 2 | 50 | 40 | 66 | 2_layer, has_emc, has_pcb, has_spice |
 | Huruvarshan/USB-C-power-delivery-module | USB / interface adap | mixed | 44 | 4 | 10 | 40 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | huseyinbural/KiCad-Schema-and-PCB- | Miscellaneous KiCad  | mixed | 94 | 2 | 10 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| husqvarnagroup/smart-garden-testing-hardware | Networking / radio / | mixed | 518 | 5 | 21 | 100 | 100 | 5_layer, has_emc, has_pcb, has_spice |
+| husqvarnagroup/smart-garden-testing-hardware | Networking / radio / | mixed | 518 | 5 | 20 | 100 | 100 | 5_layer, has_emc, has_pcb, has_spice |
 | HussainAhmed11/PCB | Miscellaneous KiCad  | kicad6 | 171 | 2 | 14 | 29 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hutscape/cactus | Arduino recreations | mixed | 40 | 2 | 32 | 20 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hutscape/palm | Sensor boards / IoT | mixed | 11 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -3818,7 +3818,7 @@
 | hvogeler/heatctrl_pcb | Miscellaneous KiCad  | mixed | 10 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | hvwyl/allwinner-h3-ddr3-16x1-kicad | Miscellaneous KiCad  | kicad6 | 40 | 2 | 29 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | hvzzzz/RpiPicoWattmeter_hardware | RP2040 / Raspberry P | mixed | 17 | 1 | 50 | 40 | 100 | 1_layer, analog, has_emc, has_pcb |
-| hw-tinkerers/ESP32-S3_Dev_Board | ESP32 | kicad7 | 307 | 4 | 4 | 49 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| hw-tinkerers/ESP32-S3_Dev_Board | ESP32 | kicad7 | 307 | 4 | 5 | 49 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | hwstar/ISO-port | USB / interface adap | kicad5 | 35 | 2 | 39 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | hwstar/Lefty-MOBO | Networking / radio / | kicad6 | 2115 | 2 | 4 | 68 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hwstar/Mockingbird-Dual-Line-Card | Miscellaneous KiCad  | mixed | 324 | 4 | 22 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
@@ -3831,18 +3831,18 @@
 | Hyiger-Designs/z180_motherboard | Retro computing | mixed | 45 | - | 23 | 51 | 0 | has_emc, has_pcb, has_spice, hierarchical |
 | hyiger/ram_rom_brd | Miscellaneous KiCad  | mixed | 18 | 2 | 3 | 70 | 0 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hyiger/rc2014_microsbc | Retro computing | mixed | 10 | 2 | 20 | 60 | 50 | 2_layer, has_emc, has_pcb, has_spice |
-| hyp3d/KiCad_m0116_revision | Keyboards | mixed | 186 | 4 | 33 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| hyp3d/KiCad_m0116_revision | Keyboards | mixed | 186 | 4 | 30 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | hyperlode/luciebox | Arduino recreations | mixed | 585 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | hyves42/kicad-proto-pcb | Miscellaneous KiCad  | kicad5 | 1755 | - | 0 | 40 | - | has_gerbers, kicad5, legacy_schematic, xlarge |
 | hzeller/DerKnopf | Miscellaneous KiCad  | mixed | 73 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Iam-Madman/Energy_monitor | Miscellaneous KiCad  | mixed | 34 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | iamdejan/555-flashing-led | Miscellaneous KiCad  | kicad7 | 9 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| IamPhytan/christmas-tree-pcb | Miscellaneous KiCad  | mixed | 17 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| IamPhytan/christmas-tree-pcb | Miscellaneous KiCad  | mixed | 17 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | Iamshubham3/esp32-iot-board-project | Sensor boards / IoT | mixed | 175 | 4 | 14 | 40 | 99 | 4_layer, analog, digital_interfaces, has_emc |
-| Iamshubham3/mcu-datalogger-kicad | Arduino recreations | mixed | 33 | 4 | 27 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| Iamshubham3/mcu-datalogger-kicad | Arduino recreations | mixed | 33 | 4 | 28 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Iamshubham3/stm32-datalogger-kicad | STM32 | mixed | 41 | 4 | 42 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | iamtheeel/reachGloveControlBoard | Miscellaneous KiCad  | mixed | 41 | 2 | 40 | 40 | 98 | 2_layer, has_emc, has_pcb, medium |
-| iandouglas96/swarm-thesis | Miscellaneous KiCad  | kicad5 | 59 | 2 | 19 | 40 | 99 | 2_layer, analog, has_emc, has_gerbers |
+| iandouglas96/swarm-thesis | Miscellaneous KiCad  | kicad5 | 59 | 2 | 18 | 40 | 99 | 2_layer, analog, has_emc, has_gerbers |
 | iank/catfood | Miscellaneous KiCad  | mixed | 362 | - | 1 | 0 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | ianrrees/scoreboard-hardware | LED / display | kicad5 | 79 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | iansbremner/Amiga-2000-KiCAD | Retro computing | mixed | 1132 | 2 | 8 | 39 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3851,29 +3851,29 @@
 | IbrahimB01/Laborator-i-integruar | Miscellaneous KiCad  | mixed | 48 | 5 | 86 | 40 | 96 | 5_layer, has_emc, has_pcb, has_spice |
 | IbrahimEssamIbrahim/Thrust-Vector-Controlled-Rocket-Design | CubeSat / aerospace | kicad7 | 47 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | icarofcb/PICUINO | Arduino recreations | mixed | 43 | 2 | 48 | 85 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| ice458/VFD-Clock | LED / display | mixed | 62 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ice458/VFD-Clock | LED / display | mixed | 62 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | icebreaker-fpga/icebreaker | RISC-V / FPGA | mixed | 1653 | 4 | 55 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | icebreaker-fpga/icebreaker-pmod | RISC-V / FPGA | mixed | 863 | 4 | 32 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Icenowy/Icenowy-PCBs | Miscellaneous KiCad  | mixed | 187 | 4 | 34 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | icl-rocketry/prop-PID | Miscellaneous KiCad  | mixed | 2562 | - | 0 | - | 100 | has_emc, has_pcb, hierarchical, mixed |
-| icl-rocketry/Ricardo-Canardboard | Miscellaneous KiCad  | kicad7 | 454 | 4 | 7 | 45 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| icl-rocketry/Ricardo-Kermit | ADC / DAC / measurem | mixed | 398 | 4 | 6 | 74 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| icl-rocketry/Ricardo-LightningMcQueen | Miscellaneous KiCad  | mixed | 257 | 4 | 7 | 52 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| icl-rocketry/Ricardo-Canardboard | Miscellaneous KiCad  | kicad7 | 454 | 4 | 7 | 46 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| icl-rocketry/Ricardo-Kermit | ADC / DAC / measurem | mixed | 398 | 4 | 6 | 77 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| icl-rocketry/Ricardo-LightningMcQueen | Miscellaneous KiCad  | mixed | 257 | 4 | 7 | 54 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | icl-rocketry/Ricardo-PickleRick | Motor controllers /  | mixed | 372 | 6 | 11 | 43 | 100 | 6_layer, has_emc, has_pcb, has_spice |
-| icl-rocketry/Ricardo-RadioBoard | Networking / radio / | kicad6 | 164 | 4 | 5 | 40 | 58 | 4_layer, has_emc, has_pcb, has_spice |
+| icl-rocketry/Ricardo-RadioBoard | Networking / radio / | kicad6 | 164 | 4 | 6 | 40 | 58 | 4_layer, has_emc, has_pcb, has_spice |
 | icl-rocketry/Ricardo-RicardoClassic | Sensor boards / IoT | mixed | 463 | 4 | 13 | 42 | 99 | 4_layer, analog, digital_interfaces, has_emc |
 | icnagy/janel-panel | Miscellaneous KiCad  | mixed | 604 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | icnagy/jensx1000 | Synthesizers / audio | mixed | 668 | 2 | 8 | 40 | 89 | 2_layer, analog, has_emc, has_pcb |
 | icnagy/polly | Miscellaneous KiCad  | mixed | 40 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | iconner22/env_monitor_nodes | Synthesizers / audio | mixed | 13 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| icosalogic/HBD1E | Miscellaneous KiCad  | mixed | 63 | 2 | 33 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
+| icosalogic/HBD1E | Miscellaneous KiCad  | mixed | 63 | 2 | 36 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ICRS/Harry-PCB | Miscellaneous KiCad  | mixed | 6 | 1 | 14 | - | 83 | 1_layer, has_emc, has_pcb, mixed |
-| ICRS/IPRL-Electronics-Hardware | Miscellaneous KiCad  | mixed | 999 | 4 | 22 | 60 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| ICRS/IPRL-Electronics-Hardware | Miscellaneous KiCad  | mixed | 999 | 4 | 23 | 60 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | ID6763Fall2016/TransitNotifier_Mess | Miscellaneous KiCad  | kicad5 | 5 | 1 | 16 | - | 100 | 1_layer, has_emc, has_pcb, kicad5 |
 | idank/keyboards | Keyboards | mixed | 2525 | 4 | 40 | 40 | 95 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ide/tusb320-breakout-board | USB / interface adap | kicad6 | 8 | 2 | 33 | 40 | 95 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ide/usb-c-to-c-power-mod | USB / interface adap | mixed | 4 | 1 | 14 | - | 0 | 1_layer, has_emc, has_gerbers, has_pcb |
-| idkfelix/keyboards | Keyboards | kicad7 | 476 | 2 | 32 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
+| idkfelix/keyboards | Keyboards | kicad7 | 476 | 2 | 33 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
 | idlehandsdev/espeverywhere | ESP32 | kicad5 | 42 | 2 | 12 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | idlehandsdev/thePIDDYBOT | Motor controllers /  | kicad5 | 8 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ieb/CanDiagnose | ESP32 | kicad5 | 63 | 2 | 64 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3904,7 +3904,7 @@
 | ijnekenamay/HAGIWOs_Module | Synthesizers / audio | mixed | 488 | 2 | 28 | 45 | 97 | 2_layer, analog, has_emc, has_gerbers |
 | ijnekenamay/Passive_modules | Synthesizers / audio | mixed | 23 | 2 | 19 | - | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | IJPantic/Osnova8_CPU_project | Miscellaneous KiCad  | kicad9 | 199 | - | 0 | 0 | - | hierarchical, kicad9, medium |
-| ikajdan/gaming-toaster | Miscellaneous KiCad  | kicad7 | 42 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| ikajdan/gaming-toaster | Miscellaneous KiCad  | kicad7 | 42 | 2 | 81 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ikajdan/rc-helicopter-mainboard | STM32 | kicad6 | 78 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | ikajdan/rc-helicopter-remote | STM32 | kicad6 | 73 | 2 | 5 | 64 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ikajdan/reflow-hot-plate | STM32 | kicad7 | 236 | 2 | 12 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
@@ -3928,10 +3928,10 @@
 | Illuminux/Schrankbeleuchtung-KiCad | Miscellaneous KiCad  | mixed | 33 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Iluhaprog/IN-machine | Miscellaneous KiCad  | kicad7 | 1047 | 2 | 6 | 62 | 68 | 2_layer, has_emc, has_pcb, hierarchical |
 | ilusder/traffic_lights | Miscellaneous KiCad  | mixed | 47 | 1 | 15 | 40 | 0 | 1_layer, has_emc, has_pcb, has_spice |
-| ilutchenko/kicad-ai-checker | Miscellaneous KiCad  | mixed | 158 | 2 | 16 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| ilutchenko/kicad-ai-checker | Miscellaneous KiCad  | mixed | 158 | 2 | 21 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | iluvcapra/audio_schematics | Synthesizers / audio | kicad6 | 86 | - | 1 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | ilyushkin/auto_dimmer | Arduino recreations | kicad7 | 50 | 2 | 46 | 40 | 83 | 2_layer, has_emc, has_pcb, has_spice |
-| im-alexis/Capstone-Project | Miscellaneous KiCad  | mixed | 127 | 2 | 34 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| im-alexis/Capstone-Project | Miscellaneous KiCad  | mixed | 127 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Im-Sally/Hackclub-macropad | Keyboards | mixed | 23 | 2 | 22 | 20 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | im-tomu/tomu-hardware | Well-known hardware  | kicad5 | 22 | 2 | 81 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | iMAkhilP/STM32-PCB-Design | STM32 | mixed | 32 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -3940,7 +3940,7 @@
 | iMike78/home-mini-v1-drop-in-pcb | Miscellaneous KiCad  | mixed | 750 | 4 | 30 | 100 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | iMike78/nest-mini-drop-in-pcb | Miscellaneous KiCad  | mixed | 420 | 4 | 19 | 58 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | imliubo/kicad-projects | Miscellaneous KiCad  | mixed | 238 | 4 | 46 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| immortalserg/Ass-shield | LED / display | mixed | 1110 | 2 | 35 | 40 | 86 | 2_layer, has_emc, has_pcb, has_spice |
+| immortalserg/Ass-shield | LED / display | mixed | 1110 | 2 | 34 | 40 | 86 | 2_layer, has_emc, has_pcb, has_spice |
 | ImoogDi/2MoreVO | Synthesizers / audio | kicad7 | 428 | 2 | 9 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | imrashmi/pecd_burla | Miscellaneous KiCad  | kicad5 | 24 | - | 0 | - | - | has_spice, hierarchical, kicad5, legacy_schematic |
 | ImSeanConroy/disturbance-free-calling | Sensor boards / IoT | mixed | 26 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -3958,17 +3958,17 @@
 | indrora/usb-crowbar | USB / interface adap | mixed | 5 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | indrora/xd-wifi | Networking / radio / | kicad6 | 34 | 2 | 63 | 76 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Ineb01/digitalphoenix_toolstick_hardware | LED / display | mixed | 43 | 1 | 27 | 40 | 11 | 1_layer, digital_interfaces, has_emc, has_pcb |
-| InfernoEmbedded/onewire-softdevice | Miscellaneous KiCad  | mixed | 350 | 2 | 42 | 37 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| InfernoEmbedded/onewire-softdevice | Miscellaneous KiCad  | mixed | 350 | 2 | 43 | 37 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Infinity-deGuzman/TEJ4M-Unit4-08 | Miscellaneous KiCad  | mixed | 12 | 1 | 32 | 40 | 20 | 1_layer, has_emc, has_pcb, mixed |
 | infinus-electronics/AD3-Front-End-Amplifier | Synthesizers / audio | kicad7 | 120 | 4 | 21 | 58 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | infopcgood/SlimeVR_Tracker_PCB | Miscellaneous KiCad  | kicad7 | 9 | 1 | 32 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | infotronic218/lattice-fpga-board | RISC-V / FPGA | mixed | 322 | 4 | 11 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| InfraredAces/GP2040-CE-projects | Miscellaneous KiCad  | mixed | 128 | 2 | 28 | 43 | 97 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| InfraredAces/GP2040-CE-projects | Miscellaneous KiCad  | mixed | 128 | 2 | 26 | 43 | 97 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | InLabs-SAL/SEIA-Hardware | Networking / radio / | mixed | 22 | - | 14 | 100 | 100 | digital_interfaces, has_emc, has_pcb, medium |
 | innexgo/PCB | Networking / radio / | mixed | 312 | 2 | 37 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Innovative-Resreach-Projects/ESP32-STM32-Drone | ESP32 | mixed | 150 | - | 0 | 37 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | InputBlackBoxOutput/Breadboard-Power-Supply | Power / battery | mixed | 28 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| INSA-GEI/dumber | Miscellaneous KiCad  | mixed | 154 | 2 | 20 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
+| INSA-GEI/dumber | Miscellaneous KiCad  | mixed | 154 | 2 | 19 | 40 | 80 | 2_layer, has_emc, has_gerbers, has_pcb |
 | INSA-GEI/segway | Miscellaneous KiCad  | mixed | 2 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Insight-Wisconsin/FES_Hardware | Miscellaneous KiCad  | mixed | 118 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | InSight1910/prototipo-teclado | Miscellaneous KiCad  | mixed | 114 | - | 14 | 40 | 26 | has_emc, has_pcb, hierarchical, keyboard |
@@ -3987,7 +3987,7 @@
 | introprose/crossover-schiit-stack | Miscellaneous KiCad  | kicad5 | 4 | 2 | 28 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Invactive/Weather-station | Networking / radio / | kicad6 | 57 | 2 | 94 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | InverseInductor/C-Beeper | Miscellaneous KiCad  | mixed | 18 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| io7m/wederian | Sensor boards / IoT | mixed | 84 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| io7m/wederian | Sensor boards / IoT | mixed | 84 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | IOGS-LEnsE-ressources/kicad-libs | Miscellaneous KiCad  | mixed | 20 | 2 | 26 | 80 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | iorodeo/basic_led | Miscellaneous KiCad  | mixed | 52 | 2 | 17 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | iorodeo/i_control_led | Miscellaneous KiCad  | mixed | 443 | 2 | 13 | 34 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -4009,21 +4009,21 @@
 | IsaacEmmanuelGudinoJacobo/TAKEHOMELAB_ESP32 | ESP32 | mixed | 34 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | IsaacNorris/new-stm32u3-203f-hardware | STM32 | mixed | 165 | 6 | 11 | 40 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
 | isavcic/palac | Keyboards | kicad7 | 71 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| IslamHUFE/CanSat | Miscellaneous KiCad  | mixed | 115 | 6 | 24 | 40 | 77 | 6_layer, digital_interfaces, has_emc, has_pcb |
+| IslamHUFE/CanSat | Miscellaneous KiCad  | mixed | 115 | 6 | 23 | 40 | 77 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | islandcontroller/fiberaudio-108 | Synthesizers / audio | mixed | 42 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | islandcontroller/fiberaudio-pm | Synthesizers / audio | kicad7 | 7 | 2 | 9 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ISLOWIsmaeli/arduino-mega-design | Arduino recreations | mixed | 243 | 2 | 10 | 62 | 81 | 2_layer, analog, has_emc, has_pcb |
 | issaimaru/MoterDriver_v1 | Miscellaneous KiCad  | mixed | 65 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | issaimaru/music_player | Miscellaneous KiCad  | kicad7 | 10 | - | 7 | 20 | 100 | analog, has_emc, has_pcb, has_spice |
-| ISSUIUC/ISS-PCB | General collections | mixed | 9038 | 4 | 28 | 43 | 99 | 4_layer, analog, digital_interfaces, has_emc |
+| ISSUIUC/ISS-PCB | General collections | mixed | 9038 | 4 | 27 | 43 | 99 | 4_layer, analog, digital_interfaces, has_emc |
 | istedman/A600Reborn | Retro computing | mixed | 1138 | 2 | 7 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | IstratieStefan/Neo | Motor controllers /  | mixed | 72 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | IsuriWeerarathne/Smart-BioGas-System | Miscellaneous KiCad  | kicad6 | 36 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | itacarobotics/Metis2 | Miscellaneous KiCad  | mixed | 90 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| iTeleTram/dongle_hw | Miscellaneous KiCad  | kicad5 | 39 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| iTeleTram/dongle_hw | Miscellaneous KiCad  | kicad5 | 39 | 2 | 52 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | its-villada/mCALCAN | Miscellaneous KiCad  | kicad6 | 93 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | itsemast/retro-designs | Retro computing | mixed | 27 | - | 0 | 22 | 100 | has_emc, has_pcb, hierarchical, medium |
-| itsmevjnk/MelbourneTrainTracker | Miscellaneous KiCad  | mixed | 2867 | 2 | 13 | 93 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| itsmevjnk/MelbourneTrainTracker | Miscellaneous KiCad  | mixed | 2867 | 2 | 14 | 93 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | IUEngineering/gardenLightsRGBW | Miscellaneous KiCad  | mixed | 63 | - | 1 | 27 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | iurretame32D/CO2-out | LED / display | mixed | 80 | 2 | 17 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Ivansquark/tut | Miscellaneous KiCad  | kicad6 | 125 | 2 | 61 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -4031,7 +4031,7 @@
 | ivndbt/neopad | Keyboards | mixed | 26 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | iwCircuitDesign/ESP32-board | ESP32 | kicad5 | 49 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ixoo/rpi-dsi-iphone4 | RP2040 / Raspberry P | mixed | 27 | 4 | 72 | 70 | 97 | 4_layer, has_emc, has_pcb, has_spice |
-| Ixox/midibox-SID | Miscellaneous KiCad  | kicad5 | 180 | 2 | 24 | 40 | 84 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Ixox/midibox-SID | Miscellaneous KiCad  | kicad5 | 180 | 2 | 24 | 40 | 84 | 2_layer, analog, has_emc, has_gerbers |
 | Ixox/preenfm2 | Miscellaneous KiCad  | mixed | 92 | 2 | 29 | 20 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | IzeHouze/A-10C-UFC | Motor controllers /  | mixed | 504 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | izne/AC6309 | Retro computing | kicad7 | 23 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4041,7 +4041,7 @@
 | J1DDERY/data_sampling@950c2cd | Miscellaneous KiCad  | mixed | 1532 | 6 | 3 | 41 | 98 | 6_layer, analog, has_emc, has_gerbers |
 | j4nkr/pimpmysolarcells | Power / battery | kicad5 | 288 | - | 0 | 30 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | ja1umi/MUTIF09Project | SBCs / carrier board | kicad5 | 267 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| jabadiagm/MSXproto_tn9k | Retro computing | kicad6 | 21 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jabadiagm/MSXproto_tn9k | Retro computing | kicad6 | 21 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jack-mil/mcd-pcb | Retro computing | kicad6 | 90 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Jack-p-hammer/2.009-Green-Team | Miscellaneous KiCad  | mixed | 214 | 2 | 6 | 26 | 98 | 2_layer, analog, has_emc, has_pcb |
 | jackbrad1ey/neptune_v2 | Miscellaneous KiCad  | kicad7 | 133 | 4 | 17 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
@@ -4057,7 +4057,7 @@
 | jackw01/scanlight | Miscellaneous KiCad  | mixed | 1530 | 4 | 19 | 99 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | JacobParent7/Eurorack-PSU | Synthesizers / audio | kicad7 | 21 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JacobParent7/FSAE_ELECTRONICS | Miscellaneous KiCad  | mixed | 346 | 2 | 20 | 36 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| jadeaffenjaeger/dachboden_badge | LED / display | mixed | 29 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jadeaffenjaeger/dachboden_badge | LED / display | mixed | 29 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jadoo-tech/Exoskeleton_public | Miscellaneous KiCad  | mixed | 412 | 2 | 30 | 38 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | jadranm/Digital-signal-converter | USB / interface adap | mixed | 411 | 4 | 9 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
 | jagdeepsingh02/ENNOID-Dual-Gate-Driver | Miscellaneous KiCad  | mixed | 752 | 2 | 9 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4071,7 +4071,7 @@
 | JakeBoothy/analysis | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | JakeBoothy/EuroRackSynth | Synthesizers / audio | mixed | 1749 | 4 | 2 | 37 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | jakemwood/alas | Miscellaneous KiCad  | mixed | 175 | 4 | 12 | 36 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| jakeread/bbesc | Motor controllers /  | kicad5 | 79 | 2 | 56 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jakeread/bbesc | Motor controllers /  | kicad5 | 79 | 2 | 56 | 40 | 96 | 2_layer, analog, has_emc, has_gerbers |
 | jakeread/tesc | Motor controllers /  | kicad5 | 86 | 2 | 40 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jakeson21/8-Band-EQ | Miscellaneous KiCad  | mixed | 158 | 4 | 25 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | jakeson21/compressor-pedal | Synthesizers / audio | kicad7 | 108 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
@@ -4081,7 +4081,7 @@
 | JakobThiessen/NixieClock | LED / display | mixed | 195 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | JakubKajzer/Trugbild | RISC-V / FPGA | mixed | 94 | 4 | 69 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Jallerton00/USB-to-Serial-to-HID | Keyboards | mixed | 14 | 2 | 45 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
-| jalmx/sensor-ir | Sensor boards / IoT | mixed | 19 | 1 | 14 | 0 | 100 | 1_layer, has_emc, has_pcb, has_spice |
+| jalmx/sensor-ir | Sensor boards / IoT | mixed | 19 | 1 | 14 | 0 | 100 | 1_layer, analog, has_emc, has_pcb |
 | james-l-key/Esp32_patch_bay_circuit | ESP32 | mixed | 653 | 4 | 6 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | JamesB-Wood/UniQHW | Miscellaneous KiCad  | mixed | 993 | 6 | 16 | 44 | 100 | 6_layer, has_emc, has_pcb, has_spice |
 | JamesByers/eagle_projects | Miscellaneous KiCad  | kicad7 | 8 | - | 0 | - | - | hierarchical, kicad7, small |
@@ -4093,22 +4093,22 @@
 | Jana-Marie/analog-toolkit | Well-known hardware  | mixed | 83 | 4 | 35 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/anotter-sensor-hub | Sensor boards / IoT | kicad6 | 29 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/CH330_Hardware | Miscellaneous KiCad  | mixed | 9 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Jana-Marie/EF-S-Adapter | USB / interface adap | mixed | 73 | 2 | 75 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Jana-Marie/EF-S-Adapter | USB / interface adap | mixed | 73 | 2 | 74 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/electrostatic-adhesion-plate | Miscellaneous KiCad  | mixed | 114 | 3 | 21 | - | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/Enlightened-Otter | LED / display | mixed | 319 | 2 | 17 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
 | Jana-Marie/haj-coaster | LED / display | mixed | 273 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/hoverboard-breakout | USB / interface adap | mixed | 41 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Jana-Marie/LAEMP-Panel | LED / display | kicad6 | 140 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Jana-Marie/LAEMP-Prism | LED / display | mixed | 399 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Jana-Marie/LAEMP-Spoet | LED / display | mixed | 163 | 4 | 41 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Jana-Marie/ligra | Miscellaneous KiCad  | mixed | 63 | 2 | 28 | 40 | 49 | 2_layer, has_emc, has_pcb, has_spice |
+| Jana-Marie/LAEMP-Panel | LED / display | kicad6 | 140 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Jana-Marie/LAEMP-Prism | LED / display | mixed | 399 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Jana-Marie/LAEMP-Spoet | LED / display | mixed | 163 | 4 | 40 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Jana-Marie/ligra | Miscellaneous KiCad  | mixed | 63 | 2 | 27 | 40 | 49 | 2_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/mini-motor-controller | Motor controllers /  | mixed | 39 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/OPS | Power / battery | kicad6 | 99 | 2 | 78 | 40 | 98 | 2_layer, analog, has_emc, has_pcb |
 | Jana-Marie/Otter-Iron | Miscellaneous KiCad  | kicad6 | 64 | 4 | 70 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| Jana-Marie/Otter-Iron-PRO | Well-known hardware  | mixed | 229 | 2 | 38 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Jana-Marie/Otter-Iron-PRO | Well-known hardware  | mixed | 229 | 2 | 38 | 40 | 99 | 2_layer, analog, has_emc, has_gerbers |
 | Jana-Marie/otter-printer | Miscellaneous KiCad  | mixed | 51 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/OtterCam-s3 | Networking / radio / | kicad6 | 375 | 4 | 37 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Jana-Marie/OtterControlNG | LED / display | mixed | 621 | 4 | 15 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Jana-Marie/OtterControlNG | LED / display | mixed | 621 | 4 | 14 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/otterlinear-keyboard | Keyboards | mixed | 137 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/OtterPill | Miscellaneous KiCad  | mixed | 198 | 2 | 53 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/OtterPill-CAN-Adapter | USB / interface adap | kicad6 | 10 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4119,7 +4119,7 @@
 | Jana-Marie/PD-Injector@75ef2f6 | Miscellaneous KiCad  | kicad10 | 6 | 2 | 51 | - | 97 | 2_layer, has_emc, has_pcb, kicad10 |
 | Jana-Marie/philphoc-luma | Miscellaneous KiCad  | kicad6 | 45 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Jana-Marie/shitty-mlcc-xy-stage | Miscellaneous KiCad  | kicad6 | 13 | 2 | 14 | - | 75 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Jana-Marie/temperature-logger | Sensor boards / IoT | kicad6 | 209 | 4 | 23 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Jana-Marie/temperature-logger | Sensor boards / IoT | kicad6 | 209 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/trainlog | Power / battery | kicad7 | 0 | - | 20 | - | 98 | has_emc, has_pcb, kicad7, small |
 | Jana-Marie/transpOtterNG | Miscellaneous KiCad  | mixed | 63 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jana-Marie/type-c-recessed | Miscellaneous KiCad  | mixed | 7 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4139,11 +4139,11 @@
 | janithcbk123/Automated-Greenhouse | Miscellaneous KiCad  | kicad6 | 127 | 2 | 8 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | janjungwirth/JJ-HomeAutomation-Station | Sensor boards / IoT | mixed | 82 | 2 | 4 | 60 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | jankae/LibreCAL | Miscellaneous KiCad  | kicad7 | 256 | 4 | 6 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| jankae/LibreVNA | USB / interface adap | mixed | 1182 | 6 | 5 | 100 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
+| jankae/LibreVNA | USB / interface adap | mixed | 1182 | 6 | 5 | 100 | 100 | 6_layer, analog, has_emc, has_gerbers |
 | JanKolibri/24V---12V-Tasmota-RGBW-Lighting-Controller-for-Home-Assistant | ESP32 | mixed | 42 | 2 | 40 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Jankyneering/Waffle_hw | Networking / radio / | mixed | 56 | 2 | 54 | 40 | 67 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Jankyneering/Waffle_hw | Networking / radio / | mixed | 56 | 2 | 52 | 40 | 67 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JanM321/esphome-lg-controller | ESP32 | mixed | 30 | 4 | 25 | 40 | 91 | 4_layer, has_emc, has_gerbers, has_pcb |
-| Jannled/InfraLoc | Motor controllers /  | mixed | 150 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| Jannled/InfraLoc | Motor controllers /  | mixed | 150 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Jannled/SmartScale | ESP32 | mixed | 198 | 2 | 30 | 50 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JanosGit/FBV3Bridge | USB / interface adap | kicad5 | 15 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, kicad5 |
 | Jaosn-Lee/GamerPad101 | Miscellaneous KiCad  | mixed | 7 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -4156,26 +4156,26 @@
 | JAS-UCF/PULP | RP2040 / Raspberry P | mixed | 133 | 2 | 13 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | JAShafin/SS2025_HWE_Lab_Team9 | Miscellaneous KiCad  | mixed | 94 | 4 | 14 | 40 | 89 | 4_layer, has_emc, has_gerbers, has_pcb |
 | jasiek/Z80-Sandwich | Retro computing | kicad5 | 27 | 1 | 29 | 40 | 99 | 1_layer, has_emc, has_gerbers, has_pcb |
-| jasonalexander-ja/PicoChain | Networking / radio / | mixed | 73 | 4 | 34 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| jasonalexander-ja/PicoChain | Networking / radio / | mixed | 73 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | JasonFevang/garbage-day-indicator-hardware | Miscellaneous KiCad  | kicad6 | 18 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jasonsbeer/Amiga-2000-EATX | Retro computing | mixed | 1264 | 4 | 8 | 39 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Jatsekku/ledConnector | Networking / radio / | mixed | 7 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Javezki/4-8-in-power | Power / battery | mixed | 272 | - | 1 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
+| Javezki/4-8-in-power | Power / battery | mixed | 272 | - | 2 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | JavierEka/Electrical-and-Communication-Diagram | Miscellaneous KiCad  | mixed | 11 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | javizqh-urjc-practices/Mecatronica-2024-2025 | Miscellaneous KiCad  | mixed | 3 | 1 | 2 | - | 100 | 1_layer, has_emc, has_pcb, mixed |
 | JavQuiroga/Spectrometer-Design-by-Artificial-intelligence | Miscellaneous KiCad  | kicad10 | 155 | 2 | 9 | 47 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jaxc/Magna | Miscellaneous KiCad  | mixed | 2137 | 5 | 9 | 40 | 99 | 5_layer, analog, has_emc, has_pcb |
 | jaxsonpd/rocket | CubeSat / aerospace | mixed | 95 | - | 0 | 32 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
-| jay94ks/elecdev | Miscellaneous KiCad  | mixed | 335 | 2 | 28 | 44 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| jay94ks/elecdev | Miscellaneous KiCad  | mixed | 335 | 2 | 27 | 44 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | jay94ks/simple-np | RP2040 / Raspberry P | kicad7 | 236 | 2 | 7 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| jayadeep14/esp | Miscellaneous KiCad  | kicad9 | 80 | 2 | 32 | 49 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jayadeep14/esp | Miscellaneous KiCad  | kicad9 | 80 | 2 | 30 | 49 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jayanta525/dual-h-bridge | Motor controllers /  | mixed | 192 | - | 15 | 40 | 26 | has_emc, has_pcb, has_spice, hierarchical |
 | jaycordaro/pdmbrd | Synthesizers / audio | kicad6 | 47 | 4 | 27 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | JayesonLS/ISA-Cards | Retro computing | mixed | 235 | 2 | 31 | 40 | 88 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jayeye/ji | LED / display | mixed | 174 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jaylamb/distance_meter_hardware | Sensor boards / IoT | mixed | 6 | 2 | 15 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jaylin0131/Module-keyboard | Keyboards | mixed | 201 | 1 | 16 | 40 | 66 | 1_layer, has_emc, has_pcb, has_spice |
-| Jaystonian/Cartridges | Networking / radio / | mixed | 421 | 6 | 48 | 40 | 99 | 6_layer, digital_interfaces, has_emc, has_gerbers |
+| Jaystonian/Cartridges | Networking / radio / | mixed | 421 | 6 | 50 | 40 | 99 | 6_layer, digital_interfaces, has_emc, has_gerbers |
 | Jaystonian/SOCKET-ADAPTERS | USB / interface adap | mixed | 90 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jaytektas/floor | Miscellaneous KiCad  | mixed | 8 | 2 | 84 | 40 | 0 | 2_layer, has_emc, has_pcb, has_spice |
 | jaytektas/grblHAL_CNC | Motor controllers /  | mixed | 425 | 4 | 9 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
@@ -4196,13 +4196,13 @@
 | jc-SpaceXp/Stp16cp05-Led-Matrix-8x16-Breakout | LED / display | mixed | 174 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Jcasil30/KiCAD-Project | Miscellaneous KiCad  | kicad6 | 52 | - | 2 | 27 | 100 | has_emc, has_pcb, has_spice, kicad6 |
 | JCircuitsoff/Invernadero-Portatil | Miscellaneous KiCad  | mixed | 26 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| jcmvbkbc/esp03-breakout | ESP32 | kicad5 | 58 | 2 | 26 | 20 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| jcmvbkbc/esp03-breakout | ESP32 | kicad5 | 58 | 2 | 22 | 20 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | jcreedon/dram-cart | Miscellaneous KiCad  | mixed | 5 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jcristol/pcbMcRepo | Sensor boards / IoT | kicad5 | 161 | 4 | 25 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | jd-boyd/bts-uext-stemmaqt | Miscellaneous KiCad  | kicad7 | 2 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | JD-Engineering-UK/talky-toaster | Networking / radio / | mixed | 74 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jdbrinton/uberclock | Miscellaneous KiCad  | kicad7 | 55 | 4 | 39 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
-| jdexyz/SimpleAirQualitySensor | Sensor boards / IoT | kicad6 | 52 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jdexyz/SimpleAirQualitySensor | Sensor boards / IoT | kicad6 | 52 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | jdinventor/8HP-TCU | Miscellaneous KiCad  | mixed | 53 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, medium |
 | JDoc777/Clinic_PAUL | RP2040 / Raspberry P | mixed | 54 | - | 0 | 40 | 100 | has_emc, has_pcb, hierarchical, medium |
 | jduanen/alienFontDisplay | LED / display | mixed | 210 | 2 | 18 | 90 | 82 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4210,14 +4210,14 @@
 | jean-claudeF/SolarPower | LED / display | mixed | 448 | - | 0 | 27 | - | analog, has_spice, hierarchical, large |
 | Jebeandiah/Underactuated-Bicopter | Miscellaneous KiCad  | mixed | 9 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jediminer543/animated-robot | Motor controllers /  | mixed | 465 | 4 | 18 | 26 | 98 | 4_layer, analog, has_emc, has_pcb |
-| jeevan9s/homectrl-sys | Motor controllers /  | mixed | 244 | 4 | 9 | 100 | 86 | 4_layer, has_emc, has_gerbers, has_pcb |
+| jeevan9s/homectrl-sys | Motor controllers /  | mixed | 244 | 4 | 8 | 100 | 86 | 4_layer, has_emc, has_gerbers, has_pcb |
 | jeff-shulkin/earworm_hardware | Miscellaneous KiCad  | mixed | 98 | 4 | 14 | 40 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | jeff-winn/stryfe-mod | Arduino recreations | kicad6 | 31 | 2 | 3 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | jeff4444/kicad-projects | Miscellaneous KiCad  | mixed | 86 | 3 | 28 | 36 | 99 | 3_layer, analog, has_emc, has_gerbers |
 | JeffAlyanak/Pinenut-01S-KiCad | Miscellaneous KiCad  | kicad5 | 30 | - | 2 | 20 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | jeffkaufman/emh-pcb | Miscellaneous KiCad  | mixed | 282 | 2 | 23 | 40 | 80 | 2_layer, analog, has_emc, has_gerbers |
 | jeffmc6767/Blare-clock | Miscellaneous KiCad  | mixed | 163 | 4 | 10 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
-| jeffqchen/jsmartsw_hw | Miscellaneous KiCad  | mixed | 82 | 2 | 44 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jeffqchen/jsmartsw_hw | Miscellaneous KiCad  | mixed | 82 | 2 | 42 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jeffqchen/MVX-Audio-Separator-Combiner | Synthesizers / audio | mixed | 3 | 2 | 44 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jeffqchen/PSone-Filament-LCD-Backlight-Mod | LED / display | mixed | 8 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jeffqchen/Saturn8DINMod | Retro computing | kicad6 | 5 | 2 | 30 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4233,7 +4233,7 @@
 | jeninh/jeninhub | USB / interface adap | mixed | 24 | 2 | 93 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jenneva-li/qmk_keyboard | Keyboards | mixed | 257 | 2 | 10 | 40 | 65 | 2_layer, has_emc, has_pcb, has_spice |
 | jenschr/FeatherWing | Miscellaneous KiCad  | mixed | 6 | 2 | 2 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| jenschr/Teensy-4.1-example | LED / display | kicad6 | 80 | 4 | 98 | 64 | 97 | 4_layer, has_emc, has_pcb, has_spice |
+| jenschr/Teensy-4.1-example | LED / display | kicad6 | 80 | 4 | 100 | 64 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | jenschr/Teensy3.6-example | Miscellaneous KiCad  | mixed | 52 | 4 | 48 | 80 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | jensma-de/MM58167-ISA-RTC | Miscellaneous KiCad  | mixed | 80 | 2 | 45 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | jer-lil/tremolo-hardware | Miscellaneous KiCad  | mixed | 1075 | 4 | 15 | 43 | 87 | 4_layer, analog, has_emc, has_gerbers |
@@ -4241,7 +4241,7 @@
 | JeremyJStarcher/pal1-ram-rom | Miscellaneous KiCad  | mixed | 48 | 4 | 35 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | JeremyJStarcher/retro-keys | Keyboards | mixed | 379 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jeremypoulter/SmartishNight | ESP32 | kicad6 | 27 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| JeremySCook/PCBs | Miscellaneous KiCad  | mixed | 51 | 2 | 37 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
+| JeremySCook/PCBs | Miscellaneous KiCad  | mixed | 51 | 2 | 35 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JeremySCook/RaspberryPi-Fan-Control | RP2040 / Raspberry P | mixed | 5 | 2 | 32 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jergling/MIPI-Spy | Miscellaneous KiCad  | mixed | 6 | 2 | 6 | - | 52 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jericholab/rdl | Sensor boards / IoT | mixed | 282 | 2 | 54 | 68 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4263,15 +4263,15 @@
 | JFI12/kicad_assistant | Sensor boards / IoT | mixed | 162 | - | 0 | 40 | - | has_spice, hierarchical, medium, mixed |
 | jfleitz/gp-mpu | Miscellaneous KiCad  | kicad6 | 428 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jfrede/Electronics | Retro computing | mixed | 143 | 4 | 23 | 46 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| JFUcayal/RF-Rat-Race-Coupler | Networking / radio / | mixed | 4 | 1 | 26 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
+| JFUcayal/RF-Rat-Race-Coupler | Networking / radio / | mixed | 4 | 1 | 22 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | jgillick/DiscoDanceFloorV1 | Miscellaneous KiCad  | kicad5 | 29 | 2 | 28 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jgOhYeah/Farm-PJON-LoRa-network | Networking / radio / | mixed | 148 | 2 | 33 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | jgraichen/loco3 | Miscellaneous KiCad  | mixed | 16 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jgraichen/railway-signals | General collections | mixed | 137 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jgrip/commodorelcd | Retro computing | kicad6 | 231 | - | 2 | 4 | 100 | analog, has_emc, has_pcb, has_spice |
 | jguillen-lab/BFS9000 | RP2040 / Raspberry P | mixed | 646 | 4 | 3 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| jguillen-lab/BFS9000@9a839d9 | RP2040 / Raspberry P | kicad10 | 447 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| JHay0112/apricity | Miscellaneous KiCad  | kicad6 | 62 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jguillen-lab/BFS9000@9a839d9 | RP2040 / Raspberry P | kicad10 | 447 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| JHay0112/apricity | Miscellaneous KiCad  | kicad6 | 62 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jhbruhn/butns | Miscellaneous KiCad  | mixed | 530 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jherkenhoff/STM | Motor controllers /  | mixed | 728 | 2 | 17 | 40 | 90 | 2_layer, analog, has_emc, has_gerbers |
 | jhns-de/WLED-PCB-V2 | LED / display | kicad7 | 53 | 2 | 17 | 50 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4282,16 +4282,16 @@
 | jiaqiwu66/514_Project | Miscellaneous KiCad  | kicad7 | 11 | 1 | 26 | 40 | 100 | 1_layer, has_emc, has_pcb, hierarchical |
 | jiegec/HT42B534USB2UART | Miscellaneous KiCad  | kicad7 | 15 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jiegec/kb | Miscellaneous KiCad  | kicad7 | 18 | - | 0 | 31 | 100 | has_emc, has_pcb, hierarchical, kicad7 |
-| JiggleSoft/atari2600_cart_prog | Retro computing | mixed | 36 | 1 | 12 | 17 | 50 | 1_layer, has_emc, has_pcb, has_spice |
+| JiggleSoft/atari2600_cart_prog | Retro computing | mixed | 36 | 1 | 14 | 17 | 50 | 1_layer, has_emc, has_pcb, has_spice |
 | Jigyasa14122004/KiCAD-555-timer-PCB | Miscellaneous KiCad  | kicad9 | 7 | - | 0 | 40 | - | has_spice, kicad9, small |
 | jimahlstrom/HL2IOBoard | Networking / radio / | mixed | 234 | 4 | 63 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | jimbro1000/Dragon-AY-Plugin | Synthesizers / audio | kicad7 | 15 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| jimbro1000/Dragon32Issue2aSecam | Retro computing | mixed | 415 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jimbro1000/Dragon32Issue2aSecam | Retro computing | mixed | 415 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jimbro1000/Dragon32Rev3Proto | Retro computing | mixed | 406 | 4 | 17 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| jimbro1000/DragonATXProto | Miscellaneous KiCad  | mixed | 178 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jimbro1000/DragonATXProto | Miscellaneous KiCad  | mixed | 178 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jimbro1000/HD6309sbc | SBCs / carrier board | mixed | 125 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| jimktrains/prrpls | Miscellaneous KiCad  | mixed | 32 | 2 | 32 | 55 | 86 | 2_layer, has_emc, has_gerbers, has_pcb |
-| jimktrains/prrplsattiny20 | Miscellaneous KiCad  | mixed | 32 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| jimktrains/prrpls | Miscellaneous KiCad  | mixed | 32 | 2 | 31 | 55 | 86 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jimktrains/prrplsattiny20 | Miscellaneous KiCad  | mixed | 32 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | jimmerricks/ursula | Keyboards | mixed | 182 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | Jin-Neuron/Turtle-Pico | RP2040 / Raspberry P | kicad7 | 312 | 4 | 14 | 57 | 74 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Jin-Neuron/Turtle-Pico@3db2895 | RP2040 / Raspberry P | mixed | 366 | 4 | 20 | 69 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -4300,7 +4300,7 @@
 | Jipxmaster/Canned-ICs-1.2 | Miscellaneous KiCad  | kicad6 | 96 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | JIQdC/PIQuinteros | Miscellaneous KiCad  | mixed | 86 | 2 | 13 | - | 96 | 2_layer, has_emc, has_pcb, hierarchical |
 | jirihusak/majordomus | Sensor boards / IoT | mixed | 658 | 2 | 17 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| jithinsisaac/LoRa-PV-RMS-SolarSurveil | Networking / radio / | mixed | 177 | 2 | 33 | 49 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| jithinsisaac/LoRa-PV-RMS-SolarSurveil | Networking / radio / | mixed | 177 | 2 | 32 | 49 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jithinsisaac/WLR089U0-SAMR34-Dev-Board-LoRaWAN | Networking / radio / | mixed | 27 | 2 | 66 | 60 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JITx-Inc/jitx-cookbook | Miscellaneous KiCad  | mixed | 195 | 2 | 11 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JITx-Inc/quickstart-by-phase | Miscellaneous KiCad  | mixed | 10 | - | 50 | - | 67 | has_emc, has_pcb, has_spice, hierarchical |
@@ -4324,14 +4324,14 @@
 | jkominek/adcstudy | ADC / DAC / measurem | mixed | 157 | 5 | 16 | 40 | 100 | 5_layer, analog, has_emc, has_pcb |
 | jkominek/piano-conversion | Motor controllers /  | mixed | 954 | 4 | 28 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | jkominek/x16glasgow | Retro computing | mixed | 35 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| jkordek1/FarmingGame | Miscellaneous KiCad  | mixed | 93 | 2 | 42 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| jkordek1/FarmingGame | Miscellaneous KiCad  | mixed | 93 | 2 | 39 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | jkramarz/TheTick | ESP32 | mixed | 35 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jkreucher/rack-z80 | Retro computing | mixed | 343 | 2 | 19 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jkwldn21/RGB-LED | LED / display | kicad7 | 166 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jkx/DIY-Wireless-Bug | Miscellaneous KiCad  | kicad5 | 44 | 2 | 20 | 31 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jlaica/555-modo-astable | Miscellaneous KiCad  | kicad5 | 7 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | jlaica/555_monostable | Miscellaneous KiCad  | kicad5 | 8 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
-| jlaica/circuito_acondicionar_senal | Miscellaneous KiCad  | kicad5 | 22 | - | 2 | 0 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
+| jlaica/circuito_acondicionar_senal | Miscellaneous KiCad  | kicad5 | 22 | - | 2 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | jlaica/sim_divisor_voltaje | Miscellaneous KiCad  | kicad5 | 3 | - | 2 | - | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | JLimbocker/MdSDE | ADC / DAC / measurem | kicad5 | 438 | 2 | 13 | 40 | 67 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jlthompso/wwcpu | Miscellaneous KiCad  | mixed | 52 | - | 1 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
@@ -4365,7 +4365,7 @@
 | joe-skb7/traffic-light-pcb | Miscellaneous KiCad  | mixed | 204 | 2 | 11 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | joedinkle/eyeohdesigns | Keyboards | mixed | 180 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | joeferner/dc-electronic-load | Networking / radio / | kicad5 | 120 | 2 | 35 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| joeheinz/Tensosense-Schem | Miscellaneous KiCad  | mixed | 420 | 6 | 25 | 47 | 84 | 6_layer, analog, has_emc, has_pcb |
+| joeheinz/Tensosense-Schem | Miscellaneous KiCad  | mixed | 420 | 6 | 25 | 47 | 84 | 6_layer, has_emc, has_pcb, has_spice |
 | JoelAlftberg/projekt-am | Miscellaneous KiCad  | mixed | 180 | 4 | 9 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | joelspadin/marten_numpad | Keyboards | mixed | 165 | 3 | 15 | 100 | 96 | 3_layer, has_emc, has_pcb, has_spice |
 | JoelZhu1998/TECHIN-514 | Miscellaneous KiCad  | kicad7 | 41 | 2 | 11 | 40 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4397,7 +4397,7 @@
 | JonasDoebertin/model-train-power-distribution | Miscellaneous KiCad  | kicad7 | 10 | 2 | 15 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | JonasHeilig/KeyBord | Miscellaneous KiCad  | mixed | 450 | 1 | 5 | 70 | 47 | 1_layer, has_emc, has_pcb, has_spice |
 | JonasHeilig/SecureDevBord | RP2040 / Raspberry P | mixed | 96 | 1 | 5 | 40 | 10 | 1_layer, has_emc, has_pcb, has_spice |
-| JonasRadtke/128x32_VFD_Badge | LED / display | mixed | 169 | 2 | 18 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
+| JonasRadtke/128x32_VFD_Badge | LED / display | mixed | 169 | 2 | 17 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | JonatanLF/Nokken | Miscellaneous KiCad  | kicad7 | 83 | - | 0 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
 | JonatanMP/Jonatan_Matos_Electiva_2025_C2 | Miscellaneous KiCad  | mixed | 360 | 4 | 3 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | jonathan-tooley/903 | Miscellaneous KiCad  | mixed | 4090 | 4 | 12 | 40 | 93 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -4415,13 +4415,13 @@
 | jondurrant/RPIPicoVideoTurntableMk1 | RP2040 / Raspberry P | kicad6 | 33 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jonelay/ssd_blinky | Miscellaneous KiCad  | kicad5 | 12 | - | 0 | 20 | - | has_spice, kicad5, legacy_schematic, small |
 | jonkster/biot | Sensor boards / IoT | kicad5 | 99 | 2 | 27 | 36 | 75 | 2_layer, has_emc, has_pcb, has_spice |
-| jonnor/projects | Miscellaneous KiCad  | mixed | 361 | 2 | 16 | 32 | 83 | 2_layer, analog, has_emc, has_gerbers |
+| jonnor/projects | Miscellaneous KiCad  | mixed | 361 | 2 | 15 | 32 | 83 | 2_layer, analog, has_emc, has_gerbers |
 | Jonny999999/throttle-tune | Miscellaneous KiCad  | mixed | 51 | 2 | 21 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | jonnydyer/rocket_ejection | Sensor boards / IoT | kicad5 | 106 | 4 | 28 | 98 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | jonnyh64/palrvs | Miscellaneous KiCad  | kicad7 | 10 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | JonRackler/Scale_Project_AVR | Arduino recreations | mixed | 72 | - | 3 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | jonsag/miscArduino | Arduino recreations | mixed | 540 | 2 | 21 | 40 | 92 | 2_layer, has_emc, has_pcb, has_spice |
-| jonstapleton/teensy41-m8-din-midi | Miscellaneous KiCad  | kicad7 | 12 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| jonstapleton/teensy41-m8-din-midi | Miscellaneous KiCad  | kicad7 | 12 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jonthomasson/SpartanMini | RISC-V / FPGA | mixed | 1442 | 4 | 4 | 23 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | JopjeKnopje/clockmodule | Miscellaneous KiCad  | mixed | 42 | 2 | 33 | 40 | 72 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JopjeKnopje/VoltageProcessor | Synthesizers / audio | mixed | 31 | 2 | 51 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -4435,7 +4435,7 @@
 | JordanAceto/msm_stereo_LPF | Synthesizers / audio | mixed | 750 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | JordanAceto/Phasor_II | Synthesizers / audio | kicad6 | 367 | 2 | 8 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | JordanAceto/quad_bass_lead_drum_generator | Synthesizers / audio | kicad7 | 1198 | - | 1 | 12 | 100 | analog, has_emc, has_pcb, has_spice |
-| JordanAceto/rust_ribbon_controller | STM32 | kicad7 | 148 | 4 | 7 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
+| JordanAceto/rust_ribbon_controller | STM32 | kicad7 | 148 | 4 | 6 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | JordanAceto/VCF_plug_in_boards | Synthesizers / audio | mixed | 1583 | 4 | 9 | 40 | 97 | 4_layer, analog, has_emc, has_gerbers |
 | jorisplusplus/pcdock | RISC-V / FPGA | mixed | 2061 | 8 | 10 | 40 | 80 | 8_layer, digital_interfaces, has_emc, has_gerbers |
 | josearistidesbail/FE_UFPR_4_0 | Miscellaneous KiCad  | kicad10 | 728 | 4 | 12 | 40 | 99 | 4_layer, analog, has_emc, has_gerbers |
@@ -4444,15 +4444,15 @@
 | josefadamcik/RoomMonitorPcb | Miscellaneous KiCad  | mixed | 62 | 2 | 22 | 40 | 75 | 2_layer, has_emc, has_gerbers, has_pcb |
 | josefadamcik/squid_badge_pcb | LED / display | mixed | 5 | 2 | 8 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | josefski/50-Watt-LDMos-Amp | Synthesizers / audio | mixed | 109 | 1 | 16 | 40 | 99 | 1_layer, has_emc, has_pcb, has_spice |
-| joseguerra3000/current-loops | Arduino recreations | kicad5 | 25 | 1 | 44 | 40 | 100 | 1_layer, has_emc, has_pcb, kicad5 |
+| joseguerra3000/current-loops | Arduino recreations | kicad5 | 25 | 1 | 40 | 40 | 100 | 1_layer, has_emc, has_pcb, kicad5 |
 | joseguerra3000/temperature-module | Arduino recreations | kicad5 | 15 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | joseguerra3000/twilight-switch | Sensor boards / IoT | kicad5 | 20 | 1 | 28 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | joseluizmendonca/ph_driver_hardware | Miscellaneous KiCad  | mixed | 145 | 2 | 3 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
-| joseluu/Elektor_sdr_teensy | Networking / radio / | mixed | 63 | 2 | 39 | 52 | 98 | 2_layer, analog, has_emc, has_gerbers |
+| joseluu/Elektor_sdr_teensy | Networking / radio / | mixed | 63 | 2 | 36 | 52 | 98 | 2_layer, analog, has_emc, has_gerbers |
 | joseshiru/PyroNode | ESP32 | mixed | 146 | 2 | 19 | 43 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | joshajohnson/avrisp-mkII | Miscellaneous KiCad  | mixed | 134 | 2 | 51 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
-| joshajohnson/bsidescbr2021 | Miscellaneous KiCad  | mixed | 181 | 2 | 20 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| joshajohnson/sea-picro | RP2040 / Raspberry P | kicad6 | 759 | 4 | 64 | 89 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| joshajohnson/bsidescbr2021 | Miscellaneous KiCad  | mixed | 181 | 2 | 19 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| joshajohnson/sea-picro | RP2040 / Raspberry P | kicad6 | 759 | 4 | 66 | 89 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | joshbredbenner/cooler-master | Miscellaneous KiCad  | mixed | 386 | - | 14 | 40 | 18 | analog, has_emc, has_pcb, has_spice |
 | JoshCrouch/HELIOS | Networking / radio / | mixed | 2225 | 4 | 10 | 39 | 96 | 4_layer, analog, has_emc, has_gerbers |
 | joshnuss/attiny48 | Arduino recreations | mixed | 11 | 2 | 54 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4463,9 +4463,9 @@
 | josuegaleas/JayK | Keyboards | mixed | 398 | 2 | 11 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | josuegaleas/JayK-Pro | Keyboards | mixed | 1076 | - | 2 | 18 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | josulas/CABRA | Miscellaneous KiCad  | mixed | 13 | - | 14 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
-| jotego/jtcores | General collections | mixed | 25530 | - | 0 | 4 | 97 | analog, has_emc, has_pcb, has_spice |
+| jotego/jtcores | General collections | mixed | 25530 | - | 0 | 3 | 97 | analog, has_emc, has_pcb, has_spice |
 | JourneyMan61/klxecu | Miscellaneous KiCad  | kicad6 | 490 | 4 | 27 | 45 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| joustava/DebugWireProgrammerSchield | Arduino recreations | mixed | 18 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| joustava/DebugWireProgrammerSchield | Arduino recreations | mixed | 18 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | jovan3/atmega328PB_minimal_board | Arduino recreations | mixed | 14 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | JoydipKarmakar/KiCAD | Miscellaneous KiCad  | mixed | 86 | 1 | 8 | 27 | 93 | 1_layer, analog, has_emc, has_pcb |
 | jpconstantineau/ErgoTravel | Keyboards | mixed | 1001 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4479,7 +4479,7 @@
 | JRavenelco/CM4_Robotics_Controller | Motor controllers /  | mixed | 345 | 4 | 8 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | JRavenelco/CM4_Robotics_Controller_v2 | Miscellaneous KiCad  | kicad7 | 44 | 2 | 2 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | jrbe/Nissan-Leaf-Gen-3-Adapter-Board | USB / interface adap | mixed | 180 | 4 | 46 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
-| jrengdahl/MSCP | Miscellaneous KiCad  | mixed | 260 | 4 | 57 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| jrengdahl/MSCP | Miscellaneous KiCad  | mixed | 260 | 4 | 63 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Jrezky/MK-pcb-tutorial | LED / display | mixed | 203 | 2 | 24 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jrleeman/Clemson_OFMI | ADC / DAC / measurem | mixed | 134 | 4 | 22 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | jrleeman/NSSL_EFM | Sensor boards / IoT | mixed | 485 | 4 | 11 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
@@ -4503,7 +4503,7 @@
 | jspspike/balance | Miscellaneous KiCad  | mixed | 42 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jstodberg/Hardware-done-with-kicad | Miscellaneous KiCad  | kicad5 | 13 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jtljac/hmis-rfid-lock | Miscellaneous KiCad  | mixed | 26 | 2 | 38 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
-| jtljac/person-keyboard | Keyboards | kicad10 | 688 | 2 | 12 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| jtljac/person-keyboard | Keyboards | kicad10 | 688 | 2 | 14 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | jtommi/mmsb | Synthesizers / audio | mixed | 177 | 2 | 5 | 18 | 88 | 2_layer, analog, has_emc, has_gerbers |
 | jtragtenberg/agbau | Miscellaneous KiCad  | mixed | 59 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, medium |
 | jtsuka/NTC-1A-Control | Miscellaneous KiCad  | mixed | 386 | 2 | 13 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -4513,7 +4513,7 @@
 | Juanse3/esp32_devkit | ESP32 | kicad7 | 99 | 3 | 14 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | jubeormk1/AnalogDiscovery_x20_powerMainsProbe | ADC / DAC / measurem | mixed | 22 | 2 | 33 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JubilantMarmot/HC-pcbcalc | Miscellaneous KiCad  | mixed | 114 | - | 9 | 40 | 76 | has_emc, has_gerbers, has_pcb, has_spice |
-| judge2005/OTC | Sensor boards / IoT | kicad5 | 138 | 2 | 25 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| judge2005/OTC | Sensor boards / IoT | kicad5 | 138 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jue89/kicad-minicircuits | Miscellaneous KiCad  | kicad5 | 69 | 2 | 25 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | Julian-L-Avila/Digitaltechnik-2024-1 | Miscellaneous KiCad  | kicad6 | 9 | - | 1 | 0 | 100 | has_emc, has_pcb, hierarchical, kicad6 |
 | JulianBlank/Avionikplatine | Miscellaneous KiCad  | mixed | 63 | 4 | 38 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
@@ -4524,14 +4524,14 @@
 | JulianStremel/its-g5-receiver | Miscellaneous KiCad  | kicad10 | 283 | 4 | 11 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | JulianVolodia/voltastream0-kicad | Synthesizers / audio | kicad5 | 259 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | JuliCai/SmarterWatch | Smartwatches / weara | mixed | 216 | 4 | 3 | 42 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| julien8/PoEPi-hardware | RP2040 / Raspberry P | kicad5 | 246 | 2 | 33 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| julien8/PoEPi-hardware | RP2040 / Raspberry P | kicad5 | 246 | 2 | 33 | 40 | 98 | 2_layer, analog, digital_interfaces, has_emc |
 | julienboriasse/laser-holder | Miscellaneous KiCad  | kicad7 | 8 | 1 | 22 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| jumper385/motor-driver-g431 | Miscellaneous KiCad  | kicad10 | 134 | 4 | 5 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| jumper385/motor-driver-g431 | Miscellaneous KiCad  | kicad10 | 134 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | jumpstarter-dev/dutlink-board | Miscellaneous KiCad  | kicad7 | 179 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Junaidk11/kicad_pcbs | Networking / radio / | mixed | 61 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | junglejim8/epaper | ESP32 | kicad5 | 88 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, keyboard |
 | junglejim8/opensolar | ESP32 | kicad5 | 155 | - | 40 | 40 | 17 | has_emc, has_pcb, has_spice, kicad5 |
-| JunOllyLi/TX_PCB | Miscellaneous KiCad  | mixed | 276 | 4 | 15 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| JunOllyLi/TX_PCB | Miscellaneous KiCad  | mixed | 276 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | junyali/KawaiiPad | Keyboards | mixed | 140 | 4 | 60 | 57 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | jusdisgi/biggie-splays | Keyboards | mixed | 232 | 2 | 20 | - | 46 | 2_layer, has_emc, has_pcb, has_spice |
 | jusdisgi/slimsplaydy | Keyboards | mixed | 42 | 2 | 25 | - | 79 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -4539,17 +4539,17 @@
 | Just4Stan/OpenRX | ESP32 | mixed | 577 | 6 | 12 | 44 | 85 | 6_layer, has_emc, has_pcb, has_spice |
 | Just4Stan/SatNOGS-Basestation | RP2040 / Raspberry P | mixed | 1157 | 6 | 9 | 41 | 91 | 6_layer, analog, has_emc, has_gerbers |
 | JustAGlitchFL/Chocolate | Keyboards | mixed | 142 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, keyboard |
-| justbuchanan/oasis | General collections | mixed | 169 | 4 | 39 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| justbuchanan/oasis | General collections | mixed | 169 | 4 | 38 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | justDevelo-ping/Vectrex | Retro computing | mixed | 22 | 2 | 3 | - | 38 | 2_layer, has_emc, has_gerbers, has_pcb |
 | JustinHsu845/PiEDB-Y15 | Miscellaneous KiCad  | kicad6 | 66 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | justjoheinz/6502 | Retro computing | mixed | 26 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | justjoheinz/endstop | Miscellaneous KiCad  | mixed | 11 | 2 | 26 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | justjoheinz/eurorack | Synthesizers / audio | kicad5 | 16 | 2 | 20 | 0 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | justraven/FlightController | Arduino recreations | mixed | 239 | 2 | 26 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| justsem/badPico | RP2040 / Raspberry P | mixed | 110 | 2 | 23 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| justsem/badPico | RP2040 / Raspberry P | mixed | 110 | 2 | 22 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | justsem/RP2040-868 | RP2040 / Raspberry P | mixed | 223 | 2 | 35 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | juthomas/Raspberry_pi_modular_hat_in_out | RP2040 / Raspberry P | mixed | 321 | 2 | 19 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
-| jvalver1/info-orbs_montykona | Miscellaneous KiCad  | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| jvalver1/info-orbs_montykona | Miscellaneous KiCad  | mixed | 13 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | jvanderberg/pico-stretch | RP2040 / Raspberry P | mixed | 64 | 4 | 50 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | jvanderberg/RP2350B-Dev-Board | RP2040 / Raspberry P | mixed | 50 | 4 | 52 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | jvarghes2501/BreadBoard_Power_Supply_KICAD_Project | Power / battery | mixed | 17 | 2 | 28 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4558,7 +4558,7 @@
 | jvorob/cpm-hardware | Retro computing | mixed | 253 | 2 | 16 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jwhitham/ventilation-system | Miscellaneous KiCad  | mixed | 28 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, medium |
 | jwidess/ESP-Arduino-TFT-Weather | ESP32 | mixed | 6 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| jwpleow/DC_PoE_Injector | Power / battery | mixed | 130 | 4 | 24 | 88 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| jwpleow/DC_PoE_Injector | Power / battery | mixed | 130 | 4 | 26 | 88 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | jwrr/kicad-stuff | Miscellaneous KiCad  | kicad6 | 33 | 2 | 20 | - | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
 | jyhi/pmod-uext | USB / interface adap | mixed | 9 | 4 | 50 | 40 | 100 | 4_layer, has_emc, has_pcb, mixed |
 | K-Eckert15/RockSAT | Miscellaneous KiCad  | mixed | 115 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -4575,7 +4575,7 @@
 | KabukiFlux/JAMMA_2player_xbox360 | Miscellaneous KiCad  | kicad7 | 17 | 2 | 82 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | KabukiFlux/jammanator-pi | Synthesizers / audio | mixed | 168 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | KabukiFlux/MIDI4MiSTer | Synthesizers / audio | mixed | 27 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| KabukiFlux/NES-IO-Board-nessionator | Retro computing | kicad7 | 19 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| KabukiFlux/NES-IO-Board-nessionator | Retro computing | kicad7 | 19 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | KabukiFlux/pi-rgb-cable-sync-mixer | Synthesizers / audio | kicad7 | 9 | 1 | 14 | - | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | KabukiFlux/Scart-Megadrive-2-12v-cable | Retro computing | mixed | 26 | 2 | 26 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | KabukiFlux/sega-gun-type2-protect-board-hotd2 | Retro computing | mixed | 17 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4589,7 +4589,7 @@
 | Kageyana/RX671_MCR | Miscellaneous KiCad  | mixed | 547 | 6 | 9 | 40 | 99 | 6_layer, has_emc, has_pcb, has_spice |
 | kahache7/Pajaros_en_la_nube | Miscellaneous KiCad  | mixed | 35 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Kahan64bit/KP60 | Keyboards | mixed | 506 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| kaidegit/DrinkAlarm | Miscellaneous KiCad  | kicad6 | 4 | 2 | 14 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| kaidegit/DrinkAlarm | Miscellaneous KiCad  | kicad6 | 4 | 2 | 10 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kaievns/little-wing | Keyboards | mixed | 69 | 4 | 39 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | kaihchang/Ascend_splay_split_keyboard | Keyboards | kicad7 | 96 | 2 | 32 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kaine119/sutd75-r2023 | Miscellaneous KiCad  | kicad7 | 226 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4606,21 +4606,21 @@
 | kamilix2003/esp-home-sensor | ESP32 | kicad10 | 194 | 4 | 6 | 38 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | kamilix2003/Phase-Shifter | Networking / radio / | mixed | 165 | 2 | 20 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | KamilRosinski/autko | Miscellaneous KiCad  | kicad7 | 253 | 4 | 6 | 40 | 87 | 4_layer, has_emc, has_pcb, has_spice |
-| kaminaris/GigaESC | Motor controllers /  | mixed | 2529 | 4 | 16 | 96 | 92 | 4_layer, analog, has_emc, has_pcb |
+| kaminaris/GigaESC | Motor controllers /  | mixed | 2529 | 4 | 17 | 96 | 92 | 4_layer, analog, has_emc, has_pcb |
 | kamocat/pi_ups | RP2040 / Raspberry P | kicad7 | 24 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kamorrissey/pic-ir-thermometer | LED / display | mixed | 38 | - | 20 | 100 | 6 | has_emc, has_pcb, has_spice, hierarchical |
 | Kampi/BeeLight | Sensor boards / IoT | mixed | 69 | 3 | 4 | 100 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | Kampi/CI-CD-Test | Miscellaneous KiCad  | mixed | 425 | 4 | 5 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | kanengomibako/EffectsPedals | Synthesizers / audio | mixed | 2022 | 4 | 36 | 40 | 85 | 4_layer, analog, has_emc, has_pcb |
-| kanengomibako/Sodium | Synthesizers / audio | mixed | 76 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| kanengomibako/Sodium | Synthesizers / audio | mixed | 76 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kanha2907/Radar_xm125 | USB / interface adap | kicad7 | 32 | - | 0 | 40 | - | has_spice, kicad7, medium, power |
-| kanishk-pal/The-world-of-Kanishk | Miscellaneous KiCad  | kicad7 | 167 | 2 | 24 | 40 | 76 | 2_layer, has_emc, has_pcb, has_spice |
+| kanishk-pal/The-world-of-Kanishk | Miscellaneous KiCad  | kicad7 | 167 | 2 | 25 | 40 | 76 | 2_layer, has_emc, has_pcb, has_spice |
 | karamakil08/Double-Shawarma-flight-controller | CubeSat / aerospace | mixed | 114 | 4 | 3 | 40 | 94 | 4_layer, has_emc, has_pcb, has_spice |
 | Karanami/MircoMouse | Miscellaneous KiCad  | mixed | 108 | 8 | 11 | 91 | 100 | 8_layer, has_emc, has_pcb, has_spice |
 | kardasis/duster-esp8622-kicad | ESP32 | kicad6 | 14 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Karethoth/MeshNode | Miscellaneous KiCad  | mixed | 30 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Kargo/MechBoard | Miscellaneous KiCad  | mixed | 184 | 4 | 33 | 40 | 95 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| Karijn/sensemakers-esp32 | Arduino recreations | mixed | 22 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Karijn/sensemakers-esp32 | Arduino recreations | mixed | 22 | 4 | 18 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | karima-idouderb/Capture-FabLab | Miscellaneous KiCad  | mixed | 15 | 1 | 20 | - | 97 | 1_layer, has_emc, has_gerbers, has_pcb |
 | karlcswanson/CatPatch | Miscellaneous KiCad  | kicad5 | 42 | 2 | 10 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | karlp/kicad-module-reveng | SBCs / carrier board | mixed | 36 | - | 24 | 60 | 99 | has_emc, has_pcb, has_spice, hierarchical |
@@ -4629,11 +4629,11 @@
 | karmakrafts/EtherKraken@e4b26c1 | Networking / radio / | kicad10 | 84 | 2 | 94 | 55 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | kashishkebab9/echo | Miscellaneous KiCad  | kicad10 | 56 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | kattaliraees/DA14531MOD-Breakout | USB / interface adap | kicad7 | 3 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| KavEn06/Anachron | Miscellaneous KiCad  | kicad10 | 134 | 4 | 13 | 52 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| KavEn06/Anachron | Miscellaneous KiCad  | kicad10 | 134 | 4 | 12 | 52 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | kbumsik/WolfieMouse | Motor controllers /  | kicad5 | 158 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | KCORES/KCORES-CSPS-to-ATX-Converter | Power / battery | mixed | 26 | 2 | 40 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | KCORES/KCORES-FlexibleLOM-Adapter | USB / interface adap | mixed | 5 | 2 | 36 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| KCORES/OCP2PCIe | USB / interface adap | mixed | 46 | 2 | 77 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
+| KCORES/OCP2PCIe | USB / interface adap | mixed | 46 | 2 | 76 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
 | kcuzner/midi-fader | STM32 | kicad5 | 182 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kcxt/phone-test-jig | Miscellaneous KiCad  | mixed | 32 | 4 | 80 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | kedder/kedhw | USB / interface adap | mixed | 39 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -4651,26 +4651,26 @@
 | kevinkessler/TemperatureHumidityEPD-PCB | Sensor boards / IoT | kicad5 | 22 | 2 | 46 | 40 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kevontheweb/Mimic40 | Keyboards | mixed | 640 | 2 | 7 | 100 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | kg333/roomba_esp_wifi | Networking / radio / | mixed | 16 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
-| Kibabalu/pwm_generator | Miscellaneous KiCad  | kicad6 | 66 | 2 | 5 | 16 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| Kibabalu/pwm_generator | Miscellaneous KiCad  | kicad6 | 66 | 2 | 9 | 16 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | kicad-breakouts/boards | Uncategorized | mixed | 140 | 4 | 30 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | kicad-breakouts/external | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | kicad-designs/4drum | Uncategorized | kicad6 | 7 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, kicad6 |
 | kicad-designs/AS3363 | Uncategorized | kicad6 | 58 | 2 | 51 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | kicad-designs/bindec | Uncategorized | kicad6 | 35 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| KiCad-RU/kicad-gost-committers | CubeSat / aerospace | mixed | 1196 | 4 | 16 | 38 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| KiCad-RU/kicad-gost-committers | CubeSat / aerospace | mixed | 1196 | 4 | 16 | 38 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | kicad-schematics/hagiwo-cv-to-midi | Uncategorized | kicad6 | 12 | - | 0 | 40 | 100 | has_emc, has_pcb, hierarchical, kicad6 |
 | kicad-schematics/hagiwo-mozzi-2osc | Uncategorized | kicad6 | 39 | 2 | 58 | 40 | 77 | 2_layer, analog, has_emc, has_pcb |
 | kicad-schematics/hagiwo-oscilloscope | Uncategorized | kicad6 | 71 | 2 | 26 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
 | kicad-schematics/openscad | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | kicad-schematics/sequential-switch-4-1 | Uncategorized | kicad6 | 0 | - | 2 | - | 100 | has_emc, has_pcb, kicad6, small |
-| kicad-schematics/ssi2131 | Uncategorized | kicad6 | 25 | 2 | 50 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
+| kicad-schematics/ssi2131 | Uncategorized | kicad6 | 25 | 2 | 52 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad-schematics/thomas-henry-555 | Uncategorized | kicad6 | 0 | - | 2 | - | 100 | has_emc, has_pcb, kicad6, small |
 | kicad/battery-board | Uncategorized | kicad5 | 28 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| kicad/cb-485 | Uncategorized | kicad5 | 21 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| kicad/cb-485 | Uncategorized | kicad5 | 21 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/cb-bbb | Uncategorized | kicad5 | 25 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/cb-co2 | Uncategorized | kicad5 | 33 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| kicad/cb-current | Uncategorized | kicad5 | 34 | 2 | 50 | 40 | 91 | 2_layer, has_emc, has_pcb, has_spice |
-| kicad/cb-esp | Uncategorized | kicad5 | 24 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| kicad/cb-current | Uncategorized | kicad5 | 34 | 2 | 46 | 40 | 91 | 2_layer, has_emc, has_pcb, has_spice |
+| kicad/cb-esp | Uncategorized | kicad5 | 24 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/cb-flex | Uncategorized | kicad5 | 141 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/cb-fob | Uncategorized | kicad5 | 20 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/cb-imu | Uncategorized | kicad5 | 29 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4691,18 +4691,18 @@
 | kicad/esp-matrix | Uncategorized | kicad5 | 26 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/esp-rgb | Uncategorized | kicad5 | 17 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kicad/esp-touch | Uncategorized | kicad5 | 62 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| KiCad/GH-MXAlps-mini | Uncategorized | kicad5 | 100 | - | 26 | 40 | 0 | has_emc, has_pcb, kicad5, legacy_schematic |
+| KiCad/GH-MXAlps-mini | Uncategorized | kicad5 | 100 | - | 27 | 40 | 0 | has_emc, has_pcb, has_spice, kicad5 |
 | KiCad/GH60-Alps | Uncategorized | kicad5 | 339 | - | 0 | 40 | - | has_spice, hierarchical, keyboard, kicad5 |
 | KiCad/Keypad-POS-5x5 | Uncategorized | kicad5 | 52 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | KiCad/libraries | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
-| KiCad/Matt3o | Uncategorized | kicad5 | 152 | 2 | 39 | 40 | 97 | 2_layer, has_emc, has_pcb, keyboard |
+| KiCad/Matt3o | Uncategorized | kicad5 | 152 | 2 | 39 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | KiCad/Matt3o-Teensy2 | Uncategorized | kicad5 | 137 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | kicad/output-board | Uncategorized | kicad5 | 168 | 2 | 19 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | kicad/panstamp-avr2 | Uncategorized | kicad5 | 32 | 4 | 66 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | kicad/panstamp-cm3 | Uncategorized | kicad5 | 24 | 4 | 42 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | kicad/panstamp-nrg2 | Uncategorized | kicad5 | 31 | 4 | 51 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| kicad/panstamp-nrg3 | Uncategorized | kicad5 | 259 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| kicad/panstamp-une | Uncategorized | kicad5 | 109 | 4 | 9 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| kicad/panstamp-nrg3 | Uncategorized | kicad5 | 259 | 4 | 11 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| kicad/panstamp-une | Uncategorized | kicad5 | 109 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | KiCad/RN-42-Breakout | Uncategorized | kicad5 | 3 | 1 | 32 | 40 | 100 | 1_layer, has_emc, has_pcb, kicad5 |
 | kicad/rpishield | Uncategorized | kicad5 | 15 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | kiibohd/pcb | Keyboards | mixed | 2507 | 2 | 18 | 36 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -4714,8 +4714,8 @@
 | kliment/kicad-esp32-workshop | ESP32 | kicad5 | 27 | - | 0 | 40 | - | has_spice, kicad5, legacy_schematic, medium |
 | kliment/spaceghostusb3debug | USB / interface adap | mixed | 4 | 4 | 45 | - | 100 | 4_layer, has_emc, has_pcb, mixed |
 | kmahabeer/Project-2537_5b7a_0023-Led-driver | Networking / radio / | kicad7 | 348 | 2 | 14 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| Knektium/PCB_MotorECU | Motor controllers /  | mixed | 27 | 2 | 74 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| Knifa/ws28xx-led-driver | LED / display | mixed | 71 | 2 | 63 | 64 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Knektium/PCB_MotorECU | Motor controllers /  | mixed | 27 | 2 | 70 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| Knifa/ws28xx-led-driver | LED / display | mixed | 71 | 2 | 66 | 64 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | knonyks/onyks-iot-zigbee-panel-sterujacy-z-wyswietlaczem | Miscellaneous KiCad  | kicad10 | 61 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | knud/SuperProbe-simulations | Networking / radio / | kicad7 | 39 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, kicad7 |
 | koalo/KiCad_PCBmerge | Miscellaneous KiCad  | kicad5 | 9 | 1 | 15 | 40 | 100 | 1_layer, has_emc, has_pcb, hierarchical |
@@ -4724,14 +4724,14 @@
 | KomplexKapharnaum/KXKM_ESP32_Audio_Battery_hardware | ESP32 | mixed | 632 | 4 | 21 | 40 | 75 | 4_layer, has_emc, has_gerbers, has_pcb |
 | konspyre/electroscope | Miscellaneous KiCad  | kicad5 | 19 | 2 | 26 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | konspyre/electroscope-through | Miscellaneous KiCad  | mixed | 17 | 1 | 26 | 0 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| kopavel/KiCadLogicalSchemeSimulator | Retro computing | kicad7 | 358 | - | 0 | 13 | - | has_spice, hierarchical, keyboard, kicad7 |
+| kopavel/KiCadLogicalSchemeSimulator | Retro computing | kicad7 | 358 | - | 0 | 14 | - | has_spice, hierarchical, keyboard, kicad7 |
 | koron/yuiop | Keyboards | mixed | 5043 | 2 | 20 | 40 | 90 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Korotaa/nPM1300-kicad-design | Miscellaneous KiCad  | mixed | 28 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Kosh42/PCB-Designs | Miscellaneous KiCad  | mixed | 505 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Kotbenek/180V-power-supply | Power / battery | mixed | 19 | 1 | 26 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | Kotbenek/geiger-counter | Sensor boards / IoT | mixed | 387 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Kozova1/Macropad | Keyboards | mixed | 100 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| KPI-Rover/rpi-power-hat | RP2040 / Raspberry P | mixed | 42 | 2 | 54 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| KPI-Rover/rpi-power-hat | RP2040 / Raspberry P | mixed | 42 | 2 | 60 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | kr239/A500-DRAM-Board | Retro computing | mixed | 46 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kr239/A500-SRAM-Board | Retro computing | mixed | 110 | 2 | 59 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kr4fty/Carga-Electronica-STM32 | Arduino recreations | mixed | 51 | 2 | 34 | 40 | 98 | 2_layer, analog, has_emc, has_pcb |
@@ -4745,18 +4745,18 @@
 | KXR-UCF/mdfc | Miscellaneous KiCad  | kicad10 | 107 | 4 | 19 | 62 | 89 | 4_layer, has_emc, has_pcb, has_spice |
 | kylemanna/sniffer | Miscellaneous KiCad  | mixed | 22 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | kylemanna/teensy-toslink-receiver | USB / interface adap | mixed | 17 | 2 | 34 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| labecoufsc/Power-PCB | Power / battery | kicad7 | 141 | 4 | 62 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| labtroll/KiCad-Simulations | General collections | kicad7 | 849 | 2 | 0 | 5 | 100 | 2_layer, analog, digital_interfaces, has_emc |
+| labecoufsc/Power-PCB | Power / battery | kicad7 | 141 | 4 | 58 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
+| labtroll/KiCad-Simulations | General collections | kicad7 | 849 | 2 | 0 | 5 | 100 | 2_layer, analog, has_emc, has_pcb |
 | lachlanA/eagle-to-kicad | Sensor boards / IoT | kicad5 | 1544 | 6 | 24 | 40 | 98 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | lactobacil/DALI_STM32 | STM32 | mixed | 70 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Ladniy/TK44 | Keyboards | kicad6 | 108 | 2 | 74 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| ladyM9/Xmas | Power / battery | mixed | 56 | 2 | 45 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ladyM9/Xmas | Power / battery | mixed | 56 | 2 | 42 | 40 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | lambdakb/keyboard-lk16c | Keyboards | mixed | 49 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | lambdakb/keyboard-lk23m | Keyboards | mixed | 59 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | lambdakb/keyboard-lk56hs | Keyboards | mixed | 291 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| lambdakb/keyboard-lk7d | Keyboards | mixed | 30 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| lambdakb/keyboard-lk7d | Keyboards | mixed | 30 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_pcb, keyboard |
 | lambdakb/trackball-lt6c | Miscellaneous KiCad  | mixed | 19 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| lambdakb/trackball-lt7dk | LED / display | mixed | 43 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| lambdakb/trackball-lt7dk | LED / display | mixed | 43 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | larry-wong/tiny_sensor | ESP32 | kicad7 | 18 | 2 | 58 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | larus-breeze/hw_sensor | STM32 | mixed | 254 | 4 | 100 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | LaserTag/Hardware | Motor controllers /  | mixed | 290 | 2 | 19 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4765,19 +4765,19 @@
 | laurivosandi/nixiesp16 | ESP32 | kicad5 | 32 | 2 | 44 | 40 | 99 | 2_layer, has_emc, has_pcb, kicad5 |
 | Lazarus-L-o-n-g/Mistrum | Miscellaneous KiCad  | mixed | 565 | 3 | 13 | 40 | 100 | 3_layer, has_emc, has_gerbers, has_pcb |
 | lbthomsen/sd_breakout | USB / interface adap | mixed | 10 | 2 | 27 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| leacog/PLL-ultrasonic-driver | Miscellaneous KiCad  | kicad5 | 35 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| leacog/PLL-ultrasonic-driver | Miscellaneous KiCad  | kicad5 | 35 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | LEDs-by-glowingkitty/KiCad-PCB-design-workshop | Power / battery | kicad6 | 93 | - | 1 | 40 | - | has_emc, has_spice, hierarchical, kicad6 |
 | lendres/KiCad-Schematics | Power / battery | kicad5 | 48 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| lennartquerter/euro-rack-synth | Synthesizers / audio | mixed | 7938 | 4 | 11 | 40 | 72 | 4_layer, analog, has_emc, has_gerbers |
-| LeoDJ/SHMod24 | Arduino recreations | mixed | 73 | 2 | 70 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| lennartquerter/euro-rack-synth | Synthesizers / audio | mixed | 7938 | 4 | 12 | 40 | 80 | 4_layer, analog, has_emc, has_gerbers |
+| LeoDJ/SHMod24 | Arduino recreations | mixed | 73 | 2 | 74 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | leoheck/mangoh-red | Sensor boards / IoT | mixed | 1205 | - | 5 | 96 | 0 | has_emc, has_pcb, has_spice, hierarchical |
 | leomanangka/esp32-4-channel-relays | ESP32 | kicad7 | 63 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | leonardoward/lora-development-boards | Networking / radio / | mixed | 6 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| lerouxb/platform16-pcb | Synthesizers / audio | mixed | 112 | 2 | 88 | 50 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| lerouxb/platform16-pcb | Synthesizers / audio | mixed | 112 | 2 | 86 | 50 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | letanga/ESP32-WROOM-32-Kicad-PCB | ESP32 | mixed | 58 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | lfkeyboards/public | Keyboards | kicad5 | 10 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | LibreSolar/5uh-dc-lisn | Motor controllers /  | mixed | 37 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| LibreSolar/bms-5s50-sc | Motor controllers /  | mixed | 332 | 2 | 16 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| LibreSolar/bms-5s50-sc | Motor controllers /  | mixed | 332 | 2 | 17 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | LibreSolar/bms-8s50-ic | Motor controllers /  | mixed | 314 | 2 | 15 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | LibreSolar/bms-c1 | Motor controllers /  | mixed | 384 | 4 | 12 | 100 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | LibreSolar/data-manager | Motor controllers /  | mixed | 38 | 2 | 68 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4795,32 +4795,32 @@
 | LifeOnAFarm/SAO-PCB-Art | Miscellaneous KiCad  | kicad5 | 11 | 1 | 26 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | Lightiam/tapeout_07 | Miscellaneous KiCad  | mixed | 35 | 12 | 27 | 75 | 80 | 12_layer, has_emc, has_gerbers, has_pcb |
 | lightningspore/shieldsigner-dev | Miscellaneous KiCad  | mixed | 424 | 4 | 8 | 67 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| lightside-instruments/ice4pi | Miscellaneous KiCad  | kicad6 | 52 | 4 | 21 | 40 | 97 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| lightside-instruments/ice4pi | Miscellaneous KiCad  | kicad6 | 52 | 4 | 18 | 40 | 97 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | likeablob/miniDenko | ESP32 | mixed | 14 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | likeablob/shihen | ESP32 | mixed | 51 | 2 | 66 | 80 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| LimesKey/parsnip-node | ESP32 | kicad10 | 3549 | 4 | 9 | 100 | 17 | 4_layer, has_emc, has_gerbers, has_pcb |
+| LimesKey/parsnip-node | ESP32 | kicad10 | 3549 | 4 | 7 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | linguini1/pygmy | Sensor boards / IoT | mixed | 169 | 4 | 14 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | linhvu97vn/19R01-Tm4c123KiCad | Miscellaneous KiCad  | mixed | 104 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | linlun/HW-ESP8266_Roomba | ESP32 | kicad5 | 68 | 2 | 54 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | listofoptions/ind-sense | Keyboards | mixed | 58 | - | 12 | 40 | 6 | has_emc, has_pcb, has_spice, hierarchical |
 | little-red-rover/lrr-hardware | Sensor boards / IoT | kicad7 | 130 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| lk-ek/esphome-unni-co2-sniffer | ESP32 | kicad10 | 328 | 4 | 12 | 100 | 48 | 4_layer, has_emc, has_gerbers, has_pcb |
+| lk-ek/esphome-unni-co2-sniffer | ESP32 | kicad10 | 328 | 4 | 10 | 100 | 62 | 4_layer, has_emc, has_gerbers, has_pcb |
 | llange/openinverter-hw-mainboard-mini | Power / battery | kicad6 | 102 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | llegoff/bobuino | Arduino recreations | kicad5 | 362 | 2 | 30 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | llegoff/MySensorsPiGw | RP2040 / Raspberry P | kicad5 | 26 | 2 | 75 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | llegoff/Pi400VGA | RP2040 / Raspberry P | mixed | 29 | 2 | 42 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| llegoff/PiFanIrHat | RP2040 / Raspberry P | mixed | 28 | 2 | 69 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
-| llegoff/USB_Hub | USB / interface adap | kicad5 | 34 | 2 | 76 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
-| llegoff/VGA_Zero | RP2040 / Raspberry P | mixed | 32 | 2 | 45 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| llegoff/PiFanIrHat | RP2040 / Raspberry P | mixed | 28 | 2 | 66 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
+| llegoff/USB_Hub | USB / interface adap | kicad5 | 34 | 2 | 74 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
+| llegoff/VGA_Zero | RP2040 / Raspberry P | mixed | 32 | 2 | 42 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | lmdsp/midibox | Miscellaneous KiCad  | mixed | 21 | 2 | 44 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Lnotti/5-Channel-High-Current-Li-po-Discharger | Miscellaneous KiCad  | kicad10 | 150 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| lnsru/melexisToFcamera4layer | Miscellaneous KiCad  | mixed | 212 | - | 14 | 40 | 4 | has_emc, has_pcb, has_spice, hierarchical |
+| lnsru/melexisToFcamera4layer | Miscellaneous KiCad  | mixed | 212 | - | 28 | 40 | 4 | has_emc, has_pcb, has_spice, hierarchical |
 | Lodigolden/kicad-schematic-lib | Miscellaneous KiCad  | kicad9 | 6 | - | 0 | 40 | - | has_spice, hierarchical, kicad9, power |
 | logitiles/HEXBERRY-V-20Q100-0.91 | RISC-V / FPGA | mixed | 386 | 4 | 12 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | longrackslabs/kicad-projects | General collections | mixed | 40 | 2 | 14 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | Lopfi/8bit-adder | Retro computing | mixed | 360 | 2 | 6 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | louiscklaw/IP2721-USB-C-breakout | USB / interface adap | mixed | 22 | 2 | 22 | 40 | 75 | 2_layer, has_emc, has_gerbers, has_pcb |
-| LovelyA72/GB-Flash-Cart-32K | Miscellaneous KiCad  | mixed | 5 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| LovelyA72/GB-Flash-Cart-32K | Miscellaneous KiCad  | mixed | 5 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | loxodes/vna | Test equipment / deb | mixed | 10645 | 6 | 13 | 45 | 93 | 6_layer, analog, digital_interfaces, has_emc |
 | lpawelcz/node_pcb | Miscellaneous KiCad  | mixed | 18 | 2 | 16 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | ltwmori/designGuardDesktopApp | Miscellaneous KiCad  | mixed | 53 | - | 0 | 17 | - | hierarchical, medium, mixed, power |
@@ -4844,19 +4844,19 @@
 | machdyne/eis | RISC-V / FPGA | kicad6 | 119 | 4 | 63 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | machinekoder/bb-parallel-port-cape | Miscellaneous KiCad  | kicad5 | 85 | 2 | 16 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mackieks/AVEflex | Synthesizers / audio | kicad8 | 35 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| mackieks/nandFlex | Miscellaneous KiCad  | kicad8 | 24 | 2 | 30 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| MackPI/UProgrammer-Hardware | Test equipment / deb | kicad5 | 73 | 2 | 66 | 33 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| mackieks/nandFlex | Miscellaneous KiCad  | kicad8 | 24 | 2 | 27 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| MackPI/UProgrammer-Hardware | Test equipment / deb | kicad5 | 73 | 2 | 66 | 34 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | macmade/Electronics-Tutorials | Miscellaneous KiCad  | kicad7 | 115 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | macmade/PWR | Power / battery | kicad7 | 17 | 1 | 26 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | MadsRudolph/curtain-drive | Miscellaneous KiCad  | kicad10 | 146 | 1 | 33 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| MadsRudolph/personal-projects | Miscellaneous KiCad  | mixed | 523 | 2 | 12 | 21 | 68 | 2_layer, analog, digital_interfaces, has_emc |
+| MadsRudolph/personal-projects | Miscellaneous KiCad  | mixed | 523 | 2 | 11 | 21 | 68 | 2_layer, analog, has_emc, has_gerbers |
 | madworx/raspi-ic-tester | RP2040 / Raspberry P | mixed | 16 | 2 | 38 | 100 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | madworx/tms5220-atmega | Arduino recreations | mixed | 32 | 2 | 56 | 50 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | maelh/radio-frequency-prototype-boards | Networking / radio / | kicad7 | 18 | 2 | 6 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | mafe72/27c160-tl866-adapter | USB / interface adap | mixed | 10 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Mage-Control-Systems-Ltd/KiABOM | Miscellaneous KiCad  | mixed | 201 | - | 1 | 100 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Mage-Control-Systems-Ltd/NCCM | Miscellaneous KiCad  | mixed | 36 | 2 | 11 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| mahmoud-elghamry/thermocouple | Miscellaneous KiCad  | kicad10 | 3725 | 4 | 10 | 100 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
+| mahmoud-elghamry/thermocouple | Miscellaneous KiCad  | kicad10 | 3725 | 4 | 10 | 100 | 99 | 4_layer, analog, has_emc, has_gerbers |
 | mahsuncanakgul/Power-Distribution-Board--Hardware- | Miscellaneous KiCad  | mixed | 177 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | MajedNorth/Dattalogger_Board | Arduino recreations | kicad7 | 33 | 4 | 38 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | make717/MemoryGame-PCB | LED / display | mixed | 48 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -4869,7 +4869,7 @@
 | maniekx86/M8SBC-486 | Retro computing | mixed | 250 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ManlishPotato/KiCad_DRC | Motor controllers /  | unknown | 0 | - | - | - | - | small, unknown |
 | ManoShu/BareDev | Keyboards | mixed | 1127 | 2 | 35 | 67 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| manpreet-singh/Atlas | Motor controllers /  | mixed | 326 | 4 | 24 | 40 | 84 | 4_layer, has_emc, has_gerbers, has_pcb |
+| manpreet-singh/Atlas | Motor controllers /  | mixed | 326 | 4 | 23 | 40 | 84 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ManuIoT/WisBlock-Sensor-RTC-Example | Sensor boards / IoT | mixed | 9 | 2 | 9 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | Manuvr/Digitabulum-Hardware | Miscellaneous KiCad  | mixed | 170 | 4 | 65 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | manvalan/DigiRadio | Miscellaneous KiCad  | kicad10 | 365 | 6 | 12 | 40 | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
@@ -4892,7 +4892,7 @@
 | markstory/ursa-minor-keyboard | Keyboards | mixed | 705 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | markus-k/led-controller-hardware | LED / display | kicad5 | 176 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | MaroMetelski/quadcopter-hw | Power / battery | kicad6 | 185 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| marsairforce/breakout_boards | Miscellaneous KiCad  | kicad10 | 212 | 4 | 21 | 40 | 67 | 4_layer, has_emc, has_pcb, has_spice |
+| marsairforce/breakout_boards | Miscellaneous KiCad  | kicad10 | 212 | 4 | 21 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | Martin1995/4-Transistor-Solar-Light | Power / battery | kicad5 | 48 | 2 | 21 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | martinberlin/Sharp-LV | Power / battery | kicad7 | 119 | 4 | 68 | 47 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | martinch14/tecsci_spincoater_hardware_kicad | Miscellaneous KiCad  | mixed | 321 | 4 | 12 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
@@ -4906,20 +4906,20 @@
 | MartinWeigel/MOSFEaTher | ESP32 | kicad6 | 35 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | MartinWeigel/nRF52811 | Networking / radio / | mixed | 27 | 4 | 45 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | matt-alencar/pcb-stepperdriver-uln2003 | Motor controllers /  | mixed | 7 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| matt-chv/electronics-design-patterns | Miscellaneous KiCad  | kicad5 | 277 | - | 1 | 21 | 100 | has_emc, has_pcb, has_spice, hierarchical |
+| matt-chv/electronics-design-patterns | Miscellaneous KiCad  | kicad5 | 277 | - | 1 | 21 | 100 | analog, has_emc, has_pcb, has_spice |
 | mattdibi/redox-keyboard | Keyboards | mixed | 76 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | MatthewATaylor/Modular-Synth-Hardware | Synthesizers / audio | kicad6 | 1625 | 2 | 17 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | mattyams/arisutea-pcb-rgb | Keyboards | kicad6 | 391 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| mattyams/arisutea-pcb-stm32 | Keyboards | kicad6 | 313 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| mattyams/arisutea-pcb-stm32 | Keyboards | kicad6 | 313 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | maudeve-it/3.3V-3A-step-down-converter-powered-by-USB-C | USB / interface adap | kicad7 | 53 | 2 | 58 | 100 | 97 | 2_layer, analog, has_emc, has_pcb |
 | maxime-leblan/Projet-VigiZone-E3-2026-ESIEE-Paris | Miscellaneous KiCad  | kicad10 | 61 | 2 | 32 | 82 | 96 | 2_layer, has_emc, has_gerbers, has_pcb |
 | MaxKiv/kibo | Keyboards | mixed | 134 | 2 | 35 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| maxlab-io/tokay-lite-pcb | Power / battery | mixed | 1037 | 4 | 56 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| maxlab-io/tokay-lite-pcb | Power / battery | mixed | 1037 | 4 | 51 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | maxmarvil/kicad_board_stm32g071 | STM32 | kicad5 | 17 | - | 2 | 20 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | maxmarvil/kicad_devboard_f070 | Miscellaneous KiCad  | kicad5 | 7 | - | 2 | 40 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | Maxr1998/Phoebe_Keyboard | Keyboards | mixed | 305 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | MaxScame/Bakers-dozen | Keyboards | mixed | 114 | 2 | 40 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
-| MayFly-AI/stm32-pi4-hw | STM32 | kicad7 | 176 | 4 | 31 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| MayFly-AI/stm32-pi4-hw | STM32 | kicad7 | 176 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | MbFredys/PCB-Domestic-Vibration---Motion-Sensor | ESP32 | mixed | 12 | 3 | 18 | 40 | 98 | 3_layer, has_emc, has_pcb, has_spice |
 | MbFredys/PCB-LEDs-Controller | LED / display | kicad7 | 36 | 2 | 84 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | MbFredys/PCB-Mini-Environmental-Sensor | Sensor boards / IoT | mixed | 32 | 2 | 30 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4928,24 +4928,24 @@
 | MbFredys/RGB-LED-and-High-Dencity-CCT-Controller | LED / display | mixed | 66 | 2 | 38 | 52 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mbouyer/battery_monitor | Power / battery | mixed | 99 | 2 | 53 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mbouyer/canbus_autopilot | Networking / radio / | mixed | 328 | 2 | 35 | 18 | 100 | 2_layer, analog, has_emc, has_pcb |
-| mbouyer/controle_commande_connecte | ESP32 | mixed | 104 | 2 | 44 | 40 | 94 | 2_layer, analog, has_emc, has_pcb |
+| mbouyer/controle_commande_connecte | ESP32 | mixed | 104 | 2 | 44 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | mbouyer/marine_chartplotter | USB / interface adap | kicad5 | 287 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mc-cat-tty/DoorbellCamPhy | Miscellaneous KiCad  | kicad6 | 29 | 2 | 20 | 80 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | mc-cat-tty/pcb4fan | Miscellaneous KiCad  | kicad6 | 11 | 1 | 20 | - | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | mcci-catena/HW-Designs | Miscellaneous KiCad  | kicad5 | 18 | - | 6 | 0 | 100 | has_emc, has_pcb, hierarchical, kicad5 |
 | MCLEANS/STM32-SAMPLE-KICAD-BOARD | STM32 | mixed | 45 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mdiph/MDCtrl | Miscellaneous KiCad  | kicad7 | 23 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
-| mec-kon/weather_station | ESP32 | mixed | 73 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| mec-kon/weather_station | ESP32 | mixed | 73 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Mechanical-Keyboard/A10L9-backups | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | Mechanical-Keyboard/A10L9.pretty | Uncategorized | unknown | 0 | - | - | - | - | small, unknown |
 | mecparts/PicoWiFiModem | RP2040 / Raspberry P | kicad5 | 33 | 2 | 46 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | mecparts/RetroWiFiModem | Retro computing | kicad6 | 35 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | megasaturnv/arduino-gps-tracker | Arduino recreations | kicad5 | 17 | 2 | 42 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | megredondo/KICAD_Boards | Networking / radio / | mixed | 956 | 4 | 12 | 40 | 87 | 4_layer, analog, has_emc, has_gerbers |
-| Melek-Cherif/Kicad_amplifier_circuit | Synthesizers / audio | kicad7 | 20 | 2 | 46 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| Melek-Cherif/Kicad_amplifier_circuit | Synthesizers / audio | kicad7 | 20 | 2 | 44 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | MelexinVN/bs_kombo_sidru | Miscellaneous KiCad  | kicad7 | 24 | 3 | 20 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | mengstr/PCIeTestPCB | Miscellaneous KiCad  | kicad7 | 22 | 2 | 42 | - | 34 | 2_layer, has_emc, has_pcb, kicad7 |
-| mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9 | Miscellaneous KiCad  | kicad7 | 515 | 4 | 52 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
+| mentalDetector/Quansheng_UV-K5_PCB_R51-V1.4_PCB_Reversing_Rev._0.9 | Miscellaneous KiCad  | kicad7 | 515 | 4 | 50 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | meowmeowahr/KevinbotV3-KiCAD | LED / display | mixed | 396 | 4 | 10 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | meowmeowahr/KevinbotV3-KiCAD@47a891c | LED / display | kicad10 | 396 | 4 | 10 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | meowmeowahr/KevinbotV3-MotionControlHardware | Motor controllers /  | mixed | 316 | 2 | 16 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
@@ -4967,11 +4967,11 @@
 | michaelkamprath/breadboard-led-bar-graph | LED / display | mixed | 56 | 2 | 20 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | michaelwro/hummingbird-fcu-pcb | Motor controllers /  | mixed | 37 | 2 | 66 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | michelkeijzers/fraxis | Miscellaneous KiCad  | mixed | 663 | 14 | 16 | 40 | 95 | 14_layer, has_emc, has_pcb, has_spice |
-| MichMich/555MonoStableRelay | Miscellaneous KiCad  | mixed | 13 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| MichMich/555MonoStableRelay | Miscellaneous KiCad  | mixed | 13 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | michpro/Arduino_LMeter_shield | Sensor boards / IoT | mixed | 33 | 2 | 24 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| michpro/Arduino_Pro_Mini_Dx | Arduino recreations | mixed | 26 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| michpro/Arduino_Pro_Mini_Dx | Arduino recreations | mixed | 26 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | michpro/Arduino_Pro_Mini_XL | Arduino recreations | mixed | 17 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| michpro/mikroBUS | General collections | mixed | 313 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| michpro/mikroBUS | General collections | mixed | 313 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | michpro/PY32F002_ESSOP10_minimal_board | Miscellaneous KiCad  | mixed | 10 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mickabrig7/raccoon | Miscellaneous KiCad  | kicad6 | 57 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mickdassive/reflowow-oven-controler | ESP32 | kicad6 | 187 | 3 | 13 | 40 | 100 | 3_layer, analog, has_emc, has_gerbers |
@@ -5005,7 +5005,7 @@
 | mitsake/samd21e-breakout | USB / interface adap | mixed | 28 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Mive82/psa-pcb | RP2040 / Raspberry P | mixed | 225 | 4 | 10 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | mjbots/moteus | Motor controllers /  | mixed | 1625 | 6 | 4 | 100 | 97 | 6_layer, has_emc, has_pcb, has_spice |
-| mjkloeckner/pwm-driver | Miscellaneous KiCad  | mixed | 13 | 1 | 28 | 40 | 78 | 1_layer, has_emc, has_pcb, has_spice |
+| mjkloeckner/pwm-driver | Miscellaneous KiCad  | mixed | 13 | 1 | 26 | 40 | 78 | 1_layer, has_emc, has_pcb, has_spice |
 | mjs513/Teensy-3.5-Breakout-Boaard | USB / interface adap | kicad5 | 224 | 2 | 17 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mkmielke/LIV3F_mikroBUS | Miscellaneous KiCad  | mixed | 31 | 4 | 16 | 100 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/ACOMP01 | Miscellaneous KiCad  | mixed | 20 | 2 | 22 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5023,7 +5023,7 @@
 | mlab-modules/ISM01 | Miscellaneous KiCad  | mixed | 98 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/ISM02 | Networking / radio / | kicad7 | 55 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mlab-modules/LIGHTNING01 | Miscellaneous KiCad  | kicad6 | 33 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| mlab-modules/LION1CELL02 | Power / battery | mixed | 93 | - | 57 | 52 | 10 | has_emc, has_gerbers, has_pcb, has_spice |
+| mlab-modules/LION1CELL02 | Power / battery | mixed | 93 | - | 60 | 52 | 10 | has_emc, has_gerbers, has_pcb, has_spice |
 | mlab-modules/LION2CELL01 | Miscellaneous KiCad  | mixed | 100 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/MPPB01 | Miscellaneous KiCad  | kicad7 | 41 | 2 | 5 | - | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/PCRD01 | Miscellaneous KiCad  | kicad6 | 40 | 2 | 30 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -5043,9 +5043,9 @@
 | mlab-modules/STEPUPDC01 | Miscellaneous KiCad  | kicad6 | 20 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/STEPUPDC02 | Miscellaneous KiCad  | mixed | 31 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/TTLLVDS01 | Miscellaneous KiCad  | kicad6 | 17 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| mlab-modules/USB232R02 | Miscellaneous KiCad  | kicad7 | 28 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| mlab-modules/USB232R02 | Miscellaneous KiCad  | kicad7 | 28 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/USBI2C01 | Miscellaneous KiCad  | kicad6 | 26 | 2 | 36 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| mlab-modules/USBPDSINK01 | Miscellaneous KiCad  | kicad7 | 53 | 2 | 42 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| mlab-modules/USBPDSINK01 | Miscellaneous KiCad  | kicad7 | 53 | 2 | 48 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/VCAI2C01 | Synthesizers / audio | kicad6 | 74 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/VCAI2C02 | Synthesizers / audio | kicad7 | 43 | 2 | 36 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mlab-modules/VLFANT01 | Miscellaneous KiCad  | kicad6 | 9 | 2 | 54 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5054,10 +5054,10 @@
 | mnemocron/FHNW-Pro4E-FS19T8-3DPrinterBoard-STM32 | STM32 | mixed | 494 | 4 | 13 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | mobilinkd/NucleoTNC | Miscellaneous KiCad  | mixed | 108 | 2 | 8 | 29 | 100 | 2_layer, analog, has_emc, has_pcb |
 | mobilinkd/NucleoTNC-KiCAD | Miscellaneous KiCad  | mixed | 122 | 2 | 14 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| modern-hobbyist/aesir | General collections | mixed | 9945 | 4 | 21 | 40 | 89 | 4_layer, has_emc, has_gerbers, has_pcb |
+| modern-hobbyist/aesir | General collections | mixed | 9945 | 4 | 22 | 40 | 89 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ModischFabrications/Verdandi_PCB | Miscellaneous KiCad  | mixed | 9 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | moduloindustries/thinkeys | Keyboards | kicad6 | 506 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| Mohamed-U3/3S-parallel-Lithium-ion-Battery-charging-circuit | Power / battery | mixed | 37 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Mohamed-U3/3S-parallel-Lithium-ion-Battery-charging-circuit | Power / battery | mixed | 37 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Mohamed-U3/Laser-Diode-Driver | Miscellaneous KiCad  | mixed | 7 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mohamedboubaker/Battery-Powered-STM32-Board-With-USB | STM32 | kicad7 | 52 | 2 | 58 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | mohamedboubaker/Custom-STM32-PCB-With-KiCad | STM32 | kicad6 | 41 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5067,14 +5067,14 @@
 | mohammedari/thumbsplit58-hardware | Keyboards | mixed | 88 | 2 | 39 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | moonseongmu/sig_gen_hardware | Miscellaneous KiCad  | kicad10 | 438 | 4 | 6 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | MootSeeker/BekantX | Miscellaneous KiCad  | kicad10 | 306 | 2 | 5 | 92 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| moritzheinzle/atlas-electronics | Miscellaneous KiCad  | kicad10 | 1132 | - | 1 | 40 | 25 | has_emc, has_pcb, has_spice, hierarchical |
+| moritzheinzle/atlas-electronics | Miscellaneous KiCad  | kicad10 | 1132 | - | 2 | 40 | 19 | has_emc, has_pcb, has_spice, hierarchical |
 | mort13/mutable_eurorack_kicad | Synthesizers / audio | mixed | 6435 | 2 | 6 | 20 | 99 | 2_layer, analog, has_emc, has_pcb |
 | MOSH-Insa-Toulouse/2023-2024_4GP_NGO-TRAN | Arduino recreations | kicad7 | 19 | 2 | 46 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | MostlyBuilds/microphone-activator | Miscellaneous KiCad  | kicad7 | 12 | 1 | 22 | - | 90 | 1_layer, has_emc, has_pcb, has_spice |
 | mostlydiyrf/UDVBM-1 | Networking / radio / | kicad6 | 105 | 2 | 55 | 40 | 74 | 2_layer, has_emc, has_pcb, has_spice |
 | motivemachine/APRS_Transciever | Arduino recreations | kicad5 | 33 | - | 32 | 40 | 42 | has_emc, has_pcb, has_spice, kicad5 |
 | mountaindog65/Mechaduino-DR | Motor controllers /  | kicad5 | 73 | 2 | 82 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| mpinnuck/GarageDoorController | Miscellaneous KiCad  | kicad10 | 49 | 2 | 17 | 40 | 56 | 2_layer, has_emc, has_gerbers, has_pcb |
+| mpinnuck/GarageDoorController | Miscellaneous KiCad  | kicad10 | 49 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mpinnuck/GarageDoorSensor | Miscellaneous KiCad  | mixed | 28 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mpinnuck/PiDjiRc2KmzSync | Miscellaneous KiCad  | kicad10 | 58 | - | 0 | - | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | mprosk/mtg_life_counter | Arduino recreations | mixed | 98 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5087,22 +5087,22 @@
 | mtreinish/pwmcontroller | Miscellaneous KiCad  | mixed | 17 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mulcmu/Plimsoll | ADC / DAC / measurem | mixed | 121 | 4 | 21 | 40 | 98 | 4_layer, has_emc, has_gerbers, has_pcb |
 | multigcs/rio-iceshield | Motor controllers /  | kicad7 | 93 | 2 | 39 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| munz74/HVSC_KICAD | ADC / DAC / measurem | mixed | 807 | 2 | 6 | 35 | 99 | 2_layer, analog, has_emc, has_gerbers |
-| Mustafa5355/cavli_c16qs-carrier-board | SBCs / carrier board | mixed | 42 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| munz74/HVSC_KICAD | ADC / DAC / measurem | mixed | 807 | 2 | 8 | 35 | 99 | 2_layer, analog, has_emc, has_gerbers |
+| Mustafa5355/cavli_c16qs-carrier-board | SBCs / carrier board | mixed | 42 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mutenix-org/hardware-macroboard | LED / display | mixed | 35 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mvento/atmega2560_core | Arduino recreations | kicad5 | 8 | - | 2 | 40 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | MWehning/VR-Shield-Hardware | Miscellaneous KiCad  | kicad7 | 9 | 2 | 30 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | mwrnd/AlveoU25_JTAG_Adapter | USB / interface adap | kicad6 | 21 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mwrnd/ATX_Boot_Delay | Miscellaneous KiCad  | kicad7 | 15 | 2 | 36 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| mwrnd/OpenCAPI-to-PCIe | Miscellaneous KiCad  | kicad7 | 10 | 4 | 72 | - | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| mwrnd/OpenCAPI-to-PCIe | Miscellaneous KiCad  | kicad7 | 10 | 4 | 75 | - | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | mwrnd/OpenCAPI_Breakout | USB / interface adap | kicad7 | 36 | 4 | 54 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
 | mwrnd/PCIe_x16-to-x8_Debifurcator | Miscellaneous KiCad  | kicad7 | 8 | 4 | 30 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
-| mwrnd/PCIe_x8_Breakout | USB / interface adap | kicad7 | 42 | 4 | 30 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
+| mwrnd/PCIe_x8_Breakout | USB / interface adap | kicad7 | 42 | 4 | 33 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
 | mwrnd/QSFP_Breakout | USB / interface adap | kicad7 | 54 | 4 | 34 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | mwrnd/SFP_Plug_Breakout | USB / interface adap | kicad7 | 16 | 4 | 14 | - | 100 | 4_layer, has_emc, has_pcb, kicad7 |
 | mx3353672833-debug/moto-gps-waveshare | ESP32 | mixed | 896 | 4 | 50 | 78 | 92 | 4_layer, has_emc, has_gerbers, has_pcb |
 | mygnu/opilio-pcb | Miscellaneous KiCad  | mixed | 167 | 4 | 11 | 40 | 96 | 4_layer, has_emc, has_pcb, has_spice |
-| myk-src/custom-ergo-keyboard | Keyboards | kicad7 | 98 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
+| myk-src/custom-ergo-keyboard | Keyboards | kicad7 | 98 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | myles-parfeniuk/biltong_board | STM32 | kicad7 | 125 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | mzuelch/CATs-Desktopsynth | Synthesizers / audio | mixed | 14 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | n1kdo/AntennaSwitchControl | Networking / radio / | mixed | 122 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5110,7 +5110,7 @@
 | n1kdo/pico-w-dual-serial | RP2040 / Raspberry P | kicad7 | 67 | 2 | 39 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | n3rd-bugs/kiwrap | Miscellaneous KiCad  | mixed | 1297 | 2 | 1 | 28 | 81 | 2_layer, analog, has_emc, has_pcb |
 | nadavami/Hyundai-iPod-Cable | Miscellaneous KiCad  | kicad5 | 9 | - | 0 | - | - | has_spice, kicad5, legacy_schematic, small |
-| nagars/Graduation_KeyChain-2025 | Miscellaneous KiCad  | mixed | 4 | 2 | 18 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| nagars/Graduation_KeyChain-2025 | Miscellaneous KiCad  | mixed | 4 | 2 | 14 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | namberino/pcb-business-card | Arduino recreations | mixed | 14 | - | 21 | 40 | 25 | has_emc, has_pcb, has_spice, mixed |
 | nanomonkey/Lora-to-Wemos-D1-mini | ESP32 | mixed | 17 | 4 | 42 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Naooye/Kicad-designs | LED / display | mixed | 14 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5131,7 +5131,7 @@
 | Nero-198/ADF4351_with_raspberry_pi_pico_kicad | Networking / radio / | mixed | 17 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | netik/smpte_clapper | Miscellaneous KiCad  | kicad5 | 59 | - | 0 | 30 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | Netlist-Studio/dut_hub_hw | Miscellaneous KiCad  | mixed | 324 | 4 | 8 | 83 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| Netrona/STM32F_Audio_Codec_pcb | STM32 | kicad6 | 69 | 4 | 62 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Netrona/STM32F_Audio_Codec_pcb | STM32 | kicad6 | 69 | 4 | 64 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Neumi/ethersweep | Motor controllers /  | mixed | 1005 | 4 | 68 | 40 | 92 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | Neumi/tmc2209_devboard | Arduino recreations | kicad7 | 117 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | newAM/DevBoard_NCP1090 | SBCs / carrier board | mixed | 10 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -5142,7 +5142,7 @@
 | NexusGPT/openring | Miscellaneous KiCad  | mixed | 1292 | 6 | 1 | 60 | 96 | 6_layer, has_emc, has_gerbers, has_pcb |
 | nhatkhai/kicad_scripts | Miscellaneous KiCad  | mixed | 59 | - | 0 | 100 | 35 | analog, has_pcb, has_spice, hierarchical |
 | nica-f/Bangle-JS2-SWD | Test equipment / deb | kicad6 | 3 | 1 | 38 | - | 100 | 1_layer, has_emc, has_pcb, kicad6 |
-| nickajeglin/Eurorack-pcbs | Synthesizers / audio | mixed | 490 | 2 | 27 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
+| nickajeglin/Eurorack-pcbs | Synthesizers / audio | mixed | 490 | 2 | 27 | 40 | 90 | 2_layer, analog, has_emc, has_gerbers |
 | nickbild/schematic-o-matic | Miscellaneous KiCad  | kicad5 | 2 | - | 0 | 40 | - | kicad5, legacy_schematic, small |
 | nickolaij/Abacus_Rev2 | Keyboards | mixed | 139 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | nickradfc/kicad_sch_diffs | Miscellaneous KiCad  | mixed | 3 | - | 2 | - | 100 | has_emc, has_pcb, mixed, small |
@@ -5154,14 +5154,14 @@
 | nikitaignatov/velometa-pcb | ESP32 | mixed | 90 | 2 | 29 | 40 | 95 | 2_layer, has_emc, has_pcb, has_spice |
 | nikitalita/MU100-DIT | Synthesizers / audio | kicad6 | 69 | 4 | 36 | 40 | 78 | 4_layer, has_emc, has_gerbers, has_pcb |
 | NilujePerchut/doppelganger_hardware | Miscellaneous KiCad  | mixed | 98 | 2 | 50 | 88 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| niranjan-13/STM32-4LayerPCB-Design | STM32 | kicad7 | 50 | 4 | 20 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| niranjan-13/STM32-4LayerPCB-Design | STM32 | kicad7 | 50 | 4 | 16 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | niteshkadyan/Hearty-LED-Necklace-Badge | LED / display | kicad5 | 173 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| nityas24/Transformerless-Power-Supply---KiCAD | Motor controllers /  | mixed | 18 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| nityas24/Transformerless-Power-Supply---KiCAD | Motor controllers /  | mixed | 18 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | niw/mfk5 | Keyboards | kicad7 | 30 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | niw/mfk60 | Keyboards | kicad7 | 243 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | njh/relay-driver-shield | Arduino recreations | kicad5 | 21 | 1 | 38 | - | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | nkeck720/tiny-8088 | Retro computing | kicad5 | 54 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| NLoy/Touch_Keyboard_10x12_KiCAD | Keyboards | kicad7 | 583 | 2 | 78 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| NLoy/Touch_Keyboard_10x12_KiCAD | Keyboards | kicad7 | 583 | 2 | 84 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | nnarain/icarus | Motor controllers /  | mixed | 89 | 4 | 32 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | nnarain/kratos-pdb | Miscellaneous KiCad  | mixed | 61 | 4 | 28 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | northernpaws/catalina | Synthesizers / audio | mixed | 363 | 8 | 42 | 59 | 91 | 8_layer, digital_interfaces, has_emc, has_pcb |
@@ -5175,18 +5175,18 @@
 | Nurgak/Internet-of-Things-Power-Meter | Arduino recreations | kicad5 | 9 | 2 | 30 | 40 | 87 | 2_layer, has_emc, has_pcb, kicad5 |
 | NurikNG/ESP12E-simple-board | ESP32 | mixed | 24 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | nushackers/hsp-pcb-intro | CubeSat / aerospace | mixed | 6 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| nwasr/Stamp-Board-of-AD8232 | Miscellaneous KiCad  | mixed | 23 | 2 | 34 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
-| Nxe5/Modular_Macropad_Hardware_Kicad | Keyboards | mixed | 776 | 4 | 70 | 40 | 90 | 4_layer, has_emc, has_gerbers, has_pcb |
+| nwasr/Stamp-Board-of-AD8232 | Miscellaneous KiCad  | mixed | 23 | 2 | 34 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Nxe5/Modular_Macropad_Hardware_Kicad | Keyboards | mixed | 776 | 4 | 69 | 40 | 90 | 4_layer, has_emc, has_gerbers, has_pcb |
 | NXP-Robotics/MR-ESC-MCXA-AM32 | Motor controllers /  | mixed | 96 | 4 | 57 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | o-gs/dji-hardware-schematics | Sensor boards / IoT | kicad5 | 977 | - | 4 | 32 | 98 | has_emc, has_pcb, has_spice, hierarchical |
 | o7-machinehum/Blackpants | Miscellaneous KiCad  | mixed | 1013 | 6 | 6 | 71 | 92 | 6_layer, has_emc, has_gerbers, has_pcb |
 | oats-center/avena-rs | Miscellaneous KiCad  | mixed | 907 | 4 | 19 | 74 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | obsilab/Quanta75 | Keyboards | mixed | 1089 | 2 | 44 | 40 | 75 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | oddstr13/PiPico-KiCAD | RP2040 / Raspberry P | mixed | 2 | 1 | 8 | 40 | 100 | 1_layer, has_emc, has_pcb, mixed |
-| odobot/PCB_DESIGN | ESP32 | mixed | 346 | 4 | 40 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
-| OeMga-me/oemga-hardware | Sensor boards / IoT | mixed | 33 | 6 | 0 | 40 | 100 | 6_layer, analog, has_pcb, medium |
+| odobot/PCB_DESIGN | ESP32 | mixed | 346 | 4 | 41 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
+| OeMga-me/oemga-hardware | Sensor boards / IoT | mixed | 33 | 6 | 0 | 40 | 100 | 6_layer, has_pcb, medium, mixed |
 | Oerdna/V2_TEC | STM32 | mixed | 186 | 4 | 33 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
-| oflifurkan/Magma-STLink | STM32 | kicad7 | 44 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| oflifurkan/Magma-STLink | STM32 | kicad7 | 44 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Ogbonna-Joseph/STM32-KICAD-DESIGN | STM32 | mixed | 50 | 4 | 69 | 40 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ohdsp/ADC-PCM4202 | ADC / DAC / measurem | kicad5 | 474 | 2 | 7 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | ohdsp/ADC-PCM4202-SE | ADC / DAC / measurem | kicad5 | 460 | 2 | 6 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -5196,7 +5196,7 @@
 | ohdsp/DAC-ADAU1966 | Synthesizers / audio | kicad5 | 609 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ohdsp/DSP-ADAU1452 | Synthesizers / audio | mixed | 742 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ohdsp/PSU-5V-6V-Dual9V | Synthesizers / audio | kicad5 | 171 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| oihdesigns/Micro-DMM | Miscellaneous KiCad  | mixed | 2418 | 4 | 37 | 39 | 76 | 4_layer, analog, digital_interfaces, has_emc |
+| oihdesigns/Micro-DMM | Miscellaneous KiCad  | mixed | 2418 | 4 | 37 | 39 | 90 | 4_layer, analog, digital_interfaces, has_emc |
 | ojg/thatmicpre | Miscellaneous KiCad  | kicad6 | 170 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ojousima/LTC3331-kicad | Miscellaneous KiCad  | kicad5 | 39 | - | 0 | 40 | - | has_spice, kicad5, legacy_schematic, medium |
 | OJStuff/KiCad-Schematics-Examples | General collections | mixed | 288 | - | 0 | 11 | 100 | analog, has_emc, has_pcb, has_spice |
@@ -5205,27 +5205,27 @@
 | oldrev/16bit-pwm-dac-board | Synthesizers / audio | kicad6 | 79 | 2 | 10 | 30 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | OLIMEX/AgonLight2 | RISC-V / FPGA | mixed | 828 | 4 | 24 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/BB-ADS1220 | ADC / DAC / measurem | kicad5 | 6 | 2 | 51 | 0 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/BB-ADS1262 | ADC / DAC / measurem | mixed | 52 | 2 | 58 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/BB-ADS1262 | ADC / DAC / measurem | mixed | 52 | 2 | 68 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/BB-CH340T | USB / interface adap | mixed | 39 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/BB-PWR-3608 | Power / battery | kicad5 | 13 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/BB-PWR-8009 | Power / battery | kicad5 | 22 | 2 | 7 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/BB-PWR-8113 | Power / battery | kicad5 | 15 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/DCDC-50-5-12 | Power / battery | mixed | 38 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/DIY-LAPTOP | SBCs / carrier board | mixed | 1756 | 6 | 21 | 40 | 98 | 6_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/ESP32-C3-DevKit-Lipo | ESP32 | mixed | 156 | 2 | 71 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/ESP32-C3-DevKit-Lipo | ESP32 | mixed | 156 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/ESP32-C6-DevKit-Lipo | ESP32 | kicad7 | 77 | 2 | 84 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/ESP32-C6-EVB | ESP32 | mixed | 110 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/ESP32-DevKit-LiPo | ESP32 | mixed | 202 | 2 | 59 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/ESP32-EVB | ESP32 | mixed | 1786 | 4 | 85 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/ESP32-GATEWAY | ESP32 | mixed | 811 | 2 | 74 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/ESP32-C6-EVB | ESP32 | mixed | 110 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/ESP32-DevKit-LiPo | ESP32 | mixed | 202 | 2 | 61 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/ESP32-EVB | ESP32 | mixed | 1786 | 4 | 86 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/ESP32-GATEWAY | ESP32 | mixed | 811 | 2 | 77 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/ESP32-P4-DevKit | ESP32 | kicad7 | 316 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/ESP32-P4-PC | ESP32 | kicad7 | 337 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/ESP32-POE | ESP32 | mixed | 2191 | 4 | 65 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/ESP32-POE-ISO | ESP32 | mixed | 1565 | 4 | 81 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/ESP32-POE | ESP32 | mixed | 2191 | 4 | 67 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/ESP32-POE-ISO | ESP32 | mixed | 1565 | 4 | 83 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/ESP32-PRO | ESP32 | mixed | 393 | 2 | 52 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/ESP32-S2-DevKit-LiPo | ESP32 | mixed | 80 | 2 | 81 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/ESP32-S3-DevKit-LiPo | ESP32 | mixed | 58 | 2 | 62 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/ESP32-SBC-FabGL | ESP32 | mixed | 233 | 2 | 80 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/ESP32-S3-DevKit-LiPo | ESP32 | mixed | 58 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/ESP32-SBC-FabGL | ESP32 | mixed | 233 | 2 | 92 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/Flash-e | USB / interface adap | mixed | 68 | 4 | 72 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/GateMateA1-EVB | RISC-V / FPGA | kicad7 | 893 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/iCE40-ADC | RISC-V / FPGA | mixed | 43 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5234,16 +5234,16 @@
 | OLIMEX/iCE40-IO | RISC-V / FPGA | mixed | 33 | 2 | 57 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/iCE40HX1K-EVB | RISC-V / FPGA | kicad5 | 140 | 4 | 39 | 40 | 52 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | OLIMEX/iCE40HX8K-EVB | RISC-V / FPGA | mixed | 196 | 4 | 62 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/iMX8MP-SOM-EVB | SBCs / carrier board | mixed | 329 | 4 | 60 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/iMX8MP-SOM-EVB | SBCs / carrier board | mixed | 329 | 4 | 66 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/LoRa-868-915 | Networking / radio / | mixed | 82 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/LoRa-STM32WL-DevKIT | Networking / radio / | mixed | 220 | 2 | 36 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| OLIMEX/MIPI-HDMI | LED / display | kicad7 | 63 | 4 | 50 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/MIPI-HDMI | LED / display | kicad7 | 63 | 4 | 56 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/NB-IoT | Networking / radio / | mixed | 337 | 4 | 49 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/Neo6502pc | SBCs / carrier board | kicad7 | 198 | 4 | 71 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/OLIMEXINO-STM32F3 | STM32 | mixed | 713 | 2 | 70 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| OLIMEX/OLIMEXINO-STM32F3 | STM32 | mixed | 713 | 2 | 74 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/POEv3 | Power / battery | kicad7 | 37 | 4 | 52 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/RP2040-PICO-PC | RP2040 / Raspberry P | mixed | 191 | 2 | 72 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
-| OLIMEX/RP2040-PICO30 | RP2040 / Raspberry P | mixed | 58 | 4 | 81 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| OLIMEX/RP2040-PICO30 | RP2040 / Raspberry P | mixed | 58 | 4 | 84 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/RP2040pc | RP2040 / Raspberry P | kicad7 | 165 | 4 | 100 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | OLIMEX/RP2350-PICO2-BB48 | RP2040 / Raspberry P | kicad7 | 78 | 4 | 63 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | OLIMEX/RP2350-PICO2-XXL | RP2040 / Raspberry P | kicad7 | 165 | 4 | 78 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
@@ -5273,7 +5273,7 @@
 | opticsfoundry/Kicad-Library-Optics | Power / battery | mixed | 55 | 2 | 12 | - | 67 | 2_layer, has_emc, has_pcb, hierarchical |
 | oresat/oresat-backplane | Miscellaneous KiCad  | mixed | 1093 | 4 | 3 | 7 | 96 | 4_layer, has_emc, has_pcb, has_spice |
 | oresat/oresat-c3-hardware | Miscellaneous KiCad  | kicad10 | 989 | 4 | 9 | 100 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| oresat/oresat-solar-hardware | Miscellaneous KiCad  | mixed | 1255 | 4 | 16 | 94 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
+| oresat/oresat-solar-hardware | Miscellaneous KiCad  | mixed | 1255 | 4 | 13 | 94 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | orri93/electronics | Miscellaneous KiCad  | mixed | 1045 | 2 | 13 | 28 | 95 | 2_layer, analog, has_emc, has_pcb |
 | Oscyloskop444/RGB-LED-matrix | Miscellaneous KiCad  | kicad10 | 613 | 4 | 17 | 40 | 98 | 4_layer, has_emc, has_pcb, has_spice |
 | oshwcom/BLDC_STC15W401 | Motor controllers /  | kicad5 | 61 | 2 | 90 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5281,15 +5281,15 @@
 | OUXT-Polaris/estop-driver | Motor controllers /  | mixed | 249 | - | 20 | 40 | 9 | has_emc, has_pcb, has_spice, hierarchical |
 | overlordpro-sys/keycool84keyboard | Keyboards | mixed | 169 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | overscore-media/luxigrid | Miscellaneous KiCad  | mixed | 15 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| overset/trackball | Miscellaneous KiCad  | mixed | 14 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| overset/trackball | Miscellaneous KiCad  | mixed | 14 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | OWON-LILLIPUT/scopefun-hardware | Miscellaneous KiCad  | kicad5 | 1159 | 6 | 7 | 40 | 100 | 6_layer, analog, has_emc, has_gerbers |
-| OxeBots/ssl_electronics | Miscellaneous KiCad  | mixed | 347 | 2 | 34 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
+| OxeBots/ssl_electronics | Miscellaneous KiCad  | mixed | 347 | 2 | 33 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | p0ryae/RadianceX-PCB | Miscellaneous KiCad  | kicad6 | 30 | 1 | 39 | 40 | 43 | 1_layer, has_emc, has_pcb, kicad6 |
 | pablov55/Beginner-s-Guide-to-KiCad | Miscellaneous KiCad  | mixed | 6 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Pacheco55/KICADex | Miscellaneous KiCad  | mixed | 23 | 2 | 20 | 40 | 56 | 2_layer, has_emc, has_gerbers, has_pcb |
 | pacman314159/OISP-Drone-Research | Miscellaneous KiCad  | kicad10 | 276 | 4 | 51 | 40 | 96 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Pakequis/Bad-Thing-of-the-Edge-keyboard | Keyboards | kicad7 | 67 | 2 | 17 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Pakequis/Chaos_papagali | Arduino recreations | mixed | 42 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Pakequis/Chaos_papagali | Arduino recreations | mixed | 42 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Pakequis/ProtoConn | Arduino recreations | mixed | 313 | 2 | 4 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | palazzol/kicadtoverilog | RISC-V / FPGA | kicad6 | 49 | - | 0 | 0 | 100 | has_emc, has_pcb, hierarchical, kicad6 |
 | paoloach/LuminousSaucer | ESP32 | kicad6 | 19 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5301,12 +5301,12 @@
 | parceval/MVME712M_P2 | Miscellaneous KiCad  | mixed | 12 | 4 | 22 | - | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | particle-iot/particle-bamf23-badge | Sensor boards / IoT | kicad7 | 113 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | pashutk/chocofi | Keyboards | mixed | 92 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| pashutk/no-shorts | RP2040 / Raspberry P | kicad7 | 37 | 2 | 52 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| pashutk/no-shorts | RP2040 / Raspberry P | kicad7 | 37 | 2 | 62 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | patamana/board_schematic | Miscellaneous KiCad  | kicad7 | 59 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | PatrickBaus/line_injector | Miscellaneous KiCad  | mixed | 22 | 2 | 16 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | PatrickBaus/LiPo_heater | Arduino recreations | mixed | 133 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PatrickBaus/LT3032_breakout | USB / interface adap | mixed | 9 | 2 | 0 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| PatrickBaus/LT3045_breakout | USB / interface adap | mixed | 10 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| PatrickBaus/LT3045_breakout | USB / interface adap | mixed | 10 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PatrickBaus/LT3090_breakout | USB / interface adap | mixed | 7 | 2 | 22 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PatrickBaus/SCAN2000 | RISC-V / FPGA | mixed | 389 | 4 | 16 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | patricklaf/SVI-2017 | Motor controllers /  | mixed | 40 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5316,7 +5316,7 @@
 | pdaehne/SNES-Userport-Adapter | Retro computing | kicad7 | 6 | 2 | 28 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | pdp7/art | Miscellaneous KiCad  | mixed | 2 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | pdp7/rotary-encoder-breakout | USB / interface adap | kicad5 | 6 | 2 | 12 | - | 100 | 2_layer, has_emc, has_pcb, kicad5 |
-| pedrohqr/ra5_2022_m | Miscellaneous KiCad  | kicad10 | 414 | 2 | 15 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| pedrohqr/ra5_2022_m | Miscellaneous KiCad  | kicad10 | 414 | 2 | 16 | 100 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | peej/bicycle-keyboard | Keyboards | kicad5 | 64 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | peej/for-idle-hands-keyboard | Keyboards | kicad5 | 31 | 2 | 45 | 40 | 92 | 2_layer, has_emc, has_pcb, keyboard |
 | peej/for-split-keyboard | Keyboards | kicad5 | 70 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5332,8 +5332,8 @@
 | phiwan-dev/phiboard | Keyboards | mixed | 48 | 2 | 70 | 40 | 89 | 2_layer, has_emc, has_pcb, has_spice |
 | pho/esp32-lifepo4-board | ESP32 | mixed | 13 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | phodina/openwrt-one | Miscellaneous KiCad  | mixed | 1029 | - | 3 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| phonght32/openSTM32F4_LQFP64 | STM32 | mixed | 77 | 2 | 75 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| phpkadir/KiCad-Sensorless-BLDC-ESC | Motor controllers /  | mixed | 55 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| phonght32/openSTM32F4_LQFP64 | STM32 | mixed | 77 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| phpkadir/KiCad-Sensorless-BLDC-ESC | Motor controllers /  | mixed | 55 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Phunkafizer/OT-Thing | Miscellaneous KiCad  | kicad10 | 288 | 2 | 38 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | phybros/curio | Miscellaneous KiCad  | mixed | 20 | 4 | 100 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | PickledDog/rc-1024k | Retro computing | mixed | 13 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5342,7 +5342,7 @@
 | PickledDog/rc-cfcard | Retro computing | mixed | 26 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PickledDog/rc-fabgl | ESP32 | mixed | 46 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PickledDog/rc-z80ram | Retro computing | mixed | 18 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| PickledDog/vgavt1593 | Miscellaneous KiCad  | mixed | 44 | 2 | 16 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| PickledDog/vgavt1593 | Miscellaneous KiCad  | mixed | 44 | 2 | 14 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | picocomputer/schematic | RP2040 / Raspberry P | kicad7 | 51 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | pietern/vdcmon | Miscellaneous KiCad  | kicad5 | 44 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | pimium/solder_station_kicad_board | Motor controllers /  | mixed | 59 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5357,26 +5357,26 @@
 | piotr-wiszowaty/phram_1 | RISC-V / FPGA | mixed | 55 | 2 | 66 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | piotr-wiszowaty/srambo_1 | RISC-V / FPGA | kicad5 | 29 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Pippadi/combadge | ESP32 | kicad7 | 75 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Pips801/Minibadge-Display-Devboard | LED / display | mixed | 44 | 2 | 56 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
+| Pips801/Minibadge-Display-Devboard | LED / display | mixed | 44 | 2 | 58 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | Pips801/minibadges | Motor controllers /  | mixed | 196 | 4 | 17 | 40 | 97 | 4_layer, has_emc, has_pcb, has_spice |
 | piyushmaru22/Breadboard-Power-Supply-KiCad-9.0 | Motor controllers /  | mixed | 17 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| pjschinske/TI83x | Power / battery | mixed | 194 | 4 | 16 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
+| pjschinske/TI83x | Power / battery | mixed | 194 | 4 | 15 | 40 | 98 | 4_layer, analog, has_emc, has_gerbers |
 | plan44/p44ttngw-hardware | Networking / radio / | kicad5 | 50 | 2 | 76 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | plan44/pixelboard-hardware | LED / display | kicad5 | 90 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | plane-watch/hardware | RISC-V / FPGA | kicad10 | 351 | 4 | 4 | 98 | 100 | 4_layer, analog, has_emc, has_pcb |
 | PlummersSoftwareLLC/PongPCB | Miscellaneous KiCad  | kicad6 | 26 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | PlumPot55/KiCad-Circuits | Power / battery | kicad5 | 156 | - | 0 | 41 | - | has_spice, hierarchical, kicad5, legacy_schematic |
 | plushugh/hallpico | Keyboards | mixed | 20 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, medium |
-| plut0nium/0x42 | Keyboards | mixed | 374 | 2 | 17 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| plut0nium/0x42 | Keyboards | mixed | 374 | 2 | 18 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | plut0nium/0x60 | Keyboards | mixed | 311 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| pmnlla/neokey | Miscellaneous KiCad  | mixed | 26 | 2 | 36 | 40 | 36 | 2_layer, has_emc, has_gerbers, has_pcb |
-| pms67/HadesFCS | STM32 | mixed | 688 | 4 | 20 | 58 | 95 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| pmnlla/neokey | Miscellaneous KiCad  | mixed | 26 | 2 | 36 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
+| pms67/HadesFCS | STM32 | mixed | 688 | 4 | 19 | 58 | 95 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | pms67/STM32F4-Reference-PCB | STM32 | mixed | 50 | 4 | 24 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | pmusgrave/cleanduino | Arduino recreations | kicad5 | 107 | - | 1 | 73 | 100 | analog, has_emc, has_pcb, has_spice |
 | PockyBum522/cad-pcb-projects | Networking / radio / | mixed | 253 | 2 | 14 | 69 | 94 | 2_layer, analog, digital_interfaces, has_emc |
 | pointhi/HighPower-Mechaduino | Miscellaneous KiCad  | mixed | 212 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | pointhi/kicad-color-schemes | Miscellaneous KiCad  | unknown | 0 | - | - | - | - | small, unknown |
-| pointhi/kicad-python | Miscellaneous KiCad  | mixed | 7 | 2 | 9 | - | 90 | 2_layer, has_emc, has_pcb, mixed |
+| pointhi/kicad-python | Miscellaneous KiCad  | mixed | 7 | 2 | 6 | - | 90 | 2_layer, has_emc, has_pcb, mixed |
 | pok3r-custom/vortex-keyboards | Keyboards | mixed | 1736 | - | 2 | 37 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | polemon/car_usb_power_adapter | USB / interface adap | kicad6 | 13 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad6 |
 | poly-electronics/utilPCB | Miscellaneous KiCad  | kicad6 | 205 | 2 | 29 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5386,10 +5386,10 @@
 | polykit/kosmo-sidechain | Miscellaneous KiCad  | mixed | 56 | 2 | 48 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | polykit/kosmo-spring-reverb-driver | Synthesizers / audio | mixed | 42 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | polykit/lfo | Miscellaneous KiCad  | mixed | 22 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| polykit/microphone-preamp | Synthesizers / audio | mixed | 34 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| polykit/microphone-preamp | Synthesizers / audio | mixed | 34 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | polykit/multiplexer-8 | Synthesizers / audio | mixed | 25 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | polykit/pico-dco | RP2040 / Raspberry P | mixed | 169 | 2 | 34 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| polykit/polykit-x-controlboard | Synthesizers / audio | kicad7 | 96 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| polykit/polykit-x-controlboard | Synthesizers / audio | kicad7 | 96 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | polykit/polykit-x-monosynth | Synthesizers / audio | kicad6 | 274 | 2 | 9 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | polykit/vca-8 | Synthesizers / audio | mixed | 188 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | polykit/vcf-3350-8 | Synthesizers / audio | mixed | 205 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -5425,7 +5425,7 @@
 | qbancoffee/coco_motherboards | General collections | mixed | 1726 | 2 | 6 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | qboards/kicad-boards | Miscellaneous KiCad  | mixed | 97 | 2 | 16 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | Qeps/USB-hub-project | USB / interface adap | mixed | 150 | 4 | 22 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| qiwenmin/qrp-hpf | Miscellaneous KiCad  | mixed | 23 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| qiwenmin/qrp-hpf | Miscellaneous KiCad  | mixed | 23 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, medium |
 | Quantx/DG-Nova-1200-CPU | Miscellaneous KiCad  | mixed | 236 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, large |
 | Queens-Rocket-Engineering-Team/Avionics-23-26 | Arduino recreations | mixed | 1053 | 4 | 56 | 40 | 90 | 4_layer, analog, digital_interfaces, has_emc |
 | QuintusJoyal/avr-irremote-led-lamp | Arduino recreations | mixed | 25 | 1 | 30 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
@@ -5436,15 +5436,15 @@
 | r-pv/STM32F405RGT6_STUnoPlus | Arduino recreations | mixed | 69 | 2 | 40 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | rabbitholecomputing/QuokkADB-community-edition-kicad | RP2040 / Raspberry P | kicad7 | 44 | 2 | 33 | 80 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | race-on/pi-hat | RP2040 / Raspberry P | mixed | 78 | 2 | 64 | 95 | 97 | 2_layer, has_emc, has_gerbers, has_pcb |
-| racerxdl/kicad-board-collection | Sensor boards / IoT | kicad6 | 34 | 2 | 28 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
+| racerxdl/kicad-board-collection | Sensor boards / IoT | kicad6 | 34 | 2 | 26 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | radioelf/Arduino-Due-mod-for-GPIO-compatible-Raspberry-Pi | RP2040 / Raspberry P | mixed | 248 | 2 | 19 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| radioelf/C245-JBC-control | Arduino recreations | mixed | 94 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| radioelf/C245-JBC-control | Arduino recreations | mixed | 94 | 2 | 13 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | radioelf/Control-blind-esp8266 | ESP32 | kicad6 | 63 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | radioelf/DPS5015--Nextion | Arduino recreations | mixed | 33 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | radioelf/OpenPlc | Arduino recreations | mixed | 489 | 2 | 15 | 40 | 100 | 2_layer, analog, digital_interfaces, has_emc |
 | radioelf/power_monitor | ESP32 | kicad6 | 74 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | raeedcho/temper | Sensor boards / IoT | mixed | 41 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| rah1236/SplitKeeb | Arduino recreations | mixed | 132 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| rah1236/SplitKeeb | Arduino recreations | mixed | 132 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | RainbowLabsDE/LightInstallationController | USB / interface adap | mixed | 274 | 2 | 18 | 36 | 82 | 2_layer, has_emc, has_gerbers, has_pcb |
 | RainbowLabsDE/USB2Speakon | Synthesizers / audio | mixed | 55 | 4 | 27 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | rajdeep13-coder/Astable-Multivibrator-using-555-Timer | Miscellaneous KiCad  | kicad10 | 6 | - | 20 | 40 | 67 | has_emc, has_pcb, has_spice, kicad10 |
@@ -5453,14 +5453,14 @@
 | Rampagy/bldc | Motor controllers /  | mixed | 225 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Rancunefr/GenericLib | Miscellaneous KiCad  | mixed | 68 | - | 2 | 60 | 100 | analog, has_emc, has_pcb, has_spice |
 | RandomDelta6/ATX12VO-5VSB-to-12VSB-Adapter | USB / interface adap | kicad7 | 24 | 4 | 2 | 40 | 85 | 4_layer, has_emc, has_pcb, has_spice |
-| RandomDelta6/USB-Mouse | Miscellaneous KiCad  | mixed | 31 | 1 | 34 | 40 | 100 | 1_layer, has_emc, has_pcb, medium |
+| RandomDelta6/USB-Mouse | Miscellaneous KiCad  | mixed | 31 | 1 | 32 | 40 | 100 | 1_layer, has_emc, has_pcb, medium |
 | RandyStockberger/ATTiny2313-Generic | Miscellaneous KiCad  | kicad5 | 24 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | RandyStockberger/Tortoise-Relay | Miscellaneous KiCad  | kicad5 | 16 | 2 | 36 | - | 86 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ranzbak/qmtech_minimig | SBCs / carrier board | mixed | 410 | 4 | 7 | 50 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | rapidanalysis/xerxes | RP2040 / Raspberry P | mixed | 58 | 6 | 100 | 100 | 100 | 6_layer, has_emc, has_pcb, has_spice |
 | rarepotato8de/Candy87 | Keyboards | kicad7 | 235 | 2 | 45 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | rarepotato8de/RoRo80 | Keyboards | kicad6 | 471 | 2 | 50 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| raspberrypipress/raspberry-pi-pico-with-kicad | RP2040 / Raspberry P | mixed | 136 | 2 | 14 | 40 | 89 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| raspberrypipress/raspberry-pi-pico-with-kicad | RP2040 / Raspberry P | mixed | 136 | 2 | 15 | 40 | 89 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | raul-estevez/SimpleElectronicLoad | ADC / DAC / measurem | kicad5 | 36 | - | 0 | 20 | - | analog, has_spice, kicad5, legacy_schematic |
 | ravinrabbid/DanceCon2040 | RP2040 / Raspberry P | mixed | 114 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ravinrabbid/DonCon2040 | RP2040 / Raspberry P | mixed | 233 | 2 | 20 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
@@ -5472,21 +5472,21 @@
 | rcls/gpsfreak | Miscellaneous KiCad  | mixed | 314 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | RCMgames/BSED | USB / interface adap | kicad7 | 14 | 2 | 27 | 100 | 93 | 2_layer, has_emc, has_pcb, kicad7 |
 | RCMgames/RCM-Hardware-BYTE | ESP32 | kicad7 | 61 | 4 | 45 | 83 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| realizator/stereopi-kicad-schematic | Networking / radio / | mixed | 376 | 6 | 22 | - | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
+| realizator/stereopi-kicad-schematic | Networking / radio / | mixed | 376 | 6 | 20 | - | 100 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | rebels-software/revlo-cli | LED / display | mixed | 122 | - | 0 | 48 | - | has_emc, has_spice, hierarchical, medium |
 | red-scorp/ATX-PSU-ProtoHAT | RP2040 / Raspberry P | kicad7 | 19 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, kicad7 |
-| red-scorp/RP2040-DebugProbe | RP2040 / Raspberry P | kicad7 | 66 | 4 | 68 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| red-scorp/RP2040-Eins | Arduino recreations | kicad7 | 64 | 4 | 68 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| red-scorp/RP2040-DebugProbe | RP2040 / Raspberry P | kicad7 | 66 | 4 | 64 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
+| red-scorp/RP2040-Eins | Arduino recreations | kicad7 | 64 | 4 | 64 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | red-scorp/RP2040-MicroProbe | RP2040 / Raspberry P | kicad7 | 47 | 4 | 76 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | red-scorp/RP2040-PicoProbe | RP2040 / Raspberry P | kicad7 | 40 | 4 | 56 | 40 | 98 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| red-scorp/RP2040-PinTest | RP2040 / Raspberry P | kicad7 | 62 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
+| red-scorp/RP2040-PinTest | RP2040 / Raspberry P | kicad7 | 62 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad7 |
 | red-scorp/RP2040-ProMini | Arduino recreations | kicad7 | 44 | 4 | 82 | 40 | 98 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| red-scorp/RP2350-Eins | Arduino recreations | mixed | 70 | 4 | 62 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| red-scorp/RP2350-Eins | Arduino recreations | mixed | 70 | 4 | 58 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | red-scorp/RP2350-ProMini | Arduino recreations | mixed | 46 | 4 | 80 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | red-scorp/RSHP-CB | Miscellaneous KiCad  | kicad6 | 23 | 2 | 6 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | red-scorp/RSHP-MB | Miscellaneous KiCad  | kicad6 | 23 | 2 | 3 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | red-scorp/RSHP-SB | Miscellaneous KiCad  | kicad6 | 23 | 2 | 3 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
-| Reiken3099/ArduPLC | Arduino recreations | mixed | 85 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| Reiken3099/ArduPLC | Arduino recreations | mixed | 85 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | reinauer/Amiga-Boot-Selector | Retro computing | mixed | 7 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | reinauer/Paula-Int-Adapter | Retro computing | mixed | 6 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | RemiFM/ACDC_TUNS700F | Miscellaneous KiCad  | mixed | 38 | 2 | 44 | 40 | 80 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5500,7 +5500,7 @@
 | reza-huss/Pin_Tester | Test equipment / deb | kicad6 | 61 | 2 | 48 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | rfalize/PETRAMROM | Miscellaneous KiCad  | mixed | 21 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | rh1tech/frank-lab | Miscellaneous KiCad  | kicad10 | 3957 | 4 | 7 | 52 | 100 | 4_layer, analog, digital_interfaces, has_emc |
-| rhaamo/ARP-2600 | Synthesizers / audio | kicad5 | 1190 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
+| rhaamo/ARP-2600 | Synthesizers / audio | kicad5 | 1190 | - | 2 | 0 | 100 | analog, has_emc, has_pcb, has_spice |
 | rhaamo/kicad-amiga2000 | Retro computing | kicad7 | 1127 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | rhaamo/OtterCalc-HW | STM32 | kicad5 | 388 | - | 1 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | rheingoldheavy/arduino_uno_r3_from_scratch | Arduino recreations | kicad5 | 119 | - | 0 | 85 | - | analog, has_spice, hierarchical, kicad5 |
@@ -5518,17 +5518,17 @@
 | richardhosking/Spectrum-analyser-Front-End-KICAD | Miscellaneous KiCad  | mixed | 529 | 2 | 6 | 37 | 96 | 2_layer, analog, has_emc, has_gerbers |
 | rick0x00/I2S_AUDIO_DAC | Arduino recreations | mixed | 32 | 2 | 21 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
 | rick0x00/PSWCLS | Arduino recreations | mixed | 26 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| RickP/KiCad_JLC_template | Miscellaneous KiCad  | mixed | 3 | 2 | 3 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
+| RickP/KiCad_JLC_template | Miscellaneous KiCad  | mixed | 3 | 2 | 0 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | RivasMario/PublicSecurity96 | Keyboards | mixed | 239 | 2 | 75 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | rjhelms/compe6502 | Retro computing | mixed | 498 | 4 | 17 | 60 | 100 | 4_layer, analog, has_emc, has_pcb |
 | rjwalters/kicad-tools | General collections | mixed | 47 | 4 | 6 | 20 | 33 | 4_layer, has_emc, has_pcb, has_spice |
-| rmingon/ch32v006-dev-board | Miscellaneous KiCad  | mixed | 26 | 2 | 36 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| rmingon/ch32v006-dev-board | Miscellaneous KiCad  | mixed | 26 | 2 | 33 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | rmingon/charge_pump | Sensor boards / IoT | kicad7 | 5 | 2 | 0 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| rmingon/drone-uwb | Arduino recreations | mixed | 174 | 2 | 69 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| rmingon/hardware-watchdog | Smartwatches / weara | kicad6 | 14 | 2 | 27 | 40 | 91 | 2_layer, has_emc, has_pcb, kicad6 |
-| rmingon/led-wall | RISC-V / FPGA | mixed | 40 | 2 | 33 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
+| rmingon/drone-uwb | Arduino recreations | mixed | 174 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| rmingon/hardware-watchdog | Smartwatches / weara | kicad6 | 14 | 2 | 24 | 40 | 91 | 2_layer, has_emc, has_pcb, kicad6 |
+| rmingon/led-wall | RISC-V / FPGA | mixed | 40 | 2 | 32 | 40 | 99 | 2_layer, has_emc, has_pcb, hierarchical |
 | rmingon/long-range-remote-lora-nrf-wifi-bluetooth | Arduino recreations | mixed | 44 | 2 | 76 | 40 | 96 | 2_layer, has_emc, has_pcb, has_spice |
-| rmingon/risc-cluster | RISC-V / FPGA | mixed | 214 | 4 | 69 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| rmingon/risc-cluster | RISC-V / FPGA | mixed | 214 | 4 | 66 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | rmingon/rs485-spy-injector | ESP32 | mixed | 44 | 2 | 87 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | rmymartinet/split-keyboard-pcb | Keyboards | mixed | 56 | 2 | 24 | 40 | 98 | 2_layer, has_emc, has_pcb, keyboard |
 | rnanosaur/nanosaur-exp-board | Miscellaneous KiCad  | mixed | 10 | 2 | 30 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
@@ -5541,8 +5541,8 @@
 | RobertPHeller/RPi-RRCircuits | Arduino recreations | mixed | 5487 | 2 | 15 | 38 | 96 | 2_layer, analog, has_emc, has_gerbers |
 | robertsonics/DaisyRogue_PCB | Miscellaneous KiCad  | kicad6 | 144 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | RoboJackets/robocup-pcb | General collections | kicad7 | 312 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| robokoding/sumorobot-pcb | Motor controllers /  | mixed | 37 | 2 | 32 | - | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| Robot-Sumo/SumoPontifice-Hardware | Arduino recreations | mixed | 95 | 2 | 61 | 40 | 72 | 2_layer, has_emc, has_pcb, hierarchical |
+| robokoding/sumorobot-pcb | Motor controllers /  | mixed | 37 | 2 | 28 | - | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| Robot-Sumo/SumoPontifice-Hardware | Arduino recreations | mixed | 95 | 2 | 61 | 40 | 72 | 2_layer, analog, has_emc, has_pcb |
 | robotont/robotont-electronics-driver-board | Motor controllers /  | mixed | 30 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | RobsyRocket/Flip-The-Dot | Arduino recreations | kicad5 | 36 | - | 0 | 40 | - | has_spice, hierarchical, kicad5, legacy_schematic |
 | RobsyRocket/Flip-The-Dot_Lawo_28x13_Controller | LED / display | mixed | 19 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5563,9 +5563,9 @@
 | root670/dance-pad | LED / display | mixed | 54 | 2 | 29 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | rosalyntg/ultrasound | Miscellaneous KiCad  | kicad10 | 1118 | 5 | 7 | 98 | 99 | 5_layer, analog, has_emc, has_pcb |
 | rossuthoff/intraoral_led_driver | LED / display | kicad5 | 32 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| roybaer/gb_cartridge | Retro computing | kicad5 | 46 | 2 | 51 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
-| roybaer/sduino_mb | Arduino recreations | kicad5 | 48 | 2 | 54 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| roybaer/sduino_uno | Arduino recreations | kicad5 | 45 | 2 | 60 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
+| roybaer/gb_cartridge | Retro computing | kicad5 | 46 | 2 | 48 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
+| roybaer/sduino_mb | Arduino recreations | kicad5 | 48 | 2 | 54 | 40 | 98 | 2_layer, analog, has_emc, has_pcb |
+| roybaer/sduino_uno | Arduino recreations | kicad5 | 45 | 2 | 60 | 40 | 98 | 2_layer, analog, has_emc, has_pcb |
 | roybaer/usb_floppy_adapter | STM32 | kicad5 | 26 | 2 | 40 | 40 | 94 | 2_layer, has_emc, has_pcb, has_spice |
 | rptshri/all-my-KICAD-designs | General collections | mixed | 976 | 2 | 16 | 38 | 92 | 2_layer, analog, has_emc, has_gerbers |
 | rrainey/DSKY-alarm-panel-replica | CubeSat / aerospace | mixed | 87 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5590,7 +5590,7 @@
 | ryanromeodev/hsb-amcd-sose2025-5 | Miscellaneous KiCad  | mixed | 17 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | s-katada/kobu | Miscellaneous KiCad  | mixed | 224 | 2 | 25 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | s-light/Mega1284RFM69_PCB | Arduino recreations | kicad5 | 44 | - | 14 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
-| sabogalc/KiCad-Arduino-Boards | Arduino recreations | mixed | 1058 | 4 | 22 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
+| sabogalc/KiCad-Arduino-Boards | Arduino recreations | mixed | 1058 | 4 | 21 | 40 | 100 | 4_layer, analog, has_emc, has_pcb |
 | sabogalc/MIG-Flash-PCBs | Miscellaneous KiCad  | mixed | 183 | 4 | 17 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Sadcatt/Flight-Computer | Miscellaneous KiCad  | mixed | 92 | 4 | 15 | 40 | 96 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | Sadrita404/Split-Keyboard | Keyboards | kicad10 | 202 | 2 | 8 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
@@ -5605,27 +5605,27 @@
 | SamuraiCrow/MiniMig-KiCAD | ADC / DAC / measurem | kicad5 | 439 | - | 0 | 0 | - | analog, digital_interfaces, has_emc, hierarchical |
 | samvandenabeele/wurtelvin | Miscellaneous KiCad  | kicad10 | 150 | 4 | 8 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Sandeep1203tech/Project2-STM32F4-Breakout | STM32 | kicad6 | 44 | 4 | 33 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| SantiBarrios2002/mtp-f26-teamc | Miscellaneous KiCad  | kicad10 | 424 | 2 | 11 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| SarahAlroe/IV-6-Clock | Arduino recreations | mixed | 84 | 2 | 53 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| SantiBarrios2002/mtp-f26-teamc | Miscellaneous KiCad  | kicad10 | 424 | 2 | 12 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| SarahAlroe/IV-6-Clock | Arduino recreations | mixed | 84 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | saravanadinesh/sanjaya | Retro computing | mixed | 145 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Sarbf1/Gas-sens_Rs-485 | Sensor boards / IoT | kicad7 | 282 | 2 | 13 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | sarfata/minima-hardware | Networking / radio / | kicad5 | 46 | 2 | 34 | 55 | 70 | 2_layer, has_emc, has_pcb, has_spice |
-| sarincr/PCB-Designing-with-KiCAD | Sensor boards / IoT | mixed | 19 | 1 | 18 | 40 | 48 | 1_layer, has_emc, has_pcb, hierarchical |
+| sarincr/PCB-Designing-with-KiCAD | Sensor boards / IoT | mixed | 19 | 1 | 18 | 40 | 48 | 1_layer, has_emc, has_pcb, has_spice |
 | Sarkis-S/Embedded-Systems | Miscellaneous KiCad  | kicad10 | 56 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sateesh12/kicad-stm32-otg | STM32 | kicad6 | 42 | - | 72 | 40 | 56 | has_emc, has_pcb, has_spice, kicad6 |
 | sayanee/belle | Arduino recreations | kicad5 | 24 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SayCV/ebomgen | Sensor boards / IoT | mixed | 15 | 1 | 28 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | SBC-Collaboration/SBC-ElectronicsBoxes | SBCs / carrier board | mixed | 803 | 2 | 3 | 19 | 100 | 2_layer, analog, has_emc, has_gerbers |
-| sbeddes/Agduino | Arduino recreations | mixed | 77 | 2 | 20 | 40 | 87 | 2_layer, has_emc, has_gerbers, has_pcb |
+| sbeddes/Agduino | Arduino recreations | mixed | 77 | 2 | 18 | 40 | 87 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SCFormulaElectric/USC-Electrical-Systems | Miscellaneous KiCad  | mixed | 6674 | 6 | 16 | 27 | 97 | 6_layer, analog, has_emc, has_gerbers |
 | schnitzeltony/rpi-cool-hat | RP2040 / Raspberry P | mixed | 3 | 2 | 14 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
-| sclmoss/MiniSolarMesh | Networking / radio / | mixed | 47 | 4 | 51 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| sclmoss/MiniSolarMesh | Networking / radio / | mixed | 47 | 4 | 54 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | Scottapotamas/displayport-switch | LED / display | mixed | 43 | 4 | 36 | 100 | 100 | 4_layer, has_emc, has_pcb, medium |
 | Scottapotamas/triaxial-loadcell-breakout | ADC / DAC / measurem | mixed | 52 | 2 | 27 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Scottapotamas/wide-input-reg | Miscellaneous KiCad  | mixed | 80 | 2 | 36 | 100 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | scottbez1/splitflap | Well-known hardware  | mixed | 375 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| scottcher/KiCad-Projects | General collections | kicad5 | 340 | 2 | 14 | - | 76 | 2_layer, has_emc, has_gerbers, has_pcb |
-| ScottGibb/LED-Strip-Controller-Hardware | STM32 | kicad6 | 172 | 2 | 27 | 40 | 58 | 2_layer, has_emc, has_pcb, has_spice |
+| scottcher/KiCad-Projects | General collections | kicad5 | 340 | 2 | 12 | - | 76 | 2_layer, has_emc, has_gerbers, has_pcb |
+| ScottGibb/LED-Strip-Controller-Hardware | STM32 | kicad6 | 172 | 2 | 30 | 40 | 58 | 2_layer, has_emc, has_pcb, has_spice |
 | scottypres/Arduino-Paragliding-Varios | Arduino recreations | kicad10 | 120 | 2 | 26 | 40 | 74 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SdtElectronics/Biscuits | LED / display | mixed | 205 | 2 | 29 | 40 | 96 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | SdtElectronics/crispy | USB / interface adap | mixed | 94 | 4 | 27 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
@@ -5635,7 +5635,7 @@
 | sebdehne/SensorBoard-Hardware | Sensor boards / IoT | mixed | 39 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | sebmate/MagicQuartz-TechDemo | Motor controllers /  | kicad6 | 33 | 2 | 38 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | Seeed-Studio/kicad-mcp-server | Well-known hardware  | kicad6 | 6 | - | 0 | 40 | 0 | has_pcb, kicad6, small |
-| Seeed-Studio/OSHW-reCamera-Series | Well-known hardware  | mixed | 857 | 4 | 34 | 88 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Seeed-Studio/OSHW-reCamera-Series | Well-known hardware  | mixed | 857 | 4 | 32 | 88 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | selim13/esp-ch340-programmer | ESP32 | mixed | 32 | 2 | 33 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | semify-eda/motor-shield | Arduino recreations | kicad7 | 167 | 4 | 33 | 40 | 99 | 4_layer, analog, has_emc, has_pcb |
 | seniorDesignMAY1607/pcb_HDMI2RGB | LED / display | kicad5 | 228 | 4 | 18 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
@@ -5667,7 +5667,7 @@
 | siderakb/ms60 | Keyboards | kicad7 | 708 | 2 | 11 | 40 | 66 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | siderakb/next-micro | Keyboards | kicad6 | 25 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | siderakb/nrf51-module | Networking / radio / | kicad7 | 37 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| siderakb/pmw3360-pcb | Keyboards | kicad7 | 60 | 2 | 29 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| siderakb/pmw3360-pcb | Keyboards | kicad7 | 60 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | siderakb/pmw3610-pcb | Keyboards | mixed | 24 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | siderakb/rp-micro | Keyboards | kicad6 | 43 | 2 | 56 | 40 | 98 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | siderakb/sphale | STM32 | kicad7 | 29 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5680,8 +5680,8 @@
 | siliconwitchery/s1-popout-board | Test equipment / deb | mixed | 37 | 2 | 75 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sillycodeonly/kicad-keyboards | Keyboards | mixed | 88 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, keyboard |
 | silvioviscuso/ESP32-REACTJS-DEVKIT | ESP32 | mixed | 696 | 4 | 71 | 40 | 99 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| Simon-VDVelde/ESC-with-FOC-and-Ethercat | Miscellaneous KiCad  | kicad10 | 320 | 2 | 11 | 36 | 53 | 2_layer, has_emc, has_pcb, has_spice |
-| Simonhajd/Triton-Float | Miscellaneous KiCad  | mixed | 76 | 2 | 34 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Simon-VDVelde/ESC-with-FOC-and-Ethercat | Miscellaneous KiCad  | kicad10 | 320 | 2 | 12 | 36 | 53 | 2_layer, has_emc, has_pcb, has_spice |
+| Simonhajd/Triton-Float | Miscellaneous KiCad  | mixed | 76 | 2 | 33 | 40 | 93 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SimonMerrett/SOICbite | Test equipment / deb | mixed | 7 | 2 | 38 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sirboard/BreakoutBoards | USB / interface adap | mixed | 129 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | sirboard/SirLevel | USB / interface adap | mixed | 12 | 2 | 28 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5692,7 +5692,7 @@
 | sixxie/dragon64 | Retro computing | kicad7 | 440 | 2 | 18 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | siyka-au/picoscope-24v-logic-analyser | Miscellaneous KiCad  | kicad6 | 61 | 2 | 16 | - | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | sjgray/VIC2cr-Reloaded | Miscellaneous KiCad  | kicad5 | 178 | - | 1 | 0 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| skalidindi3/kicad-colors | Miscellaneous KiCad  | kicad5 | 9 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
+| skalidindi3/kicad-colors | Miscellaneous KiCad  | kicad5 | 9 | - | 1 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
 | skalidindi3/sango | USB / interface adap | kicad5 | 32 | - | 0 | 100 | - | analog, has_emc, has_spice, hierarchical |
 | skot/bitaxe | Well-known hardware  | kicad7 | 254 | 5 | 19 | 94 | 100 | 5_layer, has_emc, has_gerbers, has_pcb |
 | skumlos/bkm-129x-compatible | Miscellaneous KiCad  | kicad5 | 233 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5707,11 +5707,11 @@
 | slomkowski/octoglow | Arduino recreations | mixed | 267 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | smaroukis/usb-sleuth | USB / interface adap | kicad7 | 64 | 3 | 70 | 40 | 100 | 3_layer, has_emc, has_pcb, has_spice |
 | Smartech-git/FTDI-MCU-Programmer | USB / interface adap | kicad6 | 19 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Smartech-git/PowerBank-PCB | Miscellaneous KiCad  | kicad6 | 69 | 4 | 42 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| Smartech-git/PowerBank-PCB | Miscellaneous KiCad  | kicad6 | 69 | 4 | 40 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | snaraender0937n/Kicad-Hardware-Design | Miscellaneous KiCad  | mixed | 12 | 1 | 38 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
 | snaraender0937n/Kicad-Hardware-SMD | Miscellaneous KiCad  | mixed | 22 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | snaraender0937n/Kicad-Hardware-USB | Miscellaneous KiCad  | mixed | 12 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| sneakylizard123-4/Dreamscape-ESC35A | Miscellaneous KiCad  | kicad10 | 274 | 6 | 30 | 40 | 35 | 6_layer, has_emc, has_pcb, has_spice |
+| sneakylizard123-4/Dreamscape-ESC35A | Miscellaneous KiCad  | kicad10 | 274 | 6 | 18 | 40 | 35 | 6_layer, has_emc, has_pcb, has_spice |
 | sneakylizard123-4/STM32H743 | STM32 | kicad10 | 1019 | 6 | 6 | 40 | 99 | 6_layer, digital_interfaces, has_emc, has_pcb |
 | snegovick/kicad_stackup_editor | Miscellaneous KiCad  | mixed | 10 | 4 | 18 | - | 100 | 4_layer, has_emc, has_pcb, hierarchical |
 | snhobbs/kicad-parts-placer | Miscellaneous KiCad  | kicad6 | 21 | - | 14 | - | 0 | has_emc, has_pcb, kicad6, medium |
@@ -5724,13 +5724,13 @@
 | SonOfCheevap/PierogiNixie-PSU | LED / display | mixed | 62 | 4 | 9 | 40 | 96 | 4_layer, has_emc, has_gerbers, has_pcb |
 | sourabhmisal/esp32 | ESP32 | mixed | 40 | 2 | 22 | 40 | 64 | 2_layer, has_emc, has_pcb, has_spice |
 | sourcebox/74hc165-breakout | USB / interface adap | mixed | 183 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| soypat/piaa | RP2040 / Raspberry P | kicad6 | 118 | 2 | 34 | 40 | 92 | 2_layer, has_emc, has_pcb, has_spice |
+| soypat/piaa | RP2040 / Raspberry P | kicad6 | 118 | 2 | 33 | 40 | 92 | 2_layer, has_emc, has_pcb, has_spice |
 | sparkengineering/kicad-action | Miscellaneous KiCad  | mixed | 3 | 2 | 8 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | sparkfun/APDS-9960_RGB_and_Gesture_Sensor | SparkFun boards | mixed | 18 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700 | SparkFun boards | mixed | 25 | 2 | 0 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Audio_Player_Breakout_MY1690X-16S | SparkFun boards | mixed | 42 | 4 | 44 | 40 | 50 | 4_layer, has_emc, has_pcb, has_spice |
 | sparkfun/SparkFun_BlueSMiRF-v2 | SparkFun boards | mixed | 114 | 2 | 45 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
-| sparkfun/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102 | SparkFun boards | mixed | 30 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| sparkfun/SparkFun_Capacitive_Soil_Moisture_Sensor_CY8CMBR3102 | SparkFun boards | mixed | 30 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_CO2_Sensor-STC31 | SparkFun boards | mixed | 31 | 2 | 9 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_DE9_Breakout | SparkFun boards | mixed | 18 | 2 | 18 | - | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | sparkfun/SparkFun_Default_KiCad_Setup | SparkFun boards | mixed | 82 | 3 | 22 | 40 | 65 | 3_layer, has_emc, has_pcb, has_spice |
@@ -5746,9 +5746,9 @@
 | sparkfun/SparkFun_HSTX_PTH_Breakout | SparkFun boards | mixed | 8 | 2 | 4 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | sparkfun/SparkFun_HSTX_to_DVI_Breakout | SparkFun boards | mixed | 22 | 4 | 15 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | sparkfun/SparkFun_Ideal_Diode_Breakout | SparkFun boards | mixed | 23 | 2 | 27 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| sparkfun/SparkFun_Indoor_Air_Quality_Sensor-SCD41-SEN55 | SparkFun boards | mixed | 37 | 2 | 33 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
+| sparkfun/SparkFun_Indoor_Air_Quality_Sensor-SCD41-SEN55 | SparkFun boards | mixed | 37 | 2 | 36 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_IoT_Node_LoRaWAN | SparkFun boards | mixed | 167 | 4 | 32 | 40 | 50 | 4_layer, has_emc, has_gerbers, has_pcb |
-| sparkfun/SparkFun_IoT_RedBoard-RP2350 | SparkFun boards | mixed | 247 | 4 | 25 | 40 | 50 | 4_layer, has_emc, has_gerbers, has_pcb |
+| sparkfun/SparkFun_IoT_RedBoard-RP2350 | SparkFun boards | mixed | 247 | 4 | 21 | 40 | 50 | 4_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_LG290P_Quadband_GNSS_RTK_Breakout | SparkFun boards | mixed | 62 | 4 | 39 | 40 | 50 | 4_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_OpenScale_IoT | SparkFun boards | mixed | 96 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080 | SparkFun boards | mixed | 24 | 2 | 27 | 40 | 33 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5774,7 +5774,7 @@
 | sparkfun/SparkFun_RTK_Facet_mosaic | SparkFun boards | mixed | 289 | 4 | 29 | 40 | 75 | 4_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_RTK_Postcard | SparkFun boards | mixed | 84 | 4 | 40 | 40 | 48 | 4_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Serial_MP3_Player_Shield-MY1690X | SparkFun boards | mixed | 45 | 2 | 32 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
-| sparkfun/SparkFun_SMD_LED_Light_Pipe | SparkFun boards | mixed | 10 | 2 | 15 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
+| sparkfun/SparkFun_SMD_LED_Light_Pipe | SparkFun boards | mixed | 10 | 2 | 24 | - | 100 | 2_layer, has_emc, has_pcb, mixed |
 | sparkfun/SparkFun_Soft_Power_Switch_Mk2 | Power / battery | mixed | 40 | 2 | 48 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Soft_Power_Switch_USB-C | SparkFun boards | mixed | 42 | 2 | 66 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic | SparkFun boards | mixed | 38 | 2 | 15 | 40 | 50 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5790,7 +5790,7 @@
 | SpectralVectors/BlenderMacroBoard | Keyboards | mixed | 32 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SpintroniK/eXaDrums-pcb | Miscellaneous KiCad  | mixed | 46 | 2 | 54 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | splitkb/halcyon | Keyboards | kicad7 | 4 | - | 2 | - | 100 | has_emc, has_pcb, kicad7, small |
-| splitkb/myriad | Keyboards | kicad6 | 39 | 2 | 18 | - | 96 | 2_layer, has_emc, has_pcb, hierarchical |
+| splitkb/myriad | Keyboards | kicad6 | 39 | 2 | 22 | - | 96 | 2_layer, has_emc, has_pcb, hierarchical |
 | splitkb/Zenestra | Retro computing | kicad7 | 10 | - | 14 | - | 100 | has_emc, has_pcb, kicad7, small |
 | Spooky-Manufacturing/8Q | Miscellaneous KiCad  | mixed | 792 | - | 4 | 12 | 0 | digital_interfaces, has_emc, has_pcb, has_spice |
 | sporkus/le_chiffre_keyboard_stm32 | Keyboards | kicad7 | 265 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5803,11 +5803,11 @@
 | SRA-VJTI/sra-board-hardware-design | Networking / radio / | mixed | 167 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | src94/Battry-Management-System | Power / battery | kicad5 | 366 | 2 | 7 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | src94/multiple-output-power-supply | Power / battery | kicad5 | 46 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| srinivasanayaka/Boost-converter | Motor controllers /  | mixed | 13 | 2 | 24 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| srinivasanayaka/Boost-converter | Motor controllers /  | mixed | 13 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | SriramGDev/USB-C-Breakout-PCB | USB / interface adap | mixed | 6 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | sssata/fluxpad | Arduino recreations | mixed | 93 | 4 | 32 | 32 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | sszczep/Cherry-MX-Breakout-Board | Keyboards | mixed | 6 | 1 | 20 | 40 | 100 | 1_layer, has_emc, has_gerbers, has_pcb |
-| stack-chan/stack-chan | Motor controllers /  | kicad7 | 33 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| stack-chan/stack-chan | Motor controllers /  | kicad7 | 33 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stackmagic/atmel-programmer | Arduino recreations | kicad5 | 12 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stahta01/BBB-cape-basic | SBCs / carrier board | kicad6 | 7 | 2 | 10 | 40 | 91 | 2_layer, has_emc, has_pcb, kicad6 |
 | stan23/HM-LC-Bl1-FM-DC | Motor controllers /  | kicad5 | 36 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5825,21 +5825,21 @@
 | stasiselectronics/BatteryBoost | Power / battery | mixed | 44 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stasiselectronics/ESP32MiniDrop | ESP32 | mixed | 29 | 2 | 60 | 80 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stasiselectronics/MicroBBPS | Power / battery | mixed | 21 | 2 | 20 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
-| staticintlucas/goldfish | Keyboards | kicad7 | 26 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| staticintlucas/goldfish | Keyboards | kicad7 | 26 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | steelpuxnastik/PDAFT-controller-with-button-partition-lights | Arduino recreations | kicad6 | 65 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
-| steelpuxnastik/SHINSANWASWITCH | Miscellaneous KiCad  | kicad7 | 9 | 2 | 8 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| steelpuxnastik/SHINSANWASWITCH | Miscellaneous KiCad  | kicad7 | 9 | 2 | 4 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | steewbsd/Sichergo | Keyboards | mixed | 366 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | stefanVanadium/Automatica-UNITBV | Miscellaneous KiCad  | mixed | 81 | - | 2 | 0 | 100 | has_emc, has_pcb, hierarchical, medium |
 | Steffen-W/KiCadFiles | Miscellaneous KiCad  | mixed | 276 | 2 | 2 | 73 | 100 | 2_layer, analog, has_emc, has_pcb |
 | SteffMUC/openDTU_wDisplay2 | Networking / radio / | kicad6 | 4 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stephendade/AP-HAT | RP2040 / Raspberry P | mixed | 166 | 2 | 49 | 97 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stephendpmurphy/embedded-debug | Arduino recreations | mixed | 23 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Steve-Teko/Diplomarbeit-2026 | Miscellaneous KiCad  | kicad10 | 354 | 2 | 15 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Steve-Teko/Diplomarbeit-2026 | Miscellaneous KiCad  | kicad10 | 354 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stffrdhrn/adc_preamp | Synthesizers / audio | kicad5 | 17 | - | 0 | 40 | - | has_spice, kicad5, legacy_schematic, small |
 | stffrdhrn/kicad-spice-demo | Miscellaneous KiCad  | kicad5 | 7 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad5 |
 | stockton-stem/stockton-stem-badge | LED / display | kicad5 | 17 | 2 | 12 | 100 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | stonedDiscord/MegaDrive | Retro computing | mixed | 291 | 2 | 100 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
-| stonedDiscord/nonSNES | Retro computing | mixed | 400 | 2 | 84 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| stonedDiscord/nonSNES | Retro computing | mixed | 400 | 2 | 78 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | stonedDiscord/SNEScart | Retro computing | kicad7 | 6 | 2 | 48 | 40 | 91 | 2_layer, has_emc, has_pcb, kicad7 |
 | stoneil/HuskyA100_Nucleo_Shield | Miscellaneous KiCad  | mixed | 18 | 2 | 9 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | StormTrooper/Commodore-Vic-20 | Retro computing | kicad5 | 144 | - | 0 | 19 | - | has_spice, kicad5, legacy_schematic, medium |
@@ -5849,7 +5849,7 @@
 | strayer/taira-keyboard | Keyboards | mixed | 128 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | strongwong/BL706_UNO | Arduino recreations | mixed | 39 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | StuartF303/vandaemon | Miscellaneous KiCad  | mixed | 238 | 2 | 18 | 90 | 85 | 2_layer, has_emc, has_pcb, has_spice |
-| Stulinaz/STM32F103RB_USB_to_UART_SPI_I2C | STM32 | mixed | 83 | 2 | 63 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
+| Stulinaz/STM32F103RB_USB_to_UART_SPI_I2C | STM32 | mixed | 83 | 2 | 60 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | Stustup/C-Audio-BHOA | Synthesizers / audio | mixed | 187 | 4 | 13 | 40 | 100 | 4_layer, analog, has_emc, has_gerbers |
 | Styann/Anesidora | Keyboards | mixed | 201 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Sudhamsu98/AD4858_Breakout_Board | USB / interface adap | mixed | 359 | 4 | 18 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -5877,7 +5877,7 @@
 | swiftrax/Koalafications | Keyboards | mixed | 186 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | swiftrax/Nodu | Keyboards | mixed | 128 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | switchcraft/kicad-projects | Miscellaneous KiCad  | mixed | 802 | 2 | 22 | 37 | 91 | 2_layer, analog, has_emc, has_gerbers |
-| sww1235/portable-line-mixer | Synthesizers / audio | mixed | 270 | 4 | 21 | 52 | 100 | 4_layer, analog, has_emc, has_pcb |
+| sww1235/portable-line-mixer | Synthesizers / audio | mixed | 270 | 4 | 22 | 52 | 100 | 4_layer, analog, has_emc, has_pcb |
 | synapse-wireless/snap-badge-hardware | Sensor boards / IoT | kicad5 | 225 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | SyntaxColoring/counter-thing | STM32 | mixed | 13 | 2 | 36 | 100 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | Synthesis-ASU-TML/bodyPads | ESP32 | kicad5 | 16 | 2 | 13 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5888,7 +5888,7 @@
 | T3nk4I/Minisumo | Miscellaneous KiCad  | mixed | 246 | 2 | 11 | 44 | 60 | 2_layer, has_emc, has_gerbers, has_pcb |
 | taciturnaxolotl/pxlboard | LED / display | mixed | 81 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | taciturnaxolotl/thyme | Keyboards | mixed | 90 | 2 | 40 | - | 100 | 2_layer, has_emc, has_pcb, keyboard |
-| taltalp/ESP32_nixieclock | ESP32 | kicad5 | 144 | 4 | 14 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| taltalp/ESP32_nixieclock | ESP32 | kicad5 | 144 | 4 | 13 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | tamanishi/Pinky4 | Keyboards | mixed | 72 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, keyboard |
 | Tarsier-Marianz/msp430_jtag | Test equipment / deb | mixed | 25 | 2 | 33 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
 | taskx6004/BeeperBand | LED / display | kicad6 | 112 | 4 | 58 | 40 | 93 | 4_layer, has_emc, has_pcb, has_spice |
@@ -5906,12 +5906,12 @@
 | tebl/C64-Power-Saver | Retro computing | kicad5 | 16 | 2 | 20 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tebl/RC1802-Cosmac-ELF | Retro computing | mixed | 219 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tebl/RC6502-Apple-1-Replica | Retro computing | kicad5 | 692 | 2 | 25 | 34 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
-| tebl/RC6802-Microchicken | Retro computing | kicad5 | 269 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| tebl/RC6802-Microchicken | Retro computing | kicad5 | 269 | 2 | 25 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tebl/RetroShield1802-PCB | Arduino recreations | kicad5 | 28 | 2 | 28 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tebl/VU-Switch | Synthesizers / audio | mixed | 29 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | TechIsSoCool/DIYTubeAmp | Miscellaneous KiCad  | kicad5 | 108 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
-| techn0man1ac/LumiTimeV2 | Arduino recreations | mixed | 60 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| techn0man1ac/SimpleBLDC | Arduino recreations | mixed | 82 | 2 | 40 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
+| techn0man1ac/LumiTimeV2 | Arduino recreations | mixed | 60 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| techn0man1ac/SimpleBLDC | Arduino recreations | mixed | 82 | 2 | 38 | 40 | 98 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Tecnologic/unimoc_jacobi | Miscellaneous KiCad  | kicad10 | 762 | 4 | 3 | 94 | 25 | 4_layer, has_emc, has_gerbers, has_pcb |
 | Tecnun-eRacing/TeR_ECU | Miscellaneous KiCad  | mixed | 349 | 4 | 3 | 43 | 99 | 4_layer, analog, digital_interfaces, has_emc |
 | TeddyDo915K/Nett-Sixty-PCB | Keyboards | mixed | 314 | 2 | 18 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -5919,13 +5919,13 @@
 | TeknoTrek/7805-Voltage-Regulator | Power / battery | mixed | 5 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | TeknoTrek/DIY-AM-FM-Radio-Receiver-with-CXA1019S | Arduino recreations | mixed | 51 | 1 | 38 | 27 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | tengigabytes/MokyaLora | Networking / radio / | mixed | 1001 | 6 | 4 | 94 | 100 | 6_layer, has_emc, has_gerbers, has_pcb |
-| TensorFleet/koyomi-lvds-hat | Miscellaneous KiCad  | mixed | 310 | 4 | 53 | 40 | 36 | 4_layer, has_emc, has_gerbers, has_pcb |
-| terjeio/PCBLaserSchematics | Motor controllers /  | kicad5 | 57 | 1 | 30 | 40 | 99 | 1_layer, has_emc, has_pcb, has_spice |
+| TensorFleet/koyomi-lvds-hat | Miscellaneous KiCad  | mixed | 310 | 4 | 53 | 40 | 78 | 4_layer, has_emc, has_gerbers, has_pcb |
+| terjeio/PCBLaserSchematics | Motor controllers /  | kicad5 | 57 | 1 | 30 | 40 | 99 | 1_layer, analog, has_emc, has_pcb |
 | Tesla-Cooler/tesla-cooler-electrical | Miscellaneous KiCad  | kicad5 | 4 | - | 2 | 0 | 100 | has_emc, has_pcb, has_spice, kicad5 |
 | tessel/protoboard-module | Miscellaneous KiCad  | kicad5 | 42 | 2 | 31 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tessel/reach-wg | Miscellaneous KiCad  | kicad5 | 10 | - | 2 | 0 | 100 | digital_interfaces, has_emc, has_pcb, kicad5 |
 | tessel/t2-hardware | Networking / radio / | kicad5 | 619 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| tetraethylmethane/NIDAR-RescueSwarm | Miscellaneous KiCad  | mixed | 2022 | 8 | 14 | 88 | 89 | 8_layer, has_emc, has_pcb, has_spice |
+| tetraethylmethane/NIDAR-RescueSwarm | Miscellaneous KiCad  | mixed | 2022 | 8 | 13 | 88 | 89 | 8_layer, has_emc, has_pcb, has_spice |
 | TG9541/nrf24stm8l | STM32 | mixed | 11 | 2 | 13 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | TG9541/rs485-ch340e | USB / interface adap | mixed | 17 | 2 | 38 | 40 | 93 | 2_layer, has_emc, has_pcb, has_spice |
 | TG9541/stm8s001rs485 | USB / interface adap | mixed | 21 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5936,7 +5936,7 @@
 | theBrutzler/IndiaNavi_PCB | Sensor boards / IoT | kicad6 | 102 | 4 | 46 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | thedeveco/devOSH | Miscellaneous KiCad  | mixed | 79 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | TheGreenAutomation/Huertomato_MainHW | Miscellaneous KiCad  | kicad5 | 23 | - | 0 | 20 | - | kicad5, legacy_schematic, medium |
-| TheJoboReal/self_watering_pot | Miscellaneous KiCad  | kicad10 | 68 | 2 | 30 | 40 | 67 | 2_layer, has_emc, has_gerbers, has_pcb |
+| TheJoboReal/self_watering_pot | Miscellaneous KiCad  | kicad10 | 68 | 2 | 38 | 40 | 87 | 2_layer, has_emc, has_gerbers, has_pcb |
 | themainframe/5g-m2-usb3-interface-pcb | USB / interface adap | mixed | 55 | 4 | 63 | 100 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | theMessiestProgrammerThatsEverLived/keyboard | Keyboards | kicad10 | 114 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | theopensourcerer/esp8266-external-temp-sensor | ESP32 | kicad5 | 14 | 2 | 24 | 40 | 91 | 2_layer, has_emc, has_pcb, has_spice |
@@ -5945,7 +5945,7 @@
 | thermitebegiants/CH32V_macropad | General collections | mixed | 75 | - | 1 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | thermseekr/eumesmo-io-24v16ch | ESP32 | mixed | 2844 | 4 | 13 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | thesh4dows/kraky-v2 | Miscellaneous KiCad  | kicad10 | 254 | 2 | 1 | 46 | 98 | 2_layer, has_emc, has_pcb, has_spice |
-| thestumbler/vectorscope-kicad | Keyboards | kicad7 | 76 | 2 | 24 | 40 | 33 | 2_layer, analog, has_emc, has_pcb |
+| thestumbler/vectorscope-kicad | Keyboards | kicad7 | 76 | 2 | 21 | 40 | 33 | 2_layer, analog, has_emc, has_pcb |
 | thgerner/kicadtohal | Motor controllers /  | kicad7 | 16 | - | 0 | - | - | kicad7, small |
 | thingler/esp32-pico-module | ESP32 | mixed | 9 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | thingler/esp32-programmer | ESP32 | mixed | 23 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5955,10 +5955,10 @@
 | thpoll83/PolyKybd | Keyboards | mixed | 2427 | 4 | 19 | 74 | 61 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | ThroatyMumbo/GameConsoleV2 | Miscellaneous KiCad  | kicad10 | 85 | 4 | 25 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
 | ThunderFly-aerospace/TFRPM01 | Networking / radio / | kicad7 | 28 | 2 | 9 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| ThyFriendlyFox/via | Miscellaneous KiCad  | mixed | 1263 | 10 | 36 | 40 | 99 | 10_layer, digital_interfaces, has_emc, has_pcb |
+| ThyFriendlyFox/via | Miscellaneous KiCad  | mixed | 1263 | 10 | 36 | 40 | 99 | 10_layer, analog, digital_interfaces, has_emc |
 | tiacsys/ecad-coffeecaller | Sensor boards / IoT | mixed | 130 | 2 | 29 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
 | Ticotac/Segula_PCB_Kicad_TR | Miscellaneous KiCad  | mixed | 430 | 4 | 7 | 52 | 100 | 4_layer, has_emc, has_pcb, has_spice |
-| timbitss/esp32-smartwatch-pcb | ESP32 | mixed | 53 | 4 | 26 | 48 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| timbitss/esp32-smartwatch-pcb | ESP32 | mixed | 53 | 4 | 22 | 48 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | timkoval/madEEG | STM32 | mixed | 213 | 2 | 10 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | TingliangZhang/STM32G031K8T6PCB | STM32 | mixed | 27 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | tinysoul/matrix_v3s-hardware | Sensor boards / IoT | mixed | 239 | 2 | 94 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -5979,7 +5979,7 @@
 | tmct-web/retro-clock_tmct | Retro computing | mixed | 552 | 2 | 14 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tmk/alps64 | Miscellaneous KiCad  | mixed | 316 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | tmk/alps64_plate | Keyboards | mixed | 173 | 2 | 4 | - | 0 | 2_layer, has_emc, has_pcb, hierarchical |
-| tmk/HHKB_controller | Power / battery | mixed | 152 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| tmk/HHKB_controller | Power / battery | mixed | 152 | 2 | 31 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | tmk/keyboard_converter | Keyboards | kicad5 | 57 | 2 | 46 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | tmssngr/arduino-eeprommer | Arduino recreations | mixed | 23 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tmtrcreations/Pi-Compute-3-Lite-BLANK | Miscellaneous KiCad  | mixed | 66 | - | 16 | 40 | 83 | has_emc, has_pcb, has_spice, hierarchical |
@@ -6002,12 +6002,12 @@
 | TomWilkinson/PCB | Miscellaneous KiCad  | mixed | 5 | 2 | 21 | 70 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | toniebox-reverse-engineering/toniebox-pcb | Sensor boards / IoT | kicad7 | 146 | - | 32 | 49 | 95 | has_emc, has_pcb, has_spice, kicad7 |
 | tonilekic/2dof-tilt-platform-ecad | Motor controllers /  | mixed | 14 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| tops4u/Ram-Tester | Retro computing | mixed | 120 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| tor1kk/bms-buck-boost | Power / battery | kicad7 | 38 | 2 | 18 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
+| tops4u/Ram-Tester | Retro computing | mixed | 120 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| tor1kk/bms-buck-boost | Power / battery | kicad7 | 38 | 2 | 21 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | tor1kk/rockmd | STM32 | mixed | 82 | 4 | 33 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | tor1kk/TS_Tracker | STM32 | mixed | 132 | 4 | 15 | 40 | 99 | 4_layer, has_emc, has_gerbers, has_pcb |
 | toripoyo/RasPiPico2Effector_Board | RP2040 / Raspberry P | mixed | 64 | 2 | 42 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
-| torvalds/1590A | General collections | mixed | 388 | 4 | 15 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| torvalds/1590A | General collections | mixed | 388 | 4 | 16 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | Tosainu/gnss-7-seg-clock | RP2040 / Raspberry P | kicad10 | 90 | 2 | 90 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | tpecar/nl2sch | General collections | kicad6 | 597 | - | 0 | 42 | - | digital_interfaces, has_emc, has_spice, hierarchical |
 | tperale/cheddar | ESP32 | mixed | 30 | 2 | 36 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -6040,7 +6040,7 @@
 | TU-Darmstadt-APQ/SFH203_photodetector | Sensor boards / IoT | kicad7 | 19 | 3 | 18 | 40 | 100 | 3_layer, analog, has_emc, has_pcb |
 | TU-Darmstadt-APQ/Voltage_reference | Miscellaneous KiCad  | mixed | 39 | 2 | 16 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | tuankoko567/KeyBoard-Board | Keyboards | mixed | 248 | 4 | 15 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_pcb |
-| tubbytwins/bumwings-kbd | General collections | kicad6 | 1089 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| tubbytwins/bumwings-kbd | General collections | kicad6 | 1089 | 2 | 43 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | TuDo-Makerspace/KiCAD-MIDI-Templates | Synthesizers / audio | kicad6 | 17 | - | 2 | 13 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | tuengominh/esp32-dragon | Arduino recreations | mixed | 77 | 1 | 30 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | Turbosavski/balthazarPSU | Synthesizers / audio | mixed | 88 | 2 | 68 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
@@ -6049,14 +6049,14 @@
 | tux2603/watch | Smartwatches / weara | kicad6 | 27 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | TweetyDaBird/DaNumPad | Arduino recreations | mixed | 548 | 2 | 18 | 92 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | TweetyDaBird/Little-Big-Scroll | Arduino recreations | mixed | 300 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| TweetyDaBird/UnOrthoDox | Keyboards | kicad7 | 164 | 2 | 23 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
+| TweetyDaBird/UnOrthoDox | Keyboards | kicad7 | 164 | 2 | 24 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | TwentyTwoHW/portal-hardware | LED / display | kicad7 | 49 | 4 | 27 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | twinturbo/KOSMOPSU | Power / battery | mixed | 27 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Twisted-Fields/acorn-robot-electronics | Motor controllers /  | mixed | 1385 | 4 | 66 | 64 | 91 | 4_layer, digital_interfaces, has_emc, has_gerbers |
-| Twisted-Fields/rp2040-motor-controller | RP2040 / Raspberry P | mixed | 562 | 4 | 44 | 44 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| Twisted-Fields/rp2040-motor-controller | RP2040 / Raspberry P | mixed | 562 | 4 | 45 | 44 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | tylercrumpton/magic-8-badge | LED / display | kicad7 | 78 | 2 | 60 | 40 | 99 | 2_layer, digital_interfaces, has_emc, has_pcb |
 | tylercrumpton/snappi-zero | RP2040 / Raspberry P | kicad5 | 10 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad5 |
-| tzarc/keyboards | Keyboards | mixed | 956 | 4 | 41 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
+| tzarc/keyboards | Keyboards | mixed | 956 | 4 | 42 | 40 | 100 | 4_layer, analog, digital_interfaces, has_emc |
 | tzhen1/Kicad-FSAE | Miscellaneous KiCad  | mixed | 158 | 2 | 19 | 40 | 91 | 2_layer, has_emc, has_gerbers, has_pcb |
 | UAH-IREC/Avionics-Hardware | Sensor boards / IoT | mixed | 616 | 2 | 24 | 38 | 81 | 2_layer, has_emc, has_gerbers, has_pcb |
 | uchan-nos/kicad-diff-visualizer | Miscellaneous KiCad  | mixed | 18 | 2 | 1 | 0 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -6065,23 +6065,23 @@
 | UEPro/APC | Synthesizers / audio | kicad5 | 24 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | UEPro/EMLD | Synthesizers / audio | kicad5 | 37 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | UncleRus/quorum-reborn | Retro computing | mixed | 2553 | - | 0 | 0 | - | has_spice, hierarchical, keyboard, mixed |
-| Unicamp-Odhin/colubris | Networking / radio / | mixed | 41 | 2 | 63 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Unicamp-Odhin/colubris | Networking / radio / | mixed | 41 | 2 | 60 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Unicamp-Odhin/PatchLogic | RISC-V / FPGA | mixed | 376 | - | 4 | 40 | 100 | digital_interfaces, has_emc, has_pcb, has_spice |
 | Unnati2310/PCB_schematic_KiCad | Miscellaneous KiCad  | kicad7 | 104 | - | 2 | 32 | 100 | has_emc, has_pcb, has_spice, kicad7 |
 | UnsignedArduino/Chessboard-Hardware | Miscellaneous KiCad  | mixed | 110 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| UnsignedArduino/ESP32-7in-EPaper-Weather-Station-Hardware | ESP32 | kicad7 | 6 | - | 2 | 50 | 100 | has_emc, has_pcb, kicad7, small |
-| UnsignedArduino/ESP32-Camera-PCB | ESP32 | kicad6 | 17 | 2 | 22 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| UnsignedArduino/ESP32-7in-EPaper-Weather-Station-Hardware | ESP32 | kicad7 | 6 | - | 2 | 50 | 100 | has_emc, has_pcb, has_spice, kicad7 |
+| UnsignedArduino/ESP32-Camera-PCB | ESP32 | kicad6 | 17 | 2 | 26 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | UnsignedArduino/Nano-3x3-LED-Cube-Schematic | Arduino recreations | kicad6 | 37 | - | 0 | 40 | - | kicad6, medium |
 | UnsignedArduino/Stock-Ticker-Hardware | Miscellaneous KiCad  | mixed | 19 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | upb-lea/KiClearance | Miscellaneous KiCad  | mixed | 12 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | upb-lea/LCB-CCB-01_LEA_Control_Board | Synthesizers / audio | mixed | 522 | 8 | 5 | 100 | 100 | 8_layer, has_emc, has_pcb, has_spice |
-| urish/ctf-shittyaddon | Arduino recreations | mixed | 5 | 2 | 20 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
+| urish/ctf-shittyaddon | Arduino recreations | mixed | 5 | 2 | 16 | 40 | 100 | 2_layer, has_emc, has_pcb, mixed |
 | urish/panda | Miscellaneous KiCad  | kicad5 | 10 | 1 | 32 | 40 | 100 | 1_layer, has_emc, has_pcb, has_spice |
 | usern4mehere9/LVPSU | Miscellaneous KiCad  | mixed | 708 | 4 | 10 | 81 | 92 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | usfsoar/irec-avionics-payload-pcb | CubeSat / aerospace | mixed | 47 | 2 | 68 | 40 | 98 | 2_layer, has_emc, has_pcb, has_spice |
 | usini/espMessenger | Arduino recreations | mixed | 4 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | usini/s1nT | Arduino recreations | mixed | 22 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| usr-bin-null/null_keyboard-hardware | Keyboards | kicad5 | 506 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| usr-bin-null/null_keyboard-hardware | Keyboards | kicad5 | 506 | 2 | 10 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | utydfd/BikeNav | ESP32 | mixed | 34 | 2 | 74 | 40 | 98 | 2_layer, has_emc, has_pcb, medium |
 | UWST-Robotics/VEXBridge-PCB | USB / interface adap | mixed | 28 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | UWST-Robotics/VEXBridge-PCB@3d7789b | USB / interface adap | kicad10 | 86 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -6102,17 +6102,17 @@
 | Venky474/STM32_RF_Demo_PCB | STM32 | mixed | 48 | 4 | 6 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | versioduo/control | Miscellaneous KiCad  | mixed | 98 | 4 | 10 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | versusentropy/clockdiv | Synthesizers / audio | mixed | 154 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| victorstoica114/ESP32-C3_Radio | ESP32 | kicad10 | 355 | 2 | 3 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
-| vindognz/project-luminescence | Miscellaneous KiCad  | kicad10 | 16 | 2 | 33 | 40 | 36 | 2_layer, has_emc, has_gerbers, has_pcb |
+| victorstoica114/ESP32-C3_Radio | ESP32 | kicad10 | 355 | 2 | 4 | 40 | 99 | 2_layer, has_emc, has_pcb, has_spice |
+| vindognz/project-luminescence | Miscellaneous KiCad  | kicad10 | 16 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | VinnyCordeiro/BT_DC_motor_board | Motor controllers /  | mixed | 39 | 4 | 36 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | VinnyCordeiro/BT_DC_motor_board@b8736f8 | Motor controllers /  | kicad10 | 38 | 4 | 36 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | vinthewrench/GardenIrrigation | RP2040 / Raspberry P | mixed | 62 | 2 | 38 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | vishnumaiea/KiExport | Miscellaneous KiCad  | kicad9 | 57 | 2 | 69 | 100 | 100 | 2_layer, digital_interfaces, has_emc, has_gerbers |
 | vitaliy-bobrov/dc-jack-module | Miscellaneous KiCad  | mixed | 7 | 2 | 36 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
-| vitaliy-bobrov/distortion | Miscellaneous KiCad  | mixed | 84 | 2 | 26 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| vitaliy-bobrov/distortion | Miscellaneous KiCad  | mixed | 84 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
 | vitaliy-bobrov/simble-overdrive | Miscellaneous KiCad  | mixed | 51 | 2 | 32 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | vke/nrf52840_dimmer_rgbw | Networking / radio / | mixed | 36 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| vlad-ivanov-name/microphone | Synthesizers / audio | kicad5 | 37 | 2 | 34 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| vlad-ivanov-name/microphone | Synthesizers / audio | kicad5 | 37 | 2 | 34 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | vlad-ivanov-name/mini-whip | Networking / radio / | kicad5 | 26 | 2 | 35 | - | 78 | 2_layer, has_emc, has_pcb, has_spice |
 | vmarzlin/ValTronix-VTM0001-EnergyMonitor | Arduino recreations | mixed | 229 | 2 | 24 | 40 | 92 | 2_layer, has_emc, has_gerbers, has_pcb |
 | VoronDesign/Voron-Hardware | Well-known hardware  | mixed | 1173 | 4 | 22 | 44 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
@@ -6123,7 +6123,7 @@
 | Vyom88/Mechanical-Keyboard-PCBs | Keyboards | kicad6 | 343 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | w4b-zero/ESP32_mini_8Port_WLED | ESP32 | mixed | 25 | 2 | 33 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | wafer-space/chip-on-board-wire-bonded-pcbs | Miscellaneous KiCad  | mixed | 121 | 4 | 22 | 40 | 57 | 4_layer, has_emc, has_pcb, has_spice |
-| waffle87/pseusplit | Keyboards | mixed | 146 | 2 | 46 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| waffle87/pseusplit | Keyboards | mixed | 146 | 2 | 44 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | wal99d/NEOM_0 | Miscellaneous KiCad  | kicad5 | 74 | 4 | 12 | 46 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
 | WalkEEG/WalkEEG | Miscellaneous KiCad  | kicad10 | 206 | 2 | 12 | 40 | 45 | 2_layer, has_emc, has_pcb, has_spice |
 | wanesty/keeb-x3 | Keyboards | kicad7 | 263 | 2 | 33 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
@@ -6131,19 +6131,19 @@
 | WannaBAcoder/ArenaTimer | Miscellaneous KiCad  | mixed | 471 | 2 | 14 | 45 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | WardBenjamin/QMix | Synthesizers / audio | mixed | 114 | 2 | 26 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | wasv/wz80 | RISC-V / FPGA | kicad5 | 43 | - | 27 | 40 | 8 | has_emc, has_pcb, has_spice, hierarchical |
-| waterloo-rocketry/daq | ADC / DAC / measurem | mixed | 396 | 4 | 15 | 36 | 100 | 4_layer, analog, has_emc, has_gerbers |
-| wavenumber-eng/kicad_monkey | Miscellaneous KiCad  | mixed | 3720 | 10 | 8 | 98 | 100 | 10_layer, analog, digital_interfaces, has_emc |
+| waterloo-rocketry/daq | ADC / DAC / measurem | mixed | 396 | 4 | 15 | 36 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| wavenumber-eng/kicad_monkey | Miscellaneous KiCad  | mixed | 3720 | 10 | 7 | 98 | 100 | 10_layer, analog, digital_interfaces, has_emc |
 | wayri/kicad-webview | Miscellaneous KiCad  | mixed | 204 | 2 | 11 | 18 | 81 | 2_layer, analog, has_emc, has_gerbers |
 | wb1016/NRFBlueSlime-Tracker-HW | Networking / radio / | mixed | 70 | - | 93 | 33 | 49 | has_emc, has_pcb, has_spice, medium |
 | webbbn/KiCad_Schematics | Sensor boards / IoT | mixed | 152 | 4 | 24 | 49 | 89 | 4_layer, has_emc, has_pcb, has_spice |
 | weirdgyn/Driverino | Arduino recreations | mixed | 146 | 2 | 20 | 100 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | weirdgyn/Driverino-Shield | Arduino recreations | mixed | 56 | 2 | 39 | 100 | 94 | 2_layer, has_emc, has_gerbers, has_pcb |
 | werediver/current-dr-amp | ADC / DAC / measurem | mixed | 237 | 2 | 22 | 40 | 99 | 2_layer, analog, has_emc, has_pcb |
-| westfoxtrot/cyclops_pcb | Keyboards | mixed | 152 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| westfoxtrot/cyclops_pcb | Keyboards | mixed | 152 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | westfoxtrot/cypher_pcb | Keyboards | kicad6 | 614 | 2 | 16 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | westfoxtrot/rose_pcb | LED / display | kicad5 | 116 | 2 | 42 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Westly-Bouchard/AS5047P-Board | Motor controllers /  | mixed | 15 | 2 | 18 | 40 | 78 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Wet-Lettuce-Robocup/robot_pcb | Power / battery | mixed | 487 | 4 | 10 | 50 | 100 | 4_layer, has_emc, has_pcb, has_spice |
+| Wet-Lettuce-Robocup/robot_pcb | Power / battery | mixed | 487 | 4 | 11 | 50 | 100 | 4_layer, has_emc, has_pcb, has_spice |
 | whatnick/din_power_atm90e26 | Power / battery | mixed | 124 | 2 | 49 | 94 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | whatnick/IotaWatt_Kicad | Sensor boards / IoT | kicad5 | 102 | - | 14 | 40 | 100 | has_emc, has_pcb, kicad5, legacy_schematic |
 | whatnick/Tph_Synth_Featherwing | Synthesizers / audio | kicad10 | 111 | 2 | 9 | 100 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -6163,15 +6163,15 @@
 | windsorschmidt/reflow | Miscellaneous KiCad  | mixed | 98 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | windsorschmidt/rpi-rgbs | RP2040 / Raspberry P | mixed | 95 | 2 | 15 | 27 | 100 | 2_layer, analog, has_emc, has_pcb |
 | windsorschmidt/vga-csync-xnor | Miscellaneous KiCad  | mixed | 16 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| wingel/simulation | Miscellaneous KiCad  | kicad5 | 10 | - | 2 | 40 | 100 | has_emc, has_pcb, has_spice, kicad5 |
+| wingel/simulation | Miscellaneous KiCad  | kicad5 | 10 | - | 2 | 40 | 100 | analog, has_emc, has_pcb, has_spice |
 | WingTechCorner/WTC_PROJECT-LED_PANEL | LED / display | mixed | 102 | 2 | 30 | - | 98 | 2_layer, has_emc, has_pcb, medium |
 | WingTechCorner/WTC_PROJECT-XMAS-USB-ORNAMENT | STM32 | mixed | 70 | 2 | 57 | 40 | 98 | 2_layer, has_emc, has_pcb, medium |
 | winneymj/kicad-mem_disp_adaptor | Miscellaneous KiCad  | kicad5 | 9 | 2 | 46 | 70 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | wittelw/doggie-doorbell | ESP32 | kicad5 | 10 | - | 2 | 20 | 100 | has_emc, has_pcb, hierarchical, kicad5 |
 | WizardTim/AR0001-R1 | USB / interface adap | kicad5 | 3 | 2 | 0 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | WizardTim/AR0004-R1 | LED / display | mixed | 54 | 2 | 64 | 40 | 90 | 2_layer, has_emc, has_gerbers, has_pcb |
-| wlhlm/fc980c-controller | Miscellaneous KiCad  | kicad6 | 104 | 2 | 38 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| wntrblm/Big_Honking_Button | Synthesizers / audio | mixed | 51 | 2 | 90 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| wlhlm/fc980c-controller | Miscellaneous KiCad  | kicad6 | 104 | 2 | 34 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
+| wntrblm/Big_Honking_Button | Synthesizers / audio | mixed | 51 | 2 | 90 | 100 | 100 | 2_layer, analog, has_emc, has_pcb |
 | wntrblm/Castor_and_Pollux | Synthesizers / audio | mixed | 428 | 4 | 21 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
 | wntrblm/Helium | Synthesizers / audio | mixed | 186 | 2 | 19 | 80 | 100 | 2_layer, analog, has_emc, has_pcb |
 | wntrblm/Hostess_FeatherWing | Synthesizers / audio | mixed | 28 | 2 | 66 | 100 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -6183,12 +6183,12 @@
 | wntrblm/Speak_to_Me | Synthesizers / audio | mixed | 118 | 4 | 10 | 100 | 100 | 4_layer, analog, has_emc, has_pcb |
 | wodowiesel/SW-Meter | Sensor boards / IoT | kicad6 | 16 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Wojtekb30/Jeden-board | Miscellaneous KiCad  | mixed | 29 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| wokwi/splendida | LED / display | mixed | 1026 | 2 | 5 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| wokwi/splendida | LED / display | mixed | 1026 | 2 | 4 | - | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | wolfwood/handwire-helper | Keyboards | kicad6 | 36 | 2 | 26 | - | 100 | 2_layer, has_emc, has_pcb, kicad6 |
 | WoolseyWorkshop/Article-Performing-A-Circuit-Simulation-In-KiCad | Miscellaneous KiCad  | kicad7 | 6 | - | 2 | - | 100 | has_emc, has_pcb, has_spice, kicad7 |
 | Wout-M/QMK-ADB-to-USB | Keyboards | mixed | 7 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | WRansohoff/KiCAD_STM32_Example | STM32 | kicad5 | 21 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| Wren6991/RISCBoy | Power / battery | mixed | 359 | 4 | 20 | 39 | 97 | 4_layer, digital_interfaces, has_emc, has_gerbers |
+| Wren6991/RISCBoy | Power / battery | mixed | 359 | 4 | 22 | 39 | 97 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | wuard/Wuard-core-v1-pcb | RP2040 / Raspberry P | mixed | 45 | 2 | 48 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | wujique/KicadSchModule | Miscellaneous KiCad  | kicad5 | 100 | - | 0 | 40 | 100 | has_emc, has_pcb, has_spice, hierarchical |
 | WunschUnreif/WU-MSNS6101HT | Miscellaneous KiCad  | mixed | 40 | 2 | 10 | 30 | 100 | 2_layer, has_emc, has_pcb, has_spice |
@@ -6208,7 +6208,7 @@
 | YC-Lam/IP5328P-powerbank_design | Miscellaneous KiCad  | kicad6 | 47 | 2 | 57 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | yingchaotw/STLinkV3_Adapter | Test equipment / deb | kicad6 | 10 | 2 | 72 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ymkn/YM60JIS | Keyboards | mixed | 165 | 2 | 39 | 40 | 100 | 2_layer, digital_interfaces, has_emc, has_pcb |
-| Yodahl/Robot_trace_V1 | Miscellaneous KiCad  | kicad10 | 286 | 4 | 12 | 52 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| Yodahl/Robot_trace_V1 | Miscellaneous KiCad  | kicad10 | 286 | 4 | 11 | 52 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | yoonjustin/WinchesterPCB | Miscellaneous KiCad  | mixed | 89 | 2 | 45 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | yottatsa/h83664read | Miscellaneous KiCad  | kicad7 | 19 | 2 | 39 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ytmytm/c128-bytewide-color-ram-1571cr-expansion | Retro computing | kicad6 | 7 | 2 | 40 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
@@ -6222,13 +6222,13 @@
 | yukaitung/lgdxrobot2-design | Motor controllers /  | mixed | 24 | 2 | 50 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | yunus-kunduz/ESP8266-IMU-Node | ESP32 | mixed | 24 | 2 | 18 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | Zachary-Pearce/Moirai | CubeSat / aerospace | mixed | 40 | - | 32 | 40 | 6 | has_emc, has_pcb, has_spice, medium |
-| Zachnad0/KICAD-Intelliwatch-Mk-II | Keyboards | mixed | 75 | 4 | 92 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
-| zachrjt/digital-voltages-ps | Power / battery | kicad6 | 99 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| Zachnad0/KICAD-Intelliwatch-Mk-II | Keyboards | mixed | 75 | 4 | 88 | 40 | 100 | 4_layer, has_emc, has_gerbers, has_pcb |
+| zachrjt/digital-voltages-ps | Power / battery | kicad6 | 99 | 2 | 59 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | zaoyun/ICL8038_VF | Miscellaneous KiCad  | mixed | 28 | 2 | 21 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| zaoyun/usb2-hub- | Miscellaneous KiCad  | kicad6 | 45 | 2 | 56 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| zaoyun/WB23-PulseMeasure_V1.0 | Miscellaneous KiCad  | kicad6 | 75 | 2 | 44 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
+| zaoyun/usb2-hub- | Miscellaneous KiCad  | kicad6 | 45 | 2 | 52 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| zaoyun/WB23-PulseMeasure_V1.0 | Miscellaneous KiCad  | kicad6 | 75 | 2 | 42 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | Zektopic/ESP32S3-DEVKIT-MINI | ESP32 | kicad7 | 45 | 2 | 42 | 40 | 88 | 2_layer, has_emc, has_gerbers, has_pcb |
-| Zektopic/ESP32S3-mini-DATALOGGER | ESP32 | mixed | 786 | - | 11 | 35 | 37 | has_emc, has_pcb, has_spice, hierarchical |
+| Zektopic/ESP32S3-mini-DATALOGGER | ESP32 | mixed | 786 | - | 10 | 35 | 37 | has_emc, has_pcb, has_spice, hierarchical |
 | Zektopic/universal-zigbee-sensor-kicad | ESP32 | mixed | 46 | 2 | 10 | 40 | 100 | 2_layer, has_emc, has_pcb, hierarchical |
 | ZeniteSolar/MCS19 | Arduino recreations | mixed | 406 | 2 | 6 | 40 | 67 | 2_layer, analog, has_emc, has_pcb |
 | ZeniteSolar/MSWI19 | Miscellaneous KiCad  | mixed | 428 | 2 | 9 | 40 | 100 | 2_layer, analog, has_emc, has_gerbers |
@@ -6236,7 +6236,7 @@
 | ZeniteSolar/ZCS18 | Arduino recreations | mixed | 222 | 2 | 5 | 40 | 99 | 2_layer, analog, has_emc, has_gerbers |
 | zephris/project_A | Miscellaneous KiCad  | mixed | 438 | 4 | 11 | 78 | 98 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | ZeroPhone/BreakoutPCBMockups | Power / battery | kicad5 | 12 | - | 22 | 40 | 0 | has_emc, has_pcb, kicad5, legacy_schematic |
-| zeus86/hexagon-dna-pcb | Miscellaneous KiCad  | mixed | 21 | 2 | 21 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
+| zeus86/hexagon-dna-pcb | Miscellaneous KiCad  | mixed | 21 | 2 | 18 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | ZGQ-inc/3.98-epd | Miscellaneous KiCad  | mixed | 270 | 4 | 93 | 40 | 100 | 4_layer, digital_interfaces, has_emc, has_gerbers |
 | zhbi98/kicad-libs | ADC / DAC / measurem | mixed | 43 | 2 | 27 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | zhiayang/mikoto | Keyboards | mixed | 115 | 4 | 56 | 40 | 100 | 4_layer, has_emc, has_pcb, has_spice |
@@ -6252,16 +6252,16 @@
 | zner0L/ESP32_Thermostat | ESP32 | mixed | 14 | 2 | 26 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | znhocn/xiaomi2ali-smart-plug-wifi-module | Networking / radio / | mixed | 7 | 2 | 12 | - | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | Zoestra/Rotonometron | LED / display | mixed | 785 | 4 | 30 | 40 | 71 | 4_layer, has_emc, has_gerbers, has_pcb |
-| ZoidTechnology/PCIce | Miscellaneous KiCad  | kicad6 | 19 | 2 | 27 | 40 | 100 | 2_layer, has_emc, has_pcb, kicad6 |
+| ZoidTechnology/PCIce | Miscellaneous KiCad  | kicad6 | 19 | 2 | 30 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | zosko/NoahESC | Motor controllers /  | mixed | 50 | 2 | 48 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| zosko/NoahFC | Arduino recreations | mixed | 45 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
-| zosko/NoahFC@658c098 | Arduino recreations | kicad10 | 46 | 2 | 54 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| zosko/NoahFC | Arduino recreations | mixed | 45 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
+| zosko/NoahFC@658c098 | Arduino recreations | kicad10 | 46 | 2 | 51 | 40 | 100 | 2_layer, has_emc, has_pcb, has_spice |
 | ZSWatch/Watch-DevKit-HW | Sensor boards / IoT | mixed | 387 | 4 | 9 | 100 | 97 | 4_layer, has_emc, has_gerbers, has_pcb |
 | ZSWatch/Watch-DevKit-HW@bede75a | Sensor boards / IoT | kicad10 | 387 | 4 | 9 | 100 | 97 | 4_layer, has_emc, has_pcb, has_spice |
-| ZT-715/avr-asm-weighing-scale | Arduino recreations | mixed | 67 | 2 | 29 | 40 | 89 | 2_layer, analog, has_emc, has_pcb |
+| ZT-715/avr-asm-weighing-scale | Arduino recreations | mixed | 67 | 2 | 28 | 40 | 89 | 2_layer, analog, has_emc, has_pcb |
 | zukaitis/midi-grid | STM32 | mixed | 646 | 2 | 13 | 40 | 99 | 2_layer, has_emc, has_gerbers, has_pcb |
 | zutroy97/jukebox5 | Miscellaneous KiCad  | kicad10 | 140 | 2 | 23 | 40 | 97 | 2_layer, has_emc, has_pcb, has_spice |
-| zwilson14/STM32F4---Schematic-Capture-and-PCB-Layout | STM32 | mixed | 50 | 4 | 36 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
+| zwilson14/STM32F4---Schematic-Capture-and-PCB-Layout | STM32 | mixed | 50 | 4 | 33 | 40 | 99 | 4_layer, has_emc, has_pcb, has_spice |
 | zxinfo-diy-electronics/zx-interface-2-rom | Retro computing | mixed | 8 | 2 | 12 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |
 | zxinfo-diy-electronics/zx-specdrum-re-created | Retro computing | mixed | 29 | 2 | 38 | 40 | 100 | 2_layer, analog, has_emc, has_pcb |
 | zxinfo-diy-electronics/zx-spectrum-amplifier | Synthesizers / audio | mixed | 18 | 2 | 38 | 40 | 100 | 2_layer, has_emc, has_gerbers, has_pcb |

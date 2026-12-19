@@ -53,7 +53,7 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "5 audit_esd_protection detected",
+      "description": "4 audit_esd_protection detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_esd_protection",
@@ -81,7 +81,7 @@
         "op": "count_matches",
         "field": "coverage",
         "pattern": "^(full|partial|none)$",
-        "value": 5
+        "value": 4
       }
     },
     {
@@ -93,7 +93,7 @@
         "op": "count_matches",
         "field": "risk_level",
         "pattern": "^(high_risk|medium_risk|low_risk)$",
-        "value": 5
+        "value": 4
       }
     },
     {
@@ -163,6 +163,27 @@
     },
     {
       "id": "SEED-00000016",
+      "description": "1 detect_rc_filters detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000017",
+      "description": "All detect_rc_filters have non-zero cutoff_hz",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "not_contains_match",
+        "field": "cutoff_hz",
+        "pattern": "^(0(\\.0+)?|None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000018",
       "description": "1 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
@@ -172,7 +193,7 @@
       }
     },
     {
-      "id": "SEED-00000017",
+      "id": "SEED-00000019",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -183,21 +204,21 @@
       }
     },
     {
-      "id": "SEED-00000018",
-      "description": "Has 8 connector(s)",
+      "id": "SEED-00000020",
+      "description": "Has 7 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
         "op": "min_count",
-        "value": 6
+        "value": 5
       }
     },
     {
-      "id": "SEED-00000019",
-      "description": "Has 5 resistor(s)",
+      "id": "SEED-00000021",
+      "description": "Has 6 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
         "op": "min_count",
-        "value": 3
+        "value": 4
       }
     }
   ]

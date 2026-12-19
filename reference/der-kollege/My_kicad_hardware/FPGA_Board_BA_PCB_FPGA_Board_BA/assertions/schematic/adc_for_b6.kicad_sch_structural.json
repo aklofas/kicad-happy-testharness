@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -72,22 +72,75 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 5 detect_design_observations",
+      "description": "Exactly 3 detect_decoupling",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_design_observations",
+        "detector_filter": "detect_decoupling",
         "op": "equals",
-        "value": 5
+        "value": 3
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 3 validate_voltage_levels",
+      "description": "Exactly 4 detect_design_observations",
       "check": {
         "path": "findings",
-        "detector_filter": "validate_voltage_levels",
+        "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 3
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "Exactly 4 detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "equals",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "R129 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R129$"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "R130 in detect_rc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "contains_match",
+        "field": "resistor.ref",
+        "pattern": "^R130$"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "Exactly 1 detect_voltage_dividers",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "R134 in detect_voltage_dividers",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "contains_match",
+        "field": "r_top.ref",
+        "pattern": "^R134$"
       }
     }
   ]

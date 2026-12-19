@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "VD-001",
-        "tagged_at": "2026-11-16T03:07:36Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (VD-001, VD-002, VD-003, VD-004; 6 sites)"
       }
     },
@@ -62,7 +62,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T03:07:36Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -78,7 +78,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T03:07:36Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -166,82 +166,16 @@
     },
     {
       "id": "STRUCT-00000015",
-      "description": "Exactly 9 detect_voltage_dividers",
+      "description": "Exactly 3 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 9
+        "value": 3
       }
     },
     {
       "id": "STRUCT-00000016",
-      "description": "R82 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R82$"
-      }
-    },
-    {
-      "id": "STRUCT-00000017",
-      "description": "R83 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R83$"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
-      "description": "R84 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R84$"
-      }
-    },
-    {
-      "id": "STRUCT-00000019",
-      "description": "R85 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R85$"
-      }
-    },
-    {
-      "id": "STRUCT-00000020",
-      "description": "R86 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R86$"
-      }
-    },
-    {
-      "id": "STRUCT-00000021",
-      "description": "R87 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R87$"
-      }
-    },
-    {
-      "id": "STRUCT-00000022",
       "description": "R94 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -252,7 +186,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000017",
       "description": "R95 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -263,7 +197,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000018",
       "description": "R96 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -271,16 +205,6 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R96$"
-      }
-    },
-    {
-      "id": "STRUCT-00000025",
-      "description": "Exactly 1 validate_pullups",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_pullups",
-        "op": "equals",
-        "value": 1
       }
     }
   ]

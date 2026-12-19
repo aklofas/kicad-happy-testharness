@@ -65,7 +65,7 @@
     },
     {
       "id": "FND-00001467-AST-05",
-      "description": "U3 (HX711) is classified as ic_with_internal_regulator, which is correct \u2014 the HX711 has an integrated regulator producing DVDD from its analog supply. The design_observations also correctly flag that DVDD lacks a dedicated decoupling cap (rails_without_caps: [DVDD]) while C4 decouples VDDA/5V.",
+      "description": "U3 (HX711) is in power_regulators with topology LDO: the HX711's on-chip regulator counts as a regulator (KH-1076 ruling, v3.0.3 Wave 12b). C4 decouples VDDA/5V.",
       "created_from": "FND-00001467",
       "check": {
         "path": "findings",
@@ -74,10 +74,10 @@
         "match_field": "ref",
         "match_value": "U3",
         "assert_field": "topology",
-        "assert_value": "ic_with_internal_regulator"
+        "assert_value": "LDO"
       },
-      "migration_note": "Path migrated from: signal_analysis.power_regulators; TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect",
-      "aspirational": true
+      "migration_note": "Path migrated from: signal_analysis.power_regulators; TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect; v3.0.3 regen 2026-12-19: re-shaped and graduated (12b ask): HX711 on-chip regulator read as LDO (KH-1076 ruling); was ic_with_internal_regulator; was {\"path\":\"findings\",\"op\":\"field_equals\",\"detector_filter\":\"detect_power_regulators\",\"match_field\":\"ref\",\"match_value\":\"U3\",\"assert_field\":\"topology\",\"assert_value\":\"ic_with_internal_regulator\"}",
+      "aspirational": false
     },
     {
       "id": "FND-00001467-AST-06",
@@ -128,8 +128,8 @@
         },
         "detector_filter": "detect_design_observations"
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 ruling 2026-11-11: remap_fails applied"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 ruling 2026-11-11: remap_fails applied; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: product-declared \"graduate / re-shape\" (survey B ask 1)"
     },
     {
       "id": "FND-00001467-AST-10",

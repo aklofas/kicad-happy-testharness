@@ -1,0 +1,84 @@
+{
+  "file_pattern": "telemetry-pod_expansion_production-capture_evidence_emission-7d5b0d4d-agentee484_receipts_3-forward-annotate_run_out_apply-work_veri_4e0b787502",
+  "analyzer_type": "pcb",
+  "generated_by": "seed.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "SEED-00000001",
+      "description": "Footprint count ~313 (tolerance 10%)",
+      "check": {
+        "path": "statistics.footprint_count",
+        "op": "range",
+        "min": 303,
+        "max": 323
+      }
+    },
+    {
+      "id": "SEED-00000002",
+      "description": "Net count ~235 (tolerance 10%)",
+      "check": {
+        "path": "statistics.net_count",
+        "op": "range",
+        "min": 227,
+        "max": 243
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "2 copper layer(s) used",
+      "check": {
+        "path": "statistics.copper_layers_used",
+        "op": "equals",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "Zone count ~2 (tolerance 10%)",
+      "check": {
+        "path": "statistics.zone_count",
+        "op": "range",
+        "min": 1,
+        "max": 3
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "SMD count ~303 (tolerance 10%)",
+      "check": {
+        "path": "statistics.smd_count",
+        "op": "range",
+        "min": 293,
+        "max": 313
+      }
+    },
+    {
+      "id": "SEED-00000006",
+      "description": "THT count ~1 (tolerance 10%)",
+      "check": {
+        "path": "statistics.tht_count",
+        "op": "range",
+        "min": 0,
+        "max": 2
+      }
+    },
+    {
+      "id": "SEED-00000007",
+      "description": "Routing completeness status",
+      "check": {
+        "path": "statistics.routing_complete",
+        "op": "equals",
+        "value": false
+      }
+    },
+    {
+      "id": "SEED-00000008",
+      "description": "Connectivity analysis present",
+      "check": {
+        "path": "connectivity",
+        "op": "exists"
+      }
+    }
+  ]
+}

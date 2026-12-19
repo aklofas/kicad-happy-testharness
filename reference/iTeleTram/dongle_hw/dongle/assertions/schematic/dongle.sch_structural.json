@@ -46,7 +46,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:14Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -103,6 +103,27 @@
     },
     {
       "id": "STRUCT-00000010",
+      "description": "Exactly 1 detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "U2 in detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U2$"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
       "description": "Exactly 2 detect_protection_devices",
       "check": {
         "path": "findings",
@@ -112,7 +133,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000013",
       "description": "D4 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -123,7 +144,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000014",
       "description": "D5 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -134,7 +155,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000015",
       "description": "Exactly 1 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -144,7 +165,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000016",
       "description": "R3 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -155,7 +176,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000017",
       "description": "Exactly 1 detect_reset_supervisors",
       "check": {
         "path": "findings",
@@ -165,28 +186,17 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
-      "description": "Exactly 2 detect_voltage_dividers",
+      "id": "STRUCT-00000018",
+      "description": "Exactly 1 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
-      "id": "STRUCT-00000017",
-      "description": "R9 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R9$"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000019",
       "description": "R4 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -194,16 +204,6 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R4$"
-      }
-    },
-    {
-      "id": "STRUCT-00000019",
-      "description": "Exactly 1 validate_voltage_levels",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "equals",
-        "value": 1
       }
     }
   ]

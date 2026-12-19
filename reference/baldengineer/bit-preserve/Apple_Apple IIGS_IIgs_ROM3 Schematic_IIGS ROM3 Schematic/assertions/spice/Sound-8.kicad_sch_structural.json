@@ -6,6 +6,17 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
+      "description": "Exactly 1 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
       "description": "Exactly 2 opamp_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -16,7 +27,18 @@
       }
     },
     {
-      "id": "STRUCT-00000002",
+      "id": "STRUCT-00000003",
+      "description": "Exactly 12 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 12
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
       "description": "Exactly 1 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -27,7 +49,318 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000005",
+      "description": "Exactly 9 voltage_divider simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^voltage_divider$",
+        "value": 9
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "SR70 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR70\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "CS40 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bCS40\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "SR15 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR15\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "SC14 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC14\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "SC15 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC15\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "SR2 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "SR43 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR43\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "SC16 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC16\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
+      "description": "SC17 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC17\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "SR30 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR30\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
+      "description": "SC21 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC21\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "SC24 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC24\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "SR51 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR51\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "SC30 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC30\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000020",
+      "description": "SR35 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR35\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "SC31 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC31\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000022",
+      "description": "SR1 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000023",
+      "description": "SR45 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR45\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000024",
+      "description": "SR12 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR12\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000025",
+      "description": "SR73 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR73\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000026",
+      "description": "SR50 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR50\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000027",
+      "description": "SR32 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR32\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000028",
+      "description": "SR53 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR53\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000029",
+      "description": "SR6 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR6\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000030",
+      "description": "SR72 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR72\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000031",
+      "description": "SR7 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR7\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000032",
+      "description": "SR8 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR8\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000033",
+      "description": "SR9 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR9\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000034",
+      "description": "SR74 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR74\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000035",
+      "description": "SR75 simulated as voltage_divider",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSR75\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000036",
       "description": "UL11 simulated as opamp_circuit",
       "check": {
         "path": "simulation_results",
@@ -37,13 +370,33 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000037",
       "description": "Q5 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bQ5\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000038",
+      "description": "SC18 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC18\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000039",
+      "description": "SC10 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bSC10\\b"
       }
     }
   ]

@@ -128,7 +128,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:55Z",
+        "tagged_at": "2026-12-19T21:20:00Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -195,7 +195,7 @@
     },
     {
       "id": "SEED-00000019",
-      "description": "143 detect_protection_devices detected",
+      "description": "4 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -257,6 +257,16 @@
     },
     {
       "id": "SEED-00000025",
+      "description": "10 validate_pullups detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "validate_pullups",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000026",
       "description": "Has 57 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -265,7 +275,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000027",
       "description": "Has 6 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -274,7 +284,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000028",
       "description": "Has 21 diode(s)",
       "check": {
         "path": "statistics.component_types.diode",
@@ -283,16 +293,16 @@
       }
     },
     {
-      "id": "SEED-00000028",
-      "description": "Has 15 ic(s)",
+      "id": "SEED-00000029",
+      "description": "Has 137 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
         "op": "min_count",
-        "value": 11
+        "value": 102
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000030",
       "description": "Has 11 mounting_hole(s)",
       "check": {
         "path": "statistics.component_types.mounting_hole",
@@ -301,16 +311,16 @@
       }
     },
     {
-      "id": "SEED-00000030",
-      "description": "Has 46 other(s)",
+      "id": "SEED-00000031",
+      "description": "Has 63 other(s)",
       "check": {
         "path": "statistics.component_types.other",
         "op": "min_count",
-        "value": 34
+        "value": 47
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000032",
       "description": "Has 63 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -319,21 +329,12 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000033",
       "description": "Has 20 resistor_network(s)",
       "check": {
         "path": "statistics.component_types.resistor_network",
         "op": "min_count",
         "value": 15
-      }
-    },
-    {
-      "id": "SEED-00000033",
-      "description": "Has 139 varistor(s)",
-      "check": {
-        "path": "statistics.component_types.varistor",
-        "op": "min_count",
-        "value": 104
       }
     }
   ]

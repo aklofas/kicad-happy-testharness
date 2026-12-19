@@ -10,24 +10,26 @@
   },
   "Buzzer_LEDs.sch.json": {
     "by_type": {
+      "decoupling": 1,
       "transistor_circuit": 2
     },
     "fail": 0,
     "pass": 0,
     "pass_rate": 0.0,
-    "skip": 0,
-    "total_sims": 2,
+    "skip": 1,
+    "total_sims": 3,
     "warn": 0
   },
   "FPGA.sch.json": {
     "by_type": {
+      "decoupling": 3,
       "protection_device": 2
     },
     "fail": 0,
-    "pass": 2,
+    "pass": 5,
     "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 2,
+    "total_sims": 5,
     "warn": 0
   },
   "FPGA_JTAG_SPECIAL.sch.json": {
@@ -58,12 +60,15 @@
     "warn": 0
   },
   "JTAG.sch.json": {
-    "by_type": {},
+    "by_type": {
+      "crystal_circuit": 1,
+      "decoupling": 2
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 2,
+    "pass_rate": 66.7,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 3,
     "warn": 0
   },
   "LCD_FPGA.sch.json": {
@@ -78,34 +83,41 @@
   "Microcontroller.sch.json": {
     "by_type": {
       "bridge_circuit": 1,
+      "crystal_circuit": 1,
+      "decoupling": 4,
       "protection_device": 3,
-      "transistor_circuit": 3
+      "transistor_circuit": 3,
+      "voltage_divider": 1
     },
     "fail": 0,
-    "pass": 3,
-    "pass_rate": 42.9,
+    "pass": 8,
+    "pass_rate": 61.5,
     "skip": 0,
-    "total_sims": 7,
+    "total_sims": 13,
     "warn": 0
   },
   "OV_Power_Motor_Driver.sch.json": {
-    "by_type": {},
+    "by_type": {
+      "voltage_divider": 1
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 1,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 1,
     "warn": 0
   },
   "OV_Power_OV_Power.sch.json": {
     "by_type": {
-      "transistor_circuit": 2
+      "decoupling": 4,
+      "transistor_circuit": 2,
+      "voltage_divider": 1
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 5,
+    "pass_rate": 71.4,
     "skip": 0,
-    "total_sims": 2,
+    "total_sims": 7,
     "warn": 0
   },
   "OV_Power_PowerSupply.sch.json": {
@@ -120,14 +132,19 @@
   "OpenVent.sch.json": {
     "by_type": {
       "bridge_circuit": 1,
+      "crystal_circuit": 2,
+      "decoupling": 9,
+      "lc_filter": 2,
       "protection_device": 5,
-      "transistor_circuit": 8
+      "rc_filter": 8,
+      "transistor_circuit": 8,
+      "voltage_divider": 13
     },
     "fail": 0,
-    "pass": 5,
-    "pass_rate": 35.7,
+    "pass": 37,
+    "pass_rate": 77.1,
     "skip": 0,
-    "total_sims": 14,
+    "total_sims": 48,
     "warn": 0
   },
   "OpenVent_OpenVent.sch.json": {
@@ -141,49 +158,65 @@
   },
   "Power_Supplies.sch.json": {
     "by_type": {
-      "transistor_circuit": 6
+      "decoupling": 5,
+      "lc_filter": 2,
+      "rc_filter": 4,
+      "transistor_circuit": 6,
+      "voltage_divider": 1
     },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0.0,
+    "pass": 12,
+    "pass_rate": 66.7,
+    "skip": 0,
+    "total_sims": 18,
+    "warn": 0
+  },
+  "Sensors.sch.json": {
+    "by_type": {
+      "decoupling": 3,
+      "voltage_divider": 4
+    },
+    "fail": 0,
+    "pass": 7,
+    "pass_rate": 100.0,
+    "skip": 0,
+    "total_sims": 7,
+    "warn": 0
+  },
+  "Speaker_Driver.sch.json": {
+    "by_type": {
+      "decoupling": 1,
+      "voltage_divider": 5
+    },
+    "fail": 0,
+    "pass": 6,
+    "pass_rate": 100.0,
     "skip": 0,
     "total_sims": 6,
     "warn": 0
   },
-  "Sensors.sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
-  "Speaker_Driver.sch.json": {
-    "by_type": {},
-    "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
-    "warn": 0
-  },
   "UI.sch.json": {
-    "by_type": {},
+    "by_type": {
+      "decoupling": 1,
+      "rc_filter": 4,
+      "voltage_divider": 2
+    },
     "fail": 0,
-    "pass": 0,
-    "pass_rate": 0,
+    "pass": 7,
+    "pass_rate": 100.0,
     "skip": 0,
-    "total_sims": 0,
+    "total_sims": 7,
     "warn": 0
   },
   "UI_visual.sch.json": {
-    "by_type": {},
+    "by_type": {
+      "decoupling": 1
+    },
     "fail": 0,
     "pass": 0,
-    "pass_rate": 0,
-    "skip": 0,
-    "total_sims": 0,
+    "pass_rate": 0.0,
+    "skip": 1,
+    "total_sims": 1,
     "warn": 0
   }
 }

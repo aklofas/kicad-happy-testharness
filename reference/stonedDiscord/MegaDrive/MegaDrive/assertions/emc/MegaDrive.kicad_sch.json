@@ -6,42 +6,42 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Finding count ~360 (tolerance 10%)",
+      "description": "Finding count ~361 (tolerance 10%)",
       "check": {
         "path": "summary.total_findings",
         "op": "range",
-        "min": 349,
-        "max": 371
+        "min": 350,
+        "max": 372
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "by_severity.error ~265",
+      "description": "by_severity.error ~266",
       "check": {
         "path": "summary.by_severity.error",
         "op": "range",
-        "min": 257,
-        "max": 273
+        "min": 258,
+        "max": 274
       }
     },
     {
       "id": "SEED-00000003",
-      "description": "by_severity.warning ~64",
+      "description": "by_severity.warning ~63",
       "check": {
         "path": "summary.by_severity.warning",
         "op": "range",
-        "min": 60,
-        "max": 68
+        "min": 59,
+        "max": 67
       }
     },
     {
       "id": "SEED-00000004",
-      "description": "by_severity.info ~31",
+      "description": "by_severity.info ~32",
       "check": {
         "path": "summary.by_severity.info",
         "op": "range",
-        "min": 27,
-        "max": 35
+        "min": 28,
+        "max": 36
       }
     },
     {
@@ -56,17 +56,6 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "1 board_edge finding(s)",
-      "check": {
-        "path": "findings",
-        "op": "count_matches",
-        "field": "category",
-        "pattern": "^board_edge$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000007",
       "description": "3 clock_routing finding(s)",
       "check": {
         "path": "findings",
@@ -77,7 +66,7 @@
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000007",
       "description": "17 crosstalk finding(s)",
       "check": {
         "path": "findings",
@@ -88,7 +77,7 @@
       }
     },
     {
-      "id": "SEED-00000009",
+      "id": "SEED-00000008",
       "description": "8 decoupling finding(s)",
       "check": {
         "path": "findings",
@@ -99,7 +88,7 @@
       }
     },
     {
-      "id": "SEED-00000010",
+      "id": "SEED-00000009",
       "description": "1 emission_estimate finding(s)",
       "check": {
         "path": "findings",
@@ -110,7 +99,7 @@
       }
     },
     {
-      "id": "SEED-00000011",
+      "id": "SEED-00000010",
       "description": "292 ground_plane finding(s)",
       "check": {
         "path": "findings",
@@ -121,7 +110,7 @@
       }
     },
     {
-      "id": "SEED-00000012",
+      "id": "SEED-00000011",
       "description": "16 io_filtering finding(s)",
       "check": {
         "path": "findings",
@@ -129,6 +118,17 @@
         "field": "category",
         "pattern": "^io_filtering$",
         "value": 16
+      }
+    },
+    {
+      "id": "SEED-00000012",
+      "description": "2 pdn finding(s)",
+      "check": {
+        "path": "findings",
+        "op": "count_matches",
+        "field": "category",
+        "pattern": "^pdn$",
+        "value": 2
       }
     },
     {
@@ -189,11 +189,11 @@
     },
     {
       "id": "SEED-00000019",
-      "description": "~291 net(s) with EMC scores",
+      "description": "~292 net(s) with EMC scores",
       "check": {
         "path": "per_net_scores",
         "op": "min_count",
-        "value": 282
+        "value": 283
       }
     }
   ]

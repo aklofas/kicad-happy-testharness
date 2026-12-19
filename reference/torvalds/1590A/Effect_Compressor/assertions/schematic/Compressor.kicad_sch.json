@@ -148,17 +148,7 @@
     },
     {
       "id": "SEED-00000015",
-      "description": "6 detect_protection_devices detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_protection_devices",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000016",
-      "description": "6 detect_rc_filters detected",
+      "description": "5 detect_rc_filters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
@@ -167,7 +157,7 @@
       }
     },
     {
-      "id": "SEED-00000017",
+      "id": "SEED-00000016",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -178,7 +168,7 @@
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000017",
       "description": "3 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
@@ -188,7 +178,7 @@
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000018",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -199,7 +189,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000019",
       "description": "6 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -209,7 +199,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000020",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -220,12 +210,21 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000021",
       "description": "Has 12 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
         "op": "min_count",
         "value": 9
+      }
+    },
+    {
+      "id": "SEED-00000022",
+      "description": "Has 7 other(s)",
+      "check": {
+        "path": "statistics.component_types.other",
+        "op": "min_count",
+        "value": 5
       }
     },
     {
@@ -235,15 +234,6 @@
         "path": "statistics.component_types.resistor",
         "op": "min_count",
         "value": 18
-      }
-    },
-    {
-      "id": "SEED-00000024",
-      "description": "Has 6 varistor(s)",
-      "check": {
-        "path": "statistics.component_types.varistor",
-        "op": "min_count",
-        "value": 4
       }
     }
   ]

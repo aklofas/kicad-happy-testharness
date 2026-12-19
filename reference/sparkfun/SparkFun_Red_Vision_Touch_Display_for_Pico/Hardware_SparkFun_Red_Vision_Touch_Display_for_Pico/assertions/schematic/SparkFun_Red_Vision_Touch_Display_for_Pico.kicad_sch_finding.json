@@ -61,9 +61,9 @@
         "field": "has_pull_up",
         "pattern": "^True$"
       },
-      "aspirational": true,
-      "incorrect_review": "rewrite (TH-105, 2026-11-06): lock malformed (vacuous); SDA/GPIO4 and SCL/GPIO5 still has_pull_up=False, pull_ups []; reviewer: R3/R4 2.2k via JP1",
-      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"has_pull_up\": true}})"
+      "aspirational": false,
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12d; the check asserts the corrected reading.",
+      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"has_pull_up\": true}}); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     },
     {
       "id": "FND-00001520-AST-06",

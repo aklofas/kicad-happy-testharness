@@ -83,13 +83,13 @@
     },
     {
       "id": "STRUCT-00000008",
-      "description": "20 switching_emc finding(s)",
+      "description": "23 switching_emc finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^switching_emc$",
-        "value": 20
+        "value": 23
       }
     },
     {
@@ -444,6 +444,56 @@
     },
     {
       "id": "STRUCT-00000044",
+      "description": "L8 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL8\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000045",
+      "description": "C48 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC48\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000046",
+      "description": "L4 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL4\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000047",
+      "description": "C66 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC66\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000048",
+      "description": "L6 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL6\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000049",
       "description": "L2 in EMC findings",
       "check": {
         "path": "findings",
@@ -453,17 +503,7 @@
       }
     },
     {
-      "id": "STRUCT-00000045",
-      "description": "C9 in EMC findings",
-      "check": {
-        "path": "findings",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC9\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000046",
+      "id": "STRUCT-00000050",
       "description": "L1 in EMC findings",
       "check": {
         "path": "findings",

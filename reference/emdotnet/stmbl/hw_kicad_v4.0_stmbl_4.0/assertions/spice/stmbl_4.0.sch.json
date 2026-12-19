@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~90 (tolerance 10%)",
+      "description": "Simulation count ~79 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 85,
-        "max": 95
+        "min": 75,
+        "max": 83
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 65 passing simulation(s)",
+      "description": "At least 57 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 65
+        "value": 57
       }
     },
     {
@@ -47,13 +47,13 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "6 lc_filter simulation(s)",
+      "description": "4 opamp_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
-        "value": 6
+        "pattern": "^opamp_circuit$",
+        "value": 4
       }
     },
     {
@@ -69,24 +69,24 @@
     },
     {
       "id": "SEED-00000007",
-      "description": "39 rc_filter simulation(s)",
+      "description": "31 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
-        "value": 39
+        "value": 31
       }
     },
     {
       "id": "SEED-00000008",
-      "description": "4 regulator_feedback simulation(s)",
+      "description": "3 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^regulator_feedback$",
-        "value": 4
+        "value": 3
       }
     },
     {

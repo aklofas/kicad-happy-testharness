@@ -1,0 +1,74 @@
+{
+  "file_pattern": "CHANNEL.kicad_pcb",
+  "analyzer_type": "pcb",
+  "generated_by": "seed.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "SEED-00000001",
+      "description": "Footprint count ~50 (tolerance 10%)",
+      "check": {
+        "path": "statistics.footprint_count",
+        "op": "range",
+        "min": 45,
+        "max": 56
+      }
+    },
+    {
+      "id": "SEED-00000002",
+      "description": "Net count ~52 (tolerance 10%)",
+      "check": {
+        "path": "statistics.net_count",
+        "op": "range",
+        "min": 49,
+        "max": 55
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "2 copper layer(s) used",
+      "check": {
+        "path": "statistics.copper_layers_used",
+        "op": "equals",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "Zone count ~3 (tolerance 10%)",
+      "check": {
+        "path": "statistics.zone_count",
+        "op": "range",
+        "min": 2,
+        "max": 4
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "THT count ~48 (tolerance 10%)",
+      "check": {
+        "path": "statistics.tht_count",
+        "op": "range",
+        "min": 43,
+        "max": 53
+      }
+    },
+    {
+      "id": "SEED-00000006",
+      "description": "Routing completeness status",
+      "check": {
+        "path": "statistics.routing_complete",
+        "op": "equals",
+        "value": false
+      }
+    },
+    {
+      "id": "SEED-00000007",
+      "description": "Connectivity analysis present",
+      "check": {
+        "path": "connectivity",
+        "op": "exists"
+      }
+    }
+  ]
+}

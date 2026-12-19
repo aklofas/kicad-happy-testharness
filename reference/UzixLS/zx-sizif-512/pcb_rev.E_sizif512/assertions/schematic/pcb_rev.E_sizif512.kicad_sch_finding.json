@@ -46,10 +46,10 @@
         "path": "findings",
         "op": "not_contains_match",
         "field": "reference",
-        "pattern": "^Q5$",
-        "detector_filter": "detect_transistor_circuits"
+        "pattern": "^Q([5-9]|1[0-4])$",
+        "detector_filter": "detect_led_drivers"
       },
-      "migration_note": "Path migrated from: signal_analysis.transistor_circuits",
+      "migration_note": "Path migrated from: signal_analysis.transistor_circuits; v3.0.3 regen 2026-12-19: re-anchored (12b ask): Q5-Q14 moved from LED drivers to plain transistor circuits, so the lock asserts no LED-driver entry for them; was detect_transistor_circuits not containing Q5; was {\"path\":\"findings\",\"op\":\"not_contains_match\",\"field\":\"reference\",\"pattern\":\"^Q5$\",\"detector_filter\":\"detect_transistor_circuits\"}",
       "incorrect_review": "graduate (TH-105, 2026-11-06): Q5 no longer in transistor_circuits (only Q1-Q4), as the reviewer says is correct"
     },
     {

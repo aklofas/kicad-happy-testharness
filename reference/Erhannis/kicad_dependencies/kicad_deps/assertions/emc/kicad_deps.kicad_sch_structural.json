@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "4 emission_estimate finding(s)",
+      "description": "7 emission_estimate finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^emission_estimate$",
-        "value": 4
+        "value": 7
       }
     },
     {
@@ -83,13 +83,13 @@
     },
     {
       "id": "STRUCT-00000008",
-      "description": "10 switching_emc finding(s)",
+      "description": "20 switching_emc finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^switching_emc$",
-        "value": 10
+        "value": 20
       }
     },
     {
@@ -574,6 +574,26 @@
     },
     {
       "id": "STRUCT-00000057",
+      "description": "L1_B5V1 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL1_B5V1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000058",
+      "description": "C1_B5V1 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1_B5V1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000059",
       "description": "L1_C18650X3S1 in EMC findings",
       "check": {
         "path": "findings",
@@ -583,7 +603,7 @@
       }
     },
     {
-      "id": "STRUCT-00000058",
+      "id": "STRUCT-00000060",
       "description": "C5_C18650X3S1 in EMC findings",
       "check": {
         "path": "findings",

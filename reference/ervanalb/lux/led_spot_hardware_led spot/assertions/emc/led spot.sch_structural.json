@@ -72,13 +72,13 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "14 switching_emc finding(s)",
+      "description": "15 switching_emc finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^switching_emc$",
-        "value": 14
+        "value": 15
       }
     },
     {
@@ -283,12 +283,12 @@
     },
     {
       "id": "STRUCT-00000028",
-      "description": "L2 in EMC findings",
+      "description": "L1 in EMC findings",
       "check": {
         "path": "findings",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bL2\\b"
+        "pattern": "\\bL1\\b"
       }
     },
     {
@@ -303,6 +303,16 @@
     },
     {
       "id": "STRUCT-00000030",
+      "description": "L2 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL2\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000031",
       "description": "L3 in EMC findings",
       "check": {
         "path": "findings",

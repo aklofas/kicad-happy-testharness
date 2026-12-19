@@ -25,19 +25,6 @@
       "migration_note": "Path migrated from: signal_analysis.power_regulators; TH-109 triage: {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": \"/SY8088/\", \"detector_filter\": \"detect_power_regulators\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"value\", \"pattern\": \"^SY8088$\", \"where\": {\"ref\": \"^U6$\", \"topology\": \"^switching$\", \"inductor\": \"^L1$\", \"input_rail\": \"^\\\\+5V$\", \"output_rail\": \"^\\\\+3V3$\"}, \"detector_filter\": \"detect_power_regulators\"} (SY8088 (U6) switching with L1 from +5V to +3V3 on one regulator item (the USB/Q2/charger claims are outside this lock).)"
     },
     {
-      "id": "FND-00002318-AST-02",
-      "description": "INCORRECT: The analyzer lists U3 (HX711, lib_id 'Analog_ADC:HX711') under power_regulators with topology='ic_with_internal_regulator'. The HX711 is a 24-bit precision ADC for weigh-scale/load-cell applications; it has an onboard reference but is not a power regulator. It belongs in signal_analysis detectors such as current_sense or a dedicated ADC category, not power_regulators.",
-      "created_from": "FND-00002318",
-      "check": {
-        "path": "findings",
-        "op": "max_count",
-        "value": 1,
-        "detector_filter": "detect_power_regulators"
-      },
-      "migration_note": "Path migrated from: signal_analysis.power_regulators",
-      "incorrect_review": "graduate (TH-105, 2026-11-06): power_regulators now only U6 SY8088; HX711 no longer listed"
-    },
-    {
       "id": "FND-00002318-AST-03",
       "description": "INCORRECT: Crystal Y1 has value '32.768Hz' (a 32.768 kHz RTC crystal with a non-standard value string). The analyzer outputs frequency=null and load_caps=[]. The analyzer should extract the numeric frequency from this value string (32.768 Hz or interpreting the context as 32.768 kHz). The null frequency means any downstream frequency-aware analysis (e.g. load capacitance recommendations, RTC detection) is skipped.",
       "created_from": "FND-00002318",

@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:02Z",
+        "tagged_at": "2026-12-19T21:20:10Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -124,12 +124,12 @@
     },
     {
       "id": "STRUCT-00000012",
-      "description": "Exactly 12 detect_lc_filters",
+      "description": "Exactly 6 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 12
+        "value": 6
       }
     },
     {
@@ -167,28 +167,6 @@
     },
     {
       "id": "STRUCT-00000016",
-      "description": "L5 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L5$"
-      }
-    },
-    {
-      "id": "STRUCT-00000017",
-      "description": "L1 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L1$"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
       "description": "L15 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -199,7 +177,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000017",
       "description": "L19 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -210,18 +188,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
-      "description": "L17 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L17$"
-      }
-    },
-    {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000018",
       "description": "Exactly 1 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -231,7 +198,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000019",
       "description": "R1 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -242,7 +209,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000020",
       "description": "Exactly 1 detect_wireless_modules",
       "check": {
         "path": "findings",

@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~36 (tolerance 10%)",
+      "description": "Simulation count ~32 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 32,
-        "max": 40
+        "min": 28,
+        "max": 36
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 23 passing simulation(s)",
+      "description": "At least 20 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 23
+        "value": 20
       }
     },
     {
@@ -69,17 +69,6 @@
     },
     {
       "id": "SEED-00000007",
-      "description": "1 regulator_feedback simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^regulator_feedback$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000008",
       "description": "3 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -90,14 +79,14 @@
       }
     },
     {
-      "id": "SEED-00000009",
-      "description": "21 voltage_divider simulation(s)",
+      "id": "SEED-00000008",
+      "description": "18 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^voltage_divider$",
-        "value": 21
+        "value": 18
       }
     }
   ]

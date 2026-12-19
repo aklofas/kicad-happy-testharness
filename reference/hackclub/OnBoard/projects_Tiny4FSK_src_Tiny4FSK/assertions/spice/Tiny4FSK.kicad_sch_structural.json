@@ -6,13 +6,13 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 8 lc_filter simulation(s)",
+      "description": "Exactly 6 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 8
+        "value": 6
       }
     },
     {
@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 5 rf_matching simulation(s)",
+      "description": "Exactly 1 rf_matching simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^rf_matching$",
-        "value": 5
+        "value": 1
       }
     },
     {
@@ -129,86 +129,6 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "L2 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000014",
-      "description": "C25 simulated as lc_filter",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC25\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000015",
-      "description": "L2 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000016",
-      "description": "L7 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL7\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000017",
-      "description": "C20 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC20\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
-      "description": "L4 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL4\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000019",
-      "description": "C17 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC17\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000020",
-      "description": "L5 simulated as rf_matching",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL5\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000021",
       "description": "L6 simulated as rf_matching",
       "check": {
         "path": "simulation_results",
@@ -218,7 +138,17 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000014",
+      "description": "L5 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL5\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
       "description": "C24 simulated as rf_matching",
       "check": {
         "path": "simulation_results",
@@ -228,13 +158,23 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
-      "description": "C25 simulated as rf_matching",
+      "id": "STRUCT-00000016",
+      "description": "C17 simulated as rf_matching",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC25\\b"
+        "pattern": "\\bC17\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "L4 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL4\\b"
       }
     }
   ]

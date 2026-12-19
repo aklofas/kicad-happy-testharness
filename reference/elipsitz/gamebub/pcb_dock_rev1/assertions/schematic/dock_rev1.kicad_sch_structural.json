@@ -6,17 +6,17 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 7 analyze_usb_compliance",
+      "description": "Exactly 8 analyze_usb_compliance",
       "check": {
         "path": "findings",
         "detector_filter": "analyze_usb_compliance",
         "op": "equals",
-        "value": 7
+        "value": 8
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:04Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -103,12 +103,12 @@
     },
     {
       "id": "STRUCT-00000010",
-      "description": "Exactly 8 detect_design_observations",
+      "description": "Exactly 12 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 8
+        "value": 12
       }
     },
     {
@@ -134,16 +134,104 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 3 detect_protection_devices",
+      "description": "Exactly 11 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 3
+        "value": 11
       }
     },
     {
       "id": "STRUCT-00000014",
+      "description": "D103 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D103$"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "D104 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D104$"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
+      "description": "D105 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D105$"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "D106 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D106$"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "D107 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D107$"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "D108 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D108$"
+      }
+    },
+    {
+      "id": "STRUCT-00000020",
+      "description": "D109 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D109$"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "D110 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D110$"
+      }
+    },
+    {
+      "id": "STRUCT-00000022",
       "description": "F101 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -154,7 +242,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000023",
       "description": "F102 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -165,7 +253,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000024",
       "description": "F103 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -176,7 +264,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000025",
       "description": "Exactly 8 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -186,7 +274,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000026",
       "description": "R102 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -197,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000027",
       "description": "R104 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -208,7 +296,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000028",
       "description": "R105 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -219,7 +307,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000029",
       "description": "R106 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -230,7 +318,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000030",
       "description": "R107 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -241,7 +329,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000031",
       "description": "R108 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -252,7 +340,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000032",
       "description": "R109 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -263,7 +351,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000033",
       "description": "R110 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -274,7 +362,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000034",
       "description": "Exactly 4 validate_usb_bus",
       "check": {
         "path": "findings",
@@ -285,7 +373,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:38:04Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     }

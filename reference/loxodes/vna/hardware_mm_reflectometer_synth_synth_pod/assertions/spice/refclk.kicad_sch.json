@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~18 (tolerance 10%)",
+      "description": "Simulation count ~8 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 16,
-        "max": 20
+        "min": 7,
+        "max": 9
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 8 passing simulation(s)",
+      "description": "At least 6 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 8
+        "value": 6
       }
     },
     {
@@ -36,17 +36,6 @@
     },
     {
       "id": "SEED-00000004",
-      "description": "2 lc_filter simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
-        "value": 2
-      }
-    },
-    {
-      "id": "SEED-00000005",
       "description": "1 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,7 +46,7 @@
       }
     },
     {
-      "id": "SEED-00000006",
+      "id": "SEED-00000005",
       "description": "6 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -65,17 +54,6 @@
         "field": "subcircuit_type",
         "pattern": "^rc_filter$",
         "value": 6
-      }
-    },
-    {
-      "id": "SEED-00000007",
-      "description": "8 rf_matching simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^rf_matching$",
-        "value": 8
       }
     }
   ]

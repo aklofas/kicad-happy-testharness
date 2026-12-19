@@ -6,6 +6,39 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
+      "description": "U15 in thermal assessments",
+      "check": {
+        "path": "assessments",
+        "detector_filter": "analyze_thermal",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U15$"
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "U430 in thermal assessments",
+      "check": {
+        "path": "assessments",
+        "detector_filter": "analyze_thermal",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U430$"
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "U480 in thermal assessments",
+      "check": {
+        "path": "assessments",
+        "detector_filter": "analyze_thermal",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U480$"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
       "description": "U78 in thermal assessments",
       "check": {
         "path": "assessments",

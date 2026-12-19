@@ -6,16 +6,80 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~3 (tolerance 10%)",
+      "description": "Simulation count ~72 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 2,
-        "max": 4
+        "min": 68,
+        "max": 76
       }
     },
     {
       "id": "SEED-00000002",
+      "description": "At least 41 passing simulation(s)",
+      "check": {
+        "path": "summary.pass",
+        "op": "min_count",
+        "value": 41
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "1 crystal_circuit simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^crystal_circuit$",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "15 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 15
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "9 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 9
+      }
+    },
+    {
+      "id": "SEED-00000006",
+      "description": "19 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 19
+      }
+    },
+    {
+      "id": "SEED-00000007",
+      "description": "7 regulator_feedback simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^regulator_feedback$",
+        "value": 7
+      }
+    },
+    {
+      "id": "SEED-00000008",
       "description": "3 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -23,6 +87,17 @@
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
         "value": 3
+      }
+    },
+    {
+      "id": "SEED-00000009",
+      "description": "18 voltage_divider simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^voltage_divider$",
+        "value": 18
       }
     }
   ]

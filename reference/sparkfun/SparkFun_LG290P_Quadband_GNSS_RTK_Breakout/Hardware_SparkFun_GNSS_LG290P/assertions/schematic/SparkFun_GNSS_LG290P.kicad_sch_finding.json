@@ -47,20 +47,19 @@
     },
     {
       "id": "FND-00001445-AST-04",
-      "description": "The L1(68nH)+C6(100pF) LC filter at 61.03 MHz is correctly identified. L1 and C6 share the __unnamed_0 net along with J5 (SMA antenna connector) and D3 (ESD protection). This is a genuine RF matching/filtering network in the antenna path for the GNSS receiver.",
+      "description": "L1 (68 nH) with C6 (100 pF) is not an LC filter: C6 is the series DC-block from the antenna node into RF_IN, and L1 the bias-T choke to the antenna supply (v3.0.3 Wave 12d).",
       "created_from": "FND-00001445",
       "check": {
         "path": "findings",
-        "op": "contains_match",
+        "op": "not_contains_match",
         "field": "inductor.ref",
         "pattern": "^L1$",
         "where": {
-          "capacitor.ref": "^C6$",
-          "resonant_formatted": "^61\\.03 MHz$"
+          "capacitor.ref": "^C6$"
         },
         "detector_filter": "detect_lc_filters"
       },
-      "migration_note": "Path migrated from: signal_analysis.lc_filters; TH-109 triage: {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"inductor\": {\"ref\": \"L1\"}, \"capacitor\": {\"ref\": \"C6\"}}, \"detector_filter\": \"detect_lc_filters\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"inductor.ref\", \"pattern\": \"^L1$\", \"where\": {\"capacitor.ref\": \"^C6$\", \"resonant_formatted\": \"^61\\\\.03 MHz$\"}, \"detector_filter\": \"detect_lc_filters\"} (The L1+C6 pair at 61.03 MHz as one LC item (L1 also pairs with C3/C4 at 1.93 MHz, so the pairing must be on one item).)"
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; TH-109 triage: {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"inductor\": {\"ref\": \"L1\"}, \"capacitor\": {\"ref\": \"C6\"}}, \"detector_filter\": \"detect_lc_filters\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"field\": \"inductor.ref\", \"pattern\": \"^L1$\", \"where\": {\"capacitor.ref\": \"^C6$\", \"resonant_formatted\": \"^61\\\\.03 MHz$\"}, \"detector_filter\": \"detect_lc_filters\"} (The L1+C6 pair at 61.03 MHz as one LC item (L1 also pairs with C3/C4 at 1.93 MHz, so the pairing must be on one item).); v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask): was contains L1 + C6 at 61.03 MHz; was {\"path\":\"findings\",\"op\":\"contains_match\",\"field\":\"inductor.ref\",\"pattern\":\"^L1$\",\"where\":{\"capacitor.ref\":\"^C6$\",\"resonant_formatted\":\"^61\\\\.03 MHz$\"},\"detector_filter\":\"detect_lc_filters\"}"
     },
     {
       "id": "FND-00001445-AST-05",
@@ -145,7 +144,7 @@
         "detector_filter": "detect_lc_filters"
       },
       "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.lc_filters"
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; v3.0.3 regen 2026-12-19: not graduated: max_count 1 passes because the L1 + C6 entry went (12d), while the L1 + C3||C4 1.93 MHz entry this text calls false stays, read by the product as a choke + bypass low-pass (12d LC census class K1)"
     },
     {
       "id": "FND-00001445-AST-12",

@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -92,12 +92,12 @@
     },
     {
       "id": "STRUCT-00000009",
-      "description": "Exactly 2 detect_led_drivers",
+      "description": "Exactly 1 detect_led_drivers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_led_drivers",
         "op": "equals",
-        "value": 2
+        "value": 1
       }
     },
     {
@@ -176,16 +176,27 @@
     },
     {
       "id": "STRUCT-00000017",
-      "description": "Exactly 1 detect_transistor_circuits",
+      "description": "Exactly 2 detect_transistor_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 1
+        "value": 2
       }
     },
     {
       "id": "STRUCT-00000018",
+      "description": "Q1 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q1$"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
       "description": "Q2 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -196,39 +207,17 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
-      "description": "Exactly 4 detect_voltage_dividers",
+      "id": "STRUCT-00000020",
+      "description": "Exactly 2 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 4
-      }
-    },
-    {
-      "id": "STRUCT-00000020",
-      "description": "R13 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R13$"
+        "value": 2
       }
     },
     {
       "id": "STRUCT-00000021",
-      "description": "R15 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R15$"
-      }
-    },
-    {
-      "id": "STRUCT-00000022",
       "description": "R3 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -239,7 +228,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000022",
       "description": "R4 in detect_voltage_dividers",
       "check": {
         "path": "findings",

@@ -86,6 +86,18 @@
     },
     {
       "id": "SEED-00000009",
+      "description": "All audit_led_circuits drive_method values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "count_matches",
+        "field": "drive_method",
+        "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
+        "value": 4
+      }
+    },
+    {
+      "id": "SEED-00000010",
       "description": "1 audit_lifecycle_skipped detected",
       "check": {
         "path": "findings",
@@ -95,7 +107,7 @@
       }
     },
     {
-      "id": "SEED-00000010",
+      "id": "SEED-00000011",
       "description": "1 audit_sourcing_gate detected",
       "check": {
         "path": "findings",
@@ -105,7 +117,7 @@
       }
     },
     {
-      "id": "SEED-00000011",
+      "id": "SEED-00000012",
       "description": "Has 6 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

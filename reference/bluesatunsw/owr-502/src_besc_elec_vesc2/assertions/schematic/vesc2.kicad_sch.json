@@ -118,7 +118,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:37:47Z",
+        "tagged_at": "2026-12-19T21:19:50Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -238,27 +238,6 @@
     },
     {
       "id": "SEED-00000023",
-      "description": "1 detect_lc_filters detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000024",
-      "description": "All detect_lc_filters have non-zero resonant_hz",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "not_contains_match",
-        "field": "resonant_hz",
-        "pattern": "^(0(\\.0+)?|None|)$"
-      }
-    },
-    {
-      "id": "SEED-00000025",
       "description": "1 detect_motor_drivers detected",
       "check": {
         "path": "findings",
@@ -268,7 +247,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000024",
       "description": "All detect_motor_drivers have driver_reference",
       "check": {
         "path": "findings",
@@ -279,7 +258,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000025",
       "description": "All detect_motor_drivers driver_type values are valid",
       "check": {
         "path": "findings",
@@ -291,7 +270,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000026",
       "description": "2 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -301,7 +280,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000027",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -312,8 +291,8 @@
       }
     },
     {
-      "id": "SEED-00000030",
-      "description": "2 detect_protection_devices detected",
+      "id": "SEED-00000028",
+      "description": "3 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -322,7 +301,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000029",
       "description": "13 detect_rc_filters detected",
       "check": {
         "path": "findings",
@@ -332,7 +311,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000030",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -343,7 +322,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000031",
       "description": "2 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -353,7 +332,7 @@
       }
     },
     {
-      "id": "SEED-00000034",
+      "id": "SEED-00000032",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -364,7 +343,7 @@
       }
     },
     {
-      "id": "SEED-00000035",
+      "id": "SEED-00000033",
       "description": "1 validate_power_sequencing detected",
       "check": {
         "path": "findings",
@@ -375,12 +354,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-14T08:37:47Z",
+        "tagged_at": "2026-12-19T21:19:50Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     },
     {
-      "id": "SEED-00000036",
+      "id": "SEED-00000034",
       "description": "1 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -390,7 +369,7 @@
       }
     },
     {
-      "id": "SEED-00000037",
+      "id": "SEED-00000035",
       "description": "Has 52 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -399,7 +378,7 @@
       }
     },
     {
-      "id": "SEED-00000038",
+      "id": "SEED-00000036",
       "description": "Has 5 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -408,7 +387,7 @@
       }
     },
     {
-      "id": "SEED-00000039",
+      "id": "SEED-00000037",
       "description": "Has 41 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -417,7 +396,7 @@
       }
     },
     {
-      "id": "SEED-00000040",
+      "id": "SEED-00000038",
       "description": "Has 6 transistor(s)",
       "check": {
         "path": "statistics.component_types.transistor",

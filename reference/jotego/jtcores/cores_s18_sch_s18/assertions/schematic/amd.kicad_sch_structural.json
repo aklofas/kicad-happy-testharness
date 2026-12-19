@@ -36,7 +36,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:09Z",
+        "tagged_at": "2026-12-19T21:20:19Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -62,12 +62,12 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 3 detect_design_observations",
+      "description": "Exactly 4 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -222,27 +222,16 @@
     },
     {
       "id": "STRUCT-00000021",
-      "description": "Exactly 7 detect_voltage_dividers",
+      "description": "Exactly 5 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 7
+        "value": 5
       }
     },
     {
       "id": "STRUCT-00000022",
-      "description": "R40 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R40$"
-      }
-    },
-    {
-      "id": "STRUCT-00000023",
       "description": "R44 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -253,7 +242,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000023",
       "description": "R56 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -264,7 +253,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000024",
       "description": "R46 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -275,7 +264,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000025",
       "description": "R49 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -286,7 +275,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000026",
       "description": "R50 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -294,17 +283,6 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R50$"
-      }
-    },
-    {
-      "id": "STRUCT-00000028",
-      "description": "R52 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R52$"
       }
     }
   ]

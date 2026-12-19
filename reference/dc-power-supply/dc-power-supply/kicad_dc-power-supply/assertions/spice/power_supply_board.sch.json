@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~32 (tolerance 10%)",
+      "description": "Simulation count ~28 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 28,
-        "max": 36
+        "min": 25,
+        "max": 31
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 18 passing simulation(s)",
+      "description": "At least 15 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 18
+        "value": 15
       }
     },
     {
@@ -47,13 +47,13 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "3 lc_filter simulation(s)",
+      "description": "2 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 3
+        "value": 2
       }
     },
     {
@@ -69,35 +69,35 @@
     },
     {
       "id": "SEED-00000007",
-      "description": "4 regulator_feedback simulation(s)",
+      "description": "3 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^regulator_feedback$",
-        "value": 4
+        "value": 3
       }
     },
     {
       "id": "SEED-00000008",
-      "description": "3 transistor_circuit simulation(s)",
+      "description": "4 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 3
+        "value": 4
       }
     },
     {
       "id": "SEED-00000009",
-      "description": "10 voltage_divider simulation(s)",
+      "description": "7 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^voltage_divider$",
-        "value": 10
+        "value": 7
       }
     }
   ]

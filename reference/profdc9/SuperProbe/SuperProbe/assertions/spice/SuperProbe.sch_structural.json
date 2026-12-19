@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "Exactly 5 transistor_circuit simulation(s)",
+      "description": "Exactly 7 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 5
+        "value": 7
       }
     },
     {
@@ -280,6 +280,16 @@
     },
     {
       "id": "STRUCT-00000028",
+      "description": "Q3 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000029",
       "description": "Q4 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -289,7 +299,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000030",
       "description": "Q5 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -299,7 +309,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000031",
       "description": "Q6 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -309,7 +319,17 @@
       }
     },
     {
-      "id": "STRUCT-00000031",
+      "id": "STRUCT-00000032",
+      "description": "Q7 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ7\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000033",
       "description": "C9 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -319,7 +339,7 @@
       }
     },
     {
-      "id": "STRUCT-00000032",
+      "id": "STRUCT-00000034",
       "description": "C12 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -329,7 +349,7 @@
       }
     },
     {
-      "id": "STRUCT-00000033",
+      "id": "STRUCT-00000035",
       "description": "C13 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -339,7 +359,7 @@
       }
     },
     {
-      "id": "STRUCT-00000034",
+      "id": "STRUCT-00000036",
       "description": "C11 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -349,7 +369,7 @@
       }
     },
     {
-      "id": "STRUCT-00000035",
+      "id": "STRUCT-00000037",
       "description": "C14 simulated as decoupling",
       "check": {
         "path": "simulation_results",

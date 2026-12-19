@@ -53,7 +53,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -134,7 +134,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -214,6 +214,16 @@
     },
     {
       "id": "SEED-00000020",
+      "description": "2 detect_decoupling detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_decoupling",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000021",
       "description": "8 detect_design_observations detected",
       "check": {
         "path": "findings",
@@ -223,7 +233,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000022",
       "description": "2 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -233,7 +243,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000023",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -244,8 +254,8 @@
       }
     },
     {
-      "id": "SEED-00000023",
-      "description": "1 detect_protection_devices detected",
+      "id": "SEED-00000024",
+      "description": "2 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -254,7 +264,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000025",
       "description": "3 detect_rc_filters detected",
       "check": {
         "path": "findings",
@@ -264,7 +274,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
+      "id": "SEED-00000026",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -275,7 +285,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000027",
       "description": "1 detect_reset_supervisors detected",
       "check": {
         "path": "findings",
@@ -285,7 +295,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000028",
       "description": "All detect_reset_supervisors type values are valid",
       "check": {
         "path": "findings",
@@ -297,7 +307,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000029",
       "description": "1 detect_rf_matching detected",
       "check": {
         "path": "findings",
@@ -307,7 +317,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000030",
       "description": "1 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
@@ -317,7 +327,7 @@
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000031",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -328,7 +338,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000032",
       "description": "3 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -338,7 +348,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000033",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -349,7 +359,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000034",
       "description": "2 detect_wireless_modules detected",
       "check": {
         "path": "findings",
@@ -359,7 +369,7 @@
       }
     },
     {
-      "id": "SEED-00000034",
+      "id": "SEED-00000035",
       "description": "2 suggest_certifications detected",
       "check": {
         "path": "findings",
@@ -369,7 +379,7 @@
       }
     },
     {
-      "id": "SEED-00000035",
+      "id": "SEED-00000036",
       "description": "1 validate_power_sequencing detected",
       "check": {
         "path": "findings",
@@ -380,18 +390,8 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
-      }
-    },
-    {
-      "id": "SEED-00000036",
-      "description": "2 validate_pullups detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_pullups",
-        "op": "min_count",
-        "value": 1
       }
     },
     {
@@ -406,7 +406,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-002",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PR-002; 1 site)"
       }
     },
@@ -422,7 +422,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     },

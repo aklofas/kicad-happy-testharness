@@ -62,8 +62,8 @@
           "has_pull_up": "^true$"
         }
       },
-      "aspirational": true,
-      "migration_note": "TH-109 triage: {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"not_contains_match\", \"value\": {\"net\": \"SDA\", \"has_pull_up\": true}} -> {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"field\": \"net\", \"pattern\": \"^SDA$\", \"where\": {\"has_pull_up\": \"^true$\"}} (Description says SDA is pulled up (R13 via JP6); the OLD check asserted no has_pull_up=true (pinned the defect). Fails today: has_pull_up=false, pull_ups [].)"
+      "aspirational": false,
+      "migration_note": "TH-109 triage: {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"not_contains_match\", \"value\": {\"net\": \"SDA\", \"has_pull_up\": true}} -> {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"field\": \"net\", \"pattern\": \"^SDA$\", \"where\": {\"has_pull_up\": \"^true$\"}} (Description says SDA is pulled up (R13 via JP6); the OLD check asserted no has_pull_up=true (pinned the defect). Fails today: has_pull_up=false, pull_ups [].); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     }
   ]
 }

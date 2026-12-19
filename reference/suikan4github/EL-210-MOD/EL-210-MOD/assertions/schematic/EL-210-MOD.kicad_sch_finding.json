@@ -105,16 +105,6 @@
       }
     },
     {
-      "id": "FND-00000490-AST-11",
-      "description": "EN24V connects U2 (3.3V domain) to U6 (whose power domains include +24V and +BATT), and the analyzer correctly sets needs_level_shifter: true for this net. The other cross-domain SPI signals (BLANK, SPI1_SCK, LOAD, SPI1_MOSI) connecting U2 to U3 have needs_level_shifter: false, which is plausible since the MAX6934AQH+D accepts 3.3V-level logic on its digital inputs even when VBB=24V.",
-      "created_from": "FND-00000490",
-      "check": {
-        "path": "findings",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
       "id": "FND-00000490-AST-12",
       "description": "30 total components (matching physical count including #PWR symbols), all SMD, 0 THT. Package breakdown: 16\u00d70603, 9\u00d7other SMD, 2\u00d7SOT-23, 2\u00d7LQFP, 1\u00d7MSOP. Note the statistics section shows 29 total_components while assembly_complexity shows 30 \u2014 the discrepancy of 1 is the PWR_FLAG pseudo-component (#FLG) that is included in assembly but excluded from the BOM component count. This minor discrepancy is consistent behavior.",
       "created_from": "FND-00000490",

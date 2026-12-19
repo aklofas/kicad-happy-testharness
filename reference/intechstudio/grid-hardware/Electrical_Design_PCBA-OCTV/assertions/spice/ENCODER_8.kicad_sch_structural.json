@@ -1,0 +1,130 @@
+{
+  "file_pattern": "ENCODER_8.kicad_sch",
+  "analyzer_type": "spice",
+  "generated_by": "seed_structural.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "STRUCT-00000001",
+      "description": "Exactly 1 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "Exactly 3 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "R1053 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1053\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "C1054 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1054\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "R1057 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1057\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "C1055 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1055\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "R1058 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1058\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "C1056 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1056\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "C1038 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1038\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "C1040 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1040\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "C1039 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1039\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "C1041 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1041\\b"
+      }
+    }
+  ]
+}

@@ -6,6 +6,28 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
+      "description": "Exactly 2 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "Exactly 1 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
       "description": "Exactly 2 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -16,7 +38,7 @@
       }
     },
     {
-      "id": "STRUCT-00000002",
+      "id": "STRUCT-00000004",
       "description": "D11 simulated as protection_device",
       "check": {
         "path": "simulation_results",
@@ -26,13 +48,73 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000005",
       "description": "D12 simulated as protection_device",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bD12\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "C121 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC121\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "C122 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC122\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "C123 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC123\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "C124 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC124\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "C121 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC121\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "C122 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC122\\b"
       }
     }
   ]

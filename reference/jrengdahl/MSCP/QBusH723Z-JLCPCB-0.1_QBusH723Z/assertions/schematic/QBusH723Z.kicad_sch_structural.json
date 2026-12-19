@@ -16,7 +16,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -52,12 +52,12 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 12 audit_led_circuits",
+      "description": "Exactly 13 audit_led_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
         "op": "equals",
-        "value": 12
+        "value": 13
       }
     },
     {
@@ -82,7 +82,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -149,26 +149,16 @@
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Exactly 11 detect_design_observations",
+      "description": "Exactly 12 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 11
+        "value": 12
       }
     },
     {
       "id": "STRUCT-00000015",
-      "description": "Exactly 1 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000016",
       "description": "Exactly 1 detect_memory_interfaces",
       "check": {
         "path": "findings",
@@ -178,7 +168,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000016",
       "description": "U10 in detect_memory_interfaces",
       "check": {
         "path": "findings",
@@ -189,7 +179,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000017",
       "description": "Exactly 2 detect_power_regulators",
       "check": {
         "path": "findings",
@@ -199,7 +189,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000018",
       "description": "U6 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -210,7 +200,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000019",
       "description": "U7 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -221,13 +211,24 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
-      "description": "Exactly 1 detect_protection_devices",
+      "id": "STRUCT-00000020",
+      "description": "Exactly 2 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 1
+        "value": 2
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "D1 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D1$"
       }
     },
     {
@@ -294,12 +295,12 @@
     },
     {
       "id": "STRUCT-00000028",
-      "description": "Exactly 49 detect_transistor_circuits",
+      "description": "Exactly 50 detect_transistor_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 49
+        "value": 50
       }
     },
     {
@@ -799,6 +800,17 @@
     },
     {
       "id": "STRUCT-00000074",
+      "description": "Q50 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q50$"
+      }
+    },
+    {
+      "id": "STRUCT-00000075",
       "description": "Q6 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -809,7 +821,7 @@
       }
     },
     {
-      "id": "STRUCT-00000075",
+      "id": "STRUCT-00000076",
       "description": "Q7 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -820,7 +832,7 @@
       }
     },
     {
-      "id": "STRUCT-00000076",
+      "id": "STRUCT-00000077",
       "description": "Q8 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -831,7 +843,7 @@
       }
     },
     {
-      "id": "STRUCT-00000077",
+      "id": "STRUCT-00000078",
       "description": "Q9 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -842,7 +854,7 @@
       }
     },
     {
-      "id": "STRUCT-00000078",
+      "id": "STRUCT-00000079",
       "description": "Exactly 1 validate_power_sequencing",
       "check": {
         "path": "findings",
@@ -853,12 +865,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     },
     {
-      "id": "STRUCT-00000079",
+      "id": "STRUCT-00000080",
       "description": "Exactly 2 validate_usb_bus",
       "check": {
         "path": "findings",
@@ -869,18 +881,8 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:38:06Z",
+        "tagged_at": "2026-12-19T21:20:15Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
-      }
-    },
-    {
-      "id": "STRUCT-00000080",
-      "description": "Exactly 78 validate_voltage_levels",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "equals",
-        "value": 78
       }
     }
   ]

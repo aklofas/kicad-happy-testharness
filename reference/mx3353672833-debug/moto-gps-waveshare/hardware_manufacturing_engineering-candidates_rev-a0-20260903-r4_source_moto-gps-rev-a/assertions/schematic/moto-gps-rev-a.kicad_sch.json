@@ -43,23 +43,7 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "2 analyze_usb_compliance detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "analyze_usb_compliance",
-        "op": "min_count",
-        "value": 1
-      },
-      "schema_era": {
-        "era": "v3.0",
-        "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-16T21:20:56Z",
-        "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
-      }
-    },
-    {
-      "id": "SEED-00000006",
-      "description": "4 analyze_voltage_derating detected",
+      "description": "5 analyze_voltage_derating detected",
       "check": {
         "path": "findings",
         "detector_filter": "analyze_voltage_derating",
@@ -69,12 +53,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "VD-001",
-        "tagged_at": "2026-11-16T21:20:56Z",
+        "tagged_at": "2026-12-19T21:19:55Z",
         "tagged_reason": "schema_era key added (VD-001, VD-002, VD-003, VD-004; 6 sites)"
       }
     },
     {
-      "id": "SEED-00000007",
+      "id": "SEED-00000006",
       "description": "1 audit_datasheet_coverage detected",
       "check": {
         "path": "findings",
@@ -84,7 +68,7 @@
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000007",
       "description": "4 audit_esd_protection detected",
       "check": {
         "path": "findings",
@@ -94,7 +78,7 @@
       }
     },
     {
-      "id": "SEED-00000009",
+      "id": "SEED-00000008",
       "description": "All audit_esd_protection have connector_ref",
       "check": {
         "path": "findings",
@@ -105,7 +89,7 @@
       }
     },
     {
-      "id": "SEED-00000010",
+      "id": "SEED-00000009",
       "description": "All audit_esd_protection coverage values are valid",
       "check": {
         "path": "findings",
@@ -117,7 +101,7 @@
       }
     },
     {
-      "id": "SEED-00000011",
+      "id": "SEED-00000010",
       "description": "All audit_esd_protection risk_level values are valid",
       "check": {
         "path": "findings",
@@ -129,7 +113,7 @@
       }
     },
     {
-      "id": "SEED-00000012",
+      "id": "SEED-00000011",
       "description": "1 audit_lifecycle_skipped detected",
       "check": {
         "path": "findings",
@@ -139,7 +123,7 @@
       }
     },
     {
-      "id": "SEED-00000013",
+      "id": "SEED-00000012",
       "description": "2 audit_rail_sources detected",
       "check": {
         "path": "findings",
@@ -150,12 +134,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:20:56Z",
+        "tagged_at": "2026-12-19T21:19:55Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
-      "id": "SEED-00000014",
+      "id": "SEED-00000013",
       "description": "8 detect_decoupling detected",
       "check": {
         "path": "findings",
@@ -165,8 +149,8 @@
       }
     },
     {
-      "id": "SEED-00000015",
-      "description": "15 detect_design_observations detected",
+      "id": "SEED-00000014",
+      "description": "16 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -175,8 +159,8 @@
       }
     },
     {
-      "id": "SEED-00000016",
-      "description": "2 detect_level_shifters detected",
+      "id": "SEED-00000015",
+      "description": "1 detect_level_shifters detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_level_shifters",
@@ -185,7 +169,7 @@
       }
     },
     {
-      "id": "SEED-00000017",
+      "id": "SEED-00000016",
       "description": "All detect_level_shifters have ref",
       "check": {
         "path": "findings",
@@ -196,7 +180,7 @@
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000017",
       "description": "All detect_level_shifters type values are valid",
       "check": {
         "path": "findings",
@@ -204,11 +188,11 @@
         "op": "count_matches",
         "field": "type",
         "pattern": "^(level_shifter_ic|discrete_level_shifter)$",
-        "value": 2
+        "value": 1
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000018",
       "description": "3 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -218,7 +202,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000019",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -229,7 +213,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000020",
       "description": "3 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -239,7 +223,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000021",
       "description": "1 detect_rc_filters detected",
       "check": {
         "path": "findings",
@@ -249,7 +233,7 @@
       }
     },
     {
-      "id": "SEED-00000023",
+      "id": "SEED-00000022",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -260,7 +244,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000023",
       "description": "1 detect_rf_matching detected",
       "check": {
         "path": "findings",
@@ -270,7 +254,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
+      "id": "SEED-00000024",
       "description": "1 detect_sensor_interfaces detected",
       "check": {
         "path": "findings",
@@ -280,7 +264,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000025",
       "description": "All detect_sensor_interfaces have ref",
       "check": {
         "path": "findings",
@@ -291,7 +275,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000026",
       "description": "All detect_sensor_interfaces type values are valid",
       "check": {
         "path": "findings",
@@ -303,7 +287,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000027",
       "description": "1 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
@@ -313,7 +297,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000028",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -324,7 +308,28 @@
       }
     },
     {
+      "id": "SEED-00000029",
+      "description": "2 detect_voltage_dividers detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
       "id": "SEED-00000030",
+      "description": "All detect_voltage_dividers have non-zero ratio",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "not_contains_match",
+        "field": "ratio",
+        "pattern": "^(0(\\.0+)?|None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000031",
       "description": "11 detect_wireless_modules detected",
       "check": {
         "path": "findings",
@@ -334,7 +339,7 @@
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000032",
       "description": "1 suggest_certifications detected",
       "check": {
         "path": "findings",
@@ -344,7 +349,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000033",
       "description": "2 validate_pullups detected",
       "check": {
         "path": "findings",
@@ -354,7 +359,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000034",
       "description": "Has 37 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -363,7 +368,7 @@
       }
     },
     {
-      "id": "SEED-00000034",
+      "id": "SEED-00000035",
       "description": "Has 11 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -372,7 +377,7 @@
       }
     },
     {
-      "id": "SEED-00000035",
+      "id": "SEED-00000036",
       "description": "Has 32 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -381,7 +386,7 @@
       }
     },
     {
-      "id": "SEED-00000036",
+      "id": "SEED-00000037",
       "description": "Has 17 test_point(s)",
       "check": {
         "path": "statistics.component_types.test_point",

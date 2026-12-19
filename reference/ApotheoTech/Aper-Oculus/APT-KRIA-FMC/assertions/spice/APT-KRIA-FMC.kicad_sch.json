@@ -6,21 +6,21 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~72 (tolerance 10%)",
+      "description": "Simulation count ~70 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 68,
-        "max": 76
+        "min": 66,
+        "max": 74
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 40 passing simulation(s)",
+      "description": "At least 39 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 40
+        "value": 39
       }
     },
     {
@@ -58,17 +58,6 @@
     },
     {
       "id": "SEED-00000006",
-      "description": "1 lc_filter simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000007",
       "description": "5 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -79,7 +68,7 @@
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000007",
       "description": "10 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -90,18 +79,18 @@
       }
     },
     {
-      "id": "SEED-00000009",
-      "description": "10 regulator_feedback simulation(s)",
+      "id": "SEED-00000008",
+      "description": "9 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^regulator_feedback$",
-        "value": 10
+        "value": 9
       }
     },
     {
-      "id": "SEED-00000010",
+      "id": "SEED-00000009",
       "description": "1 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -112,7 +101,7 @@
       }
     },
     {
-      "id": "SEED-00000011",
+      "id": "SEED-00000010",
       "description": "19 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

@@ -1,0 +1,55 @@
+{
+  "file_pattern": "snapshots_Buzzer PCB V2_snapshot_step0_before_component_upda_bf81dcded2",
+  "analyzer_type": "pcb",
+  "generated_by": "seed.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "SEED-00000001",
+      "description": "Footprint count ~22 (tolerance 10%)",
+      "check": {
+        "path": "statistics.footprint_count",
+        "op": "range",
+        "min": 19,
+        "max": 25
+      }
+    },
+    {
+      "id": "SEED-00000002",
+      "description": "Net count ~19 (tolerance 10%)",
+      "check": {
+        "path": "statistics.net_count",
+        "op": "range",
+        "min": 17,
+        "max": 21
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "THT count ~22 (tolerance 10%)",
+      "check": {
+        "path": "statistics.tht_count",
+        "op": "range",
+        "min": 19,
+        "max": 25
+      }
+    },
+    {
+      "id": "SEED-00000004",
+      "description": "Routing completeness status",
+      "check": {
+        "path": "statistics.routing_complete",
+        "op": "equals",
+        "value": false
+      }
+    },
+    {
+      "id": "SEED-00000005",
+      "description": "Connectivity analysis present",
+      "check": {
+        "path": "connectivity",
+        "op": "exists"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "file_pattern": "bms-board.kicad_sch",
+  "analyzer_type": "schematic",
+  "generated_by": "generate_bugfix_assertions.py",
+  "assertions": [
+    {
+      "id": "BUGFIX-KH-1263-01",
+      "description": "KH-1263: no LED-driver entry on bms-board: Q13 (BSS308PE, gate VBUS, drain +5V) is a power-path FET, not the driver of the +5V power LED LED13. Added at the v3.0.3 regen (2026-12-19) as the inverted SEED-00000027 ('2 detect_led_drivers detected'), which the reseed would regenerate",
+      "issue": "KH-1263",
+      "fix_type": "false_positive_fix",
+      "check": {
+        "path": "findings",
+        "op": "equals",
+        "value": 0,
+        "detector_filter": "detect_led_drivers"
+      }
+    }
+  ]
+}

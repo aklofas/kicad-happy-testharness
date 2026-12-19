@@ -6,43 +6,44 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 8 lc_filter simulation(s)",
+      "description": "Exactly 5 lc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^lc_filter$",
-        "value": 8
+        "value": 5
       }
     },
     {
       "id": "STRUCT-00000002",
-      "description": "L121 simulated as lc_filter",
+      "description": "Exactly 1 rf_matching simulation(s)",
       "check": {
         "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL121\\b"
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rf_matching$",
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000003",
-      "description": "C121 simulated as lc_filter",
+      "description": "L123 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC121\\b"
+        "pattern": "\\bL123\\b"
       }
     },
     {
       "id": "STRUCT-00000004",
-      "description": "L131 simulated as lc_filter",
+      "description": "C122 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bL131\\b"
+        "pattern": "\\bC122\\b"
       }
     },
     {
@@ -57,22 +58,22 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "L123 simulated as lc_filter",
+      "description": "C123 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bL123\\b"
+        "pattern": "\\bC123\\b"
       }
     },
     {
       "id": "STRUCT-00000007",
-      "description": "C122 simulated as lc_filter",
+      "description": "L121 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC122\\b"
+        "pattern": "\\bL121\\b"
       }
     },
     {
@@ -87,12 +88,12 @@
     },
     {
       "id": "STRUCT-00000009",
-      "description": "C125 simulated as lc_filter",
+      "description": "L131 simulated as lc_filter",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
-        "pattern": "\\bC125\\b"
+        "pattern": "\\bL131\\b"
       }
     },
     {
@@ -103,6 +104,56 @@
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC131\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "C125 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC125\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "C123 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC123\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "L123 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL123\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
+      "description": "C122 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC122\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "L122 simulated as rf_matching",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL122\\b"
       }
     }
   ]

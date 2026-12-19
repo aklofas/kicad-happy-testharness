@@ -61,13 +61,13 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 4 transistor_circuit simulation(s)",
+      "description": "Exactly 5 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 4
+        "value": 5
       }
     },
     {
@@ -233,6 +233,16 @@
     },
     {
       "id": "STRUCT-00000023",
+      "description": "Q3 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000024",
       "description": "Q4 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -242,7 +252,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000025",
       "description": "Q5 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -252,7 +262,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000026",
       "description": "C13 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -262,7 +272,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000027",
       "description": "C7 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -272,7 +282,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000028",
       "description": "C3 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -282,7 +292,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000029",
       "description": "C14 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -292,7 +302,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000030",
       "description": "R11 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -302,7 +312,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000031",
       "description": "R12 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",

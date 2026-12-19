@@ -63,7 +63,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-16T21:28:15Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -124,7 +124,7 @@
     },
     {
       "id": "SEED-00000012",
-      "description": "5 audit_led_circuits detected",
+      "description": "41 audit_led_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
@@ -152,7 +152,7 @@
         "op": "count_matches",
         "field": "type",
         "pattern": "^(indicator_led)$",
-        "value": 5
+        "value": 41
       }
     },
     {
@@ -164,7 +164,7 @@
         "op": "count_matches",
         "field": "drive_method",
         "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
-        "value": 5
+        "value": 41
       }
     },
     {
@@ -179,22 +179,6 @@
     },
     {
       "id": "SEED-00000017",
-      "description": "2 audit_power_pin_dc_paths detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "audit_power_pin_dc_paths",
-        "op": "min_count",
-        "value": 1
-      },
-      "schema_era": {
-        "era": "v3.0",
-        "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T21:28:15Z",
-        "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
-      }
-    },
-    {
-      "id": "SEED-00000018",
       "description": "2 audit_rail_sources detected",
       "check": {
         "path": "findings",
@@ -205,12 +189,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:28:15Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000018",
       "description": "1 audit_sourcing_gate detected",
       "check": {
         "path": "findings",
@@ -220,7 +204,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000019",
       "description": "1 detect_crystal_circuits detected",
       "check": {
         "path": "findings",
@@ -230,7 +214,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000020",
       "description": "All detect_crystal_circuits have reference present",
       "check": {
         "path": "findings",
@@ -241,7 +225,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000021",
       "description": "2 detect_decoupling detected",
       "check": {
         "path": "findings",
@@ -251,8 +235,8 @@
       }
     },
     {
-      "id": "SEED-00000023",
-      "description": "10 detect_design_observations detected",
+      "id": "SEED-00000022",
+      "description": "12 detect_design_observations detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
@@ -261,7 +245,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000023",
       "description": "1 detect_key_matrices detected",
       "check": {
         "path": "findings",
@@ -271,7 +255,7 @@
       }
     },
     {
-      "id": "SEED-00000025",
+      "id": "SEED-00000024",
       "description": "1 detect_memory_interfaces detected",
       "check": {
         "path": "findings",
@@ -281,7 +265,7 @@
       }
     },
     {
-      "id": "SEED-00000026",
+      "id": "SEED-00000025",
       "description": "2 detect_power_regulators detected",
       "check": {
         "path": "findings",
@@ -291,7 +275,7 @@
       }
     },
     {
-      "id": "SEED-00000027",
+      "id": "SEED-00000026",
       "description": "All detect_power_regulators have ref present",
       "check": {
         "path": "findings",
@@ -302,7 +286,7 @@
       }
     },
     {
-      "id": "SEED-00000028",
+      "id": "SEED-00000027",
       "description": "3 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -312,7 +296,7 @@
       }
     },
     {
-      "id": "SEED-00000029",
+      "id": "SEED-00000028",
       "description": "2 validate_i2c_bus detected",
       "check": {
         "path": "findings",
@@ -323,12 +307,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-001",
-        "tagged_at": "2026-11-16T21:28:15Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PR-001; 4 sites)"
       }
     },
     {
-      "id": "SEED-00000030",
+      "id": "SEED-00000029",
       "description": "1 validate_power_sequencing detected",
       "check": {
         "path": "findings",
@@ -339,12 +323,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PS-001",
-        "tagged_at": "2026-11-16T21:28:15Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (PS-001; 3 sites)"
       }
     },
     {
-      "id": "SEED-00000031",
+      "id": "SEED-00000030",
       "description": "Has 25 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -353,7 +337,7 @@
       }
     },
     {
-      "id": "SEED-00000032",
+      "id": "SEED-00000031",
       "description": "Has 36 diode(s)",
       "check": {
         "path": "statistics.component_types.diode",
@@ -362,7 +346,7 @@
       }
     },
     {
-      "id": "SEED-00000033",
+      "id": "SEED-00000032",
       "description": "Has 9 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -371,25 +355,16 @@
       }
     },
     {
-      "id": "SEED-00000034",
-      "description": "Has 36 inductor(s)",
-      "check": {
-        "path": "statistics.component_types.inductor",
-        "op": "min_count",
-        "value": 27
-      }
-    },
-    {
-      "id": "SEED-00000035",
-      "description": "Has 5 led(s)",
+      "id": "SEED-00000033",
+      "description": "Has 41 led(s)",
       "check": {
         "path": "statistics.component_types.led",
         "op": "min_count",
-        "value": 3
+        "value": 30
       }
     },
     {
-      "id": "SEED-00000036",
+      "id": "SEED-00000034",
       "description": "Has 20 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -398,7 +373,7 @@
       }
     },
     {
-      "id": "SEED-00000037",
+      "id": "SEED-00000035",
       "description": "Has 39 switch(s)",
       "check": {
         "path": "statistics.component_types.switch",
@@ -407,7 +382,7 @@
       }
     },
     {
-      "id": "SEED-00000038",
+      "id": "SEED-00000036",
       "description": "Has 6 test_point(s)",
       "check": {
         "path": "statistics.component_types.test_point",

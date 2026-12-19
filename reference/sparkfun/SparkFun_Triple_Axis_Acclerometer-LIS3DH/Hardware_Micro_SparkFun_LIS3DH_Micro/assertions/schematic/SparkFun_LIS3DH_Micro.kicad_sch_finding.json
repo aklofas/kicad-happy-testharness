@@ -98,9 +98,9 @@
         "assert_field": "has_pull_up",
         "assert_value": true
       },
-      "aspirational": true,
-      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"})",
-      "incorrect_review": "rewrite (TH-105, 2026-11-06): defect present: SCL/SDA has_pull_up False (R1/R6 via JP2 to 3.3V); lock vacuous (dict value)"
+      "aspirational": false,
+      "migration_note": "TH-105: re-anchored to the value the review calls correct (was {\"path\": \"findings\", \"op\": \"contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"}); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d",
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12d; the check asserts the corrected reading."
     },
     {
       "id": "FND-00001542-AST-08",
@@ -114,8 +114,8 @@
         "assert_field": "has_pull_up",
         "assert_value": true
       },
-      "aspirational": true,
-      "migration_note": "TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect"
+      "aspirational": false,
+      "migration_note": "TH-109 ruling 2026-11-11: real check (R4_identity_plus_one_dict_to_field_equals); aspirational, describes a present defect; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: product-declared \"graduate / re-shape\" (survey B ask 1)"
     }
   ]
 }

@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~170 (tolerance 10%)",
+      "description": "Simulation count ~996 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 161,
-        "max": 179
+        "min": 966,
+        "max": 1026
       }
     },
     {
@@ -25,17 +25,6 @@
     },
     {
       "id": "SEED-00000003",
-      "description": "1 bridge_circuit simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^bridge_circuit$",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000004",
       "description": "1 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -46,7 +35,7 @@
       }
     },
     {
-      "id": "SEED-00000005",
+      "id": "SEED-00000004",
       "description": "2 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,7 +46,7 @@
       }
     },
     {
-      "id": "SEED-00000006",
+      "id": "SEED-00000005",
       "description": "1 snubber_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -68,14 +57,14 @@
       }
     },
     {
-      "id": "SEED-00000007",
-      "description": "165 transistor_circuit simulation(s)",
+      "id": "SEED-00000006",
+      "description": "992 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 165
+        "value": 992
       }
     }
   ]

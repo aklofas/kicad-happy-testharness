@@ -136,8 +136,8 @@
         },
         "detector_filter": "detect_design_observations"
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"has_pullup\": false}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"not_contains_match\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"has_pullup\": \"^false$\"}, \"detector_filter\": \"detect_design_observations\"} (No i2c_bus observation may report has_pullup false; today SDA and SCL both do (R3/R4 not recognised).)"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"has_pullup\": false}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"not_contains_match\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"has_pullup\": \"^false$\"}, \"detector_filter\": \"detect_design_observations\"} (No i2c_bus observation may report has_pullup false; today SDA and SCL both do (R3/R4 not recognised).); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     },
     {
       "id": "FND-00001441-AST-11",

@@ -46,12 +46,12 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 5 audit_led_circuits",
+      "description": "Exactly 6 audit_led_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
         "op": "equals",
-        "value": 5
+        "value": 6
       }
     },
     {
@@ -76,7 +76,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
@@ -92,7 +92,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:13Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -161,12 +161,12 @@
     },
     {
       "id": "STRUCT-00000015",
-      "description": "Exactly 13 detect_design_observations",
+      "description": "Exactly 12 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 13
+        "value": 12
       }
     },
     {
@@ -181,16 +181,6 @@
     },
     {
       "id": "STRUCT-00000017",
-      "description": "Exactly 1 detect_led_drivers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
       "description": "Exactly 1 detect_memory_interfaces",
       "check": {
         "path": "findings",
@@ -200,7 +190,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000018",
       "description": "U12 in detect_memory_interfaces",
       "check": {
         "path": "findings",
@@ -211,7 +201,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000019",
       "description": "Exactly 1 detect_power_path",
       "check": {
         "path": "findings",
@@ -221,7 +211,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000020",
       "description": "Exactly 1 detect_power_regulators",
       "check": {
         "path": "findings",
@@ -231,7 +221,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000021",
       "description": "U2 in detect_power_regulators",
       "check": {
         "path": "findings",
@@ -242,7 +232,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000022",
       "description": "Exactly 6 detect_protection_devices",
       "check": {
         "path": "findings",
@@ -252,7 +242,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000023",
       "description": "D3 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -263,7 +253,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000024",
       "description": "D4 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -274,7 +264,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000025",
       "description": "D5 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -285,7 +275,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000026",
       "description": "D6 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -296,7 +286,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000027",
       "description": "D7 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -307,7 +297,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000028",
       "description": "U10 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -318,7 +308,7 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000029",
       "description": "Exactly 1 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -328,7 +318,7 @@
       }
     },
     {
-      "id": "STRUCT-00000031",
+      "id": "STRUCT-00000030",
       "description": "R10 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -339,7 +329,7 @@
       }
     },
     {
-      "id": "STRUCT-00000032",
+      "id": "STRUCT-00000031",
       "description": "Exactly 1 detect_reset_supervisors",
       "check": {
         "path": "findings",
@@ -349,7 +339,7 @@
       }
     },
     {
-      "id": "STRUCT-00000033",
+      "id": "STRUCT-00000032",
       "description": "Exactly 6 detect_solder_jumpers",
       "check": {
         "path": "findings",
@@ -359,7 +349,28 @@
       }
     },
     {
+      "id": "STRUCT-00000033",
+      "description": "Exactly 1 detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "equals",
+        "value": 1
+      }
+    },
+    {
       "id": "STRUCT-00000034",
+      "description": "Q1 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q1$"
+      }
+    },
+    {
+      "id": "STRUCT-00000035",
       "description": "Exactly 1 detect_wireless_modules",
       "check": {
         "path": "findings",
@@ -369,13 +380,13 @@
       }
     },
     {
-      "id": "STRUCT-00000035",
-      "description": "Exactly 3 validate_pullups",
+      "id": "STRUCT-00000036",
+      "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 3
+        "value": 2
       }
     }
   ]

@@ -6,17 +6,6 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 bridge_circuit simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^bridge_circuit$",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000002",
       "description": "Exactly 1 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -27,7 +16,7 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000002",
       "description": "Exactly 1 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -38,18 +27,18 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
-      "description": "Exactly 9 transistor_circuit simulation(s)",
+      "id": "STRUCT-00000003",
+      "description": "Exactly 11 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 9
+        "value": 11
       }
     },
     {
-      "id": "STRUCT-00000005",
+      "id": "STRUCT-00000004",
       "description": "R271 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -59,7 +48,7 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000005",
       "description": "C11 simulated as rc_filter",
       "check": {
         "path": "simulation_results",
@@ -69,7 +58,7 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000006",
       "description": "Q623 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -79,13 +68,23 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "Q624 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bQ624\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "Q625 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ625\\b"
       }
     },
     {
@@ -100,6 +99,16 @@
     },
     {
       "id": "STRUCT-00000010",
+      "description": "Q628 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ628\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
       "description": "Q629 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -109,7 +118,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000012",
       "description": "Q630 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -119,7 +128,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000013",
       "description": "Q631 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -129,7 +138,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000014",
       "description": "Q632 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -139,7 +148,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000015",
       "description": "Q633 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -149,7 +158,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000016",
       "description": "Q634 simulated as transistor_circuit",
       "check": {
         "path": "simulation_results",
@@ -159,33 +168,13 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000017",
       "description": "C24 simulated as decoupling",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC24\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000017",
-      "description": "Q625 simulated as bridge_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ625\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000018",
-      "description": "Q628 simulated as bridge_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bQ628\\b"
       }
     }
   ]

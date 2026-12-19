@@ -6,23 +6,32 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~1 (tolerance 10%)",
+      "description": "Simulation count ~10 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 0,
-        "max": 2
+        "min": 9,
+        "max": 11
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "1 transistor_circuit simulation(s)",
+      "description": "At least 8 passing simulation(s)",
+      "check": {
+        "path": "summary.pass",
+        "op": "min_count",
+        "value": 8
+      }
+    },
+    {
+      "id": "SEED-00000003",
+      "description": "10 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
-        "pattern": "^transistor_circuit$",
-        "value": 1
+        "pattern": "^voltage_divider$",
+        "value": 10
       }
     }
   ]

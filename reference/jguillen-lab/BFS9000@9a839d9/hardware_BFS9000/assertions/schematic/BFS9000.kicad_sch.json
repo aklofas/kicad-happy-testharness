@@ -128,7 +128,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:40:16Z",
+        "tagged_at": "2026-12-19T21:19:54Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -205,6 +205,27 @@
     },
     {
       "id": "SEED-00000020",
+      "description": "1 detect_voltage_dividers detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000021",
+      "description": "All detect_voltage_dividers have non-zero ratio",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_voltage_dividers",
+        "op": "not_contains_match",
+        "field": "ratio",
+        "pattern": "^(0(\\.0+)?|None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000022",
       "description": "Has 61 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -213,7 +234,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000023",
       "description": "Has 6 connector(s)",
       "check": {
         "path": "statistics.component_types.connector",
@@ -222,7 +243,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000024",
       "description": "Has 58 diode(s)",
       "check": {
         "path": "statistics.component_types.diode",
@@ -231,7 +252,16 @@
       }
     },
     {
-      "id": "SEED-00000023",
+      "id": "SEED-00000025",
+      "description": "Has 30 led(s)",
+      "check": {
+        "path": "statistics.component_types.led",
+        "op": "min_count",
+        "value": 22
+      }
+    },
+    {
+      "id": "SEED-00000026",
       "description": "Has 14 mounting_hole(s)",
       "check": {
         "path": "statistics.component_types.mounting_hole",
@@ -240,7 +270,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000027",
       "description": "Has 33 other(s)",
       "check": {
         "path": "statistics.component_types.other",
@@ -249,30 +279,12 @@
       }
     },
     {
-      "id": "SEED-00000025",
-      "description": "Has 27 switch(s)",
-      "check": {
-        "path": "statistics.component_types.switch",
-        "op": "min_count",
-        "value": 20
-      }
-    },
-    {
-      "id": "SEED-00000026",
+      "id": "SEED-00000028",
       "description": "Has 20 thermistor(s)",
       "check": {
         "path": "statistics.component_types.thermistor",
         "op": "min_count",
         "value": 15
-      }
-    },
-    {
-      "id": "SEED-00000027",
-      "description": "Has 6 transformer(s)",
-      "check": {
-        "path": "statistics.component_types.transformer",
-        "op": "min_count",
-        "value": 4
       }
     }
   ]

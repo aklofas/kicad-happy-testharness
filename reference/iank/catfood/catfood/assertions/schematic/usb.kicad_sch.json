@@ -43,7 +43,7 @@
     },
     {
       "id": "SEED-00000005",
-      "description": "2 analyze_usb_compliance detected",
+      "description": "3 analyze_usb_compliance detected",
       "check": {
         "path": "findings",
         "detector_filter": "analyze_usb_compliance",
@@ -53,7 +53,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "UC-004",
-        "tagged_at": "2026-11-14T08:37:50Z",
+        "tagged_at": "2026-12-19T21:19:54Z",
         "tagged_reason": "schema_era key added (UC-001/UC-002/UC-003, UC-004; 2 sites)"
       }
     },
@@ -154,27 +154,39 @@
     },
     {
       "id": "SEED-00000015",
-      "description": "1 detect_power_regulators detected",
+      "description": "1 detect_power_path detected",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_power_regulators",
+        "detector_filter": "detect_power_path",
         "op": "min_count",
         "value": 1
       }
     },
     {
       "id": "SEED-00000016",
-      "description": "All detect_power_regulators have ref present",
+      "description": "All detect_power_path have ref",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_power_regulators",
+        "detector_filter": "detect_power_path",
         "op": "not_contains_match",
         "field": "ref",
-        "pattern": "^(None|\\?|)$"
+        "pattern": "^$"
       }
     },
     {
       "id": "SEED-00000017",
+      "description": "All detect_power_path type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_power_path",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(load_switch|ideal_diode|power_mux|usb_pd_controller)$",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000018",
       "description": "2 detect_protection_devices detected",
       "check": {
         "path": "findings",
@@ -184,7 +196,7 @@
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000019",
       "description": "2 validate_usb_bus detected",
       "check": {
         "path": "findings",
@@ -195,12 +207,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:37:50Z",
+        "tagged_at": "2026-12-19T21:19:54Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000020",
       "description": "Has 10 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",

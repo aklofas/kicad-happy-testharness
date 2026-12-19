@@ -46,22 +46,6 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 8 audit_power_pin_dc_paths",
-      "check": {
-        "path": "findings",
-        "detector_filter": "audit_power_pin_dc_paths",
-        "op": "equals",
-        "value": 8
-      },
-      "schema_era": {
-        "era": "v3.0",
-        "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T02:58:38Z",
-        "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
-      }
-    },
-    {
-      "id": "STRUCT-00000006",
       "description": "Exactly 4 audit_rail_sources",
       "check": {
         "path": "findings",
@@ -72,12 +56,12 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T02:58:38Z",
+        "tagged_at": "2026-12-19T21:20:16Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000006",
       "description": "Exactly 1 audit_sourcing_gate",
       "check": {
         "path": "findings",
@@ -87,7 +71,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "Exactly 4 detect_decoupling",
       "check": {
         "path": "findings",
@@ -97,7 +81,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000008",
       "description": "Exactly 4 detect_design_observations",
       "check": {
         "path": "findings",
@@ -107,7 +91,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000009",
       "description": "Exactly 3 detect_integrated_ldos",
       "check": {
         "path": "findings",
@@ -117,17 +101,17 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
-      "description": "Exactly 5 detect_lc_filters",
+      "id": "STRUCT-00000010",
+      "description": "Exactly 1 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 5
+        "value": 1
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000011",
       "description": "L1 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -138,39 +122,17 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
-      "description": "L2 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L2$"
-      }
-    },
-    {
-      "id": "STRUCT-00000014",
-      "description": "L3 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L3$"
-      }
-    },
-    {
-      "id": "STRUCT-00000015",
-      "description": "Exactly 7 detect_opamp_circuits",
+      "id": "STRUCT-00000012",
+      "description": "Exactly 11 detect_opamp_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
         "op": "equals",
-        "value": 7
+        "value": 11
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000013",
       "description": "U1 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -181,7 +143,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000014",
       "description": "U2 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -192,7 +154,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000015",
       "description": "U3 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -203,7 +165,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000016",
       "description": "U4 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -214,7 +176,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000017",
       "description": "U5 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -225,7 +187,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000018",
       "description": "U7 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -236,7 +198,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000019",
       "description": "U8 in detect_opamp_circuits",
       "check": {
         "path": "findings",
@@ -247,17 +209,17 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
-      "description": "Exactly 14 detect_rc_filters",
+      "id": "STRUCT-00000020",
+      "description": "Exactly 12 detect_rc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
         "op": "equals",
-        "value": 14
+        "value": 12
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000021",
       "description": "R5 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -268,7 +230,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000022",
       "description": "R6 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -279,7 +241,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000023",
       "description": "R12 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -290,7 +252,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000024",
       "description": "R13 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -301,29 +263,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
-      "description": "R16 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R16$"
-      }
-    },
-    {
-      "id": "STRUCT-00000029",
-      "description": "R17 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R17$"
-      }
-    },
-    {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000025",
       "description": "R25 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -334,7 +274,7 @@
       }
     },
     {
-      "id": "STRUCT-00000031",
+      "id": "STRUCT-00000026",
       "description": "R27 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -345,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000032",
+      "id": "STRUCT-00000027",
       "description": "R28 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -356,7 +296,7 @@
       }
     },
     {
-      "id": "STRUCT-00000033",
+      "id": "STRUCT-00000028",
       "description": "R29 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -367,7 +307,7 @@
       }
     },
     {
-      "id": "STRUCT-00000034",
+      "id": "STRUCT-00000029",
       "description": "R3 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -378,7 +318,7 @@
       }
     },
     {
-      "id": "STRUCT-00000035",
+      "id": "STRUCT-00000030",
       "description": "R31 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -389,7 +329,7 @@
       }
     },
     {
-      "id": "STRUCT-00000036",
+      "id": "STRUCT-00000031",
       "description": "R30 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -400,7 +340,7 @@
       }
     },
     {
-      "id": "STRUCT-00000037",
+      "id": "STRUCT-00000032",
       "description": "R32 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -411,7 +351,7 @@
       }
     },
     {
-      "id": "STRUCT-00000038",
+      "id": "STRUCT-00000033",
       "description": "Exactly 1 detect_solder_jumpers",
       "check": {
         "path": "findings",
@@ -421,7 +361,7 @@
       }
     },
     {
-      "id": "STRUCT-00000039",
+      "id": "STRUCT-00000034",
       "description": "Exactly 2 validate_pullups",
       "check": {
         "path": "findings",

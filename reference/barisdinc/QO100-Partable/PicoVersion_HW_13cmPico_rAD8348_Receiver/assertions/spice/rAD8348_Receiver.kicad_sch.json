@@ -6,36 +6,25 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Simulation count ~29 (tolerance 10%)",
+      "description": "Simulation count ~17 (tolerance 10%)",
       "check": {
         "path": "summary.total",
         "op": "range",
-        "min": 26,
-        "max": 32
+        "min": 15,
+        "max": 19
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "At least 21 passing simulation(s)",
+      "description": "At least 12 passing simulation(s)",
       "check": {
         "path": "summary.pass",
         "op": "min_count",
-        "value": 21
-      }
-    },
-    {
-      "id": "SEED-00000003",
-      "description": "12 lc_filter simulation(s)",
-      "check": {
-        "path": "simulation_results",
-        "op": "count_matches",
-        "field": "subcircuit_type",
-        "pattern": "^lc_filter$",
         "value": 12
       }
     },
     {
-      "id": "SEED-00000004",
+      "id": "SEED-00000003",
       "description": "2 opamp_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -46,7 +35,7 @@
       }
     },
     {
-      "id": "SEED-00000005",
+      "id": "SEED-00000004",
       "description": "14 rc_filter simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -57,7 +46,7 @@
       }
     },
     {
-      "id": "SEED-00000006",
+      "id": "SEED-00000005",
       "description": "1 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",

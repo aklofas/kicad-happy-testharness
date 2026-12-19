@@ -6,15 +6,16 @@
   "assertions": [
     {
       "id": "FND-00000240-AST-01",
-      "description": "2 LC filters correctly detected",
+      "description": "No LC filter on L1 or L3: L1 + C1 is the series DC-block into the piezo mister, and L3 + Cboot1 is the buck inductor with its bootstrap capacitor (Cboot1 between SW and CB) (v3.0.3 Wave 12d).",
       "created_from": "FND-00000240",
       "check": {
         "path": "findings",
-        "op": "min_count",
-        "value": 1,
+        "op": "not_contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L[13]$",
         "detector_filter": "detect_lc_filters"
       },
-      "migration_note": "Path migrated from: signal_analysis.lc_filters"
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask): was min_count 1 LC filter; was {\"path\":\"findings\",\"op\":\"min_count\",\"value\":1,\"detector_filter\":\"detect_lc_filters\"}"
     },
     {
       "id": "FND-00000240-AST-02",

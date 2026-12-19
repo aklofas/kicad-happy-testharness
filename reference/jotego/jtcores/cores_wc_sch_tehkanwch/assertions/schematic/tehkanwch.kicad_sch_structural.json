@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:10Z",
+        "tagged_at": "2026-12-19T21:20:20Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -145,12 +145,12 @@
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Exactly 143 detect_protection_devices",
+      "description": "Exactly 4 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 143
+        "value": 4
       }
     },
     {
@@ -390,6 +390,16 @@
         "op": "contains_match",
         "field": "r_top.ref",
         "pattern": "^R35$"
+      }
+    },
+    {
+      "id": "STRUCT-00000037",
+      "description": "Exactly 10 validate_pullups",
+      "check": {
+        "path": "findings",
+        "detector_filter": "validate_pullups",
+        "op": "equals",
+        "value": 10
       }
     }
   ]

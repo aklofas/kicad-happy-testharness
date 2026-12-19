@@ -6,6 +6,61 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
+      "description": "Exactly 1 crystal_circuit simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^crystal_circuit$",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "Exactly 11 decoupling simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^decoupling$",
+        "value": 11
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "Exactly 4 inrush simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^inrush$",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "Exactly 3 lc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^lc_filter$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "Exactly 6 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 6
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
       "description": "Exactly 4 regulator_feedback simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -16,7 +71,7 @@
       }
     },
     {
-      "id": "STRUCT-00000002",
+      "id": "STRUCT-00000007",
       "description": "Exactly 10 voltage_divider simulation(s)",
       "check": {
         "path": "simulation_results",
@@ -27,7 +82,177 @@
       }
     },
     {
-      "id": "STRUCT-00000003",
+      "id": "STRUCT-00000008",
+      "description": "R1346 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1346\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "C304 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC304\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000010",
+      "description": "R1363 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1363\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
+      "description": "C333 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC333\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
+      "description": "R1401 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1401\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
+      "description": "C376 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC376\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000014",
+      "description": "R1995 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1995\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "R1373 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR1373\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
+      "description": "C625 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC625\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "R2800 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bR2800\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "C626 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC626\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "L113 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL113\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000020",
+      "description": "C2285 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2285\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
+      "description": "L9 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL9\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000022",
+      "description": "C305 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC305\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000023",
+      "description": "L11 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL11\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000024",
+      "description": "C334 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC334\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000025",
       "description": "R1333 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -37,7 +262,7 @@
       }
     },
     {
-      "id": "STRUCT-00000004",
+      "id": "STRUCT-00000026",
       "description": "R1336 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -47,7 +272,7 @@
       }
     },
     {
-      "id": "STRUCT-00000005",
+      "id": "STRUCT-00000027",
       "description": "R1385 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -57,7 +282,7 @@
       }
     },
     {
-      "id": "STRUCT-00000006",
+      "id": "STRUCT-00000028",
       "description": "R2560 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -67,7 +292,7 @@
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000029",
       "description": "R1414 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -77,7 +302,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000030",
       "description": "R1415 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -87,7 +312,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000031",
       "description": "R1417 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -97,7 +322,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000032",
       "description": "R1418 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -107,7 +332,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000033",
       "description": "R1420 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -117,7 +342,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000034",
       "description": "R1421 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -127,7 +352,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000035",
       "description": "R1482 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -137,7 +362,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000036",
       "description": "R1483 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -147,7 +372,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000037",
       "description": "R2159 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -157,7 +382,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000038",
       "description": "R2161 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -167,7 +392,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000039",
       "description": "R2432 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -177,7 +402,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000040",
       "description": "R2433 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -187,7 +412,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000041",
       "description": "R2458 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -197,7 +422,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000042",
       "description": "R2459 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -207,7 +432,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000043",
       "description": "R2537 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -217,7 +442,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000044",
       "description": "R2538 simulated as voltage_divider",
       "check": {
         "path": "simulation_results",
@@ -227,7 +452,417 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000045",
+      "description": "Y3 simulated as crystal_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bY3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000046",
+      "description": "C1887 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1887\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000047",
+      "description": "C670 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC670\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000048",
+      "description": "C2398 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2398\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000049",
+      "description": "C673 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC673\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000050",
+      "description": "C669 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC669\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000051",
+      "description": "C2294 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2294\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000052",
+      "description": "C2377 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2377\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000053",
+      "description": "C2288 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2288\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000054",
+      "description": "C2269 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2269\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000055",
+      "description": "C2295 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2295\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000056",
+      "description": "C2314 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2314\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000057",
+      "description": "C2308 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2308\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000058",
+      "description": "C2309 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2309\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000059",
+      "description": "C2312 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2312\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000060",
+      "description": "C2306 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2306\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000061",
+      "description": "C2323 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2323\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000062",
+      "description": "C2322 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2322\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000063",
+      "description": "C2317 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2317\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000064",
+      "description": "C2318 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2318\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000065",
+      "description": "C2320 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2320\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000066",
+      "description": "C385 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC385\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000067",
+      "description": "C383 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC383\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000068",
+      "description": "C2334 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2334\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000069",
+      "description": "C2326 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2326\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000070",
+      "description": "C2327 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2327\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000071",
+      "description": "C2340 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2340\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000072",
+      "description": "C2355 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2355\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000073",
+      "description": "C2353 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2353\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000074",
+      "description": "C2338 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2338\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000075",
+      "description": "C2356 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2356\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000076",
+      "description": "C2349 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2349\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000077",
+      "description": "C387 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC387\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000078",
+      "description": "C320 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC320\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000079",
+      "description": "C321 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC321\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000080",
+      "description": "C322 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC322\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000081",
+      "description": "C308 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC308\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000082",
+      "description": "C327 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC327\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000083",
+      "description": "C662 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC662\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000084",
+      "description": "C661 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC661\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000085",
+      "description": "C663 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC663\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000086",
       "description": "R1333 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -237,7 +872,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000087",
       "description": "R1336 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -247,7 +882,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000088",
       "description": "R1414 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -257,7 +892,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000089",
       "description": "R1415 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -267,7 +902,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000090",
       "description": "R1417 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -277,7 +912,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000091",
       "description": "R1418 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -287,7 +922,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000092",
       "description": "R1420 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
@@ -297,13 +932,213 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000093",
       "description": "R1421 simulated as regulator_feedback",
       "check": {
         "path": "simulation_results",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bR1421\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000094",
+      "description": "C385 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC385\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000095",
+      "description": "C383 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC383\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000096",
+      "description": "C2334 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2334\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000097",
+      "description": "C2326 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2326\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000098",
+      "description": "C2327 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2327\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000099",
+      "description": "C2340 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2340\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000100",
+      "description": "C2355 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2355\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000101",
+      "description": "C2353 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2353\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000102",
+      "description": "C2338 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2338\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000103",
+      "description": "C2356 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2356\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000104",
+      "description": "C1887 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC1887\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000105",
+      "description": "C670 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC670\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000106",
+      "description": "C2398 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2398\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000107",
+      "description": "C673 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC673\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000108",
+      "description": "C669 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC669\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000109",
+      "description": "C2294 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2294\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000110",
+      "description": "C2377 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2377\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000111",
+      "description": "C2288 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2288\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000112",
+      "description": "C2269 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2269\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000113",
+      "description": "C2295 simulated as inrush",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC2295\\b"
       }
     }
   ]

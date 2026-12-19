@@ -28,13 +28,13 @@
     },
     {
       "id": "STRUCT-00000003",
-      "description": "1 esd_path finding(s)",
+      "description": "2 esd_path finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^esd_path$",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -372,6 +372,16 @@
     },
     {
       "id": "STRUCT-00000037",
+      "description": "D1 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bD1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000038",
       "description": "D2 in EMC findings",
       "check": {
         "path": "findings",

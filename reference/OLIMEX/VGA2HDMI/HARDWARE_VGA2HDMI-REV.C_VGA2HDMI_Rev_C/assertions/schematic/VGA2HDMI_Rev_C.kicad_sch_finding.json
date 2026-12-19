@@ -92,11 +92,11 @@
       "description": "INCORRECT: Two inductor symbols both named L4 (UUIDs 5ce7ffe1 and b40318a9) appear in the schematic, both with unit=1 (not different units of a single multi-unit component). The PCB assigns them as L3 and L4 respectively. The statistics correctly count unique refs (inductor=1) but the schematic has duplicate reference designators for 2 physically distinct components.",
       "created_from": "FND-00001786",
       "check": {
-        "path": "statistics.component_types.inductor",
+        "path": "statistics.component_types.ferrite_bead",
         "value": 2,
         "op": "equals"
       },
-      "migration_note": "3.0.x relock at 40b8ff3 (2026-10-29): two L4 inductors counted per symbol (KH-483); was {\"path\": \"statistics.component_types.inductor\", \"value\": 1, \"op\": \"equals\"}",
+      "migration_note": "3.0.x relock at 40b8ff3 (2026-10-29): two L4 inductors counted per symbol (KH-483); was {\"path\": \"statistics.component_types.inductor\", \"value\": 1, \"op\": \"equals\"}; v3.0.3 regen 2026-12-19: re-shaped (12b ask): the two 600OHM UPZ2012E parts are typed ferrite_bead (KH-1022); was inductor == 2; was {\"path\":\"statistics.component_types.inductor\",\"value\":2,\"op\":\"equals\"}",
       "incorrect_review": "graduate (TH-105, 2026-11-06): inductor count now 2; reviewer said there are 2 physically distinct inductors (duplicate ref L4)"
     },
     {
@@ -109,8 +109,8 @@
         "op": "min_count",
         "detector_filter": "detect_protection_devices"
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.protection_devices"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.protection_devices; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12b: undeclared aspirational FND fail -> pass at 12b"
     }
   ]
 }

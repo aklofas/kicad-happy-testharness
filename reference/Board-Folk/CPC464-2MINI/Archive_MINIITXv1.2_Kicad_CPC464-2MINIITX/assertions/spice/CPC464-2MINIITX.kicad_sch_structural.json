@@ -39,13 +39,13 @@
     },
     {
       "id": "STRUCT-00000004",
-      "description": "Exactly 3 transistor_circuit simulation(s)",
+      "description": "Exactly 4 transistor_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^transistor_circuit$",
-        "value": 3
+        "value": 4
       }
     },
     {
@@ -521,6 +521,16 @@
     },
     {
       "id": "STRUCT-00000052",
+      "description": "Q800 simulated as transistor_circuit",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bQ800\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000053",
       "description": "C708 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -530,7 +540,7 @@
       }
     },
     {
-      "id": "STRUCT-00000053",
+      "id": "STRUCT-00000054",
       "description": "C115 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -540,7 +550,7 @@
       }
     },
     {
-      "id": "STRUCT-00000054",
+      "id": "STRUCT-00000055",
       "description": "C125 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -550,7 +560,7 @@
       }
     },
     {
-      "id": "STRUCT-00000055",
+      "id": "STRUCT-00000056",
       "description": "C120 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -560,7 +570,7 @@
       }
     },
     {
-      "id": "STRUCT-00000056",
+      "id": "STRUCT-00000057",
       "description": "C114 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -570,7 +580,7 @@
       }
     },
     {
-      "id": "STRUCT-00000057",
+      "id": "STRUCT-00000058",
       "description": "C1071 simulated as decoupling",
       "check": {
         "path": "simulation_results",

@@ -58,7 +58,9 @@
         "op": "equals",
         "value": 1
       },
-      "aspirational": true
+      "aspirational": false,
+      "migration_note": "v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12b: undeclared aspirational FND fail -> pass at 12b",
+      "incorrect_review": "graduated (v3.0.3 regen 2026-12-19): fixed in Wave 12b; the check asserts the corrected reading."
     },
     {
       "id": "FND-00002002-AST-06",
@@ -75,16 +77,21 @@
     },
     {
       "id": "FND-00002002-AST-07",
-      "description": "The TX4138 (U2) output stage uses L1 (33uH) as a series filter inductor with C6 (470uF) to GND on the +5VP rail. lc_filters is empty. This LC forms the standard output filter of the switching regulator and should be reported.",
+      "description": "The TX4138 (U2) output stage, L1 (33 uH) with C6 (470 uF) on +5VP, is reported with the regulator: U2 lists inductor L1 and output_rail +5VP. LC-DET does not list it, since L1 and C6 meet on the +5VP rail.",
       "created_from": "FND-00002002",
       "check": {
         "path": "findings",
-        "op": "min_count",
-        "value": 1,
-        "detector_filter": "detect_lc_filters"
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^U2$",
+        "where": {
+          "inductor": "^L1$",
+          "output_rail": "^\\+5VP$"
+        },
+        "detector_filter": "detect_power_regulators"
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.lc_filters"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.lc_filters; v3.0.3 regen 2026-12-19: re-shaped to the tip reading (12d ask; the 12b pass was a bootstrap cap read as LC): was min_count 1 LC filter; was {\"path\":\"findings\",\"op\":\"min_count\",\"value\":1,\"detector_filter\":\"detect_lc_filters\"}"
     }
   ]
 }

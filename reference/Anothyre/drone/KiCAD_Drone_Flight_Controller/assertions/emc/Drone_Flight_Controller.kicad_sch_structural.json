@@ -17,13 +17,13 @@
     },
     {
       "id": "STRUCT-00000002",
-      "description": "2 decoupling finding(s)",
+      "description": "3 decoupling finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^decoupling$",
-        "value": 2
+        "value": 3
       }
     },
     {
@@ -39,13 +39,13 @@
     },
     {
       "id": "STRUCT-00000004",
-      "description": "62 ground_plane finding(s)",
+      "description": "63 ground_plane finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^ground_plane$",
-        "value": 62
+        "value": 63
       }
     },
     {
@@ -82,6 +82,16 @@
     },
     {
       "id": "STRUCT-00000008",
+      "description": "Rule DC-002 present",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "rule_id",
+        "pattern": "^DC\\-002$"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
       "description": "Rule EE-001 present",
       "check": {
         "path": "findings",
@@ -91,7 +101,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000010",
       "description": "Rule GP-001 present",
       "check": {
         "path": "findings",
@@ -101,7 +111,17 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
+      "id": "STRUCT-00000011",
+      "description": "Rule GP-005 present",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "rule_id",
+        "pattern": "^GP\\-005$"
+      }
+    },
+    {
+      "id": "STRUCT-00000012",
       "description": "Rule IO-001 present",
       "check": {
         "path": "findings",
@@ -111,7 +131,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000013",
       "description": "Rule RP-001 present",
       "check": {
         "path": "findings",
@@ -121,7 +141,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000014",
       "description": "Rule XT-001 present",
       "check": {
         "path": "findings",
@@ -131,7 +151,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000015",
       "description": "U203 in EMC findings",
       "check": {
         "path": "findings",
@@ -141,7 +161,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000016",
       "description": "C308 in EMC findings",
       "check": {
         "path": "findings",
@@ -151,7 +171,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000017",
       "description": "C307 in EMC findings",
       "check": {
         "path": "findings",
@@ -161,7 +181,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000018",
       "description": "U202 in EMC findings",
       "check": {
         "path": "findings",
@@ -171,7 +191,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000019",
       "description": "C309 in EMC findings",
       "check": {
         "path": "findings",
@@ -181,7 +201,17 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000020",
+      "description": "U201 in EMC findings",
+      "check": {
+        "path": "findings",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bU201\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000021",
       "description": "J302 in EMC findings",
       "check": {
         "path": "findings",
@@ -191,7 +221,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000022",
       "description": "J304 in EMC findings",
       "check": {
         "path": "findings",
@@ -201,7 +231,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000023",
       "description": "J303 in EMC findings",
       "check": {
         "path": "findings",
@@ -211,7 +241,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000024",
       "description": "J306 in EMC findings",
       "check": {
         "path": "findings",
@@ -221,7 +251,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000025",
       "description": "J301 in EMC findings",
       "check": {
         "path": "findings",
@@ -231,7 +261,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000026",
       "description": "P701 in EMC findings",
       "check": {
         "path": "findings",
@@ -241,7 +271,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000027",
       "description": "J305 in EMC findings",
       "check": {
         "path": "findings",

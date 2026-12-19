@@ -6,17 +6,37 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 protection_device simulation(s)",
+      "description": "Exactly 3 protection_device simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^protection_device$",
-        "value": 1
+        "value": 3
       }
     },
     {
       "id": "STRUCT-00000002",
+      "description": "D24 simulated as protection_device",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bD24\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "D25 simulated as protection_device",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bD25\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
       "description": "D26 simulated as protection_device",
       "check": {
         "path": "simulation_results",

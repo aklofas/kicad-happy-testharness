@@ -88,7 +88,7 @@
     },
     {
       "id": "SEED-00000009",
-      "description": "2 audit_led_circuits detected",
+      "description": "3 audit_led_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_led_circuits",
@@ -116,7 +116,7 @@
         "op": "count_matches",
         "field": "type",
         "pattern": "^(indicator_led)$",
-        "value": 2
+        "value": 3
       }
     },
     {
@@ -128,7 +128,7 @@
         "op": "count_matches",
         "field": "drive_method",
         "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
-        "value": 2
+        "value": 3
       }
     },
     {
@@ -153,16 +153,27 @@
     },
     {
       "id": "SEED-00000015",
-      "description": "2 detect_led_drivers detected",
+      "description": "1 detect_opamp_circuits detected",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_led_drivers",
+        "detector_filter": "detect_opamp_circuits",
         "op": "min_count",
         "value": 1
       }
     },
     {
       "id": "SEED-00000016",
+      "description": "All detect_opamp_circuits have reference present",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "not_contains_match",
+        "field": "reference",
+        "pattern": "^(None|\\?|)$"
+      }
+    },
+    {
+      "id": "SEED-00000017",
       "description": "1 detect_pwm_led_dimming detected",
       "check": {
         "path": "findings",
@@ -172,8 +183,8 @@
       }
     },
     {
-      "id": "SEED-00000017",
-      "description": "1 detect_transistor_circuits detected",
+      "id": "SEED-00000018",
+      "description": "3 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
@@ -182,7 +193,7 @@
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000019",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -193,7 +204,7 @@
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000020",
       "description": "Has 7 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

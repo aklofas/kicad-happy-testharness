@@ -17,14 +17,15 @@
     },
     {
       "id": "FND-00002361-AST-02",
-      "description": "INCORRECT: The analyzer fires two pwr_flag_warnings (for +3V3 and GND) with 'power_in pins but no power_out or PWR_FLAG'. This design is a pure passthrough adapter: the Alinx FPGA connector (U4) carries +3V3 and GND directly to the three Pmod connectors \u2014 there is no MCU or regulator whose ERC needs a PWR_FLAG. The warning is a false positive for connector-only boards where power flows through pins typed 'bidirectional'. The net list shows U4 pins 39/40 typed 'power_in' for VCC_33, and the signal pins of U4 appear as 'bidirectional', which fools the detector.",
+      "description": "pwr_flag_warnings equals KiCad's own ERC: kicad-cli sch erc reports 14 power_pin_not_driven violations on this passthrough adapter (+3V3, GND, and the VCC / GND pins of U1-U3). The connector's bidirectional pins do not drive the rails in ERC terms.",
       "created_from": "FND-00002361",
       "check": {
         "path": "pwr_flag_warnings",
-        "op": "max_count",
-        "value": 0
+        "op": "equals",
+        "value": 14
       },
-      "aspirational": true
+      "aspirational": false,
+      "migration_note": "v3.0.3 regen 2026-12-19: re-shaped to KiCad's ERC (12c / 12d asks): kicad-cli sch erc reports 14 power_pin_not_driven violations; was max_count 0; was {\"path\":\"pwr_flag_warnings\",\"op\":\"max_count\",\"value\":0}"
     },
     {
       "id": "FND-00002361-AST-03",

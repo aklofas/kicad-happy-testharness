@@ -153,7 +153,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -189,6 +189,60 @@
     },
     {
       "id": "SEED-00000018",
+      "description": "2 detect_level_shifters detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_level_shifters",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000019",
+      "description": "All detect_level_shifters have ref",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_level_shifters",
+        "op": "not_contains_match",
+        "field": "ref",
+        "pattern": "^$"
+      }
+    },
+    {
+      "id": "SEED-00000020",
+      "description": "All detect_level_shifters type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_level_shifters",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(level_shifter_ic|discrete_level_shifter)$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000021",
+      "description": "2 detect_rc_filters detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000022",
+      "description": "All detect_rc_filters have non-zero cutoff_hz",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_rc_filters",
+        "op": "not_contains_match",
+        "field": "cutoff_hz",
+        "pattern": "^(0(\\.0+)?|None|)$"
+      }
+    },
+    {
+      "id": "SEED-00000023",
       "description": "4 detect_transistor_circuits detected",
       "check": {
         "path": "findings",
@@ -198,7 +252,7 @@
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000024",
       "description": "All detect_transistor_circuits have reference present",
       "check": {
         "path": "findings",
@@ -209,7 +263,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000025",
       "description": "Has 13 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -218,7 +272,7 @@
       }
     },
     {
-      "id": "SEED-00000021",
+      "id": "SEED-00000026",
       "description": "Has 32 led(s)",
       "check": {
         "path": "statistics.component_types.led",
@@ -227,7 +281,7 @@
       }
     },
     {
-      "id": "SEED-00000022",
+      "id": "SEED-00000027",
       "description": "Has 8 mounting_hole(s)",
       "check": {
         "path": "statistics.component_types.mounting_hole",
@@ -236,7 +290,7 @@
       }
     },
     {
-      "id": "SEED-00000023",
+      "id": "SEED-00000028",
       "description": "Has 17 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -245,7 +299,7 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000029",
       "description": "Has 8 resistor_network(s)",
       "check": {
         "path": "statistics.component_types.resistor_network",

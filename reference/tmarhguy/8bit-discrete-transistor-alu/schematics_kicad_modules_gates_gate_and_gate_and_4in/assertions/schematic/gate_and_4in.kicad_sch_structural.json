@@ -36,7 +36,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:07Z",
+        "tagged_at": "2026-12-19T21:20:17Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -52,26 +52,16 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 1 detect_bridge_circuits",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_bridge_circuits",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000006",
-      "description": "Exactly 8 detect_transistor_circuits",
+      "description": "Exactly 10 detect_transistor_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_transistor_circuits",
         "op": "equals",
-        "value": 8
+        "value": 10
       }
     },
     {
-      "id": "STRUCT-00000007",
+      "id": "STRUCT-00000006",
       "description": "Q501 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -82,7 +72,7 @@
       }
     },
     {
-      "id": "STRUCT-00000008",
+      "id": "STRUCT-00000007",
       "description": "Q502 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -93,7 +83,7 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000008",
       "description": "Q503 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -104,7 +94,29 @@
       }
     },
     {
+      "id": "STRUCT-00000009",
+      "description": "Q504 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q504$"
+      }
+    },
+    {
       "id": "STRUCT-00000010",
+      "description": "Q505 in detect_transistor_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^Q505$"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
       "description": "Q506 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -115,7 +127,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000012",
       "description": "Q507 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -126,7 +138,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000013",
       "description": "Q508 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -137,7 +149,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000014",
       "description": "Q509 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -148,7 +160,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000015",
       "description": "Q510 in detect_transistor_circuits",
       "check": {
         "path": "findings",

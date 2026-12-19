@@ -1,0 +1,69 @@
+{
+  "file_pattern": "if2_lo_70cm_lpf.kicad_sch",
+  "analyzer_type": "spice",
+  "generated_by": "seed_structural.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "STRUCT-00000001",
+      "description": "Exactly 4 lc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^lc_filter$",
+        "value": 4
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "L52 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL52\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "C142 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC142\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "L53 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bL53\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "C143 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC143\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "C144 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC144\\b"
+      }
+    }
+  ]
+}

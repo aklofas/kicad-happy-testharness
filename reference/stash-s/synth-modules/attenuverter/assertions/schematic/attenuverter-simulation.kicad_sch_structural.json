@@ -36,7 +36,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T03:03:00Z",
+        "tagged_at": "2026-12-19T21:20:16Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -62,70 +62,82 @@
     },
     {
       "id": "STRUCT-00000006",
-      "description": "Exactly 3 detect_protection_devices",
+      "description": "Exactly 6 detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_protection_devices",
+        "detector_filter": "detect_opamp_circuits",
         "op": "equals",
-        "value": 3
+        "value": 6
       }
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 4 detect_rc_filters",
+      "description": "U1 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "equals",
-        "value": 4
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U1$"
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "R4 in detect_rc_filters",
+      "description": "U2 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R4$"
+        "field": "reference",
+        "pattern": "^U2$"
       }
     },
     {
       "id": "STRUCT-00000009",
-      "description": "R9 in detect_rc_filters",
+      "description": "U3 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R9$"
+        "field": "reference",
+        "pattern": "^U3$"
       }
     },
     {
       "id": "STRUCT-00000010",
-      "description": "R15 in detect_rc_filters",
+      "description": "U5 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R15$"
+        "field": "reference",
+        "pattern": "^U5$"
       }
     },
     {
       "id": "STRUCT-00000011",
-      "description": "R18 in detect_rc_filters",
+      "description": "U6 in detect_opamp_circuits",
       "check": {
         "path": "findings",
-        "detector_filter": "detect_rc_filters",
+        "detector_filter": "detect_opamp_circuits",
         "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R18$"
+        "field": "reference",
+        "pattern": "^U6$"
       }
     },
     {
       "id": "STRUCT-00000012",
+      "description": "U8 in detect_opamp_circuits",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_opamp_circuits",
+        "op": "contains_match",
+        "field": "reference",
+        "pattern": "^U8$"
+      }
+    },
+    {
+      "id": "STRUCT-00000013",
       "description": "Exactly 4 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -135,7 +147,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000014",
       "description": "R10 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -146,7 +158,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000015",
       "description": "R13 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -157,7 +169,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000016",
       "description": "R2 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -168,7 +180,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000017",
       "description": "R20 in detect_voltage_dividers",
       "check": {
         "path": "findings",

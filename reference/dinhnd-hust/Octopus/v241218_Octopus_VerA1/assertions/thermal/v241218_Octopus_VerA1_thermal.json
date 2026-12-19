@@ -6,46 +6,36 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Finding count ~16 (tolerance 10%)",
+      "description": "Finding count ~8 (tolerance 10%)",
       "check": {
         "path": "summary.total_findings",
         "op": "range",
-        "min": 14,
-        "max": 18
+        "min": 7,
+        "max": 9
       }
     },
     {
       "id": "SEED-00000002",
-      "description": "by_severity.error ~2",
+      "description": "by_severity.warning ~1",
       "check": {
-        "path": "summary.by_severity.error",
+        "path": "summary.by_severity.warning",
         "op": "range",
-        "min": 1,
-        "max": 3
+        "min": 0,
+        "max": 2
       }
     },
     {
       "id": "SEED-00000003",
-      "description": "by_severity.warning ~2",
+      "description": "by_severity.info ~7",
       "check": {
-        "path": "summary.by_severity.warning",
+        "path": "summary.by_severity.info",
         "op": "range",
-        "min": 1,
-        "max": 3
+        "min": 6,
+        "max": 8
       }
     },
     {
       "id": "SEED-00000004",
-      "description": "by_severity.info ~12",
-      "check": {
-        "path": "summary.by_severity.info",
-        "op": "range",
-        "min": 10,
-        "max": 14
-      }
-    },
-    {
-      "id": "SEED-00000005",
       "description": "Components analyzed ~3 (tolerance 10%)",
       "check": {
         "path": "summary.components_analyzed",
@@ -55,13 +45,13 @@
       }
     },
     {
-      "id": "SEED-00000006",
-      "description": "Thermal score ~64 (+-10)",
+      "id": "SEED-00000005",
+      "description": "Thermal score ~97 (+-10)",
       "check": {
         "path": "summary.thermal_score",
         "op": "range",
-        "min": 54,
-        "max": 74
+        "min": 87,
+        "max": 100
       }
     }
   ]

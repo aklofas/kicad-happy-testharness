@@ -1,0 +1,100 @@
+{
+  "file_pattern": "audio_aux_draft_aux5.kicad_sch",
+  "analyzer_type": "spice",
+  "generated_by": "seed_structural.py",
+  "evidence_source": "auto_seeded",
+  "assertions": [
+    {
+      "id": "STRUCT-00000001",
+      "description": "Exactly 1 lc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^lc_filter$",
+        "value": 1
+      }
+    },
+    {
+      "id": "STRUCT-00000002",
+      "description": "Exactly 3 rc_filter simulation(s)",
+      "check": {
+        "path": "simulation_results",
+        "op": "count_matches",
+        "field": "subcircuit_type",
+        "pattern": "^rc_filter$",
+        "value": 3
+      }
+    },
+    {
+      "id": "STRUCT-00000003",
+      "description": "RAD3 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bRAD3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000004",
+      "description": "CAD1 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bCAD1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000005",
+      "description": "RAD4 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bRAD4\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000006",
+      "description": "RAD1 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bRAD1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000007",
+      "description": "CAD3 simulated as rc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bCAD3\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
+      "description": "LAD1 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bLAD1\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000009",
+      "description": "CAD1 simulated as lc_filter",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bCAD1\\b"
+      }
+    }
+  ]
+}

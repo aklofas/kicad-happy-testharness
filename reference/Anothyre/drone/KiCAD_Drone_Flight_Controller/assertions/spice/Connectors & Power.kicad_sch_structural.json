@@ -6,13 +6,13 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 1 decoupling simulation(s)",
+      "description": "Exactly 2 decoupling simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^decoupling$",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -144,6 +144,56 @@
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bC301\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000015",
+      "description": "C306 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC306\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000016",
+      "description": "C305 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC305\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000017",
+      "description": "C308 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC308\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
+      "description": "C310 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC310\\b"
+      }
+    },
+    {
+      "id": "STRUCT-00000019",
+      "description": "C309 simulated as decoupling",
+      "check": {
+        "path": "simulation_results",
+        "op": "contains_match",
+        "field": "components",
+        "pattern": "\\bC309\\b"
       }
     }
   ]

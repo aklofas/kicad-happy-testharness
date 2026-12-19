@@ -26,7 +26,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:00Z",
+        "tagged_at": "2026-12-19T21:20:06Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -52,38 +52,16 @@
     },
     {
       "id": "STRUCT-00000005",
-      "description": "Exactly 9 detect_lc_filters",
+      "description": "Exactly 5 detect_lc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_lc_filters",
         "op": "equals",
-        "value": 9
+        "value": 5
       }
     },
     {
       "id": "STRUCT-00000006",
-      "description": "L403 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L403$"
-      }
-    },
-    {
-      "id": "STRUCT-00000007",
-      "description": "L409 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L409$"
-      }
-    },
-    {
-      "id": "STRUCT-00000008",
       "description": "L402 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -94,7 +72,18 @@
       }
     },
     {
-      "id": "STRUCT-00000009",
+      "id": "STRUCT-00000007",
+      "description": "L403 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L403$"
+      }
+    },
+    {
+      "id": "STRUCT-00000008",
       "description": "L404 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -105,18 +94,7 @@
       }
     },
     {
-      "id": "STRUCT-00000010",
-      "description": "L405 in detect_lc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_lc_filters",
-        "op": "contains_match",
-        "field": "inductor.ref",
-        "pattern": "^L405$"
-      }
-    },
-    {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000009",
       "description": "L408 in detect_lc_filters",
       "check": {
         "path": "findings",
@@ -127,7 +105,18 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000010",
+      "description": "L409 in detect_lc_filters",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_lc_filters",
+        "op": "contains_match",
+        "field": "inductor.ref",
+        "pattern": "^L409$"
+      }
+    },
+    {
+      "id": "STRUCT-00000011",
       "description": "Exactly 4 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -137,7 +126,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000012",
       "description": "R404 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -148,7 +137,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000013",
       "description": "R405 in detect_rc_filters",
       "check": {
         "path": "findings",

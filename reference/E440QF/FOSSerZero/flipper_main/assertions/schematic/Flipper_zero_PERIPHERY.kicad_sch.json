@@ -138,7 +138,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:44Z",
+        "tagged_at": "2026-12-19T21:19:46Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -207,7 +207,7 @@
     },
     {
       "id": "SEED-00000020",
-      "description": "24 detect_protection_devices detected",
+      "description": "22 detect_protection_devices detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
@@ -238,6 +238,15 @@
     },
     {
       "id": "SEED-00000023",
+      "description": "Has 23 diode(s)",
+      "check": {
+        "path": "statistics.component_types.diode",
+        "op": "min_count",
+        "value": 17
+      }
+    },
+    {
+      "id": "SEED-00000024",
       "description": "Has 21 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
@@ -246,21 +255,12 @@
       }
     },
     {
-      "id": "SEED-00000024",
+      "id": "SEED-00000025",
       "description": "Has 16 test_point(s)",
       "check": {
         "path": "statistics.component_types.test_point",
         "op": "min_count",
         "value": 12
-      }
-    },
-    {
-      "id": "SEED-00000025",
-      "description": "Has 23 varistor(s)",
-      "check": {
-        "path": "statistics.component_types.varistor",
-        "op": "min_count",
-        "value": 17
       }
     }
   ]

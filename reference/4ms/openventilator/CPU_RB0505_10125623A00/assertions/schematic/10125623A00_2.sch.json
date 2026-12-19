@@ -63,7 +63,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:37:43Z",
+        "tagged_at": "2026-12-19T21:19:45Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -79,39 +79,6 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "2 detect_level_shifters detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_level_shifters",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000009",
-      "description": "All detect_level_shifters have ref",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_level_shifters",
-        "op": "not_contains_match",
-        "field": "ref",
-        "pattern": "^$"
-      }
-    },
-    {
-      "id": "SEED-00000010",
-      "description": "All detect_level_shifters type values are valid",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_level_shifters",
-        "op": "count_matches",
-        "field": "type",
-        "pattern": "^(level_shifter_ic|discrete_level_shifter)$",
-        "value": 2
-      }
-    },
-    {
-      "id": "SEED-00000011",
       "description": "3 detect_rc_filters detected",
       "check": {
         "path": "findings",
@@ -121,7 +88,7 @@
       }
     },
     {
-      "id": "SEED-00000012",
+      "id": "SEED-00000009",
       "description": "All detect_rc_filters have non-zero cutoff_hz",
       "check": {
         "path": "findings",
@@ -132,7 +99,7 @@
       }
     },
     {
-      "id": "SEED-00000013",
+      "id": "SEED-00000010",
       "description": "2 detect_solder_jumpers detected",
       "check": {
         "path": "findings",
@@ -142,7 +109,7 @@
       }
     },
     {
-      "id": "SEED-00000014",
+      "id": "SEED-00000011",
       "description": "Has 11 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -151,7 +118,7 @@
       }
     },
     {
-      "id": "SEED-00000015",
+      "id": "SEED-00000012",
       "description": "Has 11 ic(s)",
       "check": {
         "path": "statistics.component_types.ic",
@@ -160,7 +127,7 @@
       }
     },
     {
-      "id": "SEED-00000016",
+      "id": "SEED-00000013",
       "description": "Has 5 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",

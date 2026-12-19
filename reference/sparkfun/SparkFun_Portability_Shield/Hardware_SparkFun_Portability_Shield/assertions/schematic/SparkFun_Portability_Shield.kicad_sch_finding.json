@@ -76,8 +76,8 @@
         "assert_field": "has_pull_up",
         "assert_value": true
       },
-      "aspirational": true,
-      "migration_note": "TH-109 R4: contains_match without pattern (identity + one-key dict under value) -> {\"op\": \"field_equals\", \"match_field\": \"net\", \"match_value\": \"SCL\", \"assert_field\": \"has_pull_up\", \"assert_value\": false} (the old check passed vacuously: {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"net\": \"SCL\", \"has_pull_up\": false}}); TH-109 review: inverted (asserted the defect) -> {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"field_equals\", \"match_field\": \"net\", \"match_value\": \"SCL\", \"assert_field\": \"has_pull_up\", \"assert_value\": true}; made aspirational"
+      "aspirational": false,
+      "migration_note": "TH-109 R4: contains_match without pattern (identity + one-key dict under value) -> {\"op\": \"field_equals\", \"match_field\": \"net\", \"match_value\": \"SCL\", \"assert_field\": \"has_pull_up\", \"assert_value\": false} (the old check passed vacuously: {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"contains_match\", \"value\": {\"net\": \"SCL\", \"has_pull_up\": false}}); TH-109 review: inverted (asserted the defect) -> {\"path\": \"design_analysis.bus_analysis.i2c\", \"op\": \"field_equals\", \"match_field\": \"net\", \"match_value\": \"SCL\", \"assert_field\": \"has_pull_up\", \"assert_value\": true}; made aspirational; v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     },
     {
       "id": "FND-00001472-AST-06",

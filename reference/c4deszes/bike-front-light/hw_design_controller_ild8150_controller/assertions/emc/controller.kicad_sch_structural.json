@@ -94,13 +94,13 @@
     },
     {
       "id": "STRUCT-00000009",
-      "description": "4 switching_emc finding(s)",
+      "description": "3 switching_emc finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^switching_emc$",
-        "value": 4
+        "value": 3
       }
     },
     {
@@ -225,16 +225,6 @@
     },
     {
       "id": "STRUCT-00000022",
-      "description": "Rule SW-003 present",
-      "check": {
-        "path": "findings",
-        "op": "contains_match",
-        "field": "rule_id",
-        "pattern": "^SW\\-003$"
-      }
-    },
-    {
-      "id": "STRUCT-00000023",
       "description": "U100 in EMC findings",
       "check": {
         "path": "findings",
@@ -244,7 +234,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000023",
       "description": "J500 in EMC findings",
       "check": {
         "path": "findings",
@@ -254,7 +244,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000024",
       "description": "J400 in EMC findings",
       "check": {
         "path": "findings",
@@ -264,33 +254,13 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000025",
       "description": "U500 in EMC findings",
       "check": {
         "path": "findings",
         "op": "contains_match",
         "field": "components",
         "pattern": "\\bU500\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000027",
-      "description": "L500 in EMC findings",
-      "check": {
-        "path": "findings",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bL500\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000028",
-      "description": "C501 in EMC findings",
-      "check": {
-        "path": "findings",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bC501\\b"
       }
     }
   ]

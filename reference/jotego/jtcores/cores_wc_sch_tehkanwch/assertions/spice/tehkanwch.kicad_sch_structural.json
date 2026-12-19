@@ -6,13 +6,13 @@
   "assertions": [
     {
       "id": "STRUCT-00000001",
-      "description": "Exactly 2 crystal_circuit simulation(s)",
+      "description": "Exactly 1 crystal_circuit simulation(s)",
       "check": {
         "path": "simulation_results",
         "op": "count_matches",
         "field": "subcircuit_type",
         "pattern": "^crystal_circuit$",
-        "value": 2
+        "value": 1
       }
     },
     {
@@ -360,16 +360,6 @@
     },
     {
       "id": "STRUCT-00000036",
-      "description": "Y2 simulated as crystal_circuit",
-      "check": {
-        "path": "simulation_results",
-        "op": "contains_match",
-        "field": "components",
-        "pattern": "\\bY2\\b"
-      }
-    },
-    {
-      "id": "STRUCT-00000037",
       "description": "Y3 simulated as crystal_circuit",
       "check": {
         "path": "simulation_results",
@@ -379,7 +369,7 @@
       }
     },
     {
-      "id": "STRUCT-00000038",
+      "id": "STRUCT-00000037",
       "description": "CF1 simulated as decoupling",
       "check": {
         "path": "simulation_results",
@@ -389,7 +379,7 @@
       }
     },
     {
-      "id": "STRUCT-00000039",
+      "id": "STRUCT-00000038",
       "description": "CF2 simulated as decoupling",
       "check": {
         "path": "simulation_results",

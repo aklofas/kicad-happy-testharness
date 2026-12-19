@@ -6,12 +6,12 @@
   "assertions": [
     {
       "id": "SEED-00000001",
-      "description": "Finding count ~594 (tolerance 10%)",
+      "description": "Finding count ~599 (tolerance 10%)",
       "check": {
         "path": "summary.total_findings",
         "op": "range",
-        "min": 576,
-        "max": 612
+        "min": 581,
+        "max": 617
       }
     },
     {
@@ -26,22 +26,22 @@
     },
     {
       "id": "SEED-00000003",
-      "description": "by_severity.warning ~127",
+      "description": "by_severity.warning ~128",
       "check": {
         "path": "summary.by_severity.warning",
         "op": "range",
-        "min": 120,
-        "max": 134
+        "min": 121,
+        "max": 135
       }
     },
     {
       "id": "SEED-00000004",
-      "description": "by_severity.info ~101",
+      "description": "by_severity.info ~105",
       "check": {
         "path": "summary.by_severity.info",
         "op": "range",
-        "min": 95,
-        "max": 107
+        "min": 99,
+        "max": 111
       }
     },
     {
@@ -78,13 +78,13 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "1 emission_estimate finding(s)",
+      "description": "2 emission_estimate finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^emission_estimate$",
-        "value": 1
+        "value": 2
       }
     },
     {
@@ -111,13 +111,13 @@
     },
     {
       "id": "SEED-00000011",
-      "description": "98 io_filtering finding(s)",
+      "description": "99 io_filtering finding(s)",
       "check": {
         "path": "findings",
         "op": "count_matches",
         "field": "category",
         "pattern": "^io_filtering$",
-        "value": 98
+        "value": 99
       }
     },
     {
@@ -155,6 +155,17 @@
     },
     {
       "id": "SEED-00000015",
+      "description": "3 switching_emc finding(s)",
+      "check": {
+        "path": "findings",
+        "op": "count_matches",
+        "field": "category",
+        "pattern": "^switching_emc$",
+        "value": 3
+      }
+    },
+    {
+      "id": "SEED-00000016",
       "description": "Target standard is fcc-class-b",
       "check": {
         "path": "target_standard",
@@ -163,7 +174,7 @@
       }
     },
     {
-      "id": "SEED-00000016",
+      "id": "SEED-00000017",
       "description": "4 frequency band(s) in test plan",
       "check": {
         "path": "test_plan.frequency_bands",
@@ -172,16 +183,16 @@
       }
     },
     {
-      "id": "SEED-00000017",
-      "description": "~94 probe point(s) in test plan",
+      "id": "SEED-00000018",
+      "description": "~95 probe point(s) in test plan",
       "check": {
         "path": "test_plan.probe_points",
         "op": "min_count",
-        "value": 89
+        "value": 90
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000019",
       "description": "Regulatory market is us",
       "check": {
         "path": "regulatory_coverage.market",
@@ -190,7 +201,7 @@
       }
     },
     {
-      "id": "SEED-00000019",
+      "id": "SEED-00000020",
       "description": "2 applicable standard(s)",
       "check": {
         "path": "regulatory_coverage.applicable_standards",
@@ -199,7 +210,7 @@
       }
     },
     {
-      "id": "SEED-00000020",
+      "id": "SEED-00000021",
       "description": "~307 net(s) with EMC scores",
       "check": {
         "path": "per_net_scores",

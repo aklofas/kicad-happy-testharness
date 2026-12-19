@@ -66,33 +66,33 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 3 audit_power_pin_dc_paths",
+      "description": "Exactly 2 audit_power_pin_dc_paths",
       "check": {
         "path": "findings",
         "detector_filter": "audit_power_pin_dc_paths",
         "op": "equals",
-        "value": 3
+        "value": 2
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-16T21:39:49Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 7 audit_rail_sources",
+      "description": "Exactly 5 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 7
+        "value": 5
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-16T21:39:49Z",
+        "tagged_at": "2026-12-19T21:20:08Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -139,22 +139,22 @@
     },
     {
       "id": "STRUCT-00000013",
-      "description": "Exactly 5 detect_decoupling",
+      "description": "Exactly 2 detect_decoupling",
       "check": {
         "path": "findings",
         "detector_filter": "detect_decoupling",
         "op": "equals",
-        "value": 5
+        "value": 2
       }
     },
     {
       "id": "STRUCT-00000014",
-      "description": "Exactly 24 detect_design_observations",
+      "description": "Exactly 9 detect_design_observations",
       "check": {
         "path": "findings",
         "detector_filter": "detect_design_observations",
         "op": "equals",
-        "value": 24
+        "value": 9
       }
     },
     {
@@ -320,12 +320,12 @@
     },
     {
       "id": "STRUCT-00000030",
-      "description": "Exactly 30 detect_rc_filters",
+      "description": "Exactly 27 detect_rc_filters",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rc_filters",
         "op": "equals",
-        "value": 30
+        "value": 27
       }
     },
     {
@@ -627,39 +627,6 @@
     },
     {
       "id": "STRUCT-00000058",
-      "description": "R257 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R257$"
-      }
-    },
-    {
-      "id": "STRUCT-00000059",
-      "description": "R258 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R258$"
-      }
-    },
-    {
-      "id": "STRUCT-00000060",
-      "description": "R333 in detect_rc_filters",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rc_filters",
-        "op": "contains_match",
-        "field": "resistor.ref",
-        "pattern": "^R333$"
-      }
-    },
-    {
-      "id": "STRUCT-00000061",
       "description": "Exactly 19 detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -669,7 +636,7 @@
       }
     },
     {
-      "id": "STRUCT-00000062",
+      "id": "STRUCT-00000059",
       "description": "Q201 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -680,7 +647,7 @@
       }
     },
     {
-      "id": "STRUCT-00000063",
+      "id": "STRUCT-00000060",
       "description": "Q202 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -691,7 +658,7 @@
       }
     },
     {
-      "id": "STRUCT-00000064",
+      "id": "STRUCT-00000061",
       "description": "Q203 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -702,7 +669,7 @@
       }
     },
     {
-      "id": "STRUCT-00000065",
+      "id": "STRUCT-00000062",
       "description": "Q204 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -713,7 +680,7 @@
       }
     },
     {
-      "id": "STRUCT-00000066",
+      "id": "STRUCT-00000063",
       "description": "Q205 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -724,7 +691,7 @@
       }
     },
     {
-      "id": "STRUCT-00000067",
+      "id": "STRUCT-00000064",
       "description": "Q206 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -735,7 +702,7 @@
       }
     },
     {
-      "id": "STRUCT-00000068",
+      "id": "STRUCT-00000065",
       "description": "Q207 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -746,7 +713,7 @@
       }
     },
     {
-      "id": "STRUCT-00000069",
+      "id": "STRUCT-00000066",
       "description": "Q208 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -757,7 +724,7 @@
       }
     },
     {
-      "id": "STRUCT-00000070",
+      "id": "STRUCT-00000067",
       "description": "Q209 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -768,7 +735,7 @@
       }
     },
     {
-      "id": "STRUCT-00000071",
+      "id": "STRUCT-00000068",
       "description": "Q210 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -779,7 +746,7 @@
       }
     },
     {
-      "id": "STRUCT-00000072",
+      "id": "STRUCT-00000069",
       "description": "Q211 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -790,7 +757,7 @@
       }
     },
     {
-      "id": "STRUCT-00000073",
+      "id": "STRUCT-00000070",
       "description": "Q212 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -801,7 +768,7 @@
       }
     },
     {
-      "id": "STRUCT-00000074",
+      "id": "STRUCT-00000071",
       "description": "Q213 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -812,7 +779,7 @@
       }
     },
     {
-      "id": "STRUCT-00000075",
+      "id": "STRUCT-00000072",
       "description": "Q214 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -823,7 +790,7 @@
       }
     },
     {
-      "id": "STRUCT-00000076",
+      "id": "STRUCT-00000073",
       "description": "Q301 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -834,7 +801,7 @@
       }
     },
     {
-      "id": "STRUCT-00000077",
+      "id": "STRUCT-00000074",
       "description": "Q302 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -845,7 +812,7 @@
       }
     },
     {
-      "id": "STRUCT-00000078",
+      "id": "STRUCT-00000075",
       "description": "Q303 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -856,7 +823,7 @@
       }
     },
     {
-      "id": "STRUCT-00000079",
+      "id": "STRUCT-00000076",
       "description": "Q304 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -867,7 +834,7 @@
       }
     },
     {
-      "id": "STRUCT-00000080",
+      "id": "STRUCT-00000077",
       "description": "Q308 in detect_transistor_circuits",
       "check": {
         "path": "findings",
@@ -878,7 +845,7 @@
       }
     },
     {
-      "id": "STRUCT-00000081",
+      "id": "STRUCT-00000078",
       "description": "Exactly 1 detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -888,18 +855,18 @@
       }
     },
     {
-      "id": "STRUCT-00000082",
-      "description": "R334 in detect_voltage_dividers",
+      "id": "STRUCT-00000079",
+      "description": "R257 in detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "contains_match",
         "field": "r_top.ref",
-        "pattern": "^R334$"
+        "pattern": "^R257$"
       }
     },
     {
-      "id": "STRUCT-00000083",
+      "id": "STRUCT-00000080",
       "description": "Exactly 2 suggest_certifications",
       "check": {
         "path": "findings",
@@ -909,23 +876,13 @@
       }
     },
     {
-      "id": "STRUCT-00000084",
-      "description": "Exactly 4 validate_led_resistors",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_led_resistors",
-        "op": "equals",
-        "value": 4
-      }
-    },
-    {
-      "id": "STRUCT-00000085",
-      "description": "Exactly 7 validate_pullups",
+      "id": "STRUCT-00000081",
+      "description": "Exactly 4 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 7
+        "value": 4
       }
     }
   ]

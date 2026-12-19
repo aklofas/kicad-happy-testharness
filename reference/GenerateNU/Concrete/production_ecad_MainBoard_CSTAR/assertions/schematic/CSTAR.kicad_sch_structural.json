@@ -76,23 +76,23 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PP-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (PP-001; 1 site); behaviour: KH-455 (dedup key (ref, pin, net): a duplicate / unannotated ref keeps every power pin)"
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "Exactly 13 audit_rail_sources",
+      "description": "Exactly 12 audit_rail_sources",
       "check": {
         "path": "findings",
         "detector_filter": "audit_rail_sources",
         "op": "equals",
-        "value": 13
+        "value": 12
       },
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:01Z",
+        "tagged_at": "2026-12-19T21:20:07Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -168,16 +168,27 @@
     },
     {
       "id": "STRUCT-00000016",
-      "description": "Exactly 3 detect_protection_devices",
+      "description": "Exactly 4 detect_protection_devices",
       "check": {
         "path": "findings",
         "detector_filter": "detect_protection_devices",
         "op": "equals",
-        "value": 3
+        "value": 4
       }
     },
     {
       "id": "STRUCT-00000017",
+      "description": "D1 in detect_protection_devices",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_protection_devices",
+        "op": "contains_match",
+        "field": "ref",
+        "pattern": "^D1$"
+      }
+    },
+    {
+      "id": "STRUCT-00000018",
       "description": "F1 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -188,7 +199,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000019",
       "description": "F2 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -199,7 +210,7 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
+      "id": "STRUCT-00000020",
       "description": "F3 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -210,7 +221,7 @@
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000021",
       "description": "Exactly 3 detect_pwm_led_dimming",
       "check": {
         "path": "findings",
@@ -220,7 +231,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000022",
       "description": "Exactly 8 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -230,7 +241,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000023",
       "description": "R12 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -241,7 +252,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
+      "id": "STRUCT-00000024",
       "description": "R13 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -252,7 +263,7 @@
       }
     },
     {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000025",
       "description": "R28 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -263,7 +274,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000026",
       "description": "R31 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -274,7 +285,7 @@
       }
     },
     {
-      "id": "STRUCT-00000026",
+      "id": "STRUCT-00000027",
       "description": "R3 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -285,7 +296,7 @@
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000028",
       "description": "R42 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -296,7 +307,7 @@
       }
     },
     {
-      "id": "STRUCT-00000028",
+      "id": "STRUCT-00000029",
       "description": "R44 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -307,7 +318,7 @@
       }
     },
     {
-      "id": "STRUCT-00000029",
+      "id": "STRUCT-00000030",
       "description": "R47 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -318,21 +329,11 @@
       }
     },
     {
-      "id": "STRUCT-00000030",
+      "id": "STRUCT-00000031",
       "description": "Exactly 1 detect_rf_chains",
       "check": {
         "path": "findings",
         "detector_filter": "detect_rf_chains",
-        "op": "equals",
-        "value": 1
-      }
-    },
-    {
-      "id": "STRUCT-00000031",
-      "description": "Exactly 1 detect_rf_matching",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_rf_matching",
         "op": "equals",
         "value": 1
       }
@@ -550,16 +551,6 @@
         "detector_filter": "validate_pullups",
         "op": "equals",
         "value": 2
-      }
-    },
-    {
-      "id": "STRUCT-00000052",
-      "description": "Exactly 4 validate_voltage_levels",
-      "check": {
-        "path": "findings",
-        "detector_filter": "validate_voltage_levels",
-        "op": "equals",
-        "value": 4
       }
     }
   ]

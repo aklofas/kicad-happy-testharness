@@ -56,7 +56,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "RS-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:14Z",
         "tagged_reason": "schema_era key added (RS-001; 1 site); behaviour: KH-454 (no RS-001 on a net whose only power_in pins are bootstrap pins)"
       }
     },
@@ -72,38 +72,16 @@
     },
     {
       "id": "STRUCT-00000007",
-      "description": "Exactly 3 detect_crystal_circuits",
+      "description": "Exactly 1 detect_crystal_circuits",
       "check": {
         "path": "findings",
         "detector_filter": "detect_crystal_circuits",
         "op": "equals",
-        "value": 3
+        "value": 1
       }
     },
     {
       "id": "STRUCT-00000008",
-      "description": "U1 in detect_crystal_circuits",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_crystal_circuits",
-        "op": "contains_match",
-        "field": "reference",
-        "pattern": "^U1$"
-      }
-    },
-    {
-      "id": "STRUCT-00000009",
-      "description": "U4 in detect_crystal_circuits",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_crystal_circuits",
-        "op": "contains_match",
-        "field": "reference",
-        "pattern": "^U4$"
-      }
-    },
-    {
-      "id": "STRUCT-00000010",
       "description": "X1 in detect_crystal_circuits",
       "check": {
         "path": "findings",
@@ -114,7 +92,7 @@
       }
     },
     {
-      "id": "STRUCT-00000011",
+      "id": "STRUCT-00000009",
       "description": "Exactly 1 detect_decoupling",
       "check": {
         "path": "findings",
@@ -124,7 +102,7 @@
       }
     },
     {
-      "id": "STRUCT-00000012",
+      "id": "STRUCT-00000010",
       "description": "Exactly 7 detect_design_observations",
       "check": {
         "path": "findings",
@@ -134,7 +112,7 @@
       }
     },
     {
-      "id": "STRUCT-00000013",
+      "id": "STRUCT-00000011",
       "description": "Exactly 2 detect_protection_devices",
       "check": {
         "path": "findings",
@@ -144,7 +122,7 @@
       }
     },
     {
-      "id": "STRUCT-00000014",
+      "id": "STRUCT-00000012",
       "description": "D1 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -155,7 +133,7 @@
       }
     },
     {
-      "id": "STRUCT-00000015",
+      "id": "STRUCT-00000013",
       "description": "D2 in detect_protection_devices",
       "check": {
         "path": "findings",
@@ -166,7 +144,7 @@
       }
     },
     {
-      "id": "STRUCT-00000016",
+      "id": "STRUCT-00000014",
       "description": "Exactly 2 detect_rc_filters",
       "check": {
         "path": "findings",
@@ -176,7 +154,7 @@
       }
     },
     {
-      "id": "STRUCT-00000017",
+      "id": "STRUCT-00000015",
       "description": "R34 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -187,7 +165,7 @@
       }
     },
     {
-      "id": "STRUCT-00000018",
+      "id": "STRUCT-00000016",
       "description": "R35 in detect_rc_filters",
       "check": {
         "path": "findings",
@@ -198,17 +176,17 @@
       }
     },
     {
-      "id": "STRUCT-00000019",
-      "description": "Exactly 4 detect_voltage_dividers",
+      "id": "STRUCT-00000017",
+      "description": "Exactly 3 detect_voltage_dividers",
       "check": {
         "path": "findings",
         "detector_filter": "detect_voltage_dividers",
         "op": "equals",
-        "value": 4
+        "value": 3
       }
     },
     {
-      "id": "STRUCT-00000020",
+      "id": "STRUCT-00000018",
       "description": "R10 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -219,7 +197,7 @@
       }
     },
     {
-      "id": "STRUCT-00000021",
+      "id": "STRUCT-00000019",
       "description": "R9 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -230,7 +208,7 @@
       }
     },
     {
-      "id": "STRUCT-00000022",
+      "id": "STRUCT-00000020",
       "description": "R12 in detect_voltage_dividers",
       "check": {
         "path": "findings",
@@ -241,18 +219,7 @@
       }
     },
     {
-      "id": "STRUCT-00000023",
-      "description": "R15 in detect_voltage_dividers",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_voltage_dividers",
-        "op": "contains_match",
-        "field": "r_top.ref",
-        "pattern": "^R15$"
-      }
-    },
-    {
-      "id": "STRUCT-00000024",
+      "id": "STRUCT-00000021",
       "description": "Exactly 2 suggest_certifications",
       "check": {
         "path": "findings",
@@ -262,7 +229,7 @@
       }
     },
     {
-      "id": "STRUCT-00000025",
+      "id": "STRUCT-00000022",
       "description": "Exactly 2 validate_i2c_bus",
       "check": {
         "path": "findings",
@@ -273,22 +240,22 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-001",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:14Z",
         "tagged_reason": "schema_era key added (PR-001; 4 sites)"
       }
     },
     {
-      "id": "STRUCT-00000026",
-      "description": "Exactly 4 validate_pullups",
+      "id": "STRUCT-00000023",
+      "description": "Exactly 3 validate_pullups",
       "check": {
         "path": "findings",
         "detector_filter": "validate_pullups",
         "op": "equals",
-        "value": 4
+        "value": 3
       }
     },
     {
-      "id": "STRUCT-00000027",
+      "id": "STRUCT-00000024",
       "description": "Exactly 2 validate_usb_bus",
       "check": {
         "path": "findings",
@@ -299,7 +266,7 @@
       "schema_era": {
         "era": "v3.0",
         "tagged_by_rule": "PR-004",
-        "tagged_at": "2026-11-14T08:38:05Z",
+        "tagged_at": "2026-12-19T21:20:14Z",
         "tagged_reason": "schema_era key added (PR-004; 1 site)"
       }
     }

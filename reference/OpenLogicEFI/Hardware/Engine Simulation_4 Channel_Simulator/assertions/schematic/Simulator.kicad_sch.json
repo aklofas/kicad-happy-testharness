@@ -73,7 +73,7 @@
     },
     {
       "id": "SEED-00000008",
-      "description": "10 audit_esd_protection detected",
+      "description": "4 audit_esd_protection detected",
       "check": {
         "path": "findings",
         "detector_filter": "audit_esd_protection",
@@ -101,7 +101,7 @@
         "op": "count_matches",
         "field": "coverage",
         "pattern": "^(full|partial|none)$",
-        "value": 10
+        "value": 4
       }
     },
     {
@@ -113,7 +113,7 @@
         "op": "count_matches",
         "field": "risk_level",
         "pattern": "^(high_risk|medium_risk|low_risk)$",
-        "value": 10
+        "value": 4
       }
     },
     {
@@ -214,15 +214,6 @@
     },
     {
       "id": "SEED-00000021",
-      "description": "Has 10 connector(s)",
-      "check": {
-        "path": "statistics.component_types.connector",
-        "op": "min_count",
-        "value": 7
-      }
-    },
-    {
-      "id": "SEED-00000022",
       "description": "Has 12 led(s)",
       "check": {
         "path": "statistics.component_types.led",
@@ -231,12 +222,12 @@
       }
     },
     {
-      "id": "SEED-00000023",
-      "description": "Has 14 resistor(s)",
+      "id": "SEED-00000022",
+      "description": "Has 20 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
         "op": "min_count",
-        "value": 10
+        "value": 15
       }
     }
   ]

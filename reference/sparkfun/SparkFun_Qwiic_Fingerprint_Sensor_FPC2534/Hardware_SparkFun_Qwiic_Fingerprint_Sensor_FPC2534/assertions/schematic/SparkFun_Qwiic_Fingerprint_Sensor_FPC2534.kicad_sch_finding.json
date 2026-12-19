@@ -138,8 +138,8 @@
           "has_pullup": "^true$"
         }
       },
-      "aspirational": true,
-      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"net\": \"^SCL$\", \"has_pullup\": \"^true$\"}} (Description says SCL has a pull-up (R12 via JP4 to 3.3V) that the analyzer misses; the OLD check asserted the opposite (no SCL has_pullup=true), i.e. it pinned the defect. Fails today: has_pullup=fals)"
+      "aspirational": false,
+      "migration_note": "Path migrated from: signal_analysis.design_observations; TH-109 triage: {\"path\": \"findings\", \"op\": \"not_contains_match\", \"value\": {\"category\": \"i2c_bus\", \"net\": \"SCL\", \"has_pullup\": true}, \"detector_filter\": \"detect_design_observations\"} -> {\"path\": \"findings\", \"op\": \"contains_match\", \"detector_filter\": \"detect_design_observations\", \"field\": \"category\", \"pattern\": \"^i2c_bus$\", \"where\": {\"net\": \"^SCL$\", \"has_pullup\": \"^true$\"}} (Description says SCL has a pull-up (R12 via JP4 to 3.3V) that the analyzer misses; the OLD check asserted the opposite (no SCL has_pullup=true), i.e. it pinned the defect. Fails today: has_pullup=fals); v3.0.3 regen 2026-12-19: graduated, fixed in Wave 12d: undeclared aspirational FND fail -> pass at 12d"
     },
     {
       "id": "FND-00001449-AST-12",

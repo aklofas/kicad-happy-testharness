@@ -53,6 +53,51 @@
     },
     {
       "id": "SEED-00000006",
+      "description": "2 audit_led_circuits detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000007",
+      "description": "All audit_led_circuits have ref",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "not_contains_match",
+        "field": "ref",
+        "pattern": "^$"
+      }
+    },
+    {
+      "id": "SEED-00000008",
+      "description": "All audit_led_circuits type values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "count_matches",
+        "field": "type",
+        "pattern": "^(indicator_led)$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000009",
+      "description": "All audit_led_circuits drive_method values are valid",
+      "check": {
+        "path": "findings",
+        "detector_filter": "audit_led_circuits",
+        "op": "count_matches",
+        "field": "drive_method",
+        "pattern": "^(resistor_limited|direct_drive|ic_direct)$",
+        "value": 2
+      }
+    },
+    {
+      "id": "SEED-00000010",
       "description": "1 audit_lifecycle_skipped detected",
       "check": {
         "path": "findings",
@@ -62,7 +107,7 @@
       }
     },
     {
-      "id": "SEED-00000007",
+      "id": "SEED-00000011",
       "description": "1 audit_sourcing_gate detected",
       "check": {
         "path": "findings",
@@ -72,7 +117,7 @@
       }
     },
     {
-      "id": "SEED-00000008",
+      "id": "SEED-00000012",
       "description": "2 detect_decoupling detected",
       "check": {
         "path": "findings",
@@ -82,7 +127,7 @@
       }
     },
     {
-      "id": "SEED-00000009",
+      "id": "SEED-00000013",
       "description": "2 detect_design_observations detected",
       "check": {
         "path": "findings",
@@ -92,18 +137,8 @@
       }
     },
     {
-      "id": "SEED-00000010",
-      "description": "2 detect_led_drivers detected",
-      "check": {
-        "path": "findings",
-        "detector_filter": "detect_led_drivers",
-        "op": "min_count",
-        "value": 1
-      }
-    },
-    {
-      "id": "SEED-00000011",
-      "description": "2 detect_opamp_circuits detected",
+      "id": "SEED-00000014",
+      "description": "10 detect_opamp_circuits detected",
       "check": {
         "path": "findings",
         "detector_filter": "detect_opamp_circuits",
@@ -112,7 +147,7 @@
       }
     },
     {
-      "id": "SEED-00000012",
+      "id": "SEED-00000015",
       "description": "All detect_opamp_circuits have reference present",
       "check": {
         "path": "findings",
@@ -123,7 +158,28 @@
       }
     },
     {
-      "id": "SEED-00000013",
+      "id": "SEED-00000016",
+      "description": "2 detect_transistor_circuits detected",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "min_count",
+        "value": 1
+      }
+    },
+    {
+      "id": "SEED-00000017",
+      "description": "All detect_transistor_circuits have reference present",
+      "check": {
+        "path": "findings",
+        "detector_filter": "detect_transistor_circuits",
+        "op": "not_contains_match",
+        "field": "reference",
+        "pattern": "^(None|\\?|)$"
+      }
+    },
+    {
+      "id": "SEED-00000018",
       "description": "3 detect_voltage_dividers detected",
       "check": {
         "path": "findings",
@@ -133,7 +189,7 @@
       }
     },
     {
-      "id": "SEED-00000014",
+      "id": "SEED-00000019",
       "description": "All detect_voltage_dividers have non-zero ratio",
       "check": {
         "path": "findings",
@@ -144,7 +200,7 @@
       }
     },
     {
-      "id": "SEED-00000015",
+      "id": "SEED-00000020",
       "description": "Has 10 capacitor(s)",
       "check": {
         "path": "statistics.component_types.capacitor",
@@ -153,7 +209,7 @@
       }
     },
     {
-      "id": "SEED-00000016",
+      "id": "SEED-00000021",
       "description": "Has 17 mounting_hole(s)",
       "check": {
         "path": "statistics.component_types.mounting_hole",
@@ -162,16 +218,16 @@
       }
     },
     {
-      "id": "SEED-00000017",
-      "description": "Has 24 resistor(s)",
+      "id": "SEED-00000022",
+      "description": "Has 26 resistor(s)",
       "check": {
         "path": "statistics.component_types.resistor",
         "op": "min_count",
-        "value": 18
+        "value": 19
       }
     },
     {
-      "id": "SEED-00000018",
+      "id": "SEED-00000023",
       "description": "Has 15 test_point(s)",
       "check": {
         "path": "statistics.component_types.test_point",
