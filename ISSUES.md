@@ -209,7 +209,7 @@ KHPA finding ID). Next TH number: **TH-127** (TH-126 filed and FIXED 2026-12-19 
 - `{AUX2}` (`I2C4_PULLUP AUX6 AUX7 AUX8 AUX9`) joins in both.
 - 10.0.8 cannot load the file (11-dev format).
 
-On the 36 loadable KiCad 10 projects with a project alias table, 10.0.8 and RC1 give the same nets, apart from one off-board pin (RC1's XML netlist leaves out `on_board no` pins).
+On the 35 KiCad 10 projects with a project alias table that 10.0.8 loads, 10.0.8 and RC1 give the same nets on 34; the 35th differs by one off-board pin (RC1's XML netlist leaves out `on_board no` pins).
 
 **Fix direction:** keep the KiCad 10 reading for files at KiCad 10 formats; on KiCad 11 formats, expand an alias-named member as KiCad 11 does. Two open questions:
 - At which file version the reading starts: atlas is 20260830, and RC1 also reads KiCad 10 files this way.
