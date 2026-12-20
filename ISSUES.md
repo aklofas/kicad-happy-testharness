@@ -155,7 +155,7 @@ KHPA finding ID). Next TH number: **TH-127** (TH-126 filed and FIXED 2026-12-19 
 **Corpus (quick_200, the 83 roots where ours matches 10.0.8 but not RC1 on the same file):** 38 roots fall here.
 - `onwire_features.py` counts pin tips, wire ends and no-connects lying inside a wire segment with no junction there.
 - Each of the 38 roots has at least one such point, and no other cause was found: only no-connects on crossings in 16 roots, only pin tips in 11, only T's in 8, a mix in 3. The features are counted per design, not tied to each join.
-- Examples: SCFormulaElectric USC-Electrical-Systems (14 boards, a no-connect on crossings, e.g. TSALv2 `/HV-` + `Net-(D1-K)`); doctea usb_midi_clocker (J1 pins 1-6); flypie Ace-2019 VGAGAL (U13 Q1 + Q7); halbritt fome-mc (GND + VR_1 / VR_2).
+- Examples: SCFormulaElectric USC-Electrical-Systems (16 roots with no-connects on crossings, e.g. TSALv2 `/HV-` + `Net-(D1-K)`); doctea usb_midi_clocker (J1 pins 1-6); flypie Ace-2019 VGAGAL (U13 Q1 + Q7); halbritt fome-mc (GND + VR_1 / VR_2).
 - K11-dev lane: mpinnuck PiRCS2Updater: J9.7 (local symbol `Conn_01x02_2`) lies inside the wire to D3 / R4.
 
 **RC1 check method (harness, `results/v303_k11rc1/`, local):** `k11_oracle.py` compares the KiCad XML netlist with ours (`f0ef3927`, hierarchy on) on nets of 2+ pins, over every project root of the quick_200 lane (3,221 roots). It runs on the original files with 10.0.8 and with RC1 (`11.0.0-rc1-0e262c7df6`), and on the RC1 re-saves with RC1. `classify_rc1.py` and `onwire_features.py` sort the 83 roots where ours matches 10.0.8 but not RC1 on the same file. The RC1 re-save adds no junction and leaves all 83 apart from RC1.
