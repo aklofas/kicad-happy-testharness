@@ -4335,6 +4335,22 @@ A group bus member whose name is not found on the vector side is not paired by f
 
 Harness check (`a7ede805`): Fold into KH-704 ('JLCPCB CPL bottom-side rotation / X convention has no cited reference', `translate_bom_pnp.py`, open): the same open question. At `a7ede805` `translate_bom_pnp.py` normalises the layer (:680) and copies Rotation unchanged (:681, written at :689); no product doc states a bottom-side convention. PR #75 uses (180 - KiCad angle) mod 360 for bottom-side parts (`G/runs/pr75/geo_real_sot23.txt`: 92 real footprints from 1,501 boards). Not settled here: no network request was made. Target per the product's placement: 3.1, with the verifier.
 
+**2026-12-20 addendum (PR #75 contributor comment 2026-12-20T19:44Z, aklofas/kicad-happy#75; product handoff `G/handoff-kh704-addendum-prompt.txt`; trackers only):**
+New evidence: U1 = C1849431 OPA1656IDR SOIC-8, bottom side. The KiCad 10.0.8 `.pos` gives 180°, the CPL submitted to JLCPCB says 270°, and the PR #75 solver gives 270° on its own (0.125 mm RMS). All 5 boards were assembled right (pin-1 dimple on pad 1), and JLCPCB made no hold or edit. Caveat: not independent proof, because the CPL came from related solver code. This points against `translate_bom_pnp.py pnp` passing bottom-side Rotation through unchanged, but doesn't settle it. At KiCad 90° and 270°, 180 - θ ≡ θ (mod 360), so before the translator changes, one asymmetric part needs a four-angle check (0 / 90 / 180 / 270) in JLCPCB's viewer.
+
+Verifier port (3.1), maintainer ruling 2026-12-20: the port does not call EasyEDA (EasyEDA's terms, Section VII, restrict bulk or systematic automated access). It reads pad and pin data that the user supplies, and its tests use synthetic fixtures only.
+
+Port-list items from the same comment:
+- `audit_board` tries only `fp.rot` and `180 - fp.rot` for parts off the 45° grid, so it misses +90 / +180 / +270 offsets in the supplier library.
+- The `pad_number_identity` fallback ignores the `+` mark on electrolytic symbols.
+
+Harness check (`84dd153f`; PR #75 at the 2026-12-16 triage snapshot `G/src-pr-75`):
+- `translate_bom_pnp.py` still copies Rotation unchanged (:681, written at :689) and applies no rotation offset from a supplier library on either side.
+- For this part, pass-through gives 180 and 180 - θ gives 0. Neither is 270, so the 270 includes a per-part library offset: +90 on top of pass-through, or +270 on top of 180 - θ. The translator's 180 would have been 90° off, but a missing library offset explains that by itself. This data point can't tell the two bottom-side conventions apart.
+- `verify_jlc_orientation.py` `audit_board` (:776) builds its candidates as `range(0, 360, 45)` ∪ {`fp.rot`, `180 - fp.rot`}. At `fp.rot` = 30 the set is the 45° grid plus 30 and 150, which leaves out 120, 210 and 300.
+- `normalize_library_pads` (:561) remaps only the `D_` / `LED_` packages (which accept `+` as the anode) and `TO-252-2`. Every other package, polarized capacitors included, falls back to `pad_number_identity` (:586).
+- The PR may have changed since the snapshot.
+
 ### KH-706: bom_manager has no report-level `diagnostics`
 
 **Severity:** LOW (report shape change when fixed)
