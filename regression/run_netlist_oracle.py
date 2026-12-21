@@ -14,6 +14,7 @@ Usage:
     python3 regression/run_netlist_oracle.py --all --strict
     python3 regression/run_netlist_oracle.py --board incrementer --json
     python3 regression/run_netlist_oracle.py --board incrementer --debug-unresolved
+    python3 regression/run_netlist_oracle.py --all --kicad-cli kicad-cli-10.0.8
 
 Environment:
     KICAD_HAPPY_DIR  Path to kicad-happy repo (default the sibling ../kicad-happy;
@@ -117,7 +118,14 @@ def _verify_golden_paths() -> None:
         sys.exit(1)
 
 
-def run_board(name: str, kicad_happy_dir: Path) -> dict:
+def kicad_cli_version(kicad_cli: str) -> str:
+    """What `<kicad_cli> version` prints: the build that writes this run's oracle netlists."""
+    proc = subprocess.run([kicad_cli, "version"], capture_output=True, text=True, check=True,
+                          timeout=EXPORT_TIMEOUT_S)
+    return proc.stdout.strip()
+
+
+def run_board(name: str, kicad_happy_dir: Path, kicad_cli: str = "kicad-cli") -> dict:
     """Run one board through the oracle pipeline. Returns the compare() dict
     plus board metadata (board name, sch path, error if the pipeline itself
     failed before compare() could run)."""
@@ -147,7 +155,7 @@ def run_board(name: str, kicad_happy_dir: Path) -> dict:
             }
 
         try:
-            export_netlist(str(sch_path), str(oracle_net), timeout=EXPORT_TIMEOUT_S)
+            export_netlist(str(sch_path), str(oracle_net), kicad_cli=kicad_cli, timeout=EXPORT_TIMEOUT_S)
         except subprocess.TimeoutExpired:
             return {"board": name, "sch_path": str(sch_path),
                     "error": f"kicad-cli export timed out after {EXPORT_TIMEOUT_S}s"}
@@ -231,6 +239,7 @@ def main() -> int:
     parser.add_argument("--strict", action="store_true", help="exit 1 if any board fails (or errors)")
     parser.add_argument("--json", action="store_true", help="emit machine-readable JSON instead of the text report")
     parser.add_argument("--kicad-happy", default=None, help="path to kicad-happy repo (default: $KICAD_HAPPY_DIR, else the sibling ../kicad-happy)")
+    parser.add_argument("--kicad-cli", default="kicad-cli", help="kicad-cli binary that exports the oracle netlists (default: kicad-cli on PATH)")
     parser.add_argument("--debug-unresolved", action="store_true", help="print full analyzer_only/oracle_only net-name lists")
     args = parser.parse_args()
 
@@ -243,12 +252,23 @@ def main() -> int:
 
     _verify_golden_paths()
 
+    try:
+        cli_version = kicad_cli_version(args.kicad_cli)
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"Error: cannot run `{args.kicad_cli} version`: {e}", file=sys.stderr)
+        return 1
+
     boards = sorted(GOLDEN) if args.all else [args.board]
-    results = [run_board(name, kicad_happy_dir) for name in boards]
+    results = [run_board(name, kicad_happy_dir, args.kicad_cli) for name in boards]
+    for result in results:
+        result["kicad_cli"] = args.kicad_cli
+        result["kicad_cli_version"] = cli_version
 
     if args.json:
         print(json.dumps(results, indent=2, sort_keys=True))
     else:
+        print(f"kicad-cli: {args.kicad_cli} ({cli_version})")
+        print()
         for result in results:
             print_report(result, debug_unresolved=args.debug_unresolved)
             print()

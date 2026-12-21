@@ -11,6 +11,18 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-21 — TH-127: `run_netlist_oracle.py` cannot choose its kicad-cli and records no version — the oracle changes build silently when the sandbox moves to 10.0.9
+
+**Severity:** LOW (oracle provenance; no wrong verdict yet)
+**File:** `regression/run_netlist_oracle.py:150` (calls `export_netlist` with the default binary); `regression/netlist_oracle.py:47` (`kicad_cli="kicad-cli"`)
+**Discovered:** 2026-12-21, planning the 10.0.8 → 10.0.9 sandbox move with the product
+
+**Symptom:** the runner has no option for the kicad-cli binary. It runs whatever `kicad-cli` comes first on PATH, and its report does not say which version wrote the oracle netlists. After the sandbox upgrade, plain `kicad-cli` is 10.0.9, while 10.0.8 (`kicad-cli-10.0.8`) stays the gate and corpus oracle until the harness accepts the 10.0.8 → 10.0.9 comparison. A run would then use 10.0.9 with no sign of it. The product also asked that every saved kicad-cli output record `kicad-cli version` beside it.
+
+- **Root cause:** `run_board` called `export_netlist` with its default binary name, and nothing in the runner asked the binary for its version.
+- **Fixed:** `regression/run_netlist_oracle.py` takes `--kicad-cli` (default `kicad-cli`) and passes it to `export_netlist`. `kicad_cli_version` runs `<binary> version` once per run: the text report starts with `kicad-cli: <binary> (<version>)`, and every board record in the JSON report carries `kicad_cli` and `kicad_cli_version`, error records included. A binary that cannot report its version stops the run with exit 1 before any board runs (a missing binary used to end in a traceback at the first export).
+- **Verification:** four new unit tests in `tests/test_netlist_oracle_children.py` (the option reaches the export and both reports; an error record names the binary; the version call; a missing binary stops the run). Live: `--all --json` with `--kicad-cli kicad-cli-10.0.8` and with `kicad-cli` (10.0.9) against `product_5274641` records 10.0.8 / 10.0.9 and gives the same five results (4 PASS, m68k-hbc = KH-645), `results/v304_k1009/netlist_oracle_*.json`. While 10.0.8 is the oracle, run it with `--kicad-cli kicad-cli-10.0.8`.
+
 ## 2026-12-19 — TH-126: 4 BUGFIX guards sat in stray project folders that run_checks skips — KH-073-02 / -03 and KH-169-01 / -02 were never evaluated
 
 **Severity:** LOW (regression guards silently off; same shape as TH-035 / TH-036)

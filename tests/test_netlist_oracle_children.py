@@ -26,8 +26,14 @@ def _setup(tmp_path, monkeypatch, analyzer_src):
     (tmp_path / "board.kicad_sch").write_text("(kicad_sch)")
     monkeypatch.setattr(o, "HARNESS_DIR", tmp_path)
     monkeypatch.setattr(o, "GOLDEN", {"b": "board.kicad_sch"})
-    monkeypatch.setattr(o, "export_netlist", lambda s, out, timeout=None: Path(out).write_text(""))
     seen = {}
+
+    def fake_export(sch, out, kicad_cli="kicad-cli", timeout=None):
+        seen["export_cli"] = kicad_cli
+        Path(out).write_text("")
+
+    monkeypatch.setattr(o, "export_netlist", fake_export)
+    monkeypatch.setattr(o, "kicad_cli_version", lambda cli: f"version-of-{cli}")
     monkeypatch.setattr(o, "analyzer_nets", lambda p: seen.update(json.loads(Path(p).read_text())) or {})
     monkeypatch.setattr(o, "parse_netlist", lambda p: {})
     monkeypatch.setattr(o, "compare", lambda a, b: {"pass": True, "split": [], "merged": []})
@@ -78,3 +84,58 @@ def test_relative_kicad_happy_dir_is_resolved_before_the_private_cwd(tmp_path, m
     monkeypatch.setattr(sys, "argv", ["run_netlist_oracle.py", "--board", "b", "--kicad-happy", "kh", "--strict", "--json"])
     assert o.main() == 0
     assert seen["seed"] == "0"
+
+
+def _main(monkeypatch, capsys, *argv):
+    monkeypatch.setattr(o, "_verify_golden_paths", lambda: None)
+    monkeypatch.setattr(sys, "argv", ["run_netlist_oracle.py", "--board", "b", *argv])
+    rc = o.main()
+    return rc, capsys.readouterr()
+
+
+def test_kicad_cli_option_reaches_the_export_and_both_reports(tmp_path, monkeypatch, capsys):
+    """The runner used whatever `kicad-cli` came first on PATH, and its reports did not say
+    which build wrote the oracle netlist."""
+    from regression.netlist_oracle import compare
+    kh, seen = _setup(tmp_path, monkeypatch, RECORDER)
+    monkeypatch.setattr(o, "compare", compare)  # the text report prints every compare() key
+    rc, cap = _main(monkeypatch, capsys, "--kicad-happy", str(kh), "--kicad-cli", "kicad-cli-10.0.8", "--json")
+    assert rc == 0 and seen["export_cli"] == "kicad-cli-10.0.8"
+    (res,) = json.loads(cap.out)
+    assert res["kicad_cli"] == "kicad-cli-10.0.8"
+    assert res["kicad_cli_version"] == "version-of-kicad-cli-10.0.8"
+
+    rc, cap = _main(monkeypatch, capsys, "--kicad-happy", str(kh), "--kicad-cli", "kicad-cli-10.0.8")
+    assert rc == 0 and "kicad-cli: kicad-cli-10.0.8 (version-of-kicad-cli-10.0.8)" in cap.out
+
+    rc, cap = _main(monkeypatch, capsys, "--kicad-happy", str(kh))
+    assert rc == 0 and seen["export_cli"] == "kicad-cli"
+    assert "kicad-cli: kicad-cli (version-of-kicad-cli)" in cap.out
+
+
+def test_an_error_result_still_names_the_kicad_cli(tmp_path, monkeypatch, capsys):
+    kh, _ = _setup(tmp_path, monkeypatch, "import sys; sys.exit(3)\n")
+    rc, cap = _main(monkeypatch, capsys, "--kicad-happy", str(kh), "--json")
+    (res,) = json.loads(cap.out)
+    assert "error" in res and res["kicad_cli_version"] == "version-of-kicad-cli"
+
+
+def test_kicad_cli_version_runs_the_named_binary(monkeypatch):
+    calls = []
+
+    def fake_run(cmd, **kw):
+        calls.append(cmd)
+        return o.subprocess.CompletedProcess(cmd, 0, stdout="10.0.8\n", stderr="")
+
+    monkeypatch.setattr(o.subprocess, "run", fake_run)
+    assert o.kicad_cli_version("kicad-cli-10.0.8") == "10.0.8"
+    assert calls == [["kicad-cli-10.0.8", "version"]]
+
+
+def test_a_kicad_cli_that_cannot_report_its_version_stops_the_run(tmp_path, monkeypatch, capsys):
+    real = o.kicad_cli_version
+    kh, seen = _setup(tmp_path, monkeypatch, RECORDER)
+    monkeypatch.setattr(o, "kicad_cli_version", real)
+    rc, cap = _main(monkeypatch, capsys, "--kicad-happy", str(kh), "--kicad-cli", "no-such-kicad-cli")
+    assert rc == 1 and "no-such-kicad-cli" in cap.err
+    assert "seed" not in seen  # no board ran
