@@ -119,6 +119,17 @@ def _max_version(current, path):
     return v if current is None or (v is not None and v > current) else current
 
 
+def _generator_version(path):
+    """The `(generator_version "X")` string near the top of a .kicad_sch / .kicad_pcb (KiCad 8+),
+    or None. It names the build that wrote the file: "10.99" is a KiCad 11 dev build."""
+    try:
+        with open(path, "rb") as f:
+            m = re.search(rb'\(generator_version "([0-9.]{1,16})"\)', f.read(4096))
+        return m.group(1).decode("ascii") if m else None
+    except OSError:
+        return None
+
+
 CLONE_TIMEOUT_S = 180   # a ~200 MB packed repo needs ~80 s on a home connection (TH-038)
 
 
@@ -151,6 +162,7 @@ def _scan_repo(repo_dir):
         "schematic_files": [],  # (path, component_count) tuples
         "max_sch_version": None,  # newest .kicad_sch / .kicad_pcb format seen
         "max_pcb_version": None,
+        "generator_versions": set(),  # (generator_version "X") values of those files
     }
 
     for root, dirs, files in os.walk(repo_dir):
@@ -168,6 +180,7 @@ def _scan_repo(repo_dir):
                 result["max_components_per_file"] = max(result["max_components_per_file"], count)
                 result["schematic_files"].append((str(fpath.relative_to(repo_dir)), count))
                 result["max_sch_version"] = _max_version(result["max_sch_version"], fpath)
+                result["generator_versions"].add(_generator_version(fpath))
 
             elif suffix in LEGACY_SCH_EXTS:
                 if _is_kicad_legacy_sch(fpath):
@@ -182,10 +195,12 @@ def _scan_repo(repo_dir):
                 result["kicad_pcb_files"] += 1
                 result["total_footprints"] += fp_count
                 result["max_pcb_version"] = _max_version(result["max_pcb_version"], fpath)
+                result["generator_versions"].add(_generator_version(fpath))
 
             elif suffix in GERBER_EXTS:
                 result["has_gerbers"] = True
 
+    result["generator_versions"] = sorted(result["generator_versions"] - {None})
     return result
 
 
@@ -404,6 +419,7 @@ def main():
                 "quality_score": scan["quality_score"],
                 "max_sch_version": scan["max_sch_version"],
                 "max_pcb_version": scan["max_pcb_version"],
+                "generator_versions": scan["generator_versions"],
             }
             passed.append(cand_out)
 

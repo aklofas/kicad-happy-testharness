@@ -552,6 +552,9 @@ Format: `- URL @ commit_hash`
 - https://github.com/danieltyukov/owltunes @ aecaa6202fd0c6b3f1dbd3ae768d92bc380bb3b9
 - https://github.com/lk-ek/esphome-unni-co2-sniffer @ f83d3b296ea1d862d278e2373acd759e2e2b1d52
 - https://github.com/LimesKey/parsnip-node @ cfa3a7642b580ec7363ef5d7a1bc401d070a5812
+- https://github.com/BadCactus634/scs-bus-interface @ c4ea412e3ed59cfe3e830f8a7e9f083294630c17
+- https://github.com/haarts/intercom @ 3c82a05a8281cbbeed6c19626a0fab6e2ecb156e
+- https://github.com/JunnnnyWon/gitlogbeat-tv @ afd200b8dbc27e6d2343762af4c9e597bf5d5bf9
 
 ## STM32
 
@@ -738,6 +741,7 @@ Format: `- URL @ commit_hash`
 - https://github.com/YamanSeyravan/UnderControl_Hardware_Design @ c4b0c1bc6501e70c4eb75b86d64e7e451139a476
 - https://github.com/halbritt/fome-mc @ 4f70e47d082684d798d4530439cd8288476c7c41
 - https://github.com/sneakylizard123-4/STM32H743 @ 828f9f3364062bbfc2eca3eab74f67e98905ff9b
+- https://github.com/nau5ea/sodiumBMS @ 2210dcc38b207183fe116ed06cab066fa33d2e8b
 
 ## Arduino recreations
 
@@ -2655,6 +2659,7 @@ Format: `- URL @ commit_hash`
 - https://github.com/andykarpov/karabas-megabuzz @ b3a026f15f440507760da5281632fed66bef03fe
 - https://github.com/aerogull/arctic-video @ c34abae9d9dc7291da85d9e37721822073e52ade
 - https://github.com/plane-watch/hardware @ bee001ec034b1e33a365879ba5aeec83258c0fb8
+- https://github.com/jlcjak/sonic_camera @ d8d55274a5fd797613e9304435623a4f98e2126a
 
 ## Retro computing
 
@@ -6208,3 +6213,13 @@ Format: `- URL @ commit_hash`
 - https://github.com/pmnlla/neokey @ c809fd03b89f3fce013656210b881c14ac53fe18
 - https://github.com/fastjack/OmegaFloppy @ 2c6d7d03814f3d6bf1e6097c344a6cd52b9e24a1
 - https://github.com/vindognz/project-luminescence @ 82441bd2f975b3c975ff33850165ad51690cf1f9
+- https://github.com/alin742/F91-Tycho @ 7f143bbf9aeb3d489d23ba7ccc3151091b8f476a
+- https://github.com/badger-boards/badger-cub @ f2b5e864cf1450d528c1188bce63735ed7d6acbb
+- https://github.com/bitaxeorg/naja-duo @ 103d35aba3c8b9944f78cf8c7154df54dc2ceaa9
+- https://github.com/cristobalcuevas/PCB-Designs @ 308c2626fed0144d8f7c8f8d894fa4a2e6818bc8
+- https://github.com/i2cjak/Framework_Expansion_Cards @ 4bd519ce81551bd3ff16f3c646c3e2b50b69e914
+- https://github.com/Ledger-Donjon/scaffold @ 7f9b4f8a715e3405f49bda5702b76ad847e1aff1
+- https://github.com/mgwalkerjr95/ai-pcb-layout-boards @ afedc4a3609ed79e24eb3a4a68dcc72a877f2152
+- https://github.com/nanachan3835/USB-C-PD-WITH-CHARGE-FUNCTION @ 215fabbbc62fc1016aafb2f6489927b06cf446c9
+- https://github.com/notaroomba/forus @ 0b1ec7d56ed8d910410ed6622925e48609a8ad78
+- https://github.com/notaroomba/ledify @ 8f30b6ffcdb7c1849223fc5f96413a1b9683ca76

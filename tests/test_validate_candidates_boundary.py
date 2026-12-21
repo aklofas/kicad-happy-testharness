@@ -66,6 +66,15 @@ def test_scan_records_max_format_versions(tmp_path):
     assert vc._scan_repo(tmp_path / "nothing")["max_sch_version"] is None
 
 
+def test_scan_records_generator_versions(tmp_path):
+    (tmp_path / "a.kicad_sch").write_text(
+        '(kicad_sch\n\t(version 20260306)\n\t(generator "eeschema")\n\t(generator_version "10.99")\n)\n')
+    (tmp_path / "b.kicad_pcb").write_text('(kicad_pcb (version 20261130) (generator "pcbnew") (generator_version "11.0"))\n')
+    (tmp_path / "c.kicad_sch").write_text('(kicad_sch (version 20211123) (generator eeschema))\n')
+    assert vc._scan_repo(tmp_path)["generator_versions"] == ["10.99", "11.0"]
+    assert vc._scan_repo(tmp_path / "nothing")["generator_versions"] == []
+
+
 def test_validated_record_carries_format_versions(tmp_path, monkeypatch):
     scan = {**vc._scan_repo(tmp_path), "total_components": 9, "kicad_sch_files": 1,
             "max_sch_version": 20260306, "quality_score": 50}
@@ -77,6 +86,7 @@ def test_validated_record_carries_format_versions(tmp_path, monkeypatch):
     import json
     rec = json.loads(out.read_text())[0]["validation"]
     assert rec["max_sch_version"] == 20260306 and rec["max_pcb_version"] is None
+    assert rec["generator_versions"] == []
 
 
 FP = '(footprint "R:R_0603" (layer "F.Cu") (property "Reference" "R1") (pad "1" smd rect))'
