@@ -109,6 +109,7 @@ KHPA finding ID). Next TH number: **TH-127** (TH-126 filed and FIXED 2026-12-19 
 
 **Discovered:** 2026-12-20, product v3.0.4 fork survey (`F/kh-filings-forks.md` N3, `F/report-A.md` 1a / 1d; reference skp1964-dev/kicad-happy `dev-ltspice-linux` `7ebfdb42`); checked by the harness at `84dd153f` by code read
 **Target:** v3.0.4
+**Ruling (product, 2026-12-20):** the harness correction stands: `run_external_deck.py`, not EMC, hits the absolute-path case.
 
 **Observed (code read):**
 - The fork reports that LTspice under Wine, given a POSIX absolute path, exits 0 and writes nothing. Not verified here.
@@ -6383,6 +6384,11 @@ rewritten by every concurrent runner too, so its run_id / census only describe t
 **Fix direction:** tolerate a missing source in the rotation (`FileNotFoundError` → already
 rotated), and either serialise the runners per output root in `add_repos.py` or give
 `--repo` runs their own manifest/units scope.
+
+**2026-12-21 addendum (corpus batch 3, 15 KiCad 11-dev repos, `--jobs 4`):** hit again on 2 of 15
+(badger-boards/badger-cub and BadCactus634/scs-bus-interface, both the schematic stage, both
+failing on the same `units.<uuid>.jsonl` rename). Recovered the same way: a serial re-run of
+every stage per repo, then batch checks 14,108 / 0 / 0. Fewer jobs only lowers the rate.
 
 ### TH-120: `run_thermal.py` summary and `_aggregate.json` always report 0 findings — they read the pre-harmonization summary keys
 

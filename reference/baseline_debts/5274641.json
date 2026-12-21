@@ -3,6 +3,7 @@
   "context": {
     "analyzer_diff": "a7ede805..52746413 = Wave 12h's CI pin (bb3071a0) + Wave 12k (CHANGELOG, release notes, README, two SKILL.md lines); no analyzer changed, gated 2026-12-19 with zero delta on every lane. The whole-range gate 6b9767e1..52746413 vs the v3.0.2 release is CLEAN (results/v303_range_gate_aux/range_verdict.json); every a7ede80 debt carries.",
     "carried_from": "reference/baseline_debts/a7ede80.json",
+    "corpus_batch3": "2026-12-21: corpus batch 3 (15 KiCad 11-dev repos, results/v304_refresh/batch3/batch3_repos.txt) added with outputs from this product (52746413, analyzers identical to the v3.0.3 tag 84dd153f). Std and full-chain self-gates of the 1,076 new units each, 52746413 vs f0ef3927, were strict-clean with 0 crashes, 0 timeouts and 0 identities outside this ledger (results/v304_b3_gate{,_fc}); batch run_checks 14,108 / 0 / 0. No debt added.",
     "expected_corpus_movement": "none (baseline for v3.0.4 work)"
   },
   "contract": [
@@ -175,6 +176,7 @@
     "carry_accepted_from": "reference/baseline_debts/206403e.json",
     "checks": "results/v303_regen/checks_final.json (run_checks --json at 52746413 after the v3.0.3 regen: 3,380,568 passed / 0 failed / 0 errors)",
     "contract_junit": "results/v232_gate_aux/contract_4701c26.xml (carried; the 2.x contract tier is unchanged by v3 rounds); + the 6 fixture-lock strict xfails from results/v303_w12h_gate_aux/contract_a7ede80_tools.xml (tests/contract at a7ede805, tools on PATH; check rc 0)",
+    "corpus_batch3": "results/v304_b3_gate/units.jsonl + results/v304_b3_gate_fc/units.jsonl (baseline_ledger.py check rc 0 on both); results/v304_refresh/batch3/checks.log",
     "derived_from": "reference/baseline_debts/a7ede80.json carried (product_sha re-pointed; checks from the v3.0.3 regen)",
     "full_chain": "results/v3_round9_fc_oracle/ (300/300 rc 0 vs results/v3_baseline/a0df172/full-chain/, identical 1200/1200)",
     "issues": "ISSUES.md",
