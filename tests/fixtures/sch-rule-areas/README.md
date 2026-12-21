@@ -16,7 +16,8 @@ width / 2, the 0.381 mm pin-end circle, touching counts). Consumed by
   `exclude_from_board` properties (the netlist takes a reference's first unit in file order); its
   `description` shows the resolved text variables (`fit=${DNP}`, `sim=${EXCLUDE_FROM_SIM}`, ...).
 - `bom10.csv`, `bom11.csv`: kicad-cli 10.0.8 and nightly `sch export bom --fields
-  'Reference,Value,Description,DNP,EXCLUDE_FROM_BOM,EXCLUDE_FROM_BOARD,EXCLUDE_FROM_SIM' --group-by ''`.
+  'Reference,Value,Description,DNP,EXCLUDE_FROM_BOM,EXCLUDE_FROM_BOARD,EXCLUDE_FROM_SIM' --labels
+  'Ref,Value,Desc,DNP,ExBOM,ExBoard,ExSim' --group-by ''`.
   The nightly leaves the flag columns blank, so only its reference list is used.
 
 Expected result: `analyze_schematic.py` flags match both netlists except R3, and every

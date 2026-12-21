@@ -208,10 +208,13 @@ def start_run(out_root, spec, unit_inputs, *, expected_census, resume):
         # continue the matched run: its records stay current only under its run_id
         run_id = prev.get("run_id") or run_id
         _write(run_id)
-    elif prev is not None and (out_root / UNITS_NAME).exists():
+    elif prev is not None:
         # never let a later resume see records from an earlier, different run
         old_id = prev.get("run_id") or "unknown"
-        os.replace(out_root / UNITS_NAME, out_root / f"units.{old_id}.jsonl")
+        try:
+            os.replace(out_root / UNITS_NAME, out_root / f"units.{old_id}.jsonl")
+        except FileNotFoundError:
+            pass    # no unit log yet, or a concurrent run on this root archived it first
     return run_id, UnitLog(out_root), resume
 
 

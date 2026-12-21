@@ -17,16 +17,20 @@ Usage:
 
 Parallel mode (--jobs > 1):
     Phase 1: Serial pre-add all candidates to repos.md (needs HEAD hash)
-    Phase 2: Parallel pipeline per repo (clone, discover, analyze, seed, check)
+    Phase 2: Parallel pipeline per repo (clone, discover, analyze, seed, check);
+             runners that share an output root run one at a time
     Phase 3: Serial post-process (remove purged repos from repos.md)
 """
 
 import argparse
+import contextlib
 import json
+import multiprocessing
 import shutil
 import subprocess
 import sys
 import time
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
@@ -39,6 +43,20 @@ from utils import (REPOS_DIR, DATA_DIR, MANIFESTS_DIR, DEFAULT_JOBS, MISC_CATEGO
 REPOS_MD = HARNESS_DIR / "repos.md"
 CANDIDATES_FILE = HARNESS_DIR / "results" / "candidates.json"
 PROGRESS_FILE = HARNESS_DIR / "results" / "add_repos_progress.json"
+
+# Stages whose runner keeps one manifest and unit log for the whole results/outputs/<type>/
+# root: parallel repo pipelines take the stage's lock so only one such runner runs per root.
+SHARED_ROOT_STAGES = ("schematic", "pcb", "gerber", "spice", "emc")
+_STAGE_LOCKS = {}
+
+
+def stage_locks():
+    """One lock per shared output root, for the pool workers of a parallel run."""
+    return {stage: multiprocessing.Lock() for stage in SHARED_ROOT_STAGES}
+
+
+def _init_stage_locks(locks):
+    _STAGE_LOCKS.update(locks)
 
 
 def load_candidates(path, limit=0):
@@ -124,14 +142,22 @@ def _find_category_insert_point(lines, category):
     return len(lines)
 
 
+def _category_above(lines, index):
+    return next((l[3:].strip() for l in reversed(lines[:index]) if l.startswith("## ")), None)
+
+
 def append_to_repos_md(url, commit_hash, category, name=None):
     """Append a repo entry under the correct ## category in repos.md.
 
     If the category doesn't exist, falls back to 'Miscellaneous KiCad projects'.
     A second entry (`name` = owner/repo@sha7) goes directly under its pinned entry and
-    takes that entry's category; returns the category used.
+    takes that entry's category; returns the category used. An entry that is already
+    there (a rerun after an interrupted pre-add) is left as it is.
     """
     lines = REPOS_MD.read_text(encoding="utf-8").splitlines()
+    existing = next((i for i, l in enumerate(lines) if line_url(l) == url and _line_name(l) == name), None)
+    if existing is not None:
+        return _category_above(lines, existing) or category
     new_line = f"- {url} @ {commit_hash}"
     if name:
         new_line += f" (as {name})"
@@ -139,12 +165,32 @@ def append_to_repos_md(url, commit_hash, category, name=None):
         if len(pinned) != 1:
             raise ValueError(f"second entry {name}: expected one pinned entry for {url}, found {len(pinned)}")
         insert_at = pinned[0] + 1
-        category = next((l[3:].strip() for l in reversed(lines[:insert_at]) if l.startswith("## ")), category)
+        category = _category_above(lines, insert_at) or category
     else:
         insert_at = _find_category_insert_point(lines, category)
     lines.insert(insert_at, new_line)
     atomic_write_text(REPOS_MD, "\n".join(lines) + "\n")
     return category
+
+
+def second_entry_problems(candidates):
+    """Second entries (`name` set) that append_to_repos_md could not place: their URL needs
+    exactly one pinned entry. Checked for the whole list before anything is written, so a
+    bad row cannot stop the pre-add halfway. A pinned candidate earlier in the list counts."""
+    lines = REPOS_MD.read_text(encoding="utf-8").splitlines()
+    present = {(line_url(l), _line_name(l)) for l in lines if line_url(l)}
+    pinned = Counter(url for url, name in ((line_url(l), _line_name(l)) for l in lines)
+                     if url and name is None)
+    problems = []
+    for cand in candidates:
+        url, name = cand["url"], cand.get("name")
+        if (url, name) in present:
+            continue
+        if name is None:
+            pinned[url] += 1
+        elif pinned[url] != 1:
+            problems.append(f"second entry {name}: expected one pinned entry for {url}, found {pinned[url]}")
+    return problems
 
 
 def line_url(line):
@@ -197,7 +243,8 @@ def _pipeline_one_repo(repo_name, skip_spice, skip_emc):
     """Run the clone-through-checks pipeline for one repo.
 
     This is a top-level function (picklable) for use with ProcessPoolExecutor.
-    Each repo writes to its own dirs so there are no shared-file conflicts.
+    Each repo writes its own output files; the runners' shared output roots are
+    guarded by the stage locks.
 
     Returns result dict with status and details.
     """
@@ -260,8 +307,9 @@ def _pipeline_one_repo(repo_name, skip_spice, skip_emc):
     for step, label, argv, wanted in stages:
         if not wanted:
             continue
-        ok, detail = run_pipeline_step(label, [py, argv[0], "--repo", repo_name, *argv[1:]],
-                                       timeout=300)
+        with _STAGE_LOCKS.get(step, contextlib.nullcontext()):
+            ok, detail = run_pipeline_step(label, [py, argv[0], "--repo", repo_name, *argv[1:]],
+                                           timeout=300)
         log_step(detail)
         result["steps"].append(step)
         if not ok:
@@ -411,7 +459,8 @@ def _run_parallel(pending, progress, args):
     batch_count = 0
     completed_count = 0
 
-    with ProcessPoolExecutor(max_workers=jobs) as pool:
+    with ProcessPoolExecutor(max_workers=jobs, initializer=_init_stage_locks,
+                             initargs=(stage_locks(),)) as pool:
         futures = {}
         for repo_name, url, commit_hash, category in pre_added:
             future = pool.submit(_pipeline_one_repo, repo_name,
@@ -512,6 +561,13 @@ def main():
     if not pending:
         print("Nothing to do.")
         return
+
+    problems = second_entry_problems(pending)
+    if problems:
+        for problem in problems:
+            print(f"Error: {problem}", file=sys.stderr)
+        print("Nothing was written to repos.md.", file=sys.stderr)
+        sys.exit(1)
 
     # Route to serial or parallel depending on --jobs
     if args.jobs <= 1 or args.dry_run:

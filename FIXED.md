@@ -11,6 +11,51 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-21 — TH-119: batch runners sharing one output root race on the `units.jsonl` rotation — `add_repos.py --jobs N` loses a stage
+
+**Severity:** LOW (rare; the stage fails loudly and re-runs clean)
+**File:** `harnesslib/batch.py:212-214` (`exists()` then `os.replace(out_root / UNITS_NAME, ...)`); `tools/add_repos.py` phase 2 (8 parallel repos, each running every runner on the shared `results/outputs/<type>/`)
+**Discovered:** 2026-11-16, corpus batch 2 (22 KiCad 11-dev repos)
+
+**Symptom:** two concurrent runners on the same output root both see a prior manifest
+with a different run_id and both rotate `units.jsonl`; the second `os.replace` raises
+`FileNotFoundError: .../results/outputs/schematic/units.jsonl -> .../units.<uuid>.jsonl`
+and the stage fails (lk-ek/esphome-unni-co2-sniffer schematic, TheJoboReal/self_watering_pot
+spice). Re-running the remaining stages per repo recovered both (checks 100 %). 0 hits in
+batch 1 (150 repos) or the batch-2 new100 / pairs50 adds. The shared `manifest.json` is
+rewritten by every concurrent runner too, so its run_id / census only describe the last writer.
+
+**2026-12-21 addendum (corpus batch 3, 15 KiCad 11-dev repos, `--jobs 4`):** hit again on 2 of 15
+(badger-boards/badger-cub and BadCactus634/scs-bus-interface, both the schematic stage, both
+failing on the same `units.<uuid>.jsonl` rename). Recovered the same way: a serial re-run of
+every stage per repo, then batch checks 14,108 / 0 / 0. Fewer jobs only lowers the rate.
+
+- **Root cause:** `start_run` checked that `units.jsonl` exists and then renamed it. Two runs that start on one output root at the same moment both pass the check, and the slower rename finds the file gone. `add_repos.py --jobs N` creates exactly that: N repo pipelines, each starting the same runner on `results/outputs/<type>/`.
+- **Fixed:** (1) `harnesslib/batch.py` `start_run` renames without the check and treats `FileNotFoundError` as "already archived". (2) `tools/add_repos.py` gives its pool workers one lock per shared output root (schematic, pcb, gerber, spice, emc) and holds it around that stage's runner, so one runner at a time owns a root's manifest and unit log; the other stages and the other roots still run in parallel.
+- **Not changed:** two runners started by hand at the same time on one root still share one `manifest.json` and one `units.jsonl` (the last writer's run_id stands). Their outputs are per-repo files and are correct; only `--resume` reads that state.
+- **Verification:** 800 concurrent `run_pcb.py --repo` starts (100 rounds of 8 runners, fake analyzer, scratch data dir): 27 fail with this `FileNotFoundError` on the code before the fix, 0 after. The stage locks in a real process pool: 0 overlaps inside one stage, overlaps across stages. Four new unit tests (`tests/test_shared_output_root_runs.py`).
+
+## 2026-12-21 — TH-118: `add_repos.py` pre-add is not atomic — a second entry whose URL has two pinned lines in repos.md aborts the run after earlier rows were already written
+
+**Severity:** LOW (operator recovery by hand; no corpus data lost)
+**File:** `tools/add_repos.py` (`append_to_repos_md` raises at :139-140; phase 1 pre-add loop :383-404); `repos.md`
+**Discovered:** 2026-11-16, corpus batch 2 (50 KiCad 9 → 10 upgrade pairs)
+
+**Symptom:** phase 1 writes each candidate into repos.md one at a time. A second entry
+(`- URL @ sha (as owner/repo@sha7)`) needs exactly one pinned line for its URL; for
+emertcakir/OpenAirScope repos.md has two identical pinned lines (324 / 328), so the
+21st pair raised `ValueError: ... expected one pinned entry ... found 2` with 20 pairs
+already pre-added and no pipeline run for them. Re-running then skips nothing and
+re-inserts, so recovery meant deleting the 20 `(as …)` lines by hand and replacing the pair.
+
+**Data half:** 13 URLs carry a duplicated pinned line in repos.md (20 at the 2026-04-06
+expansion `c793abfdb03`), e.g. mikelawrence/RPi-pHat-Thermocouple, red-scorp/RP2040-DebugProbe,
+alicjamusial/meteo-station-pcb, JordanAceto/micro_ox, radioelf/OpenPlc.
+
+- **Root cause:** `append_to_repos_md` found out that a second entry could not be placed only when it reached that row, after earlier rows were written; and it inserted a line without looking for the same entry, so a rerun wrote every earlier row again (the same path made the 13 duplicate pinned lines).
+- **Fixed:** `tools/add_repos.py` `second_entry_problems` checks every pending second entry against repos.md before anything is written (a pinned candidate earlier in the list counts); `main` prints each problem and exits 1 with repos.md untouched, in serial and parallel mode. `append_to_repos_md` leaves an entry that is already there (same URL and entry name) as it is, so a rerun after an interrupted pre-add adds nothing twice. The data half (13 duplicate lines) was done on 2026-12-19.
+- **Verification:** four new unit tests (`tests/test_add_repos_pre_add.py`): a repeated add writes one line for a pinned and for a second entry; the check names a URL with two pinned lines and one with none; an entry already present is not a problem; `main` with a bad second row exits 1 at `--jobs 1` and `--jobs 4` and leaves repos.md byte-identical.
+
 ## 2026-12-21 — TH-120: `run_thermal.py` summary and `_aggregate.json` always report 0 findings — they read the pre-harmonization summary keys
 
 **Severity:** LOW (display / aggregate only; per-unit thermal outputs are correct)

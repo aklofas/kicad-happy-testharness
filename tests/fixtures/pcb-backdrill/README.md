@@ -9,9 +9,9 @@ Consumed by `tests/contract/test_backdrill_connectivity_oracle.py`.
   V1 is back-drilled In1.Cu..B.Cu, so KiCad joins no zone to it on In1.Cu and the pads are
   unconnected.
 - `control.kicad_pcb`: the same board without the back-drill (pads connected).
-- `backdrill.drc.json`, `control.drc.json`: ground truth, kicad-cli 10.0.8 `pcb drc --format json`
-  of each board. `backdrill` lists one unconnected pair (GND zone A and zone B on F.Cu, so GND is
-  2 islands); `control` lists none.
+- `backdrill.drc.json`, `control.drc.json`: ground truth, kicad-cli 10.0.8
+  `pcb drc --format json --severity-all` of each board. `backdrill` lists one unconnected pair
+  (GND zone A and zone B on F.Cu, so GND is 2 islands); `control` lists none.
 
 Source: the boards come from the product's fixture generator `mkfixtures.py` and the DRC reports
 from kicad-cli runs on them (untracked product scratch; the files here are the record).
