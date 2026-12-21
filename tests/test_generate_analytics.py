@@ -26,3 +26,12 @@ def test_issue_counts_read_both_heading_formats_and_body_severity(tmp_path, monk
     assert (kh_closed, th_closed) == (3, 1)
     assert by_sev == {"HIGH": 1, "MEDIUM": 1, "LOW": 1}
     assert ga.collect_open_issues() == (1, 1)
+
+
+def test_emc_severity_chart_reads_the_runner_aggregate_vocabulary(monkeypatch):
+    agg = {"total_files": 2, "errors": 0, "total_findings": 4,
+           "severity": {"error": 1, "warning": 3, "info": 0}}
+    monkeypatch.setattr(ga, "collect_emc_data", lambda: agg)
+    svg = ga.generate_emc_severity_svg()
+    assert ">Error<" in svg and ">Warning<" in svg and ">Info<" not in svg
+    assert "1 (25.0%)" in svg and "3 (75.0%)" in svg

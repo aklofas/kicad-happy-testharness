@@ -107,6 +107,51 @@ def test_chained_emc_happy_path(tmp_path):
     assert agg["total_files"] == 1 and agg["errors"] == 0 and agg["retired"] == 0
 
 
+def test_chained_emc_aggregate_counts_the_findings(tmp_path):
+    prod, data = _product(tmp_path), tmp_path / "data"
+    sch = data / "results" / "outputs" / "schematic" / "o" / "r"
+    sch.mkdir(parents=True)
+    (sch / "a.kicad_sch.json").write_text(json.dumps({"analyzer_type": "schematic"}))
+    r = subprocess.run([sys.executable, str(HARNESS / "run" / "run_emc.py"), "--repo", "o/r", "--jobs", "1"],
+                       cwd=HARNESS, env=_env(tmp_path, data, prod), capture_output=True, text=True,
+                       timeout=120)
+    assert r.returncode == 0, r.stdout + r.stderr
+    agg = json.loads((data / "results" / "outputs" / "emc" / "_aggregate.json").read_text())
+    assert agg["total_findings"] == 1 and agg["files_with_findings"] == 1
+    assert agg["severity"] == {"error": 0, "warning": 1, "info": 0}
+    assert "(findings=1 " in r.stdout and "(no findings)" not in r.stdout
+
+
+# The summary block of a real thermal output (AL-255/Flora2 base).
+THERMAL_SUMMARY = {"total_findings": 3, "components_assessed": 1, "components_skipped": 1, "active": 3,
+                   "suppressed": 0, "by_severity": {"error": 0, "warning": 2, "info": 1}, "thermal_score": 94,
+                   "total_board_dissipation_w": 1.224, "components_analyzed": 1, "components_above_85c": 1,
+                   "components_above_tjmax": 0, "ambient_c": 25.0}
+
+
+def test_chained_thermal_aggregate_counts_the_findings(tmp_path):
+    prod, data = _product(tmp_path), tmp_path / "data"
+    (prod / "skills" / "kicad" / "scripts" / "analyze_thermal.py").write_text(
+        "import json, sys\n"
+        "json.dump({'analyzer_type': 'thermal', 'summary': %r, 'findings': []},\n"
+        "          open(sys.argv[sys.argv.index('--output') + 1], 'w'))\n" % (THERMAL_SUMMARY,))
+    out = data / "results" / "outputs"
+    for kind, name, typ in (("schematic", "a.kicad_sch.json", "schematic"), ("pcb", "a.kicad_pcb.json", "pcb")):
+        (out / kind / "o" / "r").mkdir(parents=True)
+        (out / kind / "o" / "r" / name).write_text(json.dumps({"analyzer_type": typ}))
+    manifests = data / "results" / "manifests" / "o" / "r"
+    manifests.mkdir(parents=True)
+    (manifests / "pcbs.txt").write_text(f"{data}/repos/o/r/a.kicad_pcb\n")
+    r = subprocess.run([sys.executable, str(HARNESS / "run" / "run_thermal.py"), "--repo", "o/r", "--jobs", "1"],
+                       cwd=HARNESS, env=_env(tmp_path, data, prod), capture_output=True, text=True,
+                       timeout=120)
+    assert r.returncode == 0, r.stdout + r.stderr
+    agg = json.loads((out / "thermal" / "_aggregate.json").read_text())
+    assert agg["total_files"] == 1 and agg["total_findings"] == 3 and agg["files_with_findings"] == 1
+    assert agg["severity"] == {"error": 0, "warning": 2, "info": 1}
+    assert "(findings=3 score=94 " in r.stdout and "(no findings)" not in r.stdout
+
+
 def test_chained_emc_empty_selection(tmp_path):
     prod, data = _product(tmp_path), tmp_path / "data"
     (data / "results" / "outputs" / "schematic").mkdir(parents=True)

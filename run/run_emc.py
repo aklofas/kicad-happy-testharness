@@ -174,7 +174,7 @@ def main(argv=None):
     total_files = 0
     errors = 0
     total_findings = 0
-    severity_counts = {"CRITICAL": 0, "HIGH": 0, "MEDIUM": 0, "LOW": 0, "INFO": 0}
+    severity_counts = {"error": 0, "warning": 0, "info": 0}
     category_counts = {}
     files_with_findings = 0
     paired_count = 0
@@ -217,13 +217,14 @@ def main(argv=None):
         if had_pcb:
             paired_count += 1
 
-        tc = summary.get("total_checks", 0)
+        tc = summary.get("total_findings", 0)
         total_findings += tc
         if tc > 0:
             files_with_findings += 1
 
+        by_severity = summary.get("by_severity") or {}
         for sev in severity_counts:
-            severity_counts[sev] += summary.get(sev.lower(), 0)
+            severity_counts[sev] += by_severity.get(sev, 0)
 
         # Count categories from output
         if output_json.exists():
@@ -241,10 +242,9 @@ def main(argv=None):
         if tc == 0:
             print(f"  -- [{i:4d}] {rel}{pcb_flag} (no findings)")
         else:
-            crit = summary.get("critical", 0)
-            high = summary.get("high", 0)
             print(f"PASS [{i:4d}] {rel}{pcb_flag} "
-                  f"(findings={tc} score={score} C={crit} H={high})")
+                  f"(findings={tc} score={score} "
+                  f"E={by_severity.get('error', 0)} W={by_severity.get('warning', 0)})")
 
     # Summary
     print()
@@ -260,8 +260,8 @@ def main(argv=None):
         print(f"Skip:  {run.skipped} (current output, --resume)")
     print(f"{'='*60}")
     print(f"Total findings:             {total_findings}")
-    for sev in ("CRITICAL", "HIGH", "MEDIUM", "LOW", "INFO"):
-        print(f"  {sev:10s}:               {severity_counts[sev]}")
+    for sev, count in severity_counts.items():
+        print(f"  {sev:10s}:               {count}")
     print(f"{'='*60}")
     if category_counts:
         print(f"By category:")

@@ -668,8 +668,8 @@ def print_summary():
         print(f"  Total findings:       {emc.get('total_findings', 0):,}")
         print(f"  Errors:               {emc.get('errors', 0)}")
         sev = emc.get("severity", {})
-        print(f"  CRITICAL: {sev.get('CRITICAL', 0):,}  HIGH: {sev.get('HIGH', 0):,}  "
-              f"MEDIUM: {sev.get('MEDIUM', 0):,}  LOW: {sev.get('LOW', 0):,}")
+        print(f"  error: {sev.get('error', 0):,}  warning: {sev.get('warning', 0):,}  "
+              f"info: {sev.get('info', 0):,}")
         cats = emc.get("by_category", {})
         if cats:
             print(f"  Categories ({len(cats)}):")
@@ -800,11 +800,9 @@ def generate_emc_severity_svg():
     inner_r = 60
 
     items = [
-        ("Critical", severity.get("CRITICAL", 0), COLORS["red"]),
-        ("High", severity.get("HIGH", 0), COLORS["orange"]),
-        ("Medium", severity.get("MEDIUM", 0), COLORS["amber"]),
-        ("Low", severity.get("LOW", 0), COLORS["blue"]),
-        ("Info", severity.get("INFO", 0), COLORS["gray"]),
+        ("Error", severity.get("error", 0), COLORS["red"]),
+        ("Warning", severity.get("warning", 0), COLORS["amber"]),
+        ("Info", severity.get("info", 0), COLORS["gray"]),
     ]
     items = [(l, v, c) for l, v, c in items if v > 0]
 

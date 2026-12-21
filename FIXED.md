@@ -11,6 +11,23 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-21 — TH-120: `run_thermal.py` summary and `_aggregate.json` always report 0 findings — they read the pre-harmonization summary keys
+
+**Severity:** LOW (display / aggregate only; per-unit thermal outputs are correct)
+**File:** `run/run_thermal.py:229-235` (`summary.get("total_checks")`, `summary.get(sev.lower())`)
+**Discovered:** 2026-11-16, corpus batch 2 thermal pass
+
+**Symptom:** "Files with findings: 0 / Total findings: 0" and every row "(no findings)"
+over 928 pairs (batch 1: 810, same), while the outputs carry findings
+(hookprobe-sbc `summary.total_findings` 1, parsnip 1). The analyzer's summary is
+`{"total_findings", "by_severity": {...}}`; the runner still reads `total_checks` and
+flat severity keys, so the console summary and `results/outputs/thermal/_aggregate.json`
+undercount to zero.
+
+- **Root cause:** the summary loops of `run/run_thermal.py` and `run/run_emc.py` read `summary.total_checks` and flat `critical` / `high` / ... keys, which the analyzers stopped writing when the envelope was harmonized (`total_findings`, `by_severity.{error,warning,info}`). The EMC runner had the same defect: its `_aggregate.json` showed `total_findings` 0 beside a non-empty `by_category`. `tools/generate_analytics.py` read the EMC aggregate with the old severity words, so its EMC severity chart was empty too.
+- **Fixed:** both runners count `summary.total_findings` and `summary.by_severity`; the console summary, the per-file `PASS` line (`E=` / `W=`) and `_aggregate.json` `severity` use the analyzer's words (`error`, `warning`, `info`). `generate_analytics.py` reads those keys.
+- **Verification:** three new unit tests (thermal and EMC aggregates through the real runners with a fake analyzer, the thermal one with the summary block of a real output; the analytics chart). Both runners on a scratch copy of AL-255/Flora2's outputs with `product_5274641`: thermal aggregate 3 findings (0 / 2 / 1), EMC 140 (21 / 68 / 51), each equal to the sum over the written outputs. Before the fix both reported 0.
+
 ## 2026-12-21 — TH-127: `run_netlist_oracle.py` cannot choose its kicad-cli and records no version — the oracle changes build silently when the sandbox moves to 10.0.9
 
 **Severity:** LOW (oracle provenance; no wrong verdict yet)
