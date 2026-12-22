@@ -22,14 +22,16 @@ width / 2, the 0.381 mm pin-end circle, touching counts). Consumed by
 
 Expected result: `analyze_schematic.py` flags match both netlists except R3, and every
 description matches; `bom_manager.py analyze --recursive --json` lists the BOM's references
-(R11 and R41 leave it) and its DNP column except R3 and U2. At `16113275` 12 of 19 references
-differ, the four flag text variables resolve blank, and the BOM keeps R11 / R41. `a7ede805`
-matches apart from the two declared gaps:
+(R11 and R41 leave it) and its DNP column except R3. At `16113275` 12 of 19 references
+differ, the four flag text variables resolve blank, and the BOM keeps R11 / R41. `d77d869d`
+matches apart from one declared gap:
 
 - R3 (body 4.86 mm outside area A, Reference text crossing it): KiCad marks it DNP, we do not.
   A field's text crossing an area is not tested (KH-1131, open).
-- U2 (unit 2 inside a dnp area, unit 1 outside and first in the file): the netlist and we read
-  it fitted, KiCad's BOM marks it DNP because one unit is (KH-1503 `multi-unit-dnp-split`, open).
+
+U2 has unit 2 inside a dnp area and unit 1 outside, first in the file: the netlist reads it fitted
+and KiCad's BOM marks it DNP because one unit is, as `bom_manager.py` does. The analyzer's own
+`bom[]` still splits it by unit (KH-1503 `multi-unit-dnp-split`, open).
 
 ## `sweep/`
 

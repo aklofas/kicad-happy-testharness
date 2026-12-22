@@ -29,7 +29,8 @@ def _setup(tmp_path, monkeypatch, analyzer_src):
     seen = {}
 
     def fake_export(sch, out, kicad_cli="kicad-cli", timeout=None):
-        seen["export_cli"] = kicad_cli
+        seen["export_cli"], seen["export_sch"] = kicad_cli, Path(sch)
+        assert Path(sch).read_text() == "(kicad_sch)"
         Path(out).write_text("")
 
     monkeypatch.setattr(o, "export_netlist", fake_export)
@@ -49,6 +50,14 @@ def test_analyzer_child_gets_the_harness_env_and_a_private_cwd(tmp_path, monkeyp
     assert "error" not in res, res
     assert seen["seed"] == "0" and seen["creds"] is False
     assert Path(seen["cwd"]).name.startswith("netlist-oracle-b-")
+
+
+def test_kicad_cli_runs_on_a_copy_of_the_board(tmp_path, monkeypatch):
+    """kicad-cli writes beside its input; the corpus clone stays untouched."""
+    kh, seen = _setup(tmp_path, monkeypatch, RECORDER)
+    assert "error" not in o.run_board("b", kh)
+    assert seen["export_sch"].name == "board.kicad_sch"
+    assert tmp_path not in seen["export_sch"].parents
 
 
 def test_analyzer_child_times_out(tmp_path, monkeypatch):

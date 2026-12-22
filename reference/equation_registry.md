@@ -2,16 +2,16 @@
 
 Auto-generated from `equation_registry.json` — do not edit manually.
 
-**Last scan:** 2026-12-13T17:36:36.393363+00:00
+**Last scan:** 2026-12-22T06:19:03.293260+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|------:|
 | Total equations | 104 |
-| Verified | 92 |
+| Verified | 90 |
 | Unverified | 0 |
-| Stale | 12 |
+| Stale | 14 |
 | Critical impact | 11 |
 | High impact | 34 |
 | Medium impact | 38 |
@@ -134,8 +134,8 @@ Auto-generated from `equation_registry.json` — do not edit manually.
 
 | ID | Function | Formula | Category | Impact | Status |
 |---|---|---|---|---|---|
-| EQ-060 | `extract_footprints` | x'=x·cosθ-y·sinθ, y'=x·sinθ+y·cosθ (2D rotation) | geometry | low | **verified** |
-| EQ-100 | `extract_board_outline` | Arc bounding box — 3-point circumscribed circle via | geometry | low | **verified** |
+| EQ-060 | `extract_footprints` | x'=x·cosθ-y·sinθ, y'=x·sinθ+y·cosθ (2D rotation) | geometry | low | **stale** |
+| EQ-100 | `extract_board_outline` | Arc bounding box — 3-point circumscribed circle via | geometry | low | **stale** |
 
 ## skills/kicad/scripts/pcb/routing.py
 

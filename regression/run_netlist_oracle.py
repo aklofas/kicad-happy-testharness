@@ -26,6 +26,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -125,6 +126,17 @@ def kicad_cli_version(kicad_cli: str) -> str:
     return proc.stdout.strip()
 
 
+def _project_copy(sch_path: Path, dest: Path) -> Path:
+    """Copy the board's KiCad project text files to dest; returns the copied schematic.
+    kicad-cli writes a lock file and a .kicad_prl beside its input, so it never runs in a corpus clone."""
+    for src in sch_path.parent.rglob("*"):
+        if (src.suffix in (".kicad_sch", ".kicad_pro", ".kicad_sym") or src.name == "sym-lib-table") and src.is_file():
+            target = dest / src.relative_to(sch_path.parent)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src, target)
+    return dest / sch_path.name
+
+
 def run_board(name: str, kicad_happy_dir: Path, kicad_cli: str = "kicad-cli") -> dict:
     """Run one board through the oracle pipeline. Returns the compare() dict
     plus board metadata (board name, sch path, error if the pipeline itself
@@ -155,7 +167,7 @@ def run_board(name: str, kicad_happy_dir: Path, kicad_cli: str = "kicad-cli") ->
             }
 
         try:
-            export_netlist(str(sch_path), str(oracle_net), kicad_cli=kicad_cli, timeout=EXPORT_TIMEOUT_S)
+            export_netlist(str(_project_copy(sch_path, tmp / "project")), str(oracle_net), kicad_cli=kicad_cli, timeout=EXPORT_TIMEOUT_S)
         except subprocess.TimeoutExpired:
             return {"board": name, "sch_path": str(sch_path),
                     "error": f"kicad-cli export timed out after {EXPORT_TIMEOUT_S}s"}

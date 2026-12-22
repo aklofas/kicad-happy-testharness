@@ -2,18 +2,18 @@
 
 *Auto-generated from `constants_registry.json` — do not edit manually.*
 
-**Last scan:** 2026-12-13T17:36:03.996409+00:00
+**Last scan:** 2026-12-22T06:18:46.866268+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Total constants | 1254 |
+| Total constants | 1266 |
 | Verified | 202 |
-| Unverified | 1010 |
+| Unverified | 1022 |
 | Stale (changed since verification) | 42 |
 | Critical risk | 8 |
-| High risk | 15 |
+| High risk | 16 |
 
 ## skills/bom/scripts/bom_fields.py
 
@@ -46,13 +46,15 @@
 | CONST-304 | `user_columns` | keyword_classification | 3 | unverified | 0.3 | 0.1 | **medium** (0.3) |
 | CONST-306 | `_DISTRIBUTOR_NORMALIZE` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-307 | `distributor_pn_col` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-355 | `order_line` | heuristic_threshold | 7 | unverified | 0.4 | 0.0 | **medium** (0.4) |
+| CONST-355 | `order_line` | heuristic_threshold | 8 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-357 | `_distributor_writers` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/bom/scripts/edit_properties.py
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
+| CONST-1276 | `_PROPERTY_HEAD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1277 | `_MANDATORY_FIELDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-847 | `_HIDE_YES_MIN_VERSION` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-358 | `pattern` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 
@@ -152,8 +154,6 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
-| CONST-1030 | `_TRANSIENT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
-| CONST-1031 | `_TEMP` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-455 | `verify_required_externals:kw1` | keyword_classification | 4 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-461 | `verify_required_externals:kw2` | keyword_classification | 5 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-464 | `verify_required_externals:kw3` | keyword_classification | 3 | unverified | 0.3 | 0.2 | **medium** (0.3) |
@@ -588,8 +588,9 @@
 | CONST-550 | `_ADC_PIN_PREFIXES` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-551 | `_VREF_PIN_NAMES` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-552 | `_SPI_PIN_NAMES` | keyword_classification | 13 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-553 | `_ADC_RESOLUTION_MAP` | datasheet_lookup | 63 | unverified | 0.8 | 0.0 | **high** (0.5) |
+| CONST-553 | `_ADC_RESOLUTION_MAP` | datasheet_lookup | 67 | unverified | 0.8 | 0.0 | **high** (0.5) |
 | CONST-388 | `_LTC23_RESOLUTION_SUFFIX` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1278 | `_AD7606C_18` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-554 | `_SUPERVISOR_IC_KEYWORDS` | keyword_classification | 17 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-555 | `_WATCHDOG_IC_KEYWORDS` | keyword_classification | 10 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-556 | `_RESET_OUTPUT_PINS` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
@@ -684,6 +685,8 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
+| CONST-1279 | `clear` | keyword_classification | 3 | unverified | 0.3 | 0.1 | **medium** (0.3) |
+| CONST-1280 | `_HIDDEN_REFS_LISTED` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-757 | `_CRITICAL_LAYERS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-635 | `check_gerbers:kw1` | standard | 5 | unverified | 0.1 | 0.2 | **low** (0.2) |
 | CONST-992 | `rank` | datasheet_lookup | 3 | unverified | 0.7 | 0.0 | **critical** (0.7) |
@@ -999,6 +1002,7 @@
 | CONST-851 | `_C_ESCAPE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1272 | `_NET_CODE` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-1069 | `_POINT_HEADS` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1281 | `_NUMBER_HEADS` | keyword_classification | 44 | unverified | 0.5 | 0.0 | **high** (0.5) |
 | CONST-1007 | `_MAX_NESTING` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
 ## skills/kicad/scripts/kicad_core/textvars.py
@@ -1057,8 +1061,8 @@
 | CONST-708 | `_STATUS_NORMALIZE` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-547 | `_EOL_STATUSES` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-960 | `_STATUS_RANK` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-709 | `_GENERIC_VALUE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-710 | `_SKIP_TYPES` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1282 | `_MOUSER_INTERVAL_S` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-961 | `_TA_KEYS` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-962 | `_ABS_MAX_KEYS` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-963 | `_NOT_AMBIENT_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -1081,6 +1085,12 @@
 | CONST-722 | `_FT_001_THRESHOLD_V` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-723 | `_PERIPHERAL_HINTS` | unknown | 6 | unverified | 0.0 | 0.0 | **low** (0.0) |
 
+## skills/kicad/scripts/lookup_helpers.py
+
+| ID | Name | Category | # | Status | Impact | Overfit | Risk |
+|---|---|---|---|---|---|---|---|
+| CONST-1283 | `FACTS_MIN_SCORE` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+
 ## skills/kicad/scripts/output_filters.py
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
@@ -1088,6 +1098,12 @@
 | CONST-724 | `STAGES` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-725 | `_STAGE_RULES` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-726 | `lines` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+
+## skills/kicad/scripts/output_io.py
+
+| ID | Name | Category | # | Status | Impact | Overfit | Risk |
+|---|---|---|---|---|---|---|---|
+| CONST-1284 | `_DERIVED_SCRIPTS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/kicad/scripts/pcb/assembly.py
 
@@ -1163,6 +1179,7 @@
 | CONST-929 | `_INNER_CU` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-914 | `diel` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-994 | `cu` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1285 | `_INT_MAX` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
 ## skills/kicad/scripts/pcb/presentation.py
 
@@ -1760,6 +1777,11 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
+| CONST-1286 | `_VFUNC_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1287 | `_MEAS_LINE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1288 | `_FAIL_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1289 | `_WHEN_AT_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1290 | `_VALUE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-980 | `_NATIVE_LINE_LIMIT` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-981 | `_FATAL_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-982 | `_NOTE_LINE_LIMIT` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |

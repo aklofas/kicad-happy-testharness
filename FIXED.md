@@ -11,6 +11,838 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-22 — TH-130: `run_netlist_oracle.py` ran kicad-cli inside the corpus clones
+
+**Severity:** LOW
+**File:** `regression/run_netlist_oracle.py` `run_board`
+**Discovered:** 2026-12-22, v3.0.4 Wave 13a handoff §5 (five corpus folders with a changed mtime)
+
+**Symptom:** the export ran on the clone's own schematic. kicad-cli writes a lock file beside its input, so the five golden folders got a new mtime at 13:46:10-16 on 2026-12-21, in the `--all` run started at 13:46:04. No content changed.
+
+---
+
+- **Root cause / fix:** the project's text files are copied to the run's temporary folder and kicad-cli reads the copy.
+- **Fixed:** this commit.
+- **Verification:** `tests/test_netlist_oracle_children.py::test_kicad_cli_runs_on_a_copy_of_the_board`; `--all` with kicad-cli 10.0.8 gives the same five results as the stored run, and no golden folder's mtime changed.
+
+## 2026-12-22 — TH-129: two unit tests wrote inside `tests/fixtures`
+
+**Severity:** LOW
+**File:** `tests/test_collection_policy.py`, `tests/test_source_scan.py`
+**Discovered:** 2026-12-22, v3.0.4 Wave 13a handoff §3.8
+
+**Symptom:** `test_unknown_marker_is_rejected` made `h0/plan1/bad_marker`, and `test_iter_product_sources_skips_pycache` made a `__pycache__` in `h0/plan4/fake_product`, so the tiers could not run from a read-only checkout.
+
+---
+
+- **Root cause / fix:** both tests now work in `tmp_path`.
+- **Fixed:** this commit.
+- **Verification:** both modules pass and no file under `tests/fixtures` is newer than the run's start.
+
+## 2026-12-22 — KH-1268: `classify._symbol_name` does not strip the KiCad 4/5 `-RESCUE-<project>` form: `RC1` on `C-RESCUE-proj` stays `resistor`, while `proj-rescue:C-Device` reads …
+
+**Severity:** LOW
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 65 `rescue-stripper-project-form`); checked by the harness at `7ed10f3e`
+
+- Symptom: `classify._symbol_name` does not strip the KiCad 4/5 `-RESCUE-<project>` form: `RC1` on `C-RESCUE-proj` stays `resistor`, while `proj-rescue:C-Device` reads capacitor. `detector_helpers.symbol_name` handles it. This is the "two rescue strippers to unify" cost. Related: the prefix form in item 13.
+- Fix direction: strip `-rescue-<proj>` in `_symbol_name` (no import across the layer), with one test row.
+- Evidence: `D/reviews/final-P.md` Minor 3.
+- Wave: later 3.0.3.
+
+**Harness check (`7ed10f3e`):** classify._symbol_name (classify.py:101-106) strips only '-device' or a '-rescue' nickname's last dash part: 'RC1 C-RESCUE-proj' and 'proj-rescue:C-RESCUE-proj' = resistor; 'proj-rescue:C-Device' = capacitor; detector_helpers.symbol_name (:106-118) handles -RESCUE-. Remainder of KH-1021 (closing).
+
+---
+
+- **Root cause / fix:** `classify._symbol_name` now strips the `-RESCUE-<project>` form.
+- **Fixed:** 981e79f6 (v3.0.3)
+- **Verification:** harness probe at `d77d869d`: `RC1` on `C-RESCUE-proj` is a capacitor (`kicad_core/classify.py:130`).
+- **Gate:** v3.0.3 gates.
+
+## 2026-12-22 — KH-594: cross_verify and DA-001 ignore `on_board`, so a normal DNP part with a footprint warns, and an excluded-from-board part is expected on the PCB
+
+**Severity:** MEDIUM (cross_verify / cross_analysis on any design with DNP parts)
+**File:** `skills/kicad/scripts/cross_verify.py:121-123,155-157,181-186,130-134` (PCB `dnp`, `pcb/reader.py:461`, discarded); `skills/kicad/scripts/cross_analysis.py:425-430`
+**Discovered:** 2026-10-25, external audit round 1 at `07b7fb1` (`docs/audit/02-v3-kicad-code/findings/VERIFICATION.md` kc/R11-F10)
+
+**Symptom:** in KiCad, DNP keeps the footprint and "exclude from board" (`on_board` no) omits it. The schematic emits `on_board` on 15,712 of 15,712 sampled components, 50 of them false. Neither builder reads it. cross_verify warns whenever a DNP ref has a footprint, which is the normal KiCad case.
+
+**Fix direction / budget:** key PCB-presence expectations on `on_board`, and use the PCB `dnp` flag for the DNP comparison. Budget: cross_verify warnings disappear on DNP designs, and cross_analysis findings may move on `on_board: false` parts (size first). Waits on ruling: whether cross_verify is maintained or retired.
+
+**Addendum 2026-11-08 (v3.0.2 Wave 11b-2, candidate `6138b126`, partly fixed by 92c7e36b):** fixed: DA-001 skips DNP and `on_board: false` ICs (`cross_analysis.py:485-486`). Still open: cross_verify still reads no `on_board` and no PCB `dnp` flag: it warns on every DNP ref that has a footprint (`cross_verify.py:118-129`, `:159`, `:195-200`). Scheduled for v3.0.3 (ruling F1 P6). DNP decoupling caps counted by DA-001 also go to v3.0.3 (F1 P7). The fixed half is gated in the Wave 11b-2 gate (results/v302_w11b2_gate*).
+
+**Addendum 2026-11-16 (v3.0.3 Wave 12a, verified at `08879e2d`):** the cross_verify half is fixed (95d9891c; the DA-001 IC half came earlier in 92c7e36b): excluded-from-board parts are no longer "missing", DNP is compared with the footprint `dnp` attribute (KiCad 8+ board files), unfitted caps are skipped in its decoupling check (missing `['R5']` -> `[]`; two "DNP but placed" warnings -> none). **Still open:** `cross_analysis.py:479` counts DNP caps in DA-001 (`caps = rail.get('capacitors')`, no DNP filter) → 12g (product: 37 units / +38 DA-001).
+
+---
+
+- **Root cause / fix:** DA-001 now reads `detect_decoupling` findings, which skip unfitted caps; the other halves were fixed in 92c7e36b and 95d9891c.
+- **Fixed:** 274d90e8 (v3.0.3)
+- **Verification:** code read at `d77d869d`: `cross_analysis.py:470-476`.
+- **Gate:** v3.0.3 gates.
+
+## 2026-12-22 — KH-1043: EG-001's direct protection check credits any PD-DET `protected_net`, fuses and reverse-polarity diodes included
+
+**Severity:** LOW (EG-001 is info; a fuse or reverse-polarity diode on a connector signal line hides the ESD gap)
+**File:** `skills/kicad/scripts/cross_analysis.py:357` `check_esd_coverage_gaps`, `:363-369` (`protected_nets` from every PD-DET record, any `type`); PD-DET emits `fuse` and `reverse_polarity` records with `protected_net` (`signal_detectors.py:2571` `detect_protection_devices`)
+**Discovered:** 2026-11-08, harness, v3.0.2 Wave 11b-2 gate (from the product handoff slug `KH-new-eg001-fuse-credit`; survey F1 KH-656 (b) item 5)
+**Target:** v3.0.3 (with KH-656 (c))
+
+**Symptom:** the series-clamp path (KH-656 (b), `:378-379`) admits only `esd_ic`, `diode`, `varistor` and `surge_arrester` clamps. The direct path takes every record type, so a PTC fuse or a series reverse-polarity diode on a connector net counts as ESD protection. Reach not measured (the gate's cross snaps were not written when this was drafted). Most fuses sit on rails, which EG-001 skips anyway.
+
+**Fix direction:** apply the same clamp-type set to the direct check. Budget EG-001 info additions.
+
+---
+
+- **Root cause / fix:** not a bug. The far side of a fuse or reverse-polarity diode is a power path: all 76 fuse far sides in the corpus are rails, and the proposed fix would add 62 false 'unprotected signal pin' claims.
+- **Fixed:** no change; a comment reword rides with KH-656 (12g)
+- **Verification:** closed on the product's rulings handoff (2026-12-22, user-ruled); the counts are the product's.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-677: six legacy boards match their shipped KiCad-5 netlist worse at `d2b9e72` than at `004bba5`
+
+**Severity:** MEDIUM (triage; may include stale `.net` files despite equal ref sets)
+**File:** `schematic/legacy_reader.py` / `schematic/reader.py` (pin placement, KH-511)
+**Discovered:** 2026-10-26, harness, Wave 3 legacy `.net` oracle over the gate trees (`results/v30x_w3_gate_aux/legacy_oracle.json`)
+
+**Symptom:** of 2,233 legacy boards whose netlist ref set equals the candidate's, 1,855 are clean at `d2b9e72` (100 at `004bba5`); six score worse (split+merged): NilujePerchut/doppelganger_hardware `arcade_adapter` (32 → 39; candidate `CMD` joins `/CMD`+`/Start`, `Down` joins `/CMD`+`/HK`, pins land on the neighbouring labels) and `usb_alien` (34 → 44), dannyandreev FadecandyHatV1.0 (8 → 18), azonenberg/antikernel `cat5-tdr` (64 → 65), DaniMzT encoderArduino_IoT (8 → 10), ChipCE/juice-plus-pcb `boost-converter` (2 → 3; `+24V` joins `Net-(D1-Pad2)`).
+
+**Fix direction / budget:** check each against KiCad 5 (stale netlist vs a transform / orientation case the KH-511 fix misses).
+
+**Disposition (2026-10-26, main repo):** stays open for triage against KiCad 5.
+
+**Addendum (2026-10-27, Wave 3b Part A legacy oracle):** one fresh legacy board is worse at `6c488c2` than at `d2b9e72` (2,234 fresh boards: clean 1,856 → 1,985, split rows 2,516 → 2,282, merged 571 → 564). Duet3D/Duet-2-Hardware `Duet2/EthernetModule/DuetEthernet.sch` (bisected to `3f9e218`, power nets named from the hidden pin): the cache DEF `+3V3_A` (pin `+3V3_A`) carries `ALIAS +3.3V`, so the `+3.3V` symbols now join `+3V3_A`; the shipped netlist (Eeschema 4.0.2, 2017) keeps `+3V3`, made when `+3.3V` was the stock `power` library alias of `+3V3`. The candidate follows the cache; KiCad with the stock `power` library present would not. A library-availability ambiguity, not a clear defect.
+
+---
+
+- **Root cause / fix:** not a bug in the reader. Three of the six boards have `.net` files older than their schematics, and their PCB pads agree with us; the rest is missing-library residue under KH-1245, KH-1073 and KH-1289.
+- **Fixed:** no change
+- **Verification:** closed on the product's rulings handoff (2026-12-22, user-ruled); not re-triaged here.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-1141: a repeated legacy sheet with no `AR` record gives every instance the same references
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/schematic/legacy_reader.py`
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4 a-l, r); split from KH-674 item (d) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** a repeated legacy sheet with no `AR` record gives every instance the same references.
+**Status at `6b9767e1`:** not individually re-verified.
+
+---
+
+- **Root cause / fix:** not a bug: KiCad also falls back to the REFERENCE field (`sch_symbol.cpp:1624-1633`).
+- **Fixed:** no change
+- **Verification:** closed on the product's rulings handoff (2026-12-22, user-ruled); KiCad source citation by the product.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-1148: sheet pins use the label rule (1 IU on a wire) where KiCad may join them only at wire ends
+
+**Severity:** LOW
+**File:** see the item
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4 a-l, r); split from KH-674 item (k) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** sheet pins use the label rule (1 IU on a wire) where KiCad may join them only at wire ends (unmeasured); `SEG::SquaredDistance` rounding ported from KiCad master.
+**Status at `6b9767e1`:** not individually re-verified.
+
+---
+
+- **Root cause / fix:** not a bug: KiCad joins a sheet pin that lies on a wire interior, as we do.
+- **Fixed:** no change
+- **Verification:** harness probe with kicad-cli 10.0.8 on a synthetic two-sheet project: pin on the wire interior, one net with both parts, in KiCad and in our output; pin 1.27 mm off the wire, two nets in both.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-1226: a KiCad 6 sub-sheet analysed on its own reads a placed symbol's Value as `''`, although the sub-sheet file holds it (`(property "Value" …
+
+**Severity:** LOW
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 20 `subsheet-value-dropped`); checked by the harness at `7ed10f3e`
+
+- Symptom: a KiCad 6 sub-sheet analysed on its own reads a placed symbol's Value as `''`, although the sub-sheet file holds it (`(property "Value" "LP5907MFX-1.2/NOPB")`, `fpga.kicad_sch:4085`) and so does the root's `symbol_instances`. CapableRobot capable_jetson_carrier `fpga.kicad_sch` U13 then gets a false PP-DET `load_switch` from its MIC20XX symbol.
+- Reach: not sized.
+- Evidence: `D/reviews/task-12-review.md` Minor 1.
+- Wave: v3.0.4 (was 12e).
+
+**Harness check (`7ed10f3e`):** 7ed10f3 --no-hierarchy run on CapableRobot fpga.kicad_sch: U13 value '' (file :4085 and root symbol_instances :1843 both say LP5907MFX-1.2/NOPB), lib MIC20XX; PP-DET load_switch + DO-DET on U13. No open KH covers it.
+
+---
+
+- **Root cause / fix:** closed as a duplicate of KH-1572, not as 'not a bug': the sub-sheet symbol holds two `Value` properties, the first with the text and the last empty.
+- **Fixed:** with KH-1572 (wave 13b)
+- **Verification:** kicad-cli on `fpga.kicad_sch` alone: U13 is `~` in 10.0.8 and `LP5907MFX-1.2/NOPB` in 10.0.9; from the root sheet both give the value. The product's evidence (10.0.8 reads it empty) is right for 10.0.8 only. Use the board as a KH-1572 case: U13's false `load_switch` should go with it.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-1290: legacy nets carrying a GND symbol take the name of a local label (`legacy-label-vs-power-name`)
+
+**Severity:** LOW
+**Discovered:** 2026-11-19, product v3.0.3 Wave 12c handoff (`kh-filings-wave12c.md` A item 3 `legacy-label-vs-power-name` (12e)); checked by the harness at `ea5f7fd1`
+
+- Symptom: legacy nets carrying a GND symbol take the name of a local label: gpgreen `CAP-PLATE-2`, Spooky 8Q `DP_HDMI_HPD`, aosodoev `AMP_R`. KiCad 5's priority between a power pin and a local label has not been checked.
+- Fix considered: none; no kicad-cli oracle for `.sch`, use the corpus `.net` files.
+- Evidence: `D/surveys/survey-G2.md` ask 4.
+
+**Harness check (`ea5f7fd1`):** Tip outputs: gpgreen/fuel_capacity_sensor fuel_capacity_sensor.sch net CAP-PLATE-2 (43 pins) carries #PWR022/#PWR023/#PWR025/#PWR033; Spooky-Manufacturing/8Q 8Q_8Q.sch and 8Q_cpu.sch DP_HDMI_HPD (407 / 179 pins) carry #PWR0200..; aosodoev/esp8266-doorphone extra_kicad_handset_handset.sch AMP_R (38 pins) carries #PWR07..#PWR020. No existing KH on power-pin vs local-label naming priority (KH-879 is sheet-index tie-break, KH-690 bus members).
+
+---
+
+- **Root cause / fix:** not a bug: KiCad 5 also names the net after the global label (`netlist_object_list.cpp:288-302`).
+- **Fixed:** no change
+- **Verification:** closed on the product's rulings handoff (2026-12-22, user-ruled); KiCad source citation by the product.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-1445: Dashdash `pcb_v1_v1` merges `+5V` into `+12V`: U49 MIC2940A-5.0 reads input and output on one net (`dashdash-rail-merge`)
+
+**Severity:** LOW (one design; a connectivity merge that two detectors then read)
+**Discovered:** 2026-12-08, harness agent verifying the Wave 12d-2 close of KH-1312 and KH-1300 at `02768499`
+**Target:** v3.0.4 (was 12e; connectivity)
+**Symptom:** Churrosoft/Dashdash `pcb_v1_v1.kicad_sch` has no `+5V` net; `+12V` holds 73 pins, and U49 MIC2940A-5.0WT's PR-DET reads input `+12V`, output `+12V` (base = tip). Survey SK §SK-12 also puts the unit's RS-002 "+12VA has no source unless user solders a jumper (+12V via JP1)" on this merge.
+**Why filed here:** the `ea5f7fd1` harness correction to KH-1312 moved this half to a connectivity KH and the product's 12d-2 row says it went there, but no such KH was ever filed.
+**Harness check (`02768499`):** U49 MIC2940A-5.0WT PR-DET input `+12V`, output `+12V`; no `+5V` net; `+12V` 73 pins; the RS-002 error above present; base = tip. No KH in ISSUES.md or FIXED.md names Dashdash except KH-1312.
+
+---
+
+- **Root cause / fix:** not a bug: the design shorts +12V and +5V, and KiCad merges them too (ERC multiple_net_names).
+- **Fixed:** no change
+- **Verification:** closed on the product's rulings handoff (2026-12-22, user-ruled). Not reproduced here: kicad-cli 10.0.8 and 11.0.0-rc1 both refused our copy of `pcb/v1/v1.kicad_sch` ('Failed to load schematic').
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-695: Wave 3b Part A follow-up notes (umbrella)
+
+**Severity:** LOW
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part A (handoff 3b-A §Asks 4)
+
+- (a) `0` as ground needs schematic rails, so PCB/EMC/cross callers still read `0` as a signal;
+- (b) `power_symbol_drives` checks only `pins[0]` (KiCad decides per pin);
+- (c) a hidden power-in pin with an alternate names its net from the alternate (KiCad: the base name; `connectivity.py` ~:830);
+- (d) duplicate-number jumpers are grouped by the expanded number (KiCad: raw number, first pin only);
+- (e) the junction union uses the 0.05 mm bus tolerance where KiCad is exact; the unterminated-range quirk `D[1..3` is not reproduced;
+- (f) KiCad's legacy rule 1 (an unshared screen ≤ 20200310 uses the field) is not modelled (24 files); the KiCad 6 first-instance fallback follows `symbol_instances` order; a duplicate path keeps the last entry (KiCad: the first); a uuid group mixing `""` and a value takes the fast path;
+- (g) `.pro` `LibName` / `LibDir` regexes scan the whole file incl. `[pcbnew/libraries]` (487 `.pro`); a bare name with no cache falls back to the first table row; duplicate table nicknames: the last row wins;
+- (h) `1 000k` (grouped mantissa + prefix) reads 1 where KiCad reads 1e6; `100nF,50V` (no space) stays None; a 4+-digit first group does not start a join (R17);
+- (i) a multi-unit line takes DNP/exclusion from its first in-BOM unit in parse order; duplicate single-unit refs keep one copy's fields where KiCad's BOM merges them (8 f4 footprint rows); `compute_statistics` takes the first record per ref;
+- (j) project name from the named schematic stem, not the `.kicad_pro` stem; mixed path normalisation; a single-entry `top_level_sheets` with a non-nil uuid is not applied (R20, headless 10.0.7; 1 project);
+- (k) cross-references stay literal on `merge_top_level_sheets` peers; title-block text gets 6-pass expansion (KiCad: one pass);
+- (l) tokenizer: the `#` line-start test is quadratic on one-line files; octal `\400` wraps to NUL;
+- (m) stale "verbatim move" module docstrings in `schematic/connectivity.py:3` and `audits.py:1`.
+
+**2026-11-17 addendum (Wave 12b, `af7eedb4`): partly fixed, stays open.** item (h) is fixed (`1 000k` → 1e6, `4 700R` → 4700, `100nF,50V` on a typed capacitor → 1e-7; `1000 000` → 1000 stays, deliberately, `values.py:162-163`). Item (m) was already fixed before the range. Items (a)-(g) and (i)-(l) are untouched by the range and stay open (e.g. (b) `reader.py:1166` still tests `pins[0]`). (harness agents at `7ed10f3e` vs `f254cb23`.)
+
+**2026-11-19 (Wave 12c plan move, handoff ask 5):** (a) → 12g; (b)-(g) and (i)-(l) → 12e (no value-reader item left open; (h) fixed in 12b, (m) earlier).
+
+**2026-12-13 addendum (Wave 12h, `kh-filings-wave12h.md` C):** (open; item (a), placed in 12g = v3.0.4): fpp3 TeoriaDeCircuitos2 `tp2_sources_ampli_instrumentacion_ampli_instrumentacion.kicad_pcb`, emc_full and emc_nosch_full: GP-001 "Signal has major reference plane gap" error on net `0`, +1 in each (2 records). Task 4 (`a8aefc21`, KH-590) now reads the board's quoted `(net "0")` as the name `0` (53 `(net "0")` tokens; the B.Cu pour is on net "0"; before, its 42 segments read as net code 0). The project folder ships `lm324.lib` and `bc337-25_spice.lib`: `0` is the SPICE ground. The EMC rule takes `0` as a signal, which is item (a); the parent gives the same record on any board whose `0` net it reads (e.g. a KiCad 9 `(net 3 "0")`). Declared known-false (ruling CL-PCB1, ledger L247, under R-H2). The board is outside the harness full-chain lane, so the gate does not see these two records (close-pcb F1, F3).
+  Harness check (`a7ede805`): Mechanism by code at the tip: is_ground_name('0'), is_power_net_name('0'), is_emc_ground_name('0') and _is_power_or_ground('0') are all False; pcb/routing.py:357 analyze_return_path_continuity checks every non-power / non-ground net as a signal and counts only ground / power fills as reference; GP-001 (emc_rules.py check_return_path_coverage) reads that list. After a8aefc21 the fpp3 board's (net "0") copper carries the name '0' (my --full run: 42 segments on net '0' at the tip, none at base), so its traces enter GP-001. emc_full / emc_nosch_full not run (outside the harness lanes).
+
+---
+
+- **Root cause / fix:** umbrella split into one entry per open item: (a) KH-1578, (b) KH-1579, (c) KH-1580, (d) KH-1581, (e) KH-1582, (f) KH-1583, (g) KH-1584, (i) KH-1585, (j) KH-1586, (k) KH-1587, (l) KH-1588. Items (h) and (m) were already fixed.
+- **Fixed:** tracker split
+- **Verification:** item list compared with the umbrella text; none dropped.
+- **Gate:** none (no code change in this wave).
+
+## 2026-12-22 — KH-985: Deep Review `find_pdf` falls back to `<MPN>_*.pdf` when the manifest marks the part `not_found`, so `LM317` gets the LM317/NOPB datasheet
+
+**Severity:** LOW
+**File:** `skills/kicad/review/scripts/deep_review_gate.py:261-315` (`_manifest_pdf`, `find_pdf`)
+**Discovered:** 2026-11-06, product v3.0.2 Wave 11a handoff (new-KH candidates); verified by the harness at `5510006a` (code read + probe)
+
+**Symptom:** `_manifest_pdf` stops only on `status: ok` + `verification: wrong`; `not_found` returns `(None, False)` and the single-hit prefix fallback runs. Probe: manifest `LM317: not_found`, `LM317/NOPB: ok → LM317_NOPB_Linear_Regulator.pdf`; `find_pdf(d, 'LM317')` returns that PDF. The fallback also runs with no manifest entry at all; `not_found` is the case where it is plainly wrong. The fallback came in with the KH-429 fix.
+
+**Fix direction:** a manifest entry other than `ok` stops the lookup; the prefix fallback only for parts the manifest does not list, and only when the sibling is not itself a manifest key.
+
+**Addendum 2026-11-07 (v3.0.2 Wave 11b-1, candidate `f53d107e`, partly fixed by fc88e9c9):** fixed: a prefix hit that the manifest lists for another part is dropped, so `LM317` no longer takes `LM317_NOPB_*.pdf` (`deep_review_gate.py:281-283`, `:318-319`). Still open: a `not_found` part still falls back to an unlisted `<MPN>_*.pdf` (`:302-320`), as does a stray sibling PDF whose manifest entry has no `file`. The fixed half is gated in the Wave 11b-1 gate (results/v302_w11b1_gate*).
+
+**Addendum 2026-11-16 (v3.0.3 Wave 12a, verified at `08879e2d`):** 307f7856 / f702ad19 (after fc88e9c9) stop a `not_found` part falling back to an unlisted `LM317_*.pdf` (base returned it, candidate None; a hand-placed `LM317.pdf` is still used). **Still open:** (1) the addendum's case: LM317 not in the manifest, `LM317/NOPB: not_found` with no `file`, a stray `LM317_NOPB_Lin.pdf` — `find_pdf('LM317')` still returns it on both sides, because `others` (`deep_review_gate.py:283`) collects file names, not sibling keys; (2) an `ok` entry whose file is missing still takes the prefix fallback (`:288-294`); the fix direction limits the fallback to parts the manifest does not list.
+
+---
+
+- **Root cause / fix:** the review gate matched a PDF by name prefix, so it could take another listed part's file; it now takes only the part's own file.
+- **Fixed:** product `v3.0.x-dev` fca8983b (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe, both cases: the other part's PDF was returned, now none; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1114: `silkscreen_completeness` status `warning` never becomes a finding, and the fab gate does not read it
+
+**Severity:** LOW (v3.0.3)
+**File:** `skills/kicad/scripts/pcb/reader.py:2000-2017` (`ref_designators_visible` = visible / total >= 0.9; a failed check only sets `silkscreen_completeness.status = "warning"`); `skills/kicad/scripts/fab_release_gate.py:164-188` (`check_documentation` reads only `documentation_warnings` `missing_revision` / `missing_board_name`), at `365aea94`
+**Discovered:** 2026-11-15, SacMap rev2 soak runs 12 (Claude Opus 5.5) + 13 (Codex) at the v3.0.2 release (`2c645996`, analyzer code = `365aea94`; product report), verified by code read at `365aea94`
+**Symptom:** SacMap: 10 hidden reference designators, `silkscreen_completeness.status` warning, no finding emitted, fab gate PASS. Connector-label and polarity-marker misses are rollup-only the same way.
+**Fix direction:** emit an info / warning finding per missing silkscreen check (or a fab-gate `warn` row) from `silkscreen_completeness.missing`.
+**Gate budget (when fixed):** new PCB findings on every board under the 90 % visible-refdes threshold (a large corpus count: measure first).
+
+---
+
+- **Root cause / fix:** the fab gate never read `silkscreen_completeness`; it now has a row for hidden reference designators (WARN, FAIL under `--strict`).
+- **Fixed:** product `v3.0.x-dev` 5966343b (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe: no row, now WARN; cited tests pass at the tip and fail on the `edaba79f` code. Connector-label and polarity-marker misses are out of scope by the v3.0.3 ruling (reference designators only); the `${REFERENCE}` residual is KH-1590 (`silk-ref-text`).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1132: KiCad 10 backdrill / post-machining zone knockouts are not modelled
+
+**Severity:** LOW (corpus 0)
+**File:** PCB connectivity / zone model, at `6b9767e1`; KiCad `connectivity_algo.cpp:904-919`
+**Discovered:** 2026-11-15, product v3.0.3 triage survey
+**Symptom:** a backdrilled via / post-machined hole still connects the zone layers KiCad knocks out. Corpus 0.
+**Fix direction:** model the knockout as KiCad does.
+**Gate budget (when fixed):** none on the corpus.
+
+**2026-12-13 addendum (Wave 12h, `a687263a` + `ad9b9843`, stays open; target v3.0.4):** partial: back-drill fixed; post-machining knockouts stay under KH-1132 → v3.0.4 (the plan's new slug `post-machining-knockouts` = this KH's remainder)
+  Product check: fixture `backdrill` `--full`: RT-001 GND 2 islands (probe 9, and the same at `ad9b9843`); `control` unchanged (probe 10). `ad9b9843`: a back-drill whose span ends on a layer the board lacks removes nothing, as KiCad's `PADSTACK::MachiningKnockout` (`padstack.cpp:1439`); test `test_backdrill_ending_off_the_board_removes_nothing`. Corpus 0 (`(backdrill` / `(tertiary_drill` in 0 of 21,228 boards).
+  Handoff note (`kh-filings-wave12h.md` C): (partial, stays open): back-drill knockouts modelled (`a687263a`; fixture `O/fixtures/backdrill.kicad_pcb` `--full` RT-001 GND 2 islands, `control` unchanged); close guard `ad9b9843`: a back-drill whose span ends on a layer the board lacks removes nothing, as KiCad (`padstack.cpp:1439`); corpus 0. Open: post-machining knockouts (counterbore / countersink), v3.0.4.
+  Harness check (`a7ede805`): Fixtures copied to scratch, --full, base -> tip: backdrill.kicad_pcb no RT-001 (routing_complete true) -> 'Incompletely routed net GND (2 copper islands hold its 2 pads)'; kicad-cli 10.0.8 DRC (oracle-scripts/runs/k10d-ellipse/backdrill/drc.json) 1 unconnected item between the two F.Cu GND zones = 2 islands. control.kicad_pcb no RT-001 at both = DRC 0. Guard ad9b9843: connectivity.py:307 / :344 drop a span whose end layer is off the board, as kicad-src padstack.cpp:1438-1439 (IsLayerEnabled(start/end)) in MachiningKnockout. Post-machining open: no counterbore / countersink / post_machining read in pcb/*.py at the tip.
+
+---
+
+- **Root cause / fix:** post-machining (counterbore / countersink) cuts were not modelled; they now remove the layers they reach, by the 10.0.9 / 11 rule.
+- **Fixed:** product `v3.0.x-dev` c5856e35 (back-drill half: a687263a, ad9b9843) (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own A/B on 65 boards, island count against kicad-cli DRC: the tip agrees with 10.0.9 on all 58 boards KiCad loads (base 28); KiCad refuses the other 7. **Corrections:** 10.0.8 does not share the rule (`PAD::GetPostMachiningKnockout` reads the front side only; 10.0.9 and 11.0.0-rc1 take the larger side); the parser's length limit is `INT_MAX - 10` nm at all three tags, not `INT_MAX * 0.7071`. 10.0.8 and 10.0.9 differ on three boards: `both_sides` and `two_front_cs_back_cb` (that rule) and `via_offstack`, which is an off-stack back-drill. Leftovers: KH-1597 (`ring-contact-after-cut`), KH-1598 (`stackup-board-mismatch`).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1156: malformed polygon arcs are skipped silently (KiCad raises)
+
+**Severity:** LOW
+**File:** see the item
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part B; filed by the harness; split from KH-710 item (g) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** malformed polygon arcs are skipped silently (KiCad raises).
+
+---
+
+- **Root cause / fix:** a polygon arc without its mid, start or end was dropped silently; it is now reported.
+- **Fixed:** product `v3.0.x-dev` 37e2a564 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe: no diagnostic, now one per arc; cited tests pass at the tip and fail on the `edaba79f` code. The diagnostic covers every polygon reader (zones, outline, fp_poly, copper gr_poly, custom pad primitives, footprint keepouts).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1159: bom_manager names the project from the input stem and walks only the named root of a multi-root project
+
+**Severity:** LOW
+**File:** `skills/bom/scripts/bom_manager.py:685`
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part B; filed by the harness; split from KH-710 item (j) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** bom_manager names the project from the input stem, not the `.kicad_pro` stem or a KiCad 10 declared root; it walks only the named root of a multi-root project (KH-692 family).
+
+---
+
+- **Root cause / fix:** bom_manager walked only the named root; it now reads every root the project declares.
+- **Fixed:** product `v3.0.x-dev` 1edc4afc (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1166: the run manifest `scripts` entry keeps only the last analyzer
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/analysis_cache.py:747`, `:810-862`; `output_io.py:72-77`
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 2) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `create_run` stores only this call's `{analyzer: entry}` and does not merge the previous run's scripts (it merges `outputs` and `source_hashes`); `overwrite_current` and `write_derived_output` never touch `scripts`. SacMap's manifest lists only the schematic analyzer.
+**Status at `6b9767e1`:** confirmed 2026-11-15 by code read at `365aea94` (soak runs 12 + 13).
+
+---
+
+- **Root cause / fix:** the run manifest kept one analyzer's `scripts` entry; it now keeps all.
+- **Fixed:** product `v3.0.x-dev` 28e751db (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe with several analyzers in one run; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1167: `--add-distributor` silently drops unknown names
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 3) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `--add-distributor` silently drops unknown names (maintainer's list).
+
+---
+
+- **Root cause / fix:** an unknown `--add-distributor` name was silent; it now warns with the known names.
+- **Fixed:** product `v3.0.x-dev` 1edc4afc (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1168: LCSC order quantities
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 4) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** LCSC order quantities (maintainer's list; no detail recorded).
+
+---
+
+- **Root cause / fix:** the LCSC summary counted all boards over a one-board file; it now states components per board.
+- **Fixed:** product `v3.0.x-dev` 1edc4afc (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1169: `verify.py` error coverage
+
+**Severity:** LOW (unverified rider)
+**File:** `skills/datasheets/distributor_core/verify.py`
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 5) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `verify.py` error coverage (maintainer's list; no detail recorded).
+
+---
+
+- **Root cause / fix:** pdftotext output was decoded in the locale encoding and start errors were not handled; both are fixed.
+- **Fixed:** product `v3.0.x-dev` 5e3a4cc2 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code. The blank-manufacturer IndexError (reproduced at the tip) is KH-1607 (`blank-manufacturer`); the page selector's locale decoding is KH-1606 (`pdftotext-locale`).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1170: `format-report --severity` is loose
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 6) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `format-report --severity` is loose (maintainer's list).
+
+---
+
+- **Root cause / fix:** `--severity` compared case-sensitively and ignored unknown values; it now folds case and warns.
+- **Fixed:** product `v3.0.x-dev` 096be17a (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: code read; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1171: `detect_project.sh` zero-file exit
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 7) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `detect_project.sh` exit status when it finds zero files (maintainer's list).
+
+---
+
+- **Root cause / fix:** a repository without KiCad files failed the Action; it now warns and exits 0, and several PCBs with none named like the schematic stop with the list.
+- **Fixed:** product `v3.0.x-dev` 096be17a (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe of both cases; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1172: `_smoke_v14_roundtrip --help`
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 8) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** `_smoke_v14_roundtrip --help` (maintainer's list; no detail recorded).
+
+---
+
+- **Root cause / fix:** the smoke script ran its test on `--help`; it now prints usage.
+- **Fixed:** product `v3.0.x-dev` 5e3a4cc2 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1174: the `datasheet_verify` flag message
+
+**Severity:** LOW (unverified rider)
+**File:** see the item
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 items 11/16 (review B); split from KH-495 item (rider 10) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** the `datasheet_verify` flag message (maintainer's list; no detail recorded).
+
+---
+
+- **Root cause / fix:** the flag message left out `--self-consistency`; it names all three flags.
+- **Fixed:** product `v3.0.x-dev` 5e3a4cc2 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1182: `diff_analysis --analysis-dir --type deep_review` looks for a per-run `deep_review.json` that the gate never writes, and exits 1
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/diff_analysis.py:502-505`; `analysis_cache.py:40-49` (`CANONICAL_OUTPUTS` has no `deep_review`, so the name falls back to `<type>.json`)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** a manifest with 2 runs plus a root `deep_review.json`: exit 1, "Error reading base file …/2026-11-01_0900/deep_review.json: No such file". (The handoff said the tool reads the root file; it is the reverse: the gate writes only the root file, the tool reads only per-run files. Survey F has it right.)
+**Fix direction:** either the gate writes into the run folder or the tool reads the root file with a run guard.
+
+---
+
+- **Root cause / fix:** comparing deep-review runs ended in a misleading file error; it is now a clear error (per-run copies are 3.1, ruled).
+- **Fixed:** product `v3.0.x-dev` 5e3a4cc2 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1184: `-o /dev/stdout` makes the analyzers take `/dev` as the analysis folder and try to write `capability_mode.json` there
+
+**Severity:** LOW
+**File:** `analyze_pcb.py:86-87` (`Path(args.output).parent`), same pattern `analyze_schematic.py:90`, `analyze_gerbers.py:2232`, `analyze_thermal.py:1040`, `cross_analysis.py:1420`, `emc/scripts/analyze_emc.py:470`
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** `analyze_pcb.py … -o /dev/stdout` prints "PermissionError: '/dev/.capmode-….tmp' — capability_mode.json not written", rc 0.
+**Fix direction:** treat a non-regular output path as "no analysis folder". Related KH-793.
+
+---
+
+- **Root cause / fix:** the analysis folder was taken beside `-o`, so `/dev/stdout` tried to write in `/dev`; it now keeps the default folder.
+- **Fixed:** product `v3.0.x-dev` 20d87d9b (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1185: `sync_datasheet_urls` / `edit_properties` match Value / Datasheet / Footprint / Description in exact case only; the BOM reads any case, so they miss fields and add duplicates
+
+**Severity:** LOW
+**File:** `skills/bom/scripts/sync_datasheet_urls.py:83`, `:101`, `:121-122`; `edit_properties.py:75`, `:94`, `:172`; the BOM reads through `kicad_core/fields.py:128-143` `symbol_field_map`
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** lowercase `value` / `datasheet`: `extract_symbols` gives `{'datasheet': '', 'keys': []}`, and `apply_updates({"R1": {"Datasheet": …}})` adds a second `Datasheet` property beside `datasheet`. (Reference is exact-case in the BOM too, so it is not a divergence; the handoff listed it.)
+**Fix direction:** read and edit through `symbol_field_map`.
+
+---
+
+- **Root cause / fix:** mandatory fields were matched by exact case, so an edit added a second property; read and edit now ignore case.
+- **Fixed:** product `v3.0.x-dev` 1edc4afc (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe: no duplicate property; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1186: lifecycle `--delay 1.0` (default) allows 60-120 Mouser calls a minute against the 30 / min quota; each alternative adds requests
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/lifecycle_audit.py:69` (`--delay` default 1.0); `lifecycle_engine.py:788` (one sleep per source), `:793` (PN call), `:797-798` (MPN fallback), `:302-305` (per alternative), `:851` (`find_alternatives`)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** about 60 calls / min on a PN hit or a row without a PN, about 120 / min when the PN misses and the MPN fallback runs; a multi-alternative field repeats it per alternative. (The handoff's "≈ 120" is the PN-miss case.) KH-824 fixed only the sync provider's default.
+**Fix direction:** a per-provider minimum interval (Mouser 2.0 s) shared by every call.
+
+---
+
+- **Root cause / fix:** only one Mouser path waited between requests; every path now waits 2 s.
+- **Fixed:** product `v3.0.x-dev` afbc00e4 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code (fake clock; no network).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1188: cross_verify decoupling measures every rail cap against an IC, so caps serving a connector or module show as far caps
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/cross_verify.py:464-465`, `:474-475` (loads are only `type == "ic"`), `:510-513` (centre-distance info branch)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** code read: a cap serving a connector or module is measured against the nearest IC and lands in the centre-distance info rows (product count 6,385 over 10,920 pairs, not re-measured), mixing real far caps with connector caps.
+**Fix direction:** treat connector / module supply pins as rail consumers, or label the row.
+
+---
+
+- **Root cause / fix:** connectors on the rail were not counted as loads; they are now.
+- **Fixed:** product `v3.0.x-dev` de8d3319 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1189: lookup checks (AM / OV / TJ / FT / EX / PM) skip an extraction scored below 60, or not scored, without a diagnostic
+
+**Severity:** LOW
+**File:** `skills/datasheets/datasheet_types/trust_gating.py:124-128` (`facts_trusted`); silent `continue` at `skills/kicad/scripts/lookup_detectors.py:112`, `:213`, `:328`, `:419`, `:517`, `:626`; only staleness is recorded (`lookup_helpers.py:65-72`)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** a low-score or unscored (`quality` None / non-finite) extraction is skipped with nothing in `diagnostics[]`; the stale skip names it once. (The handoff named only the below-60 case.)
+**Fix direction:** record the skip once per MPN, as the stale case does. KH-554 residue.
+
+---
+
+- **Root cause / fix:** a low-score or unscored extraction was skipped silently; it is named once in the diagnostics.
+- **Fixed:** product `v3.0.x-dev` 084b830d (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1190: `what_if --spice` silently produces no SPICE deltas when LTspice or Xyce is the selected backend
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/what_if.py:404-408` (checks only "no backend"), `:419-428` (`{}` for an empty report); `spice/scripts/simulate_subcircuits.py:127-133` (empty report + diagnostic, never read by what_if)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** code read: with `SPICE_SIMULATOR=ltspice` / `xyce`, or with only one of them installed, the run ends `spice_verified: false` and nothing on stderr.
+**Fix direction:** surface the refusal diagnostic.
+
+---
+
+- **Root cause / fix:** `what_if --spice` handled only a missing backend; it now prints one line that names ngspice and the setting.
+- **Fixed:** product `v3.0.x-dev` baf9be7f (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: code read; cited tests pass at the tip and fail on the `edaba79f` code. **Correction:** 'nothing on stderr' did not reproduce at the base, which printed the refusal twice.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1192: `analysis_cache._gerber_inputs_changed` raises on a NUL or lone-surrogate path in `gerber.json` (catches OSError only)
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/analysis_cache.py:584-605` (`except OSError` at `:602-603`; callers `:734`, `:842`)
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** a `source_hashes` key `"a\x00b.gbr"` raises `ValueError: embedded null byte`; `"\ud800.gbr"` raises `UnicodeEncodeError` (hand-edited `gerber.json`).
+**Fix direction:** treat any path error as "changed".
+
+---
+
+- **Root cause / fix:** a Gerber hash key with a NUL byte or an unencodable character raised; the change state is now 'not known to have changed' (ruled).
+- **Fixed:** product `v3.0.x-dev` 28e751db (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1194: `analysis_cache._gerber_inputs_changed` checks a relative Gerber hash key only from the cwd `analyze_gerbers` ran in
+
+**Severity:** LOW
+**File:** `skills/kicad/scripts/analysis_cache.py:584-605` (`_gerber_inputs_changed` opens each `source_hashes` key as written); `analyze_gerbers` records the hash keys as the paths were given
+**Discovered:** 2026-11-16, product v3.0.3 Wave 12a handoff (product verified); re-verified by the harness at `08879e2d`
+**Symptom:** harness probe at `08879e2d`: with an absolute key a changed Gerber is detected from any cwd; with a relative key (`analyze_gerbers` run on `gerbers/` from the project folder) the same change is not detected from another cwd, so the KH-805 cache refresh keeps a stale `gerber.json`. Split from KH-805 on the product's ruling (a bug, not a 3.1 feature).
+**Fix direction:** record absolute (or analysis-folder-relative) keys, or resolve them against the recorded working folder.
+
+---
+
+- **Root cause / fix:** Gerber input paths were stored relative to the cwd; they are stored absolute.
+- **Fixed:** product `v3.0.x-dev` 28e751db (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1220: `tools/tests/test_extraction_binding.py::MergeLocalPath::test_pdf_outside_datasheets_is_kept_as_given` fails when the tree lives under `/tmp`
+
+**Severity:** LOW
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` A item 14 `extraction-test-path`); checked by the harness at `7ed10f3e`
+
+- Symptom: `tools/tests/test_extraction_binding.py::MergeLocalPath::test_pdf_outside_datasheets_is_kept_as_given` fails when the tree lives under `/tmp`.
+- Evidence: `D/surveys/survey-D2.md`.
+- Wave: 12k or any test-hygiene slot.
+
+**Harness check (`7ed10f3e`):** merge_results.py:148-155 _local_path resolves the relative 'x.pdf' against the cwd and relativises it to cache.parent (= the TemporaryDirectory's parent, $TMPDIR). **Correction:** It fails when the test's cwd is under $TMPDIR (the temp cache's parent), not because the tree lives under /tmp as such. A product test-hygiene item.
+
+**2026-11-19 addendum (Wave 12c handoff, `kh-filings-wave12c.md` section C, :):**
+still reproduces. `test_pdf_outside_datasheets_is_kept_as_given` gives `'claude-1000/w12c-final/rerev/<sha>/x.pdf' != 'x.pdf'` on `git archive` exports of `79bce2e3` and `ea5f7fd1` under `/tmp`, and passes in the worktree.
+  Harness check (`ea5f7fd1`): Reproduced at ea5f7fd1: git archive of skills/ + tools/ into a dir under /tmp, pytest from tools/tests: AssertionError 'claude-1000/.../tools/tests/x.pdf' != 'x.pdf' (1 failed). TMPDIR unset, so the temp cache's parent is /tmp and the cwd is under it. **Correction:** Keep 'still reproduces at 79bce2e3 / ea5f7fd1', but word the trigger as in the harness correction already on KH-1220: it fails when the test's cwd is under $TMPDIR (the temp cache's parent), not because the tree is a git-archive export under /tmp as such.
+
+---
+
+- **Root cause / fix:** the test compared a path resolved against the cwd; it no longer depends on it.
+- **Fixed:** product `v3.0.x-dev` 084b830d (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: the module passes at the tip; it also passes on base code in our layout, because the failure needs an export under `/tmp` (product probe). The product side is KH-1591 (`merge-local-path-cwd`).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1258: `AD7606C_18` / `AD7606C 18` (separator other than `-`) reads 16 bits via the `ad7606` stem
+
+**Severity:** LOW
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 53 `adc-resolution-separator`); checked by the harness at `7ed10f3e`
+
+- Symptom: `AD7606C_18` / `AD7606C 18` (separator other than `-`) reads 16 bits via the `ad7606` stem. MAX11606-09 (10-bit) have no row either.
+- Reach: 0 in the corpus.
+- Evidence: `D/reviews/task-28-review.md`, `E/task-28-report.md` follow-up 2.
+- Wave: later 3.0.3.
+
+**Harness check (`7ed10f3e`):** _infer_adc_resolution (domain_detectors.py:3100) at candidate: AD7606C-18 18, AD7606C_18 16, 'AD7606C 18' 16; MAX11606 / MAX11609 None (map starts at max11610).
+
+---
+
+- **Root cause / fix:** the ADC table missed AD7606C-18 and MAX11606..09; added.
+- **Fixed:** product `v3.0.x-dev` 1877f5f4 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1276: `skills/kicad/SKILL.md:662` lists RS-001's accepted rail sources as "no power_out pin, no PWR_FLAG, no bridged-jumper or regulator output". It already left …
+
+**Severity:** LOW
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 73 `skill-md-rs001-source-list`); checked by the harness at `7ed10f3e`
+
+- Symptom: `skills/kicad/SKILL.md:662` lists RS-001's accepted rail sources as "no power_out pin, no PWR_FLAG, no bridged-jumper or regulator output". It already left out load switches at the range base, and it now also leaves out P-channel switches (`bab60583`). SKILL.md is at its 850-line ceiling.
+- Evidence: `D/reviews/fixwave-review.md` Minor 3.
+- Wave: 12k (docs).
+
+**Harness check (`7ed10f3e`):** skills/kicad/SKILL.md:662 lists 'no power_out pin, no PWR_FLAG, no bridged-jumper or regulator output'; SKILL.md is 850 lines.
+
+---
+
+- **Root cause / fix:** the RS-001 line in SKILL.md left out load switches and P-channel switches; it now matches the code.
+- **Fixed:** product `v3.0.x-dev` c2babe15 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: read against `audit_rail_sources` at the tip. **Correction:** the survey's sentence was false for load switches typed `power_out`; that code gap is KH-1592 (`rs001-switch-power-out`).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1452: The LTspice backend writes ngspice expressions into `.meas` (`ltspice-meas-syntax`)
+
+**Severity:** LOW
+**Discovered:** 2026-12-08, GitHub #71 (piotrar), deferred in the product's public reply; filed by the harness from the product's 12d-2 acceptance (§7)
+**Target:** v3.0.4
+**Symptom:** `format_measurement_block` of the LTspice backend (`skills/spice/scripts/spice_simulator.py:277-305`) writes each measurement expression as given, e.g. `.meas ac fc_sim when vdb(out)=-3`. LTspice 26 wants `db(V(out))`, and `mag()` for FIND. `simulate_subcircuits.py` has refused LTspice since Wave 12a, so no corpus output moves; `run_external_deck.py` users get wrong or failed measurements.
+**Fix direction:** translate the expression per backend (`vdb(x)` → `db(V(x))`, FIND magnitudes through `mag()`), with a deck test.
+**Harness check (`02768499`):** code read: `spice_simulator.py:294` `.meas {atype} {name} when {expr}={value}`, `:297` `find {expr} {at_spec}`, no translation; `simulate_subcircuits.py:679-683` stops with an error for any backend but ngspice.
+
+**2026-12-20 addendum (product v3.0.4 fork survey (`F/kh-filings-forks.md`, user-approved 2026-12-20; `F/` = the product's `.superpowers/sdd/2026-12-20-v3.0.4-planning/forks/`): reach correction and a reference implementation; checked by the harness at `84dd153f`):**
+- **The reach line above is wrong.** `run_external_deck.py` reports only the exit code (`:196-208`) and never calls `format_measurement_block` or `parse_results` (harness grep at `84dd153f`: no call). The real reach is the `analyze_emc --spice` PDN benches on the LTspice backend: their measurements are `vm(rail)` / `vm(ic_load)` (`skills/emc/scripts/emc_spice.py:152-178`, `:575-596`), read back through `parse_results` (`:595-596`). The switching FFT refuses LTspice (`:277`). The same correction applies to KH-1453.
+- **Reference:** skp1964-dev/kicad-happy `dev-ltspice-linux` `7ebfdb42` translates `vdb()` → `db()` in WHEN and `mag()` elsewhere, `vp()` → `ph()`, and `let` → `param`. Its parser reads `AT <f>` and `(dB,angle)` pairs. Caveats:
+  - it doesn't translate `vm()`, the only measure EMC uses;
+  - LTspice `ph()` gives degrees where ngspice `vp()` gives radians, and no unit is recorded (KH-743);
+  - its test log was assembled by hand, so it is not a native-log oracle;
+  - logs may be UTF-16LE (KH-629).
+- Port as our own fix, crediting skp (the author of `7ebfdb42`; the trailer is in `F/kh-filings-forks.md` N3, see KH-1569).
+
+---
+
+- **Root cause / fix:** ngspice functions were written into LTspice `.meas`; they are now LTspice's own forms.
+- **Fixed:** product `v3.0.x-dev` 8f6a3ba6 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: code read; cited tests pass at the tip and fail on the `edaba79f` code. `let` is 3.1 under KH-629 and KH-743; compound expressions and `vp()` inside WHEN are recorded on KH-629 (no caller sends either).
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1453: LTspice `parse_results()` takes the first number after `=`, so a WHEN result reads as its threshold and AC FIND results are lost (`ltspice-log-first-equals`)
+
+**Severity:** LOW
+**Discovered:** 2026-12-08, GitHub #71, deferred in the product's public reply; filed by the harness from the product's 12d-2 acceptance (§7)
+**Target:** v3.0.4
+**Symptom:** `parse_results` (`skills/spice/scripts/spice_simulator.py:310`) matches `^(\w+):\s+.*?=\s*(<num>)` against each log line, i.e. the first `=`: for `fc_sim: vdb(out)=-3 FROM 1 TO 1e+08` it stores -3, the threshold, not the crossing. AC FIND results are not read. Same reach as KH-1452: `run_external_deck.py` users only.
+**Fix direction:** read the value after `AT=` for WHEN (the continuation line), and the measured value of FIND (magnitude / phase form), with a parser test on real LTspice 26 logs.
+**Harness check (`02768499`):** code read at `spice_simulator.py:340-351`: the line is `strip()`-ped (:341) before the `^\s+AT=` continuation pattern (:348), so that pattern never matches; its branch is a `pass` (:351) anyway.
+
+**2026-12-20 addendum (product v3.0.4 fork survey (`F/kh-filings-forks.md`, user-approved 2026-12-20; `F/` = the product's `.superpowers/sdd/2026-12-20-v3.0.4-planning/forks/`)):** the reach correction in KH-1452's 2026-12-20 addendum applies here too. `run_external_deck.py` never calls `parse_results`. The reach is the `analyze_emc --spice` PDN benches on LTspice (`emc_spice.py:595-596`). Parser reference: skp1964-dev `7ebfdb42` reads `AT <f>` and `(dB,angle)` pairs; its test log was assembled by hand, so the fix still needs a native LTspice 26 log (UTF-16LE per KH-629).
+
+---
+
+- **Root cause / fix:** the log parser read the wrong value for WHEN and skipped AC FIND; both are read.
+- **Fixed:** product `v3.0.x-dev` 8f6a3ba6 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own A/B on the 12 native LTspice logs in the corpus clones that hold `.meas` results, 270 lines: 262 right / 8 wrong at the base, 270 right at the tip. No native log is in the product's tests yet.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1486: LR-001's orientation reads only the judged LED's own pin on the rail, so the second LED of a reversed string keeps a false error (`lr001-reversed-led-string`)
+
+**Severity:** LOW
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 16 `lr001-reversed-led-string`); checked by the harness at `16113275`
+**Target:** v3.0.4; final-LM M6, L277
+
+LR-001's orientation reads only the judged LED's own pin on the rail: +5V → D1 (K on the rail) → D2 → GND keeps a false "no current-limiting resistor" error on D2. Reach 0; fix `p['component'] in string` (`validation_detectors.py` ~:1845).
+
+**Harness check (`16113275`):** Tip validation_detectors.py:1845-1871 _across_supply: the reverse-bias test reads names only from pins of ref itself on the rail (:1857-1860), so for +5V -> D1 (K on the rail) -> D2 -> GND the D2 call (:1959, string [D1, D2] from led_string) sees no pin on the rail and returns True: LR-001 error on D2. Code read only; reach 0 not re-measured. No duplicate (KH-740 is a different LED residue). Target v3.0.4.
+
+---
+
+- **Root cause / fix:** LR-001 judged an LED string wired backwards; it no longer does.
+- **Fixed:** product `v3.0.x-dev` d20f91a7 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1560: the fab gate says "Design within standard fab capability" though no hole-clearance, NPTH-to-copper or hole-to-hole check runs (`fab-gate-capability-wording`)
+
+**Severity:** LOW (wording; the missing checks are roadmap: product `TODO-v2.1-roadmap.md:91-103`, `run_drc.py` and pad geometry for NPTH-to-pad checks)
+**File:** At `84dd153f`.
+- `skills/kicad/scripts/fab_release_gate.py:119-133`: PASS when `dfm_tier == standard` and no DFM finding is a warning or error.
+- DFM measures only track width, approximate track spacing (KH-588), minimum drill, via annular ring and board size (`pcb/dfm.py:787-876`).
+- `.kicad_dru` checking covers only `track_width`, `via_diameter`, `hole_size` and `annular_width` (`:887`).
+- `min_hole_clearance` is read (`pcb/reader.py:210`) and never used.
+
+**Discovered:** 2026-12-20, harness, verifying the product's v3.0.3 soak candidates (`12k/soak-14-15.md` item 1: D2's pads 0.0265 mm from its NPTH, caught by KiCad DRC, while the gate passed). The sacmap-rev2 board was not re-run.
+**Target:** v3.0.4
+
+**Observed:** synthetic board: the harness simple-project fixture plus an NPTH placed 0.0265 mm from D1 pad 2 (`results/v304_kh_candidates/C/c1/`).
+- kicad-cli 10.0.8 DRC: `hole_clearance` error (0.2500 mm required, 0.0265 mm actual) and `npth_inside_courtyard`.
+- `analyze_pcb` (plain and `--full`): `dfm_tier` standard, `violation_count` 0.
+- Fab gate: `[PASS] Design within standard fab capability`.
+
+**Related:** FIXED KH-882 (the gate presented plain-mode routing as verified).
+**Fix direction:** name the parameters checked (track width, spacing sample, drill, annular ring, board size) and point to kicad-cli DRC for the rest.
+**Gate budget (when fixed):** the gate's DFM message text only.
+
+**2026-12-20 addendum (product v3.0.4 fork survey (`F/kh-filings-forks.md`, user-approved 2026-12-20; `F/` = the product's `.superpowers/sdd/2026-12-20-v3.0.4-planning/forks/`), `F/report-C.md`; the gate's text headline):**
+- `fab_release_gate.py:586` maps PASS to "PASS — Ready for fabrication" in the text report, even when Gerber, thermal and EMC were not run.
+- Survey repro: a simple-project run with every check passing gives `PASS {pass 8, warn 0, fail 0, skip 4}`, and adding an error-severity VM-001 schematic finding doesn't change the verdict.
+- Harness check at `84dd153f`, code read; the survey repro was not re-run. `run_gate` (`:516-553`) counts only check statuses. From the schematic it reads `statistics` (`:88`, `:198`), `sourcing_audit` (`:89`) and `trust_summary` (`:448`), never its findings.
+- Fix with this KH's wording, text report only: name the checks that did not run, and point to KiCad DRC. The exit-code and verdict-policy changes in b4bz `9696ff23` are not taken: user ruling 5, and new keys are 3.1 (roadmap `--fail-on` entry).
+
+---
+
+- **Root cause / fix:** the gate text claimed 'within standard fab capability' whatever ran; it names the checks that did not run.
+- **Fixed:** product `v3.0.x-dev` 5966343b (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own probe; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1564: lifecycle "active" (LC-ACT) and temperature (LT-001) findings carry no `description` (`lifecycle-finding-description`)
+
+**Severity:** LOW (report text only)
+**File:** At `84dd153f`.
+- `skills/kicad/scripts/lifecycle_engine.py:1095-1117`: LC-ACT rows set only `summary`.
+- `:1231-1259`: LT-001 rows carry `alert` in place of `description`.
+- `make_finding` lists `description` as required (`skills/kicad/scripts/finding_schema.py:199`).
+
+**Discovered:** 2026-12-20, harness, verifying the product's v3.0.3 soak candidates (`12k/soak-14-15.md` item 9, "20 findings lack a description"). The sacmap-rev2 board was not re-run.
+**Target:** v3.0.4
+
+**Observed:** in an offline probe (query functions patched, element14 forced to fail; `results/v304_kh_candidates/D/d3_probe.py`), 3 of 4 findings have no `description`.
+
+**Not defects (the same soak item):**
+- `trust_level` high with provenance 0 %: `trust_level` comes from confidence only (`finding_schema.py:356-366`); see FIXED KH-437, closed Not a bug.
+- `lifecycle_issues` counting lead-time notes (LC-005 / LC-006): KH-1113's fix direction (`lifecycle_engine.py:1123-1124`, `:1155`, `:1196`). The field is undocumented.
+- The failed-sources half is KH-896.
+
+**Fix direction:** build these rows through `make_finding`, or give them a description ("{mpn} is active per {sources}").
+**Gate budget (when fixed):** none in the offline lanes.
+
+---
+
+- **Root cause / fix:** LC-ACT and LT-001 rows had no description; they have one.
+- **Fixed:** product `v3.0.x-dev` afbc00e4 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: `d3_probe.py`: 3 of 4 rows without a description, now 0; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1568: the DigiKey token readers in the lifecycle engine and the SPICE spec fetcher crash on a JSON-array body and accept an empty or non-string token (`digikey-token-malformed-response`)
+
+**Severity:** LOW (needs a malformed 200 response)
+**File:** At `84dd153f`.
+- `skills/kicad/scripts/lifecycle_engine.py:344`: `token = token_data["access_token"]`. The except at `:347` catches URLError, OSError, JSONDecodeError and KeyError, not TypeError. Callers `:352`, `:878`.
+- `skills/spice/scripts/spice_spec_fetcher.py:277`: the same. Caller `:291`.
+- `skills/digikey/scripts/provider_digikey.py:88`, `:163` read it with `.get("access_token", "")`.
+
+**Discovered:** 2026-12-20, product v3.0.4 fork survey (`F/kh-filings-forks.md` N2, `F/report-A.md` S1, found while checking b4bz `9696ff23`; the fork's own token claims are fixed by KH-501); checked by the harness at `84dd153f`
+**Target:** v3.0.4
+
+**Observed** (`results/v304_forks/n2_repro.py`: mocked `urlopen`, temporary `XDG_CACHE_HOME`, no network):
+- Body `[]`: both readers raise `TypeError` (list indices must be integers), and no caller catches it.
+- `{"access_token": ""}`: the lifecycle reader returns `('', 'id')`, a truthy tuple, so its callers go on with an empty token. The spice reader returns `''`, which its caller treats as no token.
+- `{"access_token": 5}`: both return `5` and cache it.
+
+**Fix direction:** require a non-empty string token and catch `TypeError` / `AttributeError`, or share one reader with `provider_digikey`.
+**Gate budget (when fixed):** none (the offline lanes make no token requests).
+
+---
+
+- **Root cause / fix:** a malformed DigiKey token response raised; both readers now return no token.
+- **Fixed:** product `v3.0.x-dev` afbc00e4 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: `n2_repro.py`; cited tests pass at the tip and fail on the `edaba79f` code.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1569: the LTspice backend under Wine: the deck path is passed unchanged, `find()` ignores `WINEPREFIX` and per-user installs, and an `.exe` in `LTSPICE_PATH` runs without wine (`ltspice-wine-path`)
+
+**Severity:** LOW (code read; no Wine on the harness box)
+**File:** `skills/spice/scripts/spice_simulator.py` at `84dd153f`:
+- `:263`: `cmd = ["wine", exe, "-b", cir_file]`, the deck path unchanged.
+- `:242-250`: the Linux search tries only `~/.wine/drive_c/Program Files/LTC/LTspiceXVII/XVIIx64.exe` and `~/.wine/drive_c/Program Files/ADI/LTspice/LTspice.exe`. No `WINEPREFIX`, no per-user `users/<name>/AppData/Local/Programs/ADI/LTspice`.
+- `:216-218` → `:265`: an `LTSPICE_PATH` that names an `.exe` on Linux is run directly, without wine.
+
+**Discovered:** 2026-12-20, product v3.0.4 fork survey (`F/kh-filings-forks.md` N3, `F/report-A.md` 1a / 1d; reference skp1964-dev/kicad-happy `dev-ltspice-linux` `7ebfdb42`); checked by the harness at `84dd153f` by code read
+**Target:** v3.0.4
+**Ruling (product, 2026-12-20):** the harness correction stands: `run_external_deck.py`, not EMC, hits the absolute-path case.
+
+**Observed (code read):**
+- The fork reports that LTspice under Wine, given a POSIX absolute path, exits 0 and writes nothing. Not verified here.
+- The callers pass the path differently:
+  - `run_external_deck.py:196-199` passes `str(deck)` as given, with no `cwd`. It is the caller that hits the absolute-path case.
+  - The EMC PDN benches pass a bare file name with `cwd` (`skills/emc/scripts/emc_spice.py:178`, `:591`; `tools/tests/test_emc_spice_workdir.py`). The path form is probably fine there, but the `find()` gaps still apply.
+  - The switching FFT refuses LTspice (`emc_spice.py:277`), and `simulate_subcircuits.py` has refused it since Wave 12a.
+
+**Fix direction:**
+- Pass a Windows path (`winepath -w`, `Z:` fallback) for an absolute path, and leave a bare file name run with `cwd` as it is.
+- Honour `WINEPREFIX` and the per-user install path, and set `WINEDEBUG=-all`.
+- Run an `.exe` from `LTSPICE_PATH` through wine on Linux.
+- The fork's `winepath` call ignores `cwd`, so it would probably break EMC's bare-name runs. Port as our own fix, crediting skp (the author of `7ebfdb42`; the trailer is in `F/kh-filings-forks.md` N3).
+
+**Gate budget (when fixed):** none in the corpus lanes (no LTspice there).
+
+---
+
+- **Root cause / fix:** under Wine the deck path, prefix search and `.exe` start were wrong; fixed.
+- **Fixed:** product `v3.0.x-dev` 0aaa5e86 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: cited tests pass at the tip and fail on the `edaba79f` code. Checked with stand-ins for Wine, not with Wine.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1570: a plain test docstring holds `\$`, an invalid escape: SyntaxWarning on Python 3.12, SyntaxError under `-W error` (`test-docstring-invalid-escape`)
+
+**Severity:** LOW (test-only)
+**File:** `tools/tests/test_pcb_design_rules_as_kicad.py:27` ("ignores comment lines and an escaped `\${FOO}`") in a non-raw docstring. At `84dd153f`.
+**Discovered:** 2026-12-20, product v3.0.4 fork survey (`F/kh-filings-forks.md` N4, `F/report-B.md` S3); checked by the harness at `84dd153f`
+**Target:** v3.0.4
+
+**Observed:** `python3 -W error -c "import ast; ast.parse(open(...).read())"` on the file at `84dd153f` (Python 3.12.3): `SyntaxError: invalid escape sequence '\$'`.
+**Fix direction:** a raw docstring, or `\\$`. Test-only.
+
+---
+
+- **Root cause / fix:** an invalid escape sequence warned on new Pythons; fixed.
+- **Fixed:** product `v3.0.x-dev` c2babe15 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: own `ast.parse` with warnings as errors: fails at the base, clean at the tip.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
+## 2026-12-22 — KH-1571: install-guidance names `SyntaxError` for Python below 3.10, but 3.9 raises `TypeError` when a module with `str | None` annotations loads (`install-guidance-py39-error-name`)
+
+**Severity:** LOW (docs)
+**File:** `install-guidance.md:677` ("If you see `SyntaxError` on `str | None` or `dict[str, int]`"). At `84dd153f`.
+**Discovered:** 2026-12-20, product v3.0.4 fork survey (`F/kh-filings-forks.md` N5, `F/report-B.md` S2, from MaximGorbunov/kicad-happy-dsh `2d1ee701`: Python 3.9 support, declined because we require 3.10+); checked by the harness at `84dd153f`. `F/` is the product's `.superpowers/sdd/2026-12-20-v3.0.4-planning/forks/`.
+**Target:** v3.0.4
+
+**Observed:** On 3.9, an annotation `def f(x: str | None)` evaluates `type | None` at definition time and raises `TypeError` (unsupported operand type(s) for |) as the module loads. 77 non-test modules under `skills/` and `tools/` use `X | None`; 35 of them have no `from __future__ import annotations` (harness count at `84dd153f`). A 3.9 user who searches for the error they see won't find this section.
+**Fix direction:** name the `TypeError` (and keep `SyntaxError` for the older forms), in place. Docs only.
+
+---
+
+- **Root cause / fix:** the install guide did not name the Python 3.9 errors; it does.
+- **Fixed:** product `v3.0.x-dev` c2babe15 (v3.0.4 Wave 13a, unreleased)
+- **Verification:** harness at `d77d869d`: read at the tip; Python 3.9 is not on this box.
+- **Gate:** v3.0.4 Wave 13a gate, `d77d869d` vs `product_5274641`, 2026-12-22: zero corpus delta on the standard, full-chain (400 repos), gerber `--full` and spice-offline lanes; six PCBs that timed out at 120 s in the standard lane are identical in a long-tail rerun (`results/v304_w13a_gate{,_fc,_lt,_aux,_do}/`).
+
 ## 2026-12-21 — TH-056: KH-313 corpus-lock anchor lost — TERES never exercises `check_inductor_leakage`'s crash path, and `summary.categories_checked` no longer means "categories that ran"
 
 **Severity:** LOW (regression guard for a fixed crash is weaker than it
@@ -6453,6 +7285,7 @@ QFN/DFN boards (subset of the KH-419 class); VP-001 unaffected.
 - **Fixed:** product v3.0.x-dev f16661fb (v3.0.2 Wave 11b-2, unreleased; local and unpushed at the handoff).
 - **Verification:** harness re-read at `6138b126`: `schematic/reader.py:1040-1044` keeps the earlier differing Value texts as `_dropped_values` when the shown value is the last copy's; `schematic/audits.py:1105-1120` adds one `duplicate_value_field` entry per reference to `property_issues` ('KiCad 10 reads the last and shows no value, ignoring ...'); popped at `presentation.py:57`. Gate candidate: 995 entries / 38 units (handoff ≈ 995 / 38).
 - **Gate:** v3.0.2 Wave 11b-2 whole-range gate `0f2deade..6138b126` vs `product_f53d107` (ledger `f53d107.json`), 2026-11-08: standard 149,633 units + full-chain 21,411, every moved unit claimed by the per-unit judge `regression/budgets/v302_wave11b2_judge.py` (0 residual); spice-offline, text oracle, `--schema`, distributor-offline and a gerber `--full` A/B as declared (records `results/v302_w11b2_gate{,_fc,_aux,_do}/`).
+- **Ruling replaced 2026-12-22 (user):** the 2026-11-07 reading (last duplicate wins, as 10.0.8) gives way to the 10.0.9 / 11 reading (first wins), with KH-1572 in v3.0.4 wave 13b; the `duplicate_value_field` text changes there.
 
 ## 2026-11-07 — KH-435: DS-003 counts extraction JSON sidecars and symlinks as "datasheets"
 

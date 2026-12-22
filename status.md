@@ -5,6 +5,8 @@ Use this file to record completed batches, corpus maintenance (purges, additions
 and aggregate metrics. Do not track individual issues here — use
 [ISSUES.md](ISSUES.md) for open bugs and [FIXED.md](FIXED.md) for closed ones.
 
+Last updated: 2026-12-22 — **v3.0.4 Wave 13a gated: `d77d869d` vs `product_5274641`, zero corpus delta.** Standard 172,411 units compared, all identical; its rollup is a formal FAIL because six PCBs near the 120 s cap timed out under load (one candidate-only), and a long-tail rerun of their four repos compares all of them identical (660 / 660). Full-chain (400 repos) 30,856, gerber `--full` 6,091 and spice-offline 11,114 identical. Registries and scan coverage re-keyed to `d77d869d`, ledger `d77d869.json` (KH-1503's contract xfail dropped). 44 KH closed, KH-1573..1619 filed, KH-1572 ruled (follow 10.0.9, wave 13b). TH-129 and TH-130 fixed (tests and the netlist oracle wrote in the fixture tree and the clones), TH-128 open (scanner scope). Open 470 (468 KH + 2 TH: TH-125, TH-128); next KH-1620 / TH-131.
+
 Last updated: 2026-12-21 (10.0.9 session, close) — TH-125 (flat-layout clones) is scheduled for the v3.0.4 regen, before the snapshot (order in the entry); RUNBOOK 26r added (kicad-cli as an oracle: name the binary, noise floor, DRC reruns). Only TH-125 is open on the harness side. Waiting on the product: 2(b) acceptance, the oracle and KH-1572 rulings.
 
 Last updated: 2026-12-21 (10.0.9 session, TH-056) — **TH-056 fixed.** The KH-313 crash path (an RF chain whose components are bare refdes strings) is pinned by `tests/contract/test_inductor_leakage_rf_chain.py`; no corpus lock reached it (the anchor board has no RF chain). BUGFIX-KH-313-02 description corrected. Open 466 (465 KH + 1 TH: TH-125); next KH-1573 / TH-128.

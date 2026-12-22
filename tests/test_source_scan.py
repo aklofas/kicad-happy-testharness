@@ -29,11 +29,14 @@ def test_iter_product_sources_recurses_and_sorts():
     assert "skills/emc/scripts/emc_rules.py" in rels
 
 
-def test_iter_product_sources_skips_pycache():
-    junk_dir = FAKE / "skills" / "emc" / "scripts" / "__pycache__"
+def test_iter_product_sources_skips_pycache(tmp_path):
+    root = tmp_path / "product"
+    shutil.copytree(FAKE, root)
+    junk_dir = root / "skills" / "emc" / "scripts" / "__pycache__"
     junk_dir.mkdir(parents=True, exist_ok=True)
     (junk_dir / "junk.cpython-312.pyc").touch()
-    rels = [source_scan.rel(FAKE, p) for p in source_scan.iter_product_sources(FAKE)]
+    rels = [source_scan.rel(root, p) for p in source_scan.iter_product_sources(root)]
+    assert rels
     assert not any("__pycache__" in r for r in rels)
     assert all(r.endswith(".py") for r in rels)
 

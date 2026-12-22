@@ -3,7 +3,6 @@ import ast
 import json
 import re
 import os
-import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -51,20 +50,15 @@ def test_all_tiers_collects_everything():
     assert len(ids) == 5
 
 
-def test_unknown_marker_is_rejected():
-    bad = HARNESS / "tests" / "fixtures" / "h0" / "plan1" / "bad_marker"
-    bad.mkdir(parents=True, exist_ok=True)
-    (bad / "test_typo.py").write_text(
+def test_unknown_marker_is_rejected(tmp_path):
+    (tmp_path / "test_typo.py").write_text(
         "import pytest\n@pytest.mark.uint\ndef test_x():\n    assert True\n")
-    try:
-        proc = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q",
-                               "-p", "no:cacheprovider", str(bad)],
-                              capture_output=True, text=True, cwd=HARNESS,
-                              env={**os.environ, "KICAD_HAPPY_DIR": str(PRODUCT_ROOT)})
-        assert proc.returncode != 0
-        assert "'uint' not found in `markers`" in proc.stdout + proc.stderr
-    finally:
-        shutil.rmtree(bad, ignore_errors=True)  # includes __pycache__
+    proc = subprocess.run([sys.executable, "-m", "pytest", "--collect-only", "-q",
+                           "-p", "no:cacheprovider", "-c", str(HARNESS / "pytest.ini"), str(tmp_path)],
+                          capture_output=True, text=True, cwd=HARNESS,
+                          env={**os.environ, "KICAD_HAPPY_DIR": str(PRODUCT_ROOT)})
+    assert proc.returncode != 0
+    assert "'uint' not found in `markers`" in proc.stdout + proc.stderr
 
 
 def test_header_reports_product_sha():

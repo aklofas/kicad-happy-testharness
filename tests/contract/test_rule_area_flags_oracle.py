@@ -9,7 +9,6 @@ variables ``${DNP}`` / ``${EXCLUDE_FROM_SIM}`` / ... resolve from the flags) and
 
 Declared gaps, xfail(strict) so a fix shows up as XPASS:
 - KH-1131: a field's text crossing an area is not tested (R3; sweep rows F0, F1).
-- KH-1503: KiCad's BOM marks a reference DNP when any unit is (U2).
 
 See ``tests/fixtures/sch-rule-areas/README.md``.
 """
@@ -128,11 +127,9 @@ def test_bom_lists_the_references_kicad_lists(bom_out, bom):
 def test_bom_dnp_matches_kicad(bom_out):
     kicad, ours = _kicad_bom("bom10.csv"), _our_bom(bom_out)
     assert {ref for ref in kicad if kicad[ref] != ours.get(ref)} \
-        - FIELD_TEXT_GAP - MULTI_UNIT_DNP == set()
+        - FIELD_TEXT_GAP == set()
 
 
-@pytest.mark.xfail(strict=True, reason="KH-1503: KiCad's BOM marks U2 DNP (unit 2 "
-                                       "in a dnp area); bom_manager keeps unit 1's flag")
 def test_bom_marks_a_reference_dnp_when_any_unit_is(bom_out):
     kicad, ours = _kicad_bom("bom10.csv"), _our_bom(bom_out)
     assert {r: ours.get(r) for r in MULTI_UNIT_DNP} == {r: kicad[r] for r in MULTI_UNIT_DNP}

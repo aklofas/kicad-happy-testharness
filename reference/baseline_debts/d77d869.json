@@ -1,0 +1,197 @@
+{
+  "checks": [],
+  "context": {
+    "analyzer_diff": "52746413..d77d869d = v3.0.3's docs-only commits + v3.0.4 Wave 13a (tools, parsers, messages). Gated 2026-12-22 with zero corpus delta on the standard, full-chain (400 repos), gerber --full and spice-offline lanes (results/v304_w13a_gate{,_fc,_aux}); six PCBs timed out at 120 s under load in the standard lane (one candidate-only) and are identical on both sides in the long-tail rerun of their four repos (results/v304_w13a_gate_lt), so no timeout debt is added; every 5274641 crash, timeout and nondeterminism debt carries. One contract debt removed: KH-1503's bom_manager half is fixed.",
+    "carried_from": "reference/baseline_debts/5274641.json",
+    "corpus_batch3": "2026-12-21: corpus batch 3 (15 KiCad 11-dev repos, results/v304_refresh/batch3/batch3_repos.txt) added with outputs from this product (52746413, analyzers identical to the v3.0.3 tag 84dd153f). Std and full-chain self-gates of the 1,076 new units each, 52746413 vs f0ef3927, were strict-clean with 0 crashes, 0 timeouts and 0 identities outside this ledger (results/v304_b3_gate{,_fc}); batch run_checks 14,108 / 0 / 0. No debt added.",
+    "expected_corpus_movement": "none against 5274641 (baseline for v3.0.4 wave 12e)"
+  },
+  "contract": [
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_group_member_pairs_with_vector_by_index[grp3_vs_vec2_nonames]",
+      "kind": "xfailed",
+      "reason": "KH-689: a group bus member whose name the vector side lacks is not paired by index, as KiCad's matchBusMember pairs it"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_group_member_pairs_with_vector_by_index[h10_undef_group_vs_vector]",
+      "kind": "xfailed",
+      "reason": "KH-689: a group bus member whose name the vector side lacks is not paired by index, as KiCad's matchBusMember pairs it"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_bus_alias_oracle.py::test_root_hier_label_keeps_root_labels_off_the_sheet_bus",
+      "kind": "xfailed",
+      "reason": "KH-1512: a root-sheet hierarchical label P{DATA} makes KiCad keep the root labels P.D0 / P.D1 off the sheet-pin bus; we join them"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_noise_budget.py::test_error_findings_have_provenance[ascii_display_module]",
+      "kind": "xfailed",
+      "reason": "LOG 14: DS-001 + SS-001 currently fire as severity=error without provenance blocks, signalling 'no datasheets present' as a hard error on every hobbyist board. v1.5 fix: either reclassify these to severity=warning, or attach provenance describing the BOM/datasheet inputs that drove the determination. When the fix lands this XPASSES \u2192 remove xfail to convert into a positive lock."
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_noise_budget.py::test_error_findings_have_provenance[ir_uart]",
+      "kind": "xfailed",
+      "reason": "LOG 14: DS-001 + SS-001 currently fire as severity=error without provenance blocks, signalling 'no datasheets present' as a hard error on every hobbyist board. v1.5 fix: either reclassify these to severity=warning, or attach provenance describing the BOM/datasheet inputs that drove the determination. When the fix lands this XPASSES \u2192 remove xfail to convert into a positive lock."
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_noise_budget.py::test_error_findings_have_provenance[macropad]",
+      "kind": "xfailed",
+      "reason": "LOG 14: DS-001 + SS-001 currently fire as severity=error without provenance blocks, signalling 'no datasheets present' as a hard error on every hobbyist board. v1.5 fix: either reclassify these to severity=warning, or attach provenance describing the BOM/datasheet inputs that drove the determination. When the fix lands this XPASSES \u2192 remove xfail to convert into a positive lock."
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_design_context_validates_against_schema",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_hi2_finding_counts_preserved_across_merge",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_hi3_strip_llm_byte_identical_on_real_fixture",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_hi7_capability_mode_ref_consistent_across_envelopes",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_hi8_invariant_violations_zero_on_real_fixture",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_phase4_finding_set_includes_v1_4_schema_era_tags",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_review_annotations_produced_for_canonical_run_id",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "tests/contract/test_phase4_exercise.py::test_review_annotations_validates_against_schema",
+      "kind": "skipped",
+      "reason": "phase4-review fixture missing (gitignored)"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_rule_area_flags_oracle.py::test_field_text_crossing_an_area_counts",
+      "kind": "xfailed",
+      "reason": "KH-1131: a field's text crossing a rule area does not count (R3: Reference text crosses area A, body outside)"
+    },
+    {
+      "accepted_by": "harness v3.0.3 Wave 12h gate 2026-12-13 (fixture locks for open KHs; strict xfail)",
+      "identity": "tests/contract/test_rule_area_flags_oracle.py::test_sweep_field_text_rows_count",
+      "kind": "xfailed",
+      "reason": "KH-1131: a field's text crossing a rule area does not count (sweep rows F0, F1: Value text only)"
+    }
+  ],
+  "crash_units": [
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 VERDICT RECEIVED (product 8912a5a)",
+      "analyzer": "pcb",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "pcb/hackclub/OnBoard/projects_holy60-3d_src_holy60-3d.kicad_pcb",
+      "unit_id": "hackclub/OnBoard/projects_holy60-3d_src_holy60-3d.kicad_pcb"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 VERDICT RECEIVED (product 8912a5a)",
+      "analyzer": "pcb",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "pcb/hackclub/OnBoard/projects_tofyKeeb_src_tofyKeeb.kicad_pcb",
+      "unit_id": "hackclub/OnBoard/projects_tofyKeeb_src_tofyKeeb.kicad_pcb"
+    },
+    {
+      "accepted_by": "harness LOG 2026-11-15 latest (corpus batch 1 known debt: empty file, both sides refuse with exit 2); ledgered at the Wave 12a gate 2026-11-16",
+      "analyzer": "schematic",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "schematic/n3rd-bugs/kiwrap/spikes_schematic-authoring_csynth_out_ledcs_crashtest.kicad_sch",
+      "unit_id": "n3rd-bugs/kiwrap/spikes_schematic-authoring_csynth_out_ledcs_crashtest.kicad_sch"
+    },
+    {
+      "accepted_by": "harness LOG 2026-11-15 latest (corpus batch 1 known debt: empty file, both sides refuse with exit 2); ledgered at the Wave 12a gate 2026-11-16",
+      "analyzer": "schematic",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "schematic/n3rd-bugs/kiwrap/spikes_schematic-authoring_csynth_out_ledcs_ledcs.upgraded_10.0.kicad_sch",
+      "unit_id": "n3rd-bugs/kiwrap/spikes_schematic-authoring_csynth_out_ledcs_ledcs.upgraded_10.0.kicad_sch"
+    },
+    {
+      "accepted_by": "harness LOG 2026-11-15 latest (corpus batch 1 known debt: empty file, both sides refuse with exit 2); ledgered at the Wave 12a gate 2026-11-16",
+      "analyzer": "pcb",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "pcb/n3rd-bugs/kiwrap/spikes_swig-pcbnew_out10fh_after_s11.kicad_pcb",
+      "unit_id": "n3rd-bugs/kiwrap/spikes_swig-pcbnew_out10fh_after_s11.kicad_pcb"
+    },
+    {
+      "accepted_by": "harness LOG 2026-11-15 latest (corpus batch 1 known debt: empty file, both sides refuse with exit 2); ledgered at the Wave 12a gate 2026-11-16",
+      "analyzer": "pcb",
+      "detail": "no_output",
+      "exit_code": 2,
+      "identity": "pcb/n3rd-bugs/kiwrap/spikes_verify-headless-board_k9.0_nullassert.kicad_pcb",
+      "unit_id": "n3rd-bugs/kiwrap/spikes_verify-headless-board_k9.0_nullassert.kicad_pcb"
+    }
+  ],
+  "generated_at": "2026-12-22T00:00:00+00:00",
+  "ledger_version": 1,
+  "nondeterminism": [
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "identity": "KH-421",
+      "repo": "BerkeleyLab/Marble",
+      "summary": "hash-seed nondeterminism on BerkeleyLab/Marble U54 (STM32F207) \u2014 PS-001 and a DO-DET \"Regulator U54 missing capacitors\" vary with PYTHONHASHSEED (539/538/537 findings at seeds 0/1/3)"
+    }
+  ],
+  "product_sha": "d77d869d0452de3d86a141a2be60bd48253b8491",
+  "references_target_sha": "d77d869",
+  "sources": {
+    "carry_accepted_from": "reference/baseline_debts/206403e.json",
+    "checks": "results/v303_regen/checks_final.json (run_checks --json at 52746413 after the v3.0.3 regen: 3,380,568 passed / 0 failed / 0 errors)",
+    "contract_junit": "results/v232_gate_aux/contract_4701c26.xml (carried; the 2.x contract tier is unchanged by v3 rounds); + the 6 fixture-lock strict xfails from results/v303_w12h_gate_aux/contract_a7ede80_tools.xml (tests/contract at a7ede805, tools on PATH; check rc 0)",
+    "corpus_batch3": "results/v304_b3_gate/units.jsonl + results/v304_b3_gate_fc/units.jsonl (baseline_ledger.py check rc 0 on both); results/v304_refresh/batch3/checks.log",
+    "derived_from": "reference/baseline_debts/5274641.json carried (product_sha re-pointed, one contract xfail dropped)",
+    "full_chain": "results/v304_w13a_gate_fc/ (400 repos, candidate side = d77d869d)",
+    "issues": "ISSUES.md",
+    "units": "results/v304_w13a_gate/units.jsonl + results/v304_w13a_gate_fc/units.jsonl (candidate side = d77d869d)"
+  },
+  "timeout_units": [
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "analyzer": "schematic",
+      "elapsed_s": 120.173,
+      "identity": "schematic/AlexColello/discrete-nes/boards_ram_ram.kicad_sch",
+      "side": "baseline",
+      "unit_id": "AlexColello/discrete-nes/boards_ram_ram.kicad_sch"
+    },
+    {
+      "accepted_by": "main-repo LOG 2026-10-15 ROUND-2 REPLY (product 8912a5a)",
+      "analyzer": "schematic",
+      "elapsed_s": 120.153,
+      "identity": "schematic/AlexColello/discrete-nes/boards_ram_row_group.kicad_sch",
+      "side": "baseline",
+      "unit_id": "AlexColello/discrete-nes/boards_ram_row_group.kicad_sch"
+    }
+  ]
+}
