@@ -5,6 +5,8 @@ Use this file to record completed batches, corpus maintenance (purges, additions
 and aggregate metrics. Do not track individual issues here — use
 [ISSUES.md](ISSUES.md) for open bugs and [FIXED.md](FIXED.md) for closed ones.
 
+Last updated: 2026-12-21 (10.0.9 session, TH-056) — **TH-056 fixed.** The KH-313 crash path (an RF chain whose components are bare refdes strings) is pinned by `tests/contract/test_inductor_leakage_rf_chain.py`; no corpus lock reached it (the anchor board has no RF chain). BUGFIX-KH-313-02 description corrected. Open 466 (465 KH + 1 TH: TH-125); next KH-1573 / TH-128.
+
 Last updated: 2026-12-21 (10.0.9 session, last) — **TH-118 and TH-119 fixed.** `add_repos.py` checks every second entry before it writes repos.md, re-adds nothing on a rerun, and runs one runner per shared output root at a time; `start_run` tolerates a unit log that a concurrent run already archived (800 concurrent starts: 27 failures before, 0 after). Three fixture READMEs now give the full kicad-cli commands (`--severity-all`, `--labels`). Open 467 (465 KH + 2 TH: TH-056, TH-125); next KH-1573 / TH-128.
 
 Last updated: 2026-12-21 (10.0.9 session, later) — **KH-1572 corpus reach + TH-120 fixed.** A source scan of all 31,223 `.kicad_sch` files finds 336 files / 134 repos with a symbol whose two properties claim one mandatory field name (Description 1,932, Datasheet 1,179, Value 595 symbols read differently by 10.0.8 and 10.0.9); the 2(b) netlist set only covers roots with a `.kicad_pro`. TH-120: the thermal and EMC runner summaries and `_aggregate.json` count findings again (`total_findings`, `by_severity`), and `generate_analytics.py` reads the same words. Open 469 (465 KH + 4 TH); next KH-1573 / TH-128.

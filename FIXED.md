@@ -11,6 +11,46 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-21 — TH-056: KH-313 corpus-lock anchor lost — TERES never exercises `check_inductor_leakage`'s crash path, and `summary.categories_checked` no longer means "categories that ran"
+
+**Severity:** LOW (regression guard for a fixed crash is weaker than it
+reads; same shape as TH-047 / KH-198)
+**File:** `regression/bugfix_registry.json` (KH-313 entry); main-repo
+`skills/emc/scripts/emc_rules.py::check_inductor_leakage(pcb, schematic)`
+**Discovered:** 2026-10-05, v2.3.0 regen (BUGFIX-KH-313-02/03 failed once the
+stale EMC output was finally rewritten — TH-054)
+
+**Symptom:** BUGFIX-KH-313-02 (`emc_inductor_leakage` ≥ 1 finding on
+OLIMEX/DIY-LAPTOP TERES Rev.C) and -03 (`summary.categories_checked == 10`)
+had passed against a 2026-05-15-era EMC output. On a fresh output at BOTH
+d5fd7da and 78b8f02 the board yields 8 findings in 2 categories and zero
+inductor-leakage findings: the legacy `.sch` has no PCB pairing in the EMC
+runner and `rf_chains` is empty, so the detector's bare-refdes RF-chain
+crash path (the KH-313 bug) is never reached; `categories_checked` now
+counts categories that produced findings, not categories executed.
+
+**Disposition at the regen:** -02 re-anchored to fuad1502/open-running-watch-hw
+(`open-running-watch.kicad_sch`, PCB-paired, ML-001 ×10 at v2.3.0) as a
+"detector executes" guard; -03 removed (its proxy is semantically dead);
+-01 (`summary` exists on TERES) kept. **2026-10-05 later (v2.3.1 gate):** that
+anchor flips to 0 ML-001 at b008afa — KH-414's PCB alias widening fills L7's
+MPN (`DFE252012F-2R2M=P2`) and the shielding lookup suppresses all 10 —
+re-anchored again to CogniPilot/spinali_mcxn_t1_hub (ML-001 ×4 at both
+78b8f02 and b008afa, PCB-paired, no timeout). Third anchor in two cycles:
+the contract fixture is the real fix.
+
+**Fix direction (main-repo):** a contract fixture reproducing the KH-313
+input shape (RF chain whose `components[]` holds a bare refdes string) so
+the crash path is pinned independent of the corpus; harness: audit other
+BUGFIX locks whose premise depends on an input pairing that the runner no
+longer produces.
+
+**Addendum 2026-11-16 (v3.0.3 Wave 12a handoff):** the product's rf_chains shape test landed in the range; the `summary.categories_checked` half moves to 12g with KH-434. Stays open for the harness-side KH-313 re-anchor on a contract fixture.
+
+- **Root cause:** the KH-313 guard was a corpus lock, and no locked board reaches the path that crashed. Measured on the current outputs: the anchor CogniPilot/spinali_mcxn_t1_hub has 0 `detect_rf_chains` findings (its two ML-001 come from crystals Y1 / Y3), although the lock's description said "a PCB-paired board with an RF chain". `detect_rf_chains` writes `components[]` as bare refdes strings (315 of 315 in a 6,000-output sample), so the crashing shape is the normal one.
+- **Fixed:** `tests/contract/test_inductor_leakage_rf_chain.py` calls `check_inductor_leakage` with a switching regulator, its inductor and an RF chain 5 mm away, once with string components and once with dicts, and expects the one ML-001 for the near part. The registry description of BUGFIX-KH-313-02 now says what that lock covers (the detector runs on a PCB-paired board) and points at the contract test; the generated lock file follows. The `summary.categories_checked` half is the product's (KH-434, 12g).
+- **Verification:** 3 passed against `product_5274641`. With the KH-313 bug put back in a scratch copy of the product (the `isinstance(comp, str)` branch removed) the string case fails with `AttributeError: 'str' object has no attribute 'get'` and the dict case passes. `generate_bugfix_assertions.py --issue KH-313 --apply`: 1 file updated (description only); `run_checks.py --repo CogniPilot/spinali_mcxn_t1_hub` 710 / 0 / 0.
+
 ## 2026-12-21 — TH-119: batch runners sharing one output root race on the `units.jsonl` rotation — `add_repos.py --jobs N` loses a stage
 
 **Severity:** LOW (rare; the stage fails loudly and re-runs clean)
