@@ -5,6 +5,8 @@ Use this file to record completed batches, corpus maintenance (purges, additions
 and aggregate metrics. Do not track individual issues here — use
 [ISSUES.md](ISSUES.md) for open bugs and [FIXED.md](FIXED.md) for closed ones.
 
+Last updated: 2026-12-21 (10.0.9 session, close) — TH-125 (flat-layout clones) is scheduled for the v3.0.4 regen, before the snapshot (order in the entry); RUNBOOK 26r added (kicad-cli as an oracle: name the binary, noise floor, DRC reruns). Only TH-125 is open on the harness side. Waiting on the product: 2(b) acceptance, the oracle and KH-1572 rulings.
+
 Last updated: 2026-12-21 (10.0.9 session, TH-056) — **TH-056 fixed.** The KH-313 crash path (an RF chain whose components are bare refdes strings) is pinned by `tests/contract/test_inductor_leakage_rf_chain.py`; no corpus lock reached it (the anchor board has no RF chain). BUGFIX-KH-313-02 description corrected. Open 466 (465 KH + 1 TH: TH-125); next KH-1573 / TH-128.
 
 Last updated: 2026-12-21 (10.0.9 session, last) — **TH-118 and TH-119 fixed.** `add_repos.py` checks every second entry before it writes repos.md, re-adds nothing on a rerun, and runs one runner per shared output root at a time; `start_run` tolerates a unit log that a concurrent run already archived (800 concurrent starts: 27 failures before, 0 after). Three fixture READMEs now give the full kicad-cli commands (`--severity-all`, `--labels`). Open 467 (465 KH + 2 TH: TH-056, TH-125); next KH-1573 / TH-128.

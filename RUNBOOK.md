@@ -3252,6 +3252,25 @@ locate and judge every moved record. The current tools are in `results/v303_w12h
 Map the budget's task numbers to integrated SHAs by subject (`task_commits.py`) when lanes were
 cherry-picked without `-x`.
 
+### 26r. kicad-cli as an oracle: name the binary
+
+More than one KiCad can be installed side by side (`kicad-cli`, `kicad-cli-<version>`,
+`kicad-cli-nightly`), and plain `kicad-cli` changes when the box is upgraded. Patch releases can
+change what an export shows: 10.0.9 reads a duplicated mandatory field differently from 10.0.8
+(KH-1572) and reports two DRC checks differently.
+
+- Run the golden boards with the oracle version by name:
+  `python3 regression/run_netlist_oracle.py --all --kicad-cli kicad-cli-10.0.8`. The report names
+  the binary and its `version`; keep that line with the result.
+- Record the binary and its `version` output beside every other kicad-cli export (netlist, BOM,
+  DRC), and write the full command in a fixture's README, options included.
+- Comparing two versions: freeze the input tree, export each version twice to get the run-to-run
+  noise, and class every difference beyond it by the KiCad commit behind it. DRC needs about ten
+  runs per version on the boards that differ: a count or an exclusion can flip between runs of one
+  version. Compare DRC counts and positions, not the items a violation names.
+- A netlist set built from project roots misses schematics without a `.kicad_pro`; measure the
+  corpus reach of a reading change with a source scan.
+
 ## Checklist 27: Era bump for a new analyzer era (v3.0 and beyond)
 
 When the analyzer ships a new era with material detector behavior changes,
