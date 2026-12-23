@@ -2910,6 +2910,9 @@ ships — it is the standing evidence for the tag-candidate SHA.
 the wave and the user says so. Build the path list explicitly, assert it has no duplicates,
 dry-run it with `du` sizes, then delete, and write the list and the result to
 `<label>_gate_aux/cleanup_<date>.log`.
+- First record per-unit digests of every slot (`snap_digests.py`, `match_digests.py`: copy them from the last
+  wave's aux dir), so a pruned tree can still be compared. A one-sided unit is acceptable only when it is a
+  known timeout that the long-tail rerun shows identical.
 - Remove: `<label>_gate{,_fc}/{baseline,candidate}`; the step trees `step/sNN` with
   `step/out*` and `step/probe*`; the spice-offline mirrors `so/{base,cand}` and
   `so_moved/{base,cand}` with their fakegate / lockgate dirs; any `--full` A/B output dirs
@@ -2930,7 +2933,13 @@ had accumulated ~434G before the 2026-07-15 cleanup recovered 370G.
 ### 26i. Field-level modes
 
 The findings multiset diff (`regression_diff.py`) is the SECONDARY summary. The field-level
-claim is made by `regression/compare_snap_trees.py` over the gate's slot trees:
+claim is made by `regression/compare_snap_trees.py` over the gate's slot trees. The two see different things:
+- The rollup reads `findings[]` and `assessments[]` only, paired by rule, components, nets, pins and summary
+  (never `finding_id`). A block such as `design_analysis.erc_warnings` can move while the unit reads PASS, and a
+  renumbered `__unnamed_N` net counts as one disappeared plus one new finding.
+- The field comparison sees every unmasked field and pairs lists by position, so a moved block needs a budget
+  class of its own. State such budgets as entries (type, severity, pins), not as deltas.
+
 
 ```bash
 python3 regression/compare_snap_trees.py results/<gate>/baseline results/<gate>/candidate --mode raw      -o results/<gate>/field_report_raw.json
