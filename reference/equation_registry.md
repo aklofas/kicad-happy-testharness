@@ -2,7 +2,7 @@
 
 Auto-generated from `equation_registry.json` — do not edit manually.
 
-**Last scan:** 2026-12-22T06:19:03.293260+00:00
+**Last scan:** 2026-12-26T18:47:02.459115+00:00
 
 ## Summary
 

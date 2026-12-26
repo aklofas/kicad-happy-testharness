@@ -2,18 +2,18 @@
 
 *Auto-generated from `constants_registry.json` — do not edit manually.*
 
-**Last scan:** 2026-12-22T06:18:46.866268+00:00
+**Last scan:** 2026-12-26T18:47:00.074978+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Total constants | 1266 |
-| Verified | 202 |
-| Unverified | 1022 |
-| Stale (changed since verification) | 42 |
-| Critical risk | 8 |
-| High risk | 16 |
+| Total constants | 1286 |
+| Verified | 201 |
+| Unverified | 1042 |
+| Stale (changed since verification) | 43 |
+| Critical risk | 9 |
+| High risk | 17 |
 
 ## skills/bom/scripts/bom_fields.py
 
@@ -831,6 +831,7 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
+| CONST-1291 | `KICAD_10_FORMAT` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-877 | `_VARIANT_FLAGS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-878 | `_VARIANT_IN_BOM_FIXED` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
@@ -967,6 +968,7 @@
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
 | CONST-995 | `_SHEETFILE_ANY` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1292 | `_LEGACY_SHEET_FILE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-678 | `_DRU_LENGTH` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-784 | `_DRU_UNIT_MM` | physics | 3 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-996 | `_DRU_EXPR_TOKEN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -988,8 +990,10 @@
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
 | CONST-1269 | `PIN_END_RADIUS` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
+| CONST-1293 | `_MIN_SIDE_SQ` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-1270 | `_EPS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-1271 | `_ANGLE_TRANSFORM` | keyword_classification | 4 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1294 | `own` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/kicad/scripts/kicad_core/sexp.py
 
@@ -998,6 +1002,8 @@
 | CONST-361 | `_BRACE_ESCAPES` | keyword_classification | 14 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-362 | `_BRACE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-845 | `_KICAD_UNESCAPE` | keyword_classification | 14 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1295 | `_SEXP_MARKER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1296 | `_LEGACY_MARKER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-850 | `_C_ESCAPES` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-851 | `_C_ESCAPE_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1272 | `_NET_CODE` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
@@ -1303,8 +1309,9 @@
 | CONST-001 | `_WIRE_GRID_SIZE` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
 | CONST-766 | `lbl_info` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-767 | `ps_info` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1297 | `rank_of` | datasheet_lookup | 4 | unverified | 0.7 | 0.0 | **critical** (0.7) |
 | CONST-002 | `_NET_NAME_PRIORITY` | keyword_classification | 6 | unverified | 0.3 | 0.2 | **medium** (0.3) |
-| CONST-339 | `_INTERNAL_LABEL_KEYS` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-339 | `_INTERNAL_LABEL_KEYS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/kicad/scripts/schematic/erc_pins.py
 
@@ -1322,6 +1329,7 @@
 |---|---|---|---|---|---|---|---|
 | CONST-861 | `_POWER_RENAME_BEFORE` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-862 | `_SYMBOL_INSTANCES_BEFORE` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1298 | `_ROOT_PAGE_ON_READ` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-122 | `merged_bus` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/kicad/scripts/schematic/ic_analysis.py
@@ -1331,6 +1339,7 @@
 | CONST-158 | `_IC_LIB_PREFIX_MAP` | keyword_classification | 58 | verified | 0.5 | 0.0 | **low** (0.0) |
 | CONST-170 | `_IC_VALUE_KEYWORDS` | unknown | 45 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-186 | `_IC_DESC_KEYWORDS` | unknown | 44 | verified | 0.1 | 0.0 | **low** (0.0) |
+| CONST-1299 | `CONNECTED_TO_MAX` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-003 | `target_types` | keyword_classification | 4 | verified | 0.3 | 0.1 | **low** (0.1) |
 | CONST-004 | `pin_entry` | keyword_classification | 5 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-651 | `analyze_ic_pinouts:kw1` | keyword_classification | 5 | unverified | 0.3 | 0.2 | **medium** (0.3) |
@@ -1342,15 +1351,28 @@
 |---|---|---|---|---|---|---|---|
 | CONST-007 | `_LEGACY_PIN_TYPE_MAP` | standard | 11 | verified | 0.6 | 0.0 | **low** (0.0) |
 | CONST-008 | `_M` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
-| CONST-009 | `_STANDARD_LIB_PINS` | keyword_classification | 34 | verified | 0.5 | 0.0 | **low** (0.0) |
+| CONST-009 | `_STANDARD_LIB_PINS` | keyword_classification | 34 | stale | 0.5 | 0.0 | **high** (0.5) |
 | CONST-863 | `_FIELD_HEAD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-768 | `_MATRIX_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-019 | `sym_def` | keyword_classification | 8 | stale | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1300 | `PWR_FLAG_SYMBOL` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-020 | `resolution_info` | keyword_classification | 5 | unverified | 0.3 | 0.3 | **medium** (0.3) |
+| CONST-1301 | `_UNPOLARIZED_TWO_PIN` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-011 | `_MAX_SNAP_DIST` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
+| CONST-1302 | `_STOCK_MISFIT_DIST` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-782 | `_AR_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-884 | `_STANDARD_FIELDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1303 | `_BUS_LABEL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1304 | `_LABEL_ANGLE` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1305 | `_PORT_LABEL_ANGLE` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1306 | `_SHEET_PIN_ANGLE` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-036 | `_parse_legacy_single_sheet:kw1` | standard | 3 | unverified | 0.1 | 0.2 | **low** (0.2) |
+
+## skills/kicad/scripts/schematic/legacy_stock_symbols.py
+
+| ID | Name | Category | # | Status | Impact | Overfit | Risk |
+|---|---|---|---|---|---|---|---|
+| CONST-1307 | `_SYMBOLS` | unknown | 378 | unverified | 0.1 | 0.0 | **low** (0.1) |
 
 ## skills/kicad/scripts/schematic/net_analysis.py
 
@@ -1404,6 +1426,8 @@
 | CONST-1123 | `_NAME_VOLTAGE_TOLERANCE` | physics | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-864 | `_LIBRARY_RECORD_CAP` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-117 | `ps` | keyword_classification | 4 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1308 | `_ABSENCE_RULES` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1309 | `_SHORT_NET_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-118 | `_sev_counts` | heuristic_threshold | 3 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 
 ## skills/kicad/scripts/schematic/presentation.py
@@ -1432,6 +1456,7 @@
 | CONST-869 | `_SHEET_NAME_FIELDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-885 | `flags` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-870 | `_FLAG_TEXT` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1310 | `_LABEL_NET_TOKENS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-871 | `flags` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 
 ## skills/kicad/scripts/schematic/system_analyses.py

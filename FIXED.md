@@ -11,6 +11,34 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-26 — KH-1671: PR-001 "missing pull-up" stays an error on a KiCad 5 sub-sheet read alone (`pr001-read-alone-severity`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, one commit after `bd61b912` (user's rulings of 2026-12-25); the CI pin waits for it
+**Discovered:** 2026-12-25, product v3.0.4 Wave 12e handoff; numbered and checked by the harness at `bd61b912`
+**Symptom (product):** PR-001 "SDA / SCL missing pull-up" stays an error on a KiCad 5 sub-sheet read alone, where the pull-up may be on another sheet (`_ABSENCE_RULES`, `schematic/pipeline.py:1615`, leaves PR-001 out). 18 added errors on 9 units; 10 are false for the design (blemasle, cansat-ptl, coastalwarming, pms67, scottbez1). Ruling LR-P3 left PR-001 out. KiCad 6+ sheets under `--no-hierarchy` do the same (Dreamy-Jy/slack `led_matrix`: 4 at the base, 2 at the tip). Evidence: legacy I-2, kicad6 "Pre-existing".
+
+**Harness check (`bd61b912`):** Corpus size: the wave adds 126 PR-001 errors on 61 units (18 on 9 in the product's sample). For 64 of them on 32 units in 23 repos the read of a sheet that holds this one does not report the same net, so they are probably false for the design; matched by net name, drawings not checked. 62 of the 64 are KiCad 5; the other 2 are Dreamy-Jy/slack `led_matrix` (KiCad 6+), which the ruled change does not cover. Rows: `results/v304_w12e_gate_aux/root_check.json`.
+
+- **Root cause / fix:** on a KiCad 5 sheet read without its project, PR-001's missing pull-up is a warning whose description says why (`_qualify_absence_findings`, `schematic/pipeline.py`). KiCad 6+ files and parts with no pins do not lower it. Its known cost is KH-1675.
+- **Fixed:** 898a60d5 (v3.0.4, one commit after wave 12e)
+- **Verification:** 160 PR-001 records on 78 KiCad 5 units (corpus) go from error to warning with the added sentence. Of the 126 errors Wave 12e added, 124 are warnings now; the other 2 are on a KiCad 6+ sheet (Dreamy-Jy/slack `led_matrix`), outside the change.
+- **Gate:** `results/v304_w12ef_gate` at `898a60d5`.
+
+## 2026-12-26 — KH-1670: RS-001 stays deterministic on a KiCad 5 sub-sheet read alone (`rs001-read-alone-confidence`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, one commit after `bd61b912` (user's rulings of 2026-12-25); the CI pin waits for it
+**Discovered:** 2026-12-25, product v3.0.4 Wave 12e handoff; numbered and checked by the harness at `bd61b912`
+**Symptom (product):** RS-001 stays `confidence: deterministic` on a KiCad 5 sub-sheet read alone; the mark takes only sheets with unread parts (`schematic/pipeline.py`, `_mark_unread_source_heuristic`). On the sample, 334 deterministic warnings on 264 units are not in the root's own read; 188 are new as deterministic in this wave, 146 were so at the base. Marking them heuristic would move 521 records, 187 of them true. Ruling E-5 left this trigger out. Evidence: legacy I-1, P-3.
+
+**Harness check (`bd61b912`):** Consistent with the gate: 1,146 RS-001 on 842 units go from heuristic to deterministic, and 431 the other way, all causes together. Not split by whether the root's own read agrees.
+
+- **Root cause / fix:** on a KiCad 5 sheet read without its project, RS-001 is `heuristic`, as on one that holds unread parts (`_qualify_absence_findings`, `schematic/pipeline.py`). Severity and text stay.
+- **Fixed:** 898a60d5 (v3.0.4, one commit after wave 12e)
+- **Verification:** Every one of the 2,379 moved RS-001 records on 1,560 units (corpus) goes from `deterministic` to `heuristic` in `confidence` and `provenance.confidence` and nowhere else; all are on KiCad 5 sheets. Severity, text and `finding_id` don't change; `trust_level` is lower on 568 units.
+- **Gate:** `results/v304_w12ef_gate` at `898a60d5`.
+
 ## 2026-12-25 — KH-481: a sub-sheet whose file is missing is dropped silently — no `diagnostics` record, unlike the recursive and empty cases
 
 **Severity:** LOW (provenance; the design is analysed without the sheet and nothing says so)
