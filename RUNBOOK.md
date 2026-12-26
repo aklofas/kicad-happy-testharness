@@ -3207,6 +3207,12 @@ misses; the product's `oracle-scripts/legacy/tools/netparse.py` handles both) an
 list every board that gets worse (Wave 3: 2,233 fresh boards, clean 100 → 1,855; six worse → KH-677;
 `results/v30x_w3_gate_aux/legacy_oracle.json`).
 
+For a wave that changes connectivity, run both oracles over the two gate trees, no analyzer reruns:
+`results/v304_w12e_gate_aux/oracle_ab.py cli UNITS OUT` (kicad-cli export of the `.kicad_sch` units the bus or
+hierarchy commits moved) and `oracle_ab.py legacy OUT` (this step). Both take about a minute and answer what a
+judge cannot: whether a moved net is right. `root_check.py` there does the same for added errors on a sheet read
+alone, against the read of a sheet that holds it.
+
 ### 26p. Before proposing a CI pin
 
 Product CI clones the harness at a pinned SHA and runs `unit or offline_contract` on a runner

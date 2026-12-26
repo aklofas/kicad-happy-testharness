@@ -7,9 +7,6 @@
 variables ``${DNP}`` / ``${EXCLUDE_FROM_SIM}`` / ... resolve from the flags) and the BOMs.
 ``sweep/ra_sweep.kicad_sch``: which edge gaps still count (``SWEEP.tsv``), truth ``sweep10.xml``.
 
-Declared gaps, xfail(strict) so a fix shows up as XPASS:
-- KH-1131: a field's text crossing an area is not tested (R3; sweep rows F0, F1).
-
 See ``tests/fixtures/sch-rule-areas/README.md``.
 """
 import csv
@@ -29,8 +26,8 @@ FIXTURE_DIR = HARNESS_ROOT / "tests" / "fixtures" / "sch-rule-areas"
 FLAGS_DIR = FIXTURE_DIR / "flags"
 SWEEP_DIR = FIXTURE_DIR / "sweep"
 FLAGS = ("dnp", "exclude_from_bom", "exclude_from_board")
-FIELD_TEXT_GAP = {"R3"}
-SWEEP_FIELD_TEXT_GAP = {"F0", "F1"}
+FIELD_TEXT_REFS = {"R3"}
+SWEEP_FIELD_TEXT_REFS = {"F0", "F1"}
 MULTI_UNIT_DNP = {"U2"}
 ENV = {**os.environ, "PYTHONHASHSEED": "0", "PYTHONDONTWRITEBYTECODE": "1"}
 
@@ -102,14 +99,12 @@ def _our_bom(data):
 
 @pytest.mark.parametrize("netlist", ["net10.xml", "net11.xml"])
 def test_flags_match_kicad_netlist(flags_out, netlist):
-    assert _flag_mismatches(FLAGS_DIR / netlist, flags_out) - FIELD_TEXT_GAP == set()
+    assert _flag_mismatches(FLAGS_DIR / netlist, flags_out) == set()
 
 
-@pytest.mark.xfail(strict=True, reason="KH-1131: a field's text crossing a rule area does not "
-                                       "count (R3: Reference text crosses area A, body outside)")
 def test_field_text_crossing_an_area_counts(flags_out):
     for netlist in ("net10.xml", "net11.xml"):
-        assert not _flag_mismatches(FLAGS_DIR / netlist, flags_out) & FIELD_TEXT_GAP
+        assert not _flag_mismatches(FLAGS_DIR / netlist, flags_out) & FIELD_TEXT_REFS
 
 
 def test_flag_text_variables_resolve_as_kicad(flags_out):
@@ -126,8 +121,7 @@ def test_bom_lists_the_references_kicad_lists(bom_out, bom):
 
 def test_bom_dnp_matches_kicad(bom_out):
     kicad, ours = _kicad_bom("bom10.csv"), _our_bom(bom_out)
-    assert {ref for ref in kicad if kicad[ref] != ours.get(ref)} \
-        - FIELD_TEXT_GAP == set()
+    assert {ref for ref in kicad if kicad[ref] != ours.get(ref)} == set()
 
 
 def test_bom_marks_a_reference_dnp_when_any_unit_is(bom_out):
@@ -136,10 +130,8 @@ def test_bom_marks_a_reference_dnp_when_any_unit_is(bom_out):
 
 
 def test_sweep_flags_match_kicad_netlist(sweep_out):
-    assert _flag_mismatches(SWEEP_DIR / "sweep10.xml", sweep_out) - SWEEP_FIELD_TEXT_GAP == set()
+    assert _flag_mismatches(SWEEP_DIR / "sweep10.xml", sweep_out) == set()
 
 
-@pytest.mark.xfail(strict=True, reason="KH-1131: a field's text crossing a rule area does not "
-                                       "count (sweep rows F0, F1: Value text only)")
 def test_sweep_field_text_rows_count(sweep_out):
-    assert not _flag_mismatches(SWEEP_DIR / "sweep10.xml", sweep_out) & SWEEP_FIELD_TEXT_GAP
+    assert not _flag_mismatches(SWEEP_DIR / "sweep10.xml", sweep_out) & SWEEP_FIELD_TEXT_REFS

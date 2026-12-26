@@ -2,9 +2,7 @@
 ``schematic.bus_aliases``), a root-sheet hierarchical bus label, and group-vs-vector pairing.
 
 Each case folder under ``tests/fixtures/sch-bus-aliases/`` holds one design and its kicad-cli
-netlist; the test compares the whole net partition on (reference, pin). Two families cover open
-bugs and are xfail(strict) against KiCad's reading, so a fix shows up as XPASS:
-KH-1512 (``root-hier-label-bus-member-join``) and KH-689 (group-vector pairing).
+netlist; the test compares the whole net partition on (reference, pin).
 
 See ``tests/fixtures/sch-bus-aliases/README.md``.
 """
@@ -66,9 +64,6 @@ def test_net_partition_matches_kicad(case, tmp_path):
     assert _our_partition(case, sch, tmp_path) == _kicad_partition(FIXTURE_DIR / case / netlist)
 
 
-@pytest.mark.xfail(strict=True, reason="KH-1512: a root-sheet "
-                                       "hierarchical label P{DATA} makes KiCad keep the root "
-                                       "labels P.D0 / P.D1 off the sheet-pin bus; we join them")
 def test_root_hier_label_keeps_root_labels_off_the_sheet_bus(tmp_path):
     case, sch, netlist = ROOT_HIER_LABEL
     assert _our_partition(case, sch, tmp_path) == _kicad_partition(FIXTURE_DIR / case / netlist)
@@ -80,9 +75,6 @@ def test_group_vector_kicad10_and_nightly_agree(case):
         == _kicad_partition(FIXTURE_DIR / case / f"{case}.k11.xml")
 
 
-@pytest.mark.xfail(strict=True, reason="KH-689: a group bus member whose name "
-                                       "the vector side lacks is not paired by index, as KiCad's "
-                                       "matchBusMember pairs it")
 @pytest.mark.parametrize("case", GROUP_VECTOR)
 def test_group_member_pairs_with_vector_by_index(case, tmp_path):
     assert _our_partition(case, f"{case}.kicad_sch", tmp_path) \

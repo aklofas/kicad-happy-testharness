@@ -20,14 +20,14 @@ width / 2, the 0.381 mm pin-end circle, touching counts). Consumed by
   'Ref,Value,Desc,DNP,ExBOM,ExBoard,ExSim' --group-by ''`.
   The nightly leaves the flag columns blank, so only its reference list is used.
 
-Expected result: `analyze_schematic.py` flags match both netlists except R3, and every
+Expected result: `analyze_schematic.py` flags match both netlists, and every
 description matches; `bom_manager.py analyze --recursive --json` lists the BOM's references
-(R11 and R41 leave it) and its DNP column except R3. At `16113275` 12 of 19 references
+(R11 and R41 leave it) and its DNP column. At `16113275` 12 of 19 references
 differ, the four flag text variables resolve blank, and the BOM keeps R11 / R41. `d77d869d`
-matches apart from one declared gap:
+differs on R3 only; `bd61b912` matches:
 
-- R3 (body 4.86 mm outside area A, Reference text crossing it): KiCad marks it DNP, we do not.
-  A field's text crossing an area is not tested (KH-1131, open).
+- R3 (body 4.86 mm outside area A, Reference text crossing it): KiCad marks it DNP, because a
+  field's visible text crossing an area counts.
 
 U2 has unit 2 inside a dnp area and unit 1 outside, first in the file: the netlist reads it fitted
 and KiCad's BOM marks it DNP because one unit is, as `bom_manager.py` does. The analyzer's own
@@ -40,8 +40,8 @@ and KiCad's BOM marks it DNP because one unit is, as `bom_manager.py` does. The 
   -0.05 .. 0.5 mm (`SWEEP.tsv`).
 - `sweep10.xml`: ground truth, kicad-cli 10.0.8 netlist.
 
-Expected result: `analyze_schematic.py` matches every row except F0 and F1 (text-only overlap,
-KH-1131). At `16113275` 15 rows differ (all of P0-P10, B0, B1, F0, F1).
+Expected result: `analyze_schematic.py` matches every row, F0 and F1 (text-only overlap) included.
+At `16113275` 15 rows differ (all of P0-P10, B0, B1, F0, F1).
 
 Source: the fixtures come from the product's generators `mkfix_rulearea.py` / `mkfix_sweep.py` and
 the kicad-cli outputs from runs on them (untracked product scratch, compared with its `racmp.py`);

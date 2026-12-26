@@ -11,6 +11,547 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-25 — KH-481: a sub-sheet whose file is missing is dropped silently — no `diagnostics` record, unlike the recursive and empty cases
+
+**Severity:** LOW (provenance; the design is analysed without the sheet and nothing says so)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/reader.py:713-716` (appends a sub-sheet only `if sub_path.exists()`, so `parse_all_sheets` never sees the missing file); `schematic/hierarchy.py:143-157` records diagnostics for the recursive (`:151-154`) and empty (`:84-90`) cases but has no branch for an absent file; `hierarchy.py:194-195` documents the gap
+**Discovered:** 2026-10-24, v3 round-9b handoff §7 item 2 (review A-I2); verified at `07b7fb1`
+
+**Fix direction:** record `schematic.hierarchy.parse_all_sheets` / `FileNotFoundError` / "missing sheet skipped" where the recursive case records. Budget: `envelope/diagnostics` additions on every corpus root with an unresolvable `Sheetfile` (size with a corpus walk before the fix; the harness's `diagnostics: []` expectations in the chain oracle and spice-offline comparator are additive-tolerant only through a budget).
+
+#### Addendum to KH-481 (silent drops without a `diagnostics` record)
+**Added:** 2026-10-25, external audit round 1 (`docs/audit/02-v3-kicad-code/findings/VERIFICATION.md` kc/R9-F8)
+Same silent-degradation class on the PCB side. When every zone is unfilled, `pcb/copper.py:961-966` returns a warning dict that `pcb/presentation.py:414-420` pops, keeping only the finding lists, with no diagnostic. Per-zone `is_filled` is still emitted (`reader.py:792` → `presentation.py:202`), so it is not invisible. 61 of 3,023 sampled boards have only unfilled zones. Waits on ruling R9-F8 (which skipped checks get a `diagnostics` record).
+
+**Addendum 2026-11-07 (v3.0.2 Wave 11b-1, candidate `f53d107e`, partly fixed by b22bab32):** fixed: the `.kicad_sch` reader reports each missing sub-sheet in a diagnostic (`reader.py:1366`, `hierarchy.py:340-348`) and reads backslashes in sheet paths as separators (`hierarchy.py:71`). Still open: legacy `.sch`: `legacy_reader.py:1068-1070` still drops a missing sheet silently (82 files, v3.0.3); the PCB unfilled-zones addendum (`pcb/copper.py:1009-1013`) waits on ruling R9-F8. The fixed half is gated in the Wave 11b-1 gate (results/v302_w11b1_gate*).
+
+---
+
+- **Root cause / fix:** one diagnostic when no zone is filled.
+- **Fixed:** c94e9130 (board half); the KiCad 6+ half in v3.0.2 (v3.0.4, wave 12e)
+- **Verification:** gate: 431 boards gain the one record; tests pass. Its KiCad 5 half is KH-1029.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-645: netlist oracle — m68k-hbc splits 16 `/Bus/PEP/AD*` nets into `/ATA/D*` + `/Processor/D*` (oracle 4/5)
+
+**Severity:** MEDIUM (hierarchical bus connectivity on one of the five oracle boards; was 5/5 at the v2.2 gate)
+**Placement:** v3.0.4, wave 12e
+
+**Symptom:** `regression/run_netlist_oracle.py --board m68k-hbc` (kicad-cli 10.0.6): analyzer 1,222 nets vs oracle 1,230; matched 1,188, **split 16**, merged 0. Every split is one oracle net `/Bus/PEP/AD<n>` (n = 0..15) that the analyzer carries as two nets `/ATA/D<n>` and `/Processor/D<n>`. The other four boards pass.
+
+**Root cause:** not traced. The split reproduces identically at product `0490c49`, `a0df172` and `07b7fb1`, so it predates v3 round 8. Not excluded: a kicad-cli upgrade on the harness box since the 2026-07-26 v2.2 gate (5/5 PASS) changing the oracle side of the comparison; check with the kicad-cli version recorded in that gate before tracing the analyzer's bus-alias/sheet-pin propagation for the `PEP` bus.
+
+**File:** analyzer hierarchical bus connectivity (the KH-359/#25 code path); harness `regression/run_netlist_oracle.py` (oracle runner).
+
+**Repro:** `repos/ehbc-project/ehbc-proto1-board/projects/m68k-hbc/m68k-hbc.kicad_sch`; `KICAD_HAPPY_DIR=<product> python3 regression/run_netlist_oracle.py --board m68k-hbc`.
+
+**Discovered:** 2026-10-25, harness audit fix wave 4 (oracle re-run after moving its children onto `build_env`; the old runner fails identically).
+
+**Addendum 2026-11-06 (v3.0.2 survey):** a real analyzer bug, not oracle drift: kicad-cli 10.0.8 still joins `/Bus/PEP/AD0`.
+
+---
+
+- **Root cause / fix:** m68k buses.
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** every multi-pin net of the board matches kicad-cli 10.0.8 (199 -> 215 of 215).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-663: legacy `Wire Bus Line` and bus entries are not parsed, so KiCad-5 bus connectivity is missing
+
+**Severity:** MEDIUM (default path; 850 corpus `.sch` files carry `Wire Bus Line`)
+**Placement:** v3.0.4, wave 12e
+**File:** `schematic/legacy_reader.py` (`_parse_legacy_single_sheet` reads `Wire Wire Line` only)
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4)
+
+**Symptom:** legacy bus wires, bus entries and bus labels never reach the bus pass, so members joined only through a bus stay split on KiCad-5 designs. The Wave 3 legacy `.net` oracle residue (2,516 split rows over 2,233 boards, `results/v30x_w3_gate_aux/legacy_oracle.json`) includes this class.
+
+**Fix direction / budget:** parse `Wire Bus Line` / `Entry Wire Line` / `Entry Bus Bus` into the same bus structures as the modern reader. Budget: corpus output on legacy bus units (nets, every detector); oracle: the shipped KiCad-5 `.net`.
+
+---
+
+- **Root cause / fix:** KiCad 5 buses, bus entries, bus labels and bus sheet pins.
+- **Fixed:** 30cf4ee8 (v3.0.4, wave 12e)
+- **Verification:** `test_legacy_buses` passes; 1,889 KiCad 5 designs with a current shipped netlist: 42 better, 0 worse. Net names: KH-1620.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-682: jotego ktiger joins root `/OBJDRAW3` with `/boardc/board c bot/OBJDRAW3` by hierarchy name
+
+**Severity:** MEDIUM (false merge vs kicad-cli)
+**Placement:** v3.0.4, wave 12e
+**File:** `schematic/connectivity.py` (hierarchical name join)
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part A (handoff 3b-A §Asks 4)
+
+**Symptom:** the last power-sample merge outside the KH-403 class: a root net and a nested sheet net with the same leaf name join; KiCad keeps them apart. May share KH-671's mechanism.
+
+**Addendum 2026-11-06 (v3.0.2 survey):** local labels only, so it does not depend on KH-671.
+
+---
+
+- **Root cause / fix:** ktiger merge.
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** both `OBJDRAW3` nets match kicad-cli 10.0.8.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-696: KiCad's output-shape sheet-pin driver preference is not modelled
+
+**Severity:** LOW (not seen)
+**Placement:** v3.0.4, wave 12e
+**File:** `schematic/connectivity.py` (sheet-pin driver choice; sheet-pin shape not parsed)
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part A (handoff 3b-A §Asks 4)
+
+**Symptom:** ResolveDrivers prefers an output sheet pin before the name. With two pins this only changes which root taps join; with three or more same-kind pins and no superset, a narrower driver could leave members unpaired where KiCad pairs them.
+
+---
+
+- **Root cause / fix:** an output-shaped sheet pin drives over a lower name.
+- **Fixed:** ca223da5, 35534846 (v3.0.4, wave 12e)
+- **Verification:** `test_bus_drivers` passes. A plain-named against a bus-named pin: KH-1674.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-879: legacy KiCad 5 `.sch` still breaks net-name ties by sheet index
+
+**Severity:** LOW (hand-reordered legacy hierarchies only; 881 legacy multi-sheet files, none known reordered)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/pipeline.py:1061-1064` (`analyze_legacy_schematic` calls `build_net_map` without `sheet_paths`), so `skills/kicad/scripts/schematic/connectivity.py:1131-1132` ranks by `(sheet index, name)`; sheet order from `legacy_reader.py:1070` (file order)
+**Discovered:** 2026-11-03, product 3.0.x Wave 8b (from KH-800 follow-ups); verified harness-side at `0efc012` (code reading)
+
+**Symptom:** for legacy files, equal-rank names still depend on the order `$Sheet` blocks appear in the file. Wave 8b left this unchanged on purpose (KiCad 5 builds its sheet list in file order; kicad-cli 10 cannot load legacy files to check).
+
+**Fix direction / budget:** confirm KiCad 5's rule (eeschema 5 source) before changing; if it is depth + full name, pass legacy `sheet_paths`. Output-changing on legacy hierarchies; measure first. Post-3.0.
+
+---
+
+- **Root cause / fix:** KiCad 5 net names follow KiCad's label order, not the sheet index.
+- **Fixed:** 9166f049 (v3.0.4, wave 12e)
+- **Verification:** `test_legacy_net_names` fails at `f13c7943` and passes at `9166f049`.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1027: `ic_pin_analysis[*].pins[*].connected_to` lists every other pin on the net for every IC pin, so output grows with pins × net size (4.2 GB on discrete-nes row_group)
+
+**Severity:** MEDIUM (output size; with the sheet cache, row_group reaches serialization inside the 120 s cap and needs > 8 GB to encode, MemoryError under an 8 GB limit)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/ic_analysis.py:309-335` (`neighbor_summary` built from every `get_net_neighbors` entry, stored as `connected_to`)
+**Discovered:** 2026-11-07, product v3.0.2 Wave 11b survey A (harness ask 5); verified by the harness at `f53d107e` (code read + gate status)
+
+**Symptom:** each IC pin on a shared bus or rail carries a dict per neighbour (ref, value, type, pin, pin name), so N ICs on one net give N² entries. Survey A measured row_group's output at 4.2 GB, 3.9 GB of it `connected_to`. The running Wave 11b-1 gate still records `AlexColello/discrete-nes/boards_ram_row_group.kicad_sch` as a timeout on both sides.
+
+**Fix direction:** cap or summarize `connected_to` (counts by type plus the first few neighbours, or neighbour refs only). Output-changing; needs its own budget (3.1 / v3.0.3).
+
+**Addendum 2026-11-16 (v3.0.3 Wave 12a gate, harness):** after the KH-1028 index fix (b6c6c34b) the discrete-nes `boards/ram` project still does not finish under the corpus profiles. Standard (32 jobs, 120 s): `boards_ram_ram` and `boards_ram_row_group` still time out on the candidate (the product's 68.5 s / 2.43 GB for `row_group` was measured alone); `boards_ram_row` 13.5 s -> 7.9 s. Hierarchy (discrete-nes alone, 2 jobs, 300 s, 16 GB per-unit ceiling): all 9 `boards/ram` units (8 sub-sheets + `ram` root) go from a 300 s timeout at `365aea94` to MemoryError at the 16 GB ceiling after ~110 s at `08879e2d`; the 7 `ram-prototype` units pass (RSS 436 -> 222-357 MB). Records `results/v303_w12a_gate_hier/`.
+
+---
+
+- **Root cause / fix:** `connected_to` holds at most 16 entries.
+- **Fixed:** 839c408f (v3.0.4, wave 12e)
+- **Verification:** tests; schematic output of the corpus 29.6 -> 15.0 GB.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1029: a KiCad 5 `.sch` sub-sheet whose file is missing is dropped silently (the legacy twin of KH-481)
+
+**Severity:** LOW (provenance; 82 corpus files / 255 sheet refs per survey A)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/legacy_reader.py:1067-1070` (`if sub_path.exists()` with no else; no `missing_sheets`, no backslash replace); compare `schematic/reader.py:1345-1366` and `schematic/hierarchy.py:341-347`
+**Discovered:** 2026-11-07, product v3.0.2 Wave 11b survey A (harness ask 5); verified by the harness at `f53d107e` (code read)
+
+**Symptom:** the `.kicad_sch` reader now records "sheet file X named in Y does not exist" (missing sheet skipped). The legacy reader appends only sheets that exist and records nothing, so the design is analysed without the sheet and `diagnostics` stays empty. It also joins `base_dir / sheet_file` without the backslash replace.
+
+**Fix direction:** collect missing legacy sheets the same way and record them through `parse_all_sheets`; normalize backslashes. Budget: `diagnostics[]` additions on the legacy units (v3.0.3).
+
+---
+
+- **Root cause / fix:** missing KiCad 5 sheet recorded; backslash in a sheet path.
+- **Fixed:** e2199b24 (v3.0.4, wave 12e)
+- **Verification:** tests, backslash paths included.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1106: a merge conflict whose two sides are whole lists parses cleanly with no `diagnostics` record
+
+**Severity:** LOW (v3.0.3)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/kicad_core/sexp.py:104` (`parse_checked` reports only an open list or over-deep nesting), `kicad_core/project.py` (`parse_input_problem`), at 206403e8
+**Discovered:** 2026-11-13, product CHANGELOG accuracy pass for v3.0.2 Wave 11d (handoff), re-read by the harness at `206403e8`
+**Symptom:** probe: a `.kicad_sch` with `<<<<<<< HEAD` / `=======` / `>>>>>>> branch` around two complete `(wire ...)` lists runs to rc 0 with `diagnostics: []`; the markers become bare atoms and both sides are read. An unbalanced conflict is caught (open list); a balanced one is not.
+**Fix direction:** flag a line-leading `<<<<<<<` / `=======` / `>>>>>>>` atom run as a merge-conflict problem in `parse_checked` (or `parse_input_problem`) and emit the `diagnostics` record.
+**Gate budget (when fixed):** `diagnostics` additions on files with conflict markers (expected ~0 on the corpus; measure).
+**Addendum 2026-11-15 (v3.0.3 Track H, corpus census `tools/corpus_marker_scan.py`, outputs at v3.0.2 = `365aea94` analyzer):** corpus fixture: `clovisf/Keychain-thermometer/keychain-thermometer.kicad_pcb:4380` (one balanced `<<<<<<<` / `=======` / `>>>>>>>` block, lines 4380 / 4383 / 4419); v3.0.2 exits 0 with only `BT1: courtyard outline is not closed` in `diagnostics`, while kicad-cli 10.0.8 and the nightly both exit 3. Census of 92,752 corpus KiCad files (`.kicad_sch`, `.kicad_pcb`, EESchema `.sch` / `.lib`, `.kicad_sym`): 1,492 line-leading markers in 23 files (`results/v303_refresh/conflict-markers.tsv`), 20 of them analyzer inputs (12 schematic incl. 1 legacy `.sch`, 8 boards) and 3 libraries. What v3.0.2 says today on the 20: 5 whole-file conflicts get "is not a KiCad schematic/board: it starts with '<<<<<<<'"; 9 unbalanced ones get the generic "the file ends inside an open list"; 6 balanced ones get no conflict diagnostic (Keychain-thermometer, both `Pistol_Camera_Driver(crushed).kicad_sch`, `AoToS/Adacus` ADACUS.kicad_pcb, `DBXYD/2526_Projet1AB_Khess` PCB_Module_Payement.kicad_pcb, legacy `matt-chv/electronics-design-patterns` marx generator.sch — the legacy line reader needs the same check). Budget (when fixed): new `diagnostics` records on those 6 units, message changes on up to 14 more, and their downstream emc / thermal units; not ~0.
+
+---
+
+- **Root cause / fix:** unresolved merge conflicts are reported, all formats.
+- **Fixed:** 1731dda0 (v3.0.4, wave 12e)
+- **Verification:** gate: 8 units gain the record, all real conflicts. Reach was underestimated as ~0. Conflicts hidden by another problem: KH-1645.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1131: KiCad 10 schematic rule-area `dnp` / `in_bom` / `on_board` / `exclude_from_sim` flags are not applied
+
+**Severity:** LOW (corpus 0)
+**Placement:** v3.0.4, wave 12e
+**File:** schematic reader rule areas, at `6b9767e1`
+**Discovered:** 2026-11-15, product v3.0.3 triage survey
+**Symptom:** kicad-cli 10.0.8 marks C703 / C704 / FL701 DNP on a scratch copy with a DNP rule area; we mark none. Corpus: 0 non-default flags.
+**Fix direction:** apply the rule area's flags to the symbols inside it, as KiCad 10 does.
+**Gate budget (when fixed):** none on the corpus.
+
+**2026-12-13 addendum (Wave 12h, `67e7269a` + `f5e062e0` + `a87c9927`, stays open; target v3.0.4):** partial, stays open → v3.0.4 (field text in the area box, R-SK1)
+  Product check: `ra_flags` vs `EXPECT.txt`: every body / pin case right, multi-unit per unit, R81 (child sheet) fitted as KiCad; R3 (Reference text only crosses the area) fitted = the declared field gap (probe 19). Task 10 truth: ra_flags 18 / 19, ra_sweep 46 / 48, BOM 15 / 17 (R3 + U2 = `multi-unit-dnp-split`).
+  Handoff note (`kh-filings-wave12h.md` C): (partial, stays open, v3.0.4): body + pins box applied (`67e7269a`, `f5e062e0`, `a87c9927`; stroke / 2, the 0.381 mm pin-end circle, touching counts). Open: a field's text crossing the area (R-SK1; fixture R3, F0, F1). Truth ra_flags 18 / 19, ra_sweep 46 / 48.
+  Harness check (`a7ede805`): KH-1131: Fixture rulearea (ra_flags + child.kicad_sch in one folder, ra_sweep alone), racmp.py vs kicad-cli 10.0.8: ra_flags net10.xml base 7/19 -> tip 18/19 (only R3 differs: Reference text crosses the area = field-text gap); ra_sweep sweep10.xml base 33/48 -> tip 46/48 (F0, F1 = field text). Per unit at tip: U1 u1 dnp / u2 not, U2 u2 dnp / u1 not, U3 u2 dnp / u1 not; R81 (child sheet in DNP area J) fitted; R11 in_bom false, R21 on_board false, R41 dnp + in_bom false. exclude_from_sim: tip reader.py:1064 ORs the area flag into exclude_from_sim, which reaches only SymbolText (text variables, :1069-1072); components[] has no exclude_from_sim key at base or tip, so R31 (area D, exclude_from_sim yes) cannot be checked in output. KH-1131 addendum: ra_flags 18/19 and ra_sweep 46/48 at tip reproduced (base 7/19, 33/48); remaining R3, F0, F1 = field text. See the KH-1131 row for the exclude_from_sim note. **Harness correction:** KH-1131: Open half (field text, R-SK1: R3, F0, F1) as stated. Add a note: an area's exclude_from_sim reaches only text variables; no output field carries per-symbol sim exclusion (base and tip).
+
+**2026-12-13 addendum (moved from KH-1522, folded on the product's 12h acceptance §4; target stays v3.0.4):** under a variant, KiCad's rule-area test uses the variant's alternate symbol body; we use the base body. KiCad: `sch_rule_area.cpp:324-329` tests `symbol->GetBoundingBox()` = `doGetBoundingBox` (`sch_symbol.cpp:3952-3978`), which takes `GetEffectiveLibSymbol` (`:5268-5283`). Ours (`a7ede805`): `reader.py:1057-1059` builds `body_box` from the base symbol's lib node and does not consult `symbol_override`. Corpus 0 (no `symbol_override`); not run on a fixture. New in the 12h range, not pre-existing: the area flags (`67e7269a`) and `symbol_override` (`55bfa2e8` / `cc676581`, KH-1137) both land there. Same fix as the field-text half: test the area against the geometry KiCad's `GetBoundingBox` uses (visible fields, and the variant's effective symbol).
+
+---
+
+- **Root cause / fix:** field text and alternate bodies count for a rule area.
+- **Fixed:** 47b935a7, 35080229, f0ceda94 (v3.0.4, wave 12e)
+- **Verification:** the four oracle tests pass with their xfail marks removed.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1140: LB-001 `label_count` counts instance-qualified entries and fires once per instance on legacy port renames
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**File:** see the item
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4 a-l, r); split from KH-674 item (c) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** LB-001 `label_count` counts instance-qualified entries, and LB-001 fires on legacy port renames once per instance.
+**Status at `6b9767e1`:** not individually re-verified (code untouched since filing).
+
+**Addendum 2026-12-22 (v3.0.4 Wave 13a, `d77d869d`):** moved out of 13a: `label_count` changes on 2,869 LB-001 findings.
+
+---
+
+- **Root cause / fix:** one LB-001 per drawn alias set; `label_count` counts a repeat once.
+- **Fixed:** 44c60120 (v3.0.4, wave 12e)
+- **Verification:** tests; gate: 3,263 LB-001 ids go corpus-wide.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1142: legacy sheet-pin labels are always angle 0; an escaped quote in a sheet-pin name truncates it
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/legacy_reader.py`
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4 a-l, r); split from KH-674 item (e) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** legacy sheet-pin labels are always angle 0; an escaped quote in a sheet-pin name truncates it.
+**Status at `6b9767e1`:** not individually re-verified.
+
+---
+
+- **Root cause / fix:** angles of the three KiCad 5 label kinds.
+- **Fixed:** f13c7943 (v3.0.4, wave 12e)
+- **Verification:** angle tests fail at the parent and pass; the escaped quote no longer reproduced at the base.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1245: on the legacy `.sch` Alimach MiniElectronicClock `Часы ЧЭМ-1.sch`, VCC and GND merge
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 39 `legacy-net-merge-alimach`); checked by the harness at `7ed10f3e`
+
+- Symptom: on the legacy `.sch` Alimach MiniElectronicClock `Часы ЧЭМ-1.sch`, VCC and GND merge. C4 and now VD6 get false SP-001 "both pins on VCC"; the PCB has them on VCC/GND.
+- Reach: 1 unit.
+- Evidence: `E/task-7-report.md` known-false 1.
+- Wave: v3.0.4 (was 12e; legacy reader).
+
+**Harness check (`7ed10f3e`):** 365aea9 output 'Часы ЧЭМ-1.sch': SP-001 'C4 (100n) has both pins on net VCC'. No open KH names this board. **Correction:** VCC and GND do not merge: C4 pin 2 and VD6's second pin are read onto VCC instead of GND (a per-pin legacy wire/junction read), the two nets stay distinct.
+
+---
+
+- **Root cause / fix:** a built-in pin already on a connection stays there.
+- **Fixed:** 98933395 (v3.0.4, wave 12e)
+- **Verification:** gate: C4 and VD6 on VCC / GND, both false SP-001 gone.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1500: members of a prefixed bus group `HV+{I2C}` are not joined to the local labels `HV+.SCL` / `HV+.SDA` (`prefixed-group-members`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` A item 7 `prefixed-group-members`; v3.0.4; Task 7 residue); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+Members of a prefixed group `HV+{I2C}` are not joined to the local labels `HV+.SCL` / `HV+.SDA`. Repro: rosalyntg power-board: 64 nets vs kicad-cli's 68 (4 nets).
+
+**Harness check (`a7ede805`):** Product oracle row (H/runs/task-7/oracle.jsonl) for rosalyntg/ultrasound pcb_power-board_power-board.kicad_sch: kicad_nets 68, our_nets 72, exact 64, kicad_not_matched 4, ours_not_matched 8; 'before' = 'cand', so pre-existing. Gate schematic snaps, base and tip: separate nets HV+.SCL vs /hvplus/SCL, HV+.SDA vs /hvplus/SDA, HV-.SCL vs /hvminus/SCL, HV-.SDA vs /hvminus/SDA. Source: root labels HV+{I2C}, HV-{I2C}, HV+.SCL, HV+.SDA, HV-.SCL, HV-.SDA, sheet pins {I2C}, project alias I2C = [SCL, SDA]. No existing KH. Note: Repro: rosalyntg ultrasound pcb/power-board, 4 KiCad nets each split in two (we have 72 nets, kicad-cli 68; 64 of 68 exact): HV+.SCL / HV+.SDA and HV-.SCL / HV-.SDA (groups HV+{I2C} and HV-{I2C}) are kept apart from the sheet nets /hvplus/SCL, /hvplus/SDA, /hvminus/SCL, /hvminus/SDA. Pre-existing (base the same). '64 nets vs kicad-cli's 68' reads 64 as our net count; 64 is the exact-match count.
+
+---
+
+- **Root cause / fix:** rosalyn.
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** board matches kicad-cli 10.0.8 (56 -> 60 of 60).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1501: a local `{CONTROL_WORDS}` group label (a project-table alias) splits 54 nets kicad-cli joins (`local-alias-group`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` A item 8 `local-alias-group`; v3.0.4; Task 7 residue); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+A local `{CONTROL_WORDS}` group on Haxintosh 8bit splits 54 nets kicad-cli joins (659 vs 713). Not isolated.
+
+**Harness check (`a7ede805`):** Product oracle row Haxintosh/8bit/schematic_8bit.kicad_sch: kicad_nets 713, our_nets 767, exact 659, kicad_not_matched 54, ours_not_matched 108; base = tip. Split sample: /ALU_B_I -> /8bit/ALU_B_I + /instruction_decoder/ALU_B_I. Gate schematic snaps: 768 nets at base and at tip. Source: {CONTROL_WORDS} is a project-table alias (8bit.kicad_pro bus_aliases), used on local labels in 8bit.kicad_sch (x2) and instruction_decoder.kicad_sch (x1). Mechanism not isolated (as the product says). No existing KH. Note: Word it as: '54 KiCad nets split into 108 of ours (we 767 nets vs kicad-cli 713; 659 of 713 exact)'. '(659 vs 713)' reads as a net count. Note that {CONTROL_WORDS} is a project-table alias on local labels, and that base (no project aliases read) and tip give the same result, so the KH-1129 fix does not reach it.
+
+---
+
+- **Root cause / fix:** hax8bit.
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** board matches kicad-cli 10.0.8 (585 -> 639 of 639).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1512: a root-sheet hierarchical label named like a bus (`Cam1{UART}`, no parent) keeps KiCad's root labels apart from the sheet-pin bus members; we join them (`root-hier-label-bus-member-join`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 10 `root-hier-label-bus-member-join`; v3.0.4; Task 7, T7-C1); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+A root-sheet hierarchical label named like a bus (`Cam1{UART}`, with no parent) makes KiCad keep the root local labels `Cam1.TX` apart from the sheet-pin bus members (ERC `net_not_bus_member`); we join them. Repro: RockSat-at-VT RSXVT2027 `PCB_main-hardware_FlightComputerPCB.kicad_sch` with the project aliases: 6 NT-001 warnings (U1 Cam1 / Cam2 / Comm RX / TX) and 1 DO-DET disappear that KiCad would keep; lock STRUCT-00000001 T → F. Fixture `H/runs/task-7/sheet-pin-bus-fixture/` (`k4-root-hier-label.xml`: KiCad splits; `k5-no-root-hier-label.xml`: KiCad joins). Pre-existing with sheet aliases; the project table exposes it.
+
+**Harness check (`a7ede805`):** Gate RockSat-at-VT/RSXVT2027 PCB_main-hardware_FlightComputerPCB.kicad_sch: NT-001 (analyze_connectivity) 34 -> 24, so lock STRUCT-00000001 'equals 34' goes T -> F. The 6 U1 Cam1 / Cam2 / Comm RX / TX warnings are gone: the base nets /FlightComputerMCU/Cam1.RX and /FlightComputerPCB/Cam1.RX become one net Cam1.RX at the tip. DO-DET 4 -> 3 ('Single-pin nets (2 nets)' gone). The other 4 NT-001 removals are USB.D+ / D- (U1, U11): the root has no USB hierarchical label, so they are outside this item. The root holds hierarchical_label Comm{UART} / Cam1{UART} / Cam2{UART}, no file in the folder names it as a Sheetfile, and the UART alias exists only in 'PCB Designs.kicad_pro'. Fixture: rebuilt with mk4.py, using the tip's tools/tests/test_project_bus_aliases.py (sheet alias in a.kicad_sch). Base 1611327 and tip a7ede80 both give one net P.D0 = R1.1 + R21.2 + R23.1. kicad-cli k4-root-hier-label.xml instead splits /A/P.D0 (R1) from /P.D0 (R21, R23), and erc4.json reports net_not_bus_member x2. So the bug is pre-existing with sheet aliases, as stated, and 76db2ec3 (project aliases) exposes it on RockSat. Not a duplicate: KH-671 (FIXED; a root hier label fused with a global by its bare name), KH-680 / 689 / 690 / 874 (other bus-member rules), KH-1129 (closes in 12h).
+
+**2026-12-19 addendum (harness, KiCad 11 RC1 `0e262c7df6`):**
+- The corpus board (RockSat `FlightComputerPCB.kicad_sch`) reads the same on RC1 as on 10.0.8: RC1 keeps the root labels apart, and ours still differs (8 / 16 nets).
+- The fixture `tests/fixtures/sch-bus-aliases/sheet-pin-root-hier-label` reads differently: RC1 joins its root labels (`P.D0`: R1 + R21 + R23; `P.D1`: R2 + R22), as we do, while 10.0.8 keeps them apart.
+- So on KiCad 11 the fixture no longer stands in for the board. Judge the fix against the 10.0.8 truth it names, and add a KiCad 11 truth only from a design that RC1 still keeps apart.
+
+---
+
+- **Root cause / fix:** a root hierarchical bus label keeps the root labels apart.
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** board matches kicad-cli 10.0.8 (24 -> 30 of 30); xfail mark removed.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1520: NT-001 counts pad entries, so a single-pin net on a pin mapped to a stacked pad loses its record (`nt001-stacked-pad-count`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e (stretch)
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 20 `nt001-stacked-pad-count`; Task 11, U10); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+NT-001 counts pad entries, so a single-pin net on one pin with a stacked pad (`[3,4]`) loses its record. Repro: `O/sch-SK/fixtures/k11/pm.kicad_sch` Q7_E: no NT-001; the nightly's ERC flags it. The parent does the same for a library stacked pin.
+
+**Harness check (`a7ede805`):** pm.kicad_sch + pm.kicad_pro copied to scratch and run with --no-hierarchy --only-deterministic. Tip: Q7_E = [Q7.3, Q7.4] (pin E mapped to two pads), NT-001 35, none on Q7_E. Base: Q7_E = [Q7.E], NT-001 36, including 'Q7_E only connects to Q7.E'. So the pin-map case is exposed at the tip by cc676581 (base ignored pin maps). The nightly's erc.rpt flags isolated_pin_label 'Q7_E'. Code: net_analysis.py:87 `len(net_info["pins"]) != 1` counts pad entries. KiCad counts SCH_PIN items instead (connection_graph.cpp:4830-4838 hasPins; ERCE_LABEL_SINGLE_PIN when allPins == 1, :4975-5002). Library stacked pins ('the parent does the same'): stk.kicad_sch read alone gives the same at base and tip. The single-pin label nets U1_P1 (3 pads), U1_P3 (3) and U1_P4 (2) get no NT-001; only the unsplit U1_P2 does. That half is pre-existing. Corpus: 0 files with pin maps and 29 with stacked pins (product census.json); the library half's reach was not measured. Not a duplicate: KH-1368 (pin map keyed by number), KH-1135 / KH-1136 (close in 12h).
+
+---
+
+- **Root cause / fix:** NT-001 counts contacts, not pads.
+- **Fixed:** 01279957 (v3.0.4, wave 12e)
+- **Verification:** tests; 7 corpus files hold stacked numbers.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1521: under `--variant`, a power symbol whose Value the variant changes keeps its base net name (`variant-power-net-name`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 21 `variant-power-net-name`; v3.0.4; Task 12, T12-I1); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+Under `--variant`, a power symbol whose Value the variant changes (by the alternate's Value or a variant Value field) keeps its base net name. KiCad 10.0.8 (the ceiling) keeps `+5V`; the nightly names the net `+12V` under `--variant A`. Corpus 0. We follow KiCad 10 today; revisit with KiCad 11.
+
+**Harness check (`a7ede805`):** Probe: task-12 truth/override vt.kicad_sch, plus an R99 wired to #PWR2 (power:+5V, with variant A symbol_override power:+12V). kicad-cli-nightly 10.99.0 netlist: default '+5V' {R99.1}, --variant A '+12V' {R99.1}. The tip analyzer with --variant A gives '+5V' {#PWR2.1, R99.1}. Code: reader.py:1029-1032 gives a power symbol no variant fields and no override. KiCad source: the cited conn_facts.cpp:1245 does not exist in the local kicad-src (6fbb4b0f5f, 2026-11-15). There, sch_pin.cpp:1698 still names a power net with GetValue(&aPath, FOR_NETNAME), with no variant. That agrees with 10.0.8 keeping +5V. The nightly's behaviour rests on the binary probe above. Corpus: 0 (census sym_override 0). Not a duplicate: KH-1137 (closes in 12h), KH-1155 (overrides of missing properties).
+
+---
+
+- **Root cause / fix:** KiCad 11: a power symbol takes the variant's value.
+- **Fixed:** 47b935a7 (v3.0.4, wave 12e)
+- **Verification:** tests; KiCad 11 RC1 not run by the harness.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1523: classify counts library pins before the pin map renumbers them by pad (`classify-pin-count-mapped-pads`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 23 `classify-pin-count-mapped-pads`; v3.0.4; Task 11 DM-3, ruled by final-S, ledger CL-S); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+Classify counts the library pins (`schematic/reader.py:1142`) before the pin map renumbers them by pad (`_apply_pin_pads`, `:1181` / `:1196`), so a pin mapped onto a stacked pad is counted once, unlike KiCad's pad count. It matters only on a part whose type depends on its contact count. Not a regression (the Task 11 parent counts the same way); corpus 0 pin-map tokens, no KiCad 10 input reaches it. Fix direction: run the pin-map step before classify. Same family as final-S I1 (OA-DET built unit pin sets from library numbers while placed pins carry pad numbers), which is fixed in the close fix wave (`7e7e5038`).
+
+**Harness check (`a7ede805`):** reader.py:1138-1143: classify_component gets lib_pins expanded by pin_numbers (stacked numbers) before _apply_pin_pads renumbers by pad (:1181; delegates :1196). The lines are exact at a7ede805. Contact counts do matter in classify (classify.py:245 VD <= 4 pins, :247 VT <= 6, :405, :895 connector > 6). Corpus: 0 pin-map files (census), so not a regression: base applied no pin maps. Not run on a fixture. Not a duplicate: KH-1135 (closes in 12h; this is its residue).
+
+---
+
+- **Root cause / fix:** pin map applied before the part is classified.
+- **Fixed:** 47b935a7 (v3.0.4, wave 12e)
+- **Verification:** tests.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1524: with one `.kicad_pro` in the folder, `discover_root_schematic` takes its root without checking that the target is in its sheet tree (`root-discovery-unverified-single-project`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` B item 25 `root-discovery-unverified-single-project`; v3.0.4; pre-existing, found while probing the close; ruled by team-lead); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+`detect_sub_sheet` takes a flat KiCad 11 schematic (`stk.kicad_sch`) as a sub-sheet, and `discover_root_schematic` (`kicad_core/project.py:407`, tier 1) takes the folder's only `.kicad_pro` as its root without checking that the root's sheet tree holds the target (that check runs only when several `.kicad_pro` exist). Repro: `O/sch-SK/fixtures/k11/stk.kicad_sch` copied beside `pm.kicad_pro` / `pm.kicad_sch`: the output held pm's Q1..Q12 while `inputs.source_files` named `stk.kicad_sch`; base the same. kicad-cli exports the file it is given and loads only `<stem>.kicad_pro` as its project (R-SN1 note), so it would read `stk.kicad_sch` alone (not run in this layout). Corpus reach not measured; a folder holding two designs is the user case. Fix direction: check sheet-tree membership in tier 1 as in the several-project case.
+
+**Harness check (`a7ede805`):** stk.kicad_sch, pm.kicad_pro and pm.kicad_sch copied into one scratch folder. Default (hierarchy) read: base and tip both analyze pm's Q1..Q12 ('Note: stk.kicad_sch is a sub-sheet - analyzing full project from root pm.kicad_sch'), while inputs.source_files = stk.kicad_sch. With --no-hierarchy both read U1 alone. Code: detect_sub_sheet tier 3 (reader.py:1609-1618) calls the file a sub-sheet when a project exists and the stem differs. discover_root_schematic (kicad_core/project.py:407), single-project branch :437-440, falls back to roots[0] when no root references the target. KiCad: EESCHEMA_HELPERS::LoadSchematic (eeschema_helpers.cpp:95-120) loads only the <stem>.kicad_pro of the file it is given. The gate's --no-hierarchy lane does not exercise this path; corpus reach not measured. Not a duplicate: KH-1307 (open; the reverse error, sub-sheets read as roots, in the same two functions) and KH-306 (FIXED; the several-project branch). Note: stk.kicad_sch is format 20260306 (KiCad 10), not KiCad 11; the misread does not depend on the version. The unchecked fallback is kicad_core/project.py:437-440 (`roots[0]`).
+
+---
+
+- **Root cause / fix:** a sheet no project uses is not replaced by the folder's project.
+- **Fixed:** 48aa44bd (v3.0.4, wave 12e)
+- **Verification:** run: `stk` beside `pm.kicad_pro` reads its own U1.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1543: KiCad 11 RC1 marks a symbol DNP when its sheet symbol sits in a DNP rule area; we keep it fitted, as KiCad 10 does (`k11-sheet-rule-area-dnp`)
+
+**Severity:** LOW (corpus 0)
+**Placement:** v3.0.4, wave 12e
+**File:** schematic reader rule areas (the KH-1131 code), at `f0ef3927`
+**Discovered:** 2026-12-19, harness re-run of the fixture truths with the KiCad 11.0.0-rc1 nightly (`kicad-cli-nightly` 11.0.0-rc1-0e262c7df6), at the user's request
+**Target:** v3.0.4
+
+`tests/fixtures/sch-rule-areas/flags`: R81 sits on `child.kicad_sch`, whose sheet symbol lies in rule area J (`dnp`). EXPECT.txt: "fitted per SCH_SHEET_PATH::GetDNP".
+- **KiCad 10.0.8 and the 10-27 nightly** (10.99.0-unknown-4fe1ca2060, the stored `net10.xml` / `net11.xml`): R81 is fitted.
+- **KiCad 11 RC1:** R81 is DNP, as a `dnp` property on the netlist `comp` and `DNP` in the `sch export bom` DNP column (`--fields 'Reference,Value,Description,DNP,EXCLUDE_FROM_BOM,EXCLUDE_FROM_BOARD,EXCLUDE_FROM_SIM' --group-by ''`). It does this on the KiCad 10-format file too.
+- **Ours** (`f0ef3927` = `52746413`): R81 `dnp` false, `in_bom` / `on_board` true, BOM line `dnp` false.
+
+**Harness check (`f0ef3927`):**
+- I ran the RC1 build on a scratch copy of the fixture folder with cwd = that copy, and diffed the netlist against the stored `net11.xml`. R81's `dnp` is the only flag change; every other reference keeps its flags.
+- Stable 10.0.8 on the same copy reproduces the stored `net10.xml` exactly, so the copy is not the cause.
+- On `sch-rule-areas/sweep` (`ra_sweep`, 48 references, all in one sheet) RC1 equals 10.0.8 on every flag.
+- The harness tests still read the stored truths, so nothing goes red. KH-1131's 12h addendum recorded R81 "fitted as KiCad" against 10.0.8; this is a KiCad 11 behaviour change, not that gap.
+- Corpus: 147 schematics hold a rule area; two areas set a non-default flag (`essaie.kicad_sch` `in_bom no`, `charger_sim.kicad_sch` `exclude_from_sim yes`) and none sets `dnp`. Reach today 0.
+- Untested: whether RC1 also carries a sheet symbol's `in_bom` / `on_board` / `exclude_from_sim` from a rule area into the child sheet. The fixture's J is DNP only.
+
+**Fix direction:** once KiCad 11 ships with this reading, apply a rule area's flags on a sheet symbol to every symbol of that sheet instance (netlist flags and BOM). Decide whether a KiCad 10 file keeps the 10.0.8 reading. Add an RC1 / KiCad 11 truth for R81 beside `net11.xml` and name the build in the fixture README; keep the 10-27 file.
+**Gate budget (when fixed):** none on the corpus today.
+
+---
+
+- **Root cause / fix:** KiCad 11: an area on a sheet symbol reaches its children.
+- **Fixed:** 47b935a7, 35080229 (v3.0.4, wave 12e)
+- **Verification:** tests; RC1 carries all four flags to the child sheet (survey EV H4).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1544: A schematic rule area's per-variant overrides (KiCad 11, file 20261113) are not read, so `--variant` misses a variant's `dnp` / `in_bom` / `exclude_from_sim` (`rule-area-variant-override`)
+
+**Severity:** LOW (corpus 0: no corpus file is 20261113 or later)
+**Placement:** v3.0.4, wave 12e
+**File:** schematic reader rule areas (the KH-1131 code), at `f0ef3927`
+**Discovered:** 2026-12-19, product KiCad 11 RC1 check (§4, from the RC1 source survey); synthetic repro and check by the harness
+**Target:** v3.0.4
+
+**KiCad (RC1 source):**
+- KiCad 11 schematic format 20261113 ("Rule area variants", `eeschema/sch_file_versions.h`) stores a rule area's per-variant flags under `(instances (project "<name>" (path "<sheet path>" (variant (name "<V>") (dnp …) (in_bom …) (exclude_from_sim …)))))`.
+- The parser is `parseSchRuleArea`, `sch_io_kicad_sexpr_parser.cpp:5262-5420` at `0e262c7df6`; `on_board` has no override. The writer, `saveRuleArea` in `sch_io_kicad_sexpr.cpp:1590+`, keeps only the values that differ from the base flags.
+
+**Ours:** we read only the base flags. Without `--variant` that matches KiCad; with `--variant` the override is missed.
+
+**Repro (harness, `results/v303_k11rc1/kh1544_repro/`, local):**
+- **Inputs:** `tests/fixtures/sch-rule-areas/flags` (`ra_flags.kicad_sch` + `child.kicad_sch`), upgraded by `kicad-cli-nightly sch upgrade` (11.0.0-rc1-0e262c7df6) to 20261130, plus a `ra_flags.kicad_pro` declaring variant `ALT`. Rule area E, the all-default area around R51, gets `(instances (project "ra_flags" (path "/5a1f0000-0000-4000-8000-000000000001" (variant (name "ALT") (dnp yes) (in_bom no)))))`.
+- **KiCad RC1:** `sch export netlist`: R51 has no flags. With `--variant ALT`: R51 `dnp` + `exclude_from_bom`, the only reference that changes. `sch export bom --variant ALT` drops R51.
+- **Ours (`f0ef3927`):** `analyze_schematic.py --variant ALT` gives R51 `dnp` false, `in_bom` true, BOM line `dnp` false, the same as without the variant.
+
+**Fix direction:** read the rule area's `instances` / `variant` overrides, keyed by sheet path and variant name. Under `--variant V`, apply V's `dnp` / `in_bom` / `exclude_from_sim` in place of the base flags to the symbols the area covers; `on_board` stays the base flag. Add the repro as a fixture with the RC1 netlists as truth, and name the build in its README.
+**Gate budget (when fixed):** none on the corpus.
+
+---
+
+- **Root cause / fix:** KiCad 11: rule-area flags per variant.
+- **Fixed:** 47b935a7, 35080229 (v3.0.4, wave 12e)
+- **Verification:** tests; KiCad 11 RC1 not run by the harness.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1546: a parent bus labelled `Chip1CurrentSource[1..16]` drawn to a sheet pin `CurrentSource[1..16]`: KiCad pairs the members by index, we keep all 16 apart (`bus-label-vs-sheet-pin-vector-names`)
+
+**Severity:** LOW (corpus: Dreamy-Jy/slack `hardware/v1-electronics/slack.kicad_sch`, 94 nets)
+**Placement:** v3.0.4, wave 12e
+**File:** schematic hierarchy bus pairing, at `f0ef3927`
+**Discovered:** 2026-12-19, harness, KiCad 11 RC1 check (K11-dev lane netlist oracle). The file is KiCad 10 (20260306): this is a KiCad 10 reading, and RC1 agrees with 10.0.8 apart from off-board pins.
+**Target:** v3.0.4
+
+**Observed:**
+- In `led_matrix.kicad_sch`, sheets "LED Matrix Controller 1" / "2" (`matric_controller_1.kicad_sch`, `matrix_controller_2.kicad_sch`) have a bus sheet pin `CurrentSource[1..16]` (the hierarchical label inside).
+- The parent draws that bus with the labels `Chip1CurrentSource[1..16]` / `Chip2CurrentSource[1..16]` and taps members `Chip1CurrentSource1` ...
+- KiCad 10.0.8: `/LED Matricies/Chip1CurrentSource1` = H1-LED1.5 + H1-LED2.5 + H1-LED3.5 + IC3.16 (the members pair by index).
+- Ours splits every one into `/matric_controller_1/CurrentSourceN` and `Chip1CurrentSourceN` (94 nets, 0 joins).
+- `pair_bus_members` pairs two vectors by position, so the gap is probably earlier: whether a bus label and a sheet pin on one bus wire are paired at all.
+
+**Fix direction:** pair the members of the bus labels and sheet pins on one bus by index, as KiCad's `matchBusMember` does. Add a two-sheet fixture with 10.0.8 truth.
+**Gate budget (when fixed):** Dreamy-Jy/slack (schematic nets, then downstream).
+
+---
+
+- **Root cause / fix:** bus names off a bus wire form a bus (slack).
+- **Fixed:** ca223da5 (v3.0.4, wave 12e)
+- **Verification:** board matches kicad-cli 10.0.8 (141 -> 235 of 235).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1573: a legacy sheet with no cache takes the built-in two-pin symbol, and pin snapping puts both pins on the wrong wire ends (`legacy-builtin-snap`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-22, product v3.0.4 rulings handoff N-a; numbered and checked by the harness at `d77d869d`
+**File:** `skills/kicad/scripts/schematic/legacy_reader.py:70-73` (built-in by bare name), `:699` `_snap_pins_to_wires`
+**Symptom:** OLIMEX ESP32-POE `BackupFiles/ESP32-PoE_Rev_E.sch` R39 reads both pins on `+3.3V`; the KiCad 5 `.net` has R39.1 on +3V3 and R39.2 on GPIO15\HS2_CMD. `OLIMEX_RCL:R` is horizontal, the built-in `R` vertical, so the pins land off every wire and snap to the nearest free ends.
+**Reach (product):** 214 of 1,924 snapped legacy units carry a self-looped two-pin passive, against 76 of 9,178 unsnapped; about 420 excess parts, shared with KH-1245. The KH-1289 cache fix misses these files.
+**Related:** KH-1245, KH-1031, KH-1444. A fix brings back RS-001 on +3.3V on the four units (U7 has no pins without its library).
+**Harness check:** the current outputs read both R39 pins on `+3.3V` in four files: Rev E and ISO Rev D `BackupFiles`, and the Rev M / Rev M1 `.sch`; the other 25 revisions read it right.
+
+---
+
+- **Root cause / fix:** OLIMEX R39 no longer has both pins on +3.3V.
+- **Fixed:** 98933395 (v3.0.4, wave 12e)
+- **Verification:** gate: 4 -> 0 of 25 files with both R39 pins on one net.
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1574: bus vectors with a shifted range split nets KiCad joins (`shifted-range-bus`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-22, product v3.0.4 rulings handoff N-b; numbered and checked by the harness at `d77d869d`
+**Symptom:** jotego `jtcores/cores/ktiger/sch/ktiger.kicad_sch` has `GFXC[4..7]` / `GFXC[0..3]` beside `GFXC[0..7]`. KiCad 10.0.8 joins root `/GFXC0`..`/GFXC6` with the `Prio` sheet's pins and puts both GFXC7 pins on `/GFXD0`; we split each.
+**Related:** KH-682, KH-690, KH-698.
+**Harness check:** the current output has the eight pairs `/Prio/GFXC0..7` and `/ktiger/GFXC0..7`. The KiCad side is the product's netlist.
+
+---
+
+- **Root cause / fix:** ktiger shifted ranges; a plain label that outranks a bus.
+- **Fixed:** ca223da5, 807d7909 (v3.0.4, wave 12e)
+- **Verification:** board matches kicad-cli 10.0.8 (1,291 -> 1,300 of 1,300).
+- **Gate:** `results/v304_w12e_gate` at `bd61b912`.
+
+## 2026-12-25 — KH-1155: `--variant` overrides Value / Footprint / Datasheet / Description (and Reference) even when the symbol lacks the property
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/reader.py:925-929`
+**Discovered:** 2026-10-27, product 3.0.x Wave 3b Part B; filed by the harness; split from KH-710 item (f) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** the analyzer applies a variant `(field (name "Reference") …)` and overrides Value / Footprint / Datasheet / Description even when the symbol lacks the property; bom_manager and KiCad's `GetFieldText` do neither (KiCad never writes a Reference override).
+**Status at `6b9767e1`:** unreachable on the corpus: only Description on pre-8 symbols can hit it (variants are KiCad 10; the others are mandatory fields).
+
+---
+
+- **Closed, no code change:** not reproducible (product survey EV G5; not repeated by the harness).
+
+## 2026-12-25 — KH-880: the KH-800 tie-break is unverified on multi-root (peer top-level sheet) projects
+
+**Severity:** LOW (KiCad 10 multi-root projects)
+**Placement:** v3.0.4, wave 12e
+**File:** `skills/kicad/scripts/schematic/hierarchy.py:430-432` (`merge_top_level_sheets` extends `sheet_paths` with each peer's paths, which start at "/"); `skills/kicad/scripts/schematic/connectivity.py:1129-1130`
+**Discovered:** 2026-11-03, product 3.0.x Wave 8b (from KH-800 follow-ups); verified harness-side at `0efc012` (code reading; `tools/tests/test_sheet_order.py` and `test_top_level_sheets_kicad10.py` have no tie across peer roots)
+
+**Symptom:** every peer root gets the path "/", so labels on two top-level sheets tie at depth 1 and fall to the name. Whether KiCad qualifies peer roots by their own sheet name is not checked against kicad-cli.
+
+**Fix direction / budget:** build a two-root fixture with an equal-rank tie across roots, compare with a kicad-cli netlist, then fix the path if it differs. Output-changing only if the rule changes. Post-3.0.
+
+---
+
+- **Closed, no code change:** no defect: base and tip give kicad-cli's four nets on the fixtures `tie` / `tieswap`; guard test `EqualRankNamesAcrossRootsTest`. Reach is 67 projects in 13 repos.
+
+## 2026-12-25 — KH-1589: multi-root lookup takes a `.kicad_pro` whose name does not match the schematic (`multi-root-pro-exact`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12e
+**Discovered:** 2026-12-22, product v3.0.4 Wave 13a handoff §4; numbered and checked by the harness at `d77d869d`
+**File:** `skills/kicad/scripts/schematic/hierarchy.py:435`
+**Symptom:** the declared top-level sheets come from the settings file `find_project_settings_file` finds, which need not carry the schematic's name; KiCad reads only the project of the same name.
+**Harness check:** code read.
+
+---
+
+- **Closed, no code change:** by design (ruling HP-P1); the behaviour is unchanged.
+
 ## 2026-12-22 — TH-130: `run_netlist_oracle.py` ran kicad-cli inside the corpus clones
 
 **Severity:** LOW

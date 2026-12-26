@@ -294,16 +294,16 @@ def test_hier_port_without_pin_counterpart_flags():
     assert unresolved[0]["name"] == "D[0..1]"
 
 
-def test_duplicate_hier_ports_first_wins_plus_note():
-    # Two hier ports share (ns, name) — malformed. The pairing uses the
-    # FIRST one's sheet/cluster, and a duplicate note is appended.
+def test_duplicate_hier_ports_all_pair_with_the_pin():
+    # KiCad links every hierarchical label of the pin's name on the child
+    # sheet, so both ports pair and nothing is noted as unresolved.
     pin = _port("pin", "/X", "D[0..1]", ["D0", "D1"], 0, 1,
                 parent_ordered=["D0", "D1"])
     hier1 = _port("hier", "/X", "D[0..1]", ["D0", "D1"], 1, 3)
     hier2 = _port("hier", "/X", "D[0..1]", ["D0", "D1"], 2, 9)
     unresolved = []
     pairs = match_ports([pin], [hier1, hier2], unresolved)
-    assert ((0, 1, "D0"), (1, 3, "D0")) in pairs
-    assert ((0, 1, "D1"), (1, 3, "D1")) in pairs
-    assert len(pairs) == 2
-    assert any(u["reason"] == "duplicate_hier_port" for u in unresolved)
+    assert sorted(pairs) == [
+        ((0, 1, "D0"), (1, 3, "D0")), ((0, 1, "D0"), (2, 9, "D0")),
+        ((0, 1, "D1"), (1, 3, "D1")), ((0, 1, "D1"), (2, 9, "D1"))]
+    assert unresolved == []

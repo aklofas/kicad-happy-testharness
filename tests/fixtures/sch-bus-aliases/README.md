@@ -23,7 +23,7 @@ Truth: `<case>.xml`, kicad-cli 10.0.8 `sch export netlist --format kicadxml` of 
 Expected result: every case matches. `16113275` reads no project table, so `proj`, `ws` and
 `multi` join nothing; `a7ede805` matches all seven.
 
-## Root-sheet hierarchical bus label (open: KH-1512 `root-hier-label-bus-member-join`)
+## Root-sheet hierarchical bus label
 
 Root sheet: a bus from sheet A's `P{DATA}` pin, tapped by root labels `P.D0` (R21) and `P.D1`
 (R22); sheet A carries `DATA = D0 D1` and taps `P.D0` (R1), `P.D1` (R2). A second root bus with a
@@ -32,12 +32,12 @@ Root sheet: a bus from sheet A's `P{DATA}` pin, tapped by root labels `P.D0` (R2
 - `sheet-pin-root-hier-label/`: that second bus also carries a root-sheet hierarchical label
   `P{DATA}` with no parent. Truth `k4-root-hier-label.xml` (kicad-cli 10.0.8): KiCad keeps the
   root labels off the sheet bus (`/P.D0` = R21, R23; `/A/P.D0` = R1; ERC `net_not_bus_member`).
-  We join them on both products: the test is xfail(strict).
+  `d77d869d` joins them; `bd61b912` matches.
 - `sheet-pin-no-root-hier-label/`: the same design without that label. Truth
   `k5-no-root-hier-label.xml`: KiCad joins (`/A/P.D0` = R1, R21, R23; `/A/P.D1` = R2, R22). We
   match on both products.
 
-## Group-vector bus pairing (open: KH-689)
+## Group-vector bus pairing
 
 Root bus joins sheet A's pin and sheet B's pin; each sub-sheet taps its bus with labelled wires
 ending on one-pin terminals (TPA<n> on A, TPB<n> on B). Truth: `<case>.k10.xml` (kicad-cli
@@ -48,7 +48,7 @@ ending on one-pin terminals (TPA<n> on A, TPB<n> on B). Truth: `<case>.k10.xml` 
 - `grp3_vs_vec2_nonames/`: project alias `X = P Q R` on A's `{X}`, B's bus `X[0..1]`. KiCad pairs
   by index: TPA1-TPB1, TPA2-TPB2, TPA3 alone.
 
-We join nothing on both products: the test is xfail(strict).
+`d77d869d` joins nothing; `bd61b912` matches both.
 
 ## Source
 
