@@ -3276,8 +3276,9 @@ More than one KiCad can be installed side by side (`kicad-cli`, `kicad-cli-<vers
 change what an export shows: 10.0.9 reads a duplicated mandatory field differently from 10.0.8
 (KH-1572) and reports two DRC checks differently.
 
-- Run the golden boards with the oracle version by name:
-  `python3 regression/run_netlist_oracle.py --all --kicad-cli kicad-cli-10.0.8`. The report names
+- The reference is KiCad 10.0.9 (the first of two properties for one field wins, as in KiCad 11).
+  Run the golden boards with `python3 regression/run_netlist_oracle.py --all`, after checking that
+  `kicad-cli version` says 10.0.9; otherwise name the binary with `--kicad-cli`. The report names
   the binary and its `version`; keep that line with the result.
 - Record the binary and its `version` output beside every other kicad-cli export (netlist, BOM,
   DRC), and write the full command in a fixture's README, options included.

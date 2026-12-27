@@ -29,7 +29,7 @@ Nine 10 x 10 mm squares of four Edge.Cuts lines, with end gaps at or near KiCad'
 | `two9999`, `two10000` | two gaps of 9,999 / 10,000 nm | closed, open |
 | `d6x8`, `d6x8p` | one diagonal gap of 6,000 x 8,000 nm (10,000 nm) / one nm more | closed, open |
 
-- `<board>.drc.json`: ground truth, kicad-cli 10.0.8 `pcb drc --format json --severity-all`; an
+- `<board>.drc.json`: ground truth, kicad-cli 10.0.9 `pcb drc --format json --severity-all`; an
   `invalid_outline` violation means KiCad could not close the outline.
 
 Expected result (`analyze_pcb.py`): the outline closes exactly where KiCad's does; an outline that
@@ -41,3 +41,5 @@ Source: the ellipse boards come from the product's fixture generator `mkfixtures
 kicad-cli board statistics; the squares and their DRC reports from the product's outline-chaining
 checks (`<board>-drc.json` renamed `<board>.drc.json`). Both were untracked product scratch; the
 files here are the record.
+
+Stored files were written by kicad-cli 10.0.8; 10.0.9, the reference now, gives the same content.

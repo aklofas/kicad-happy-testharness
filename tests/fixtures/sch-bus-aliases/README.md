@@ -8,7 +8,7 @@ folder holds one design (root sheet, sub-sheets, `.kicad_pro`) and its netlist.
 
 Two-sheet designs (format 20260306): the root's one bus joins sheet A's and sheet B's `{DATA}`
 pins; each sub-sheet taps D0, D1, E0, E1 off its `{DATA}` bus (R1-R4 on A, R11-R14 on B).
-Truth: `<case>.xml`, kicad-cli 10.0.8 `sch export netlist --format kicadxml` of `t.kicad_sch`.
+Truth: `<case>.xml`, kicad-cli 10.0.9 `sch export netlist --format kicadxml` of `t.kicad_sch`.
 
 | case | aliases | KiCad joins |
 |---|---|---|
@@ -30,7 +30,7 @@ Root sheet: a bus from sheet A's `P{DATA}` pin, tapped by root labels `P.D0` (R2
 `P.D0` tap feeds R23.
 
 - `sheet-pin-root-hier-label/`: that second bus also carries a root-sheet hierarchical label
-  `P{DATA}` with no parent. Truth `k4-root-hier-label.xml` (kicad-cli 10.0.8): KiCad keeps the
+  `P{DATA}` with no parent. Truth `k4-root-hier-label.xml` (kicad-cli 10.0.9): KiCad keeps the
   root labels off the sheet bus (`/P.D0` = R21, R23; `/A/P.D0` = R1; ERC `net_not_bus_member`).
   `d77d869d` joins them; `bd61b912` matches.
 - `sheet-pin-no-root-hier-label/`: the same design without that label. Truth
@@ -41,7 +41,7 @@ Root sheet: a bus from sheet A's `P{DATA}` pin, tapped by root labels `P.D0` (R2
 
 Root bus joins sheet A's pin and sheet B's pin; each sub-sheet taps its bus with labelled wires
 ending on one-pin terminals (TPA<n> on A, TPB<n> on B). Truth: `<case>.k10.xml` (kicad-cli
-10.0.8) and `<case>.k11.xml` (nightly 10.99.0-unknown-4fe1ca2060), which agree.
+10.0.9) and `<case>.k11.xml` (nightly 10.99.0-unknown-4fe1ca2060), which agree.
 
 - `h10_undef_group_vs_vector/`: A's bus `{X}` (an undefined alias, a group) with member `X`, B's
   bus `X[0..1]`. KiCad pairs by index: TPA1 joins TPB1.
@@ -63,3 +63,5 @@ All from untracked product scratch; the files here are the record:
 - group-vector pair: generator `mkbus.py`.
 
 kicad-cli's side files (`.kicad_prl`) are left out.
+
+Stored files were written by kicad-cli 10.0.8; 10.0.9, the reference now, gives the same content.

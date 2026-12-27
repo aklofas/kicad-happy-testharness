@@ -14,7 +14,7 @@ Usage:
     python3 regression/run_netlist_oracle.py --all --strict
     python3 regression/run_netlist_oracle.py --board incrementer --json
     python3 regression/run_netlist_oracle.py --board incrementer --debug-unresolved
-    python3 regression/run_netlist_oracle.py --all --kicad-cli kicad-cli-10.0.8
+    python3 regression/run_netlist_oracle.py --all --kicad-cli kicad-cli-10.0.9
 
 Environment:
     KICAD_HAPPY_DIR  Path to kicad-happy repo (default the sibling ../kicad-happy;

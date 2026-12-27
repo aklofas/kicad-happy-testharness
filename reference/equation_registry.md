@@ -2,16 +2,16 @@
 
 Auto-generated from `equation_registry.json` — do not edit manually.
 
-**Last scan:** 2026-12-26T18:47:02.459115+00:00
+**Last scan:** 2026-12-27T07:06:58.152286+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|------:|
 | Total equations | 104 |
-| Verified | 92 |
+| Verified | 87 |
 | Unverified | 0 |
-| Stale | 12 |
+| Stale | 17 |
 | Critical impact | 11 |
 | High impact | 34 |
 | Medium impact | 38 |
@@ -88,7 +88,7 @@ Auto-generated from `equation_registry.json` — do not edit manually.
 
 | ID | Function | Formula | Category | Impact | Status |
 |---|---|---|---|---|---|
-| EQ-068 | `_parse_value` | SI prefix: p=1e-12 n=1e-9 u=1e-6 m=1e-3 k=1e3 M=1e6 | unknown | medium | **verified** |
+| EQ-068 | `_parse_value` | SI prefix: p=1e-12 n=1e-9 u=1e-6 m=1e-3 k=1e3 M=1e6 | unknown | medium | **stale** |
 | EQ-107 | `snap_to_e_series` | Log-decade snapping — normalize v into [1, 10) via | unknown | medium | **stale** |
 
 ## skills/kicad/scripts/pcb/assembly.py
@@ -162,7 +162,7 @@ Auto-generated from `equation_registry.json` — do not edit manually.
 
 | ID | Function | Formula | Category | Impact | Status |
 |---|---|---|---|---|---|
-| EQ-097 | `_detect_i2c_buses` | t_r = 0.8473 * R_pullup * C_bus (RC time constant to 70% VDD) | filter_design | high | **verified** |
+| EQ-097 | `_detect_i2c_buses` | t_r = 0.8473 * R_pullup * C_bus (RC time constant to 70% VDD) | filter_design | high | **stale** |
 
 ## skills/kicad/scripts/schematic/system_analyses.py
 
@@ -176,12 +176,12 @@ Auto-generated from `equation_registry.json` — do not edit manually.
 
 | ID | Function | Formula | Category | Impact | Status |
 |---|---|---|---|---|---|
-| EQ-020 | `detect_rc_filters` | f_c = 1/(2πRC) (RC filter cutoff frequency) | filter_design | high | **verified** |
+| EQ-020 | `detect_rc_filters` | f_c = 1/(2πRC) (RC filter cutoff frequency) | filter_design | high | **stale** |
 | EQ-021 | `detect_lc_filters` | f₀ = 1/(2π√(LC)) (LC resonant frequency) | filter_design | high | **verified** |
 | EQ-022 | `detect_lc_filters` | Z₀ = √(L/C) (LC characteristic impedance) | filter_design | high | **verified** |
 | EQ-069 | `detect_decoupling` | f_SRF = 1/(2π√(ESL×C)) (decoupling SRF) | filter_design | high | **verified** |
-| EQ-070 | `detect_design_observations` | Threshold comparisons for design quality metrics | filter_design | high | **verified** |
-| EQ-071 | `detect_opamp_circuits` | G = 1+Rf/Ri or -Rf/Ri; G_dB = 20log₁₀\|G\| (opamp gain) | opamp | medium | **verified** |
+| EQ-070 | `detect_design_observations` | Threshold comparisons for design quality metrics | filter_design | high | **stale** |
+| EQ-071 | `detect_opamp_circuits` | G = 1+Rf/Ri or -Rf/Ri; G_dB = 20log₁₀\|G\| (opamp gain) | opamp | medium | **stale** |
 
 ## skills/spice/scripts/extract_parasitics.py
 

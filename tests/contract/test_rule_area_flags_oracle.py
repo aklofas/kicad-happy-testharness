@@ -2,7 +2,7 @@
 ``on_board`` / ``exclude_from_sim``).
 
 ``flags/ra_flags.kicad_sch`` (+ ``child.kicad_sch``): 19 references in or around flagged areas
-(``EXPECT.txt`` says what each one models). Truth: the kicad-cli 10.0.8 and nightly netlists
+(``EXPECT.txt`` says what each one models). Truth: the kicad-cli 10.0.9 and nightly netlists
 (per-reference dnp / exclude_from_bom / exclude_from_board, and the descriptions, whose text
 variables ``${DNP}`` / ``${EXCLUDE_FROM_SIM}`` / ... resolve from the flags) and the BOMs.
 ``sweep/ra_sweep.kicad_sch``: which edge gaps still count (``SWEEP.tsv``), truth ``sweep10.xml``.

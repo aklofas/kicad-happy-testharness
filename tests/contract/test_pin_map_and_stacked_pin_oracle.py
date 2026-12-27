@@ -8,7 +8,7 @@ nightly netlist (``pm11.xml``; ``pm11ALT.xml`` with ``--variant ALT``): per refe
 
 ``stacked-k11/stk11.kicad_sch`` (format 20261025): U1 with escaped stacked pin numbers; truth is
 the nightly netlist ``stk11_n.xml``. ``stacked-k10/stk.kicad_sch`` holds the same symbol in a
-KiCad 10 file (20260306), where the escapes do not apply: our reading follows kicad-cli 10.0.8
+KiCad 10 file (20260306), where the escapes do not apply: our reading follows kicad-cli 10.0.9
 (``stk_10.xml``), not the nightly (``stk_n.xml``).
 
 See ``tests/fixtures/sch-pin-numbers/README.md``.

@@ -101,7 +101,8 @@ _DETECTOR_FIELD_SPECS = {
     "detect_motor_drivers": {
         "required_fields": ["driver_reference", "driver_type"],
         "enum_fields": {
-            "driver_type": ["stepper", "dc_brushed_h_bridge"],
+            "driver_type": ["stepper", "dc_brushed_h_bridge",
+                            "gate_driver", "sink_driver_array"],
         },
     },
     "audit_esd_protection": {

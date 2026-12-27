@@ -4,7 +4,7 @@
 to In1.Cu zone C) and via V2 (zone C to F.Cu zone B). V1 is back-drilled In1.Cu..B.Cu, so KiCad
 joins no zone to it on In1.Cu and its DRC reports zones A and B unconnected: GND is 2 islands.
 ``control.kicad_pcb`` is the same board without the back-drill: 1 island. Truth is kicad-cli
-10.0.8 ``pcb drc`` on each board. See ``tests/fixtures/pcb-backdrill/README.md``.
+10.0.9 ``pcb drc`` on each board. See ``tests/fixtures/pcb-backdrill/README.md``.
 """
 import json
 import os

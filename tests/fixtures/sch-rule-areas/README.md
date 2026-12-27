@@ -11,11 +11,11 @@ width / 2, the 0.381 mm pin-end circle, touching counts). Consumed by
   each flag, overlapping areas, a triangle, a tiny area inside a body, an area around a sheet
   symbol, three multi-unit cases. `EXPECT.txt` says what each reference models and KiCad's
   reading.
-- `net10.xml`, `net11.xml`: ground truth, kicad-cli 10.0.8 and nightly (10.99.0-unknown-4fe1ca2060)
+- `net10.xml`, `net11.xml`: ground truth, kicad-cli 10.0.9 and nightly (10.99.0-unknown-4fe1ca2060)
   `sch export netlist --format kicadxml`. A reference's flags are its `dnp` / `exclude_from_bom` /
   `exclude_from_board` properties (the netlist takes a reference's first unit in file order); its
   `description` shows the resolved text variables (`fit=${DNP}`, `sim=${EXCLUDE_FROM_SIM}`, ...).
-- `bom10.csv`, `bom11.csv`: kicad-cli 10.0.8 and nightly `sch export bom --fields
+- `bom10.csv`, `bom11.csv`: kicad-cli 10.0.9 and nightly `sch export bom --fields
   'Reference,Value,Description,DNP,EXCLUDE_FROM_BOM,EXCLUDE_FROM_BOARD,EXCLUDE_FROM_SIM' --labels
   'Ref,Value,Desc,DNP,ExBOM,ExBoard,ExSim' --group-by ''`.
   The nightly leaves the flag columns blank, so only its reference list is used.
@@ -38,7 +38,7 @@ and KiCad's BOM marks it DNP because one unit is, as `bom_manager.py` does. The 
 - `ra_sweep.kicad_sch`: where an area edge stops counting. Rows P (pin tip), B (stroke-inflated
   body edge), F (left-justified Value text start), W (right-justified text end), each at gaps
   -0.05 .. 0.5 mm (`SWEEP.tsv`).
-- `sweep10.xml`: ground truth, kicad-cli 10.0.8 netlist.
+- `sweep10.xml`: ground truth, kicad-cli 10.0.9 netlist.
 
 Expected result: `analyze_schematic.py` matches every row, F0 and F1 (text-only overlap) included.
 At `16113275` 15 rows differ (all of P0-P10, B0, B1, F0, F1).
@@ -46,3 +46,5 @@ At `16113275` 15 rows differ (all of P0-P10, B0, B1, F0, F1).
 Source: the fixtures come from the product's generators `mkfix_rulearea.py` / `mkfix_sweep.py` and
 the kicad-cli outputs from runs on them (untracked product scratch, compared with its `racmp.py`);
 the files here are the record.
+
+Stored files were written by kicad-cli 10.0.8; 10.0.9, the reference now, gives the same content.

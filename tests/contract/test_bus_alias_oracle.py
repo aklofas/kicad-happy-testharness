@@ -1,4 +1,4 @@
-"""Bus net joins vs kicad-cli 10.0.8: project bus aliases (KiCad 10 ``.kicad_pro``
+"""Bus net joins vs kicad-cli 10.0.9: project bus aliases (KiCad 10 ``.kicad_pro``
 ``schematic.bus_aliases``), a root-sheet hierarchical bus label, and group-vs-vector pairing.
 
 Each case folder under ``tests/fixtures/sch-bus-aliases/`` holds one design and its kicad-cli

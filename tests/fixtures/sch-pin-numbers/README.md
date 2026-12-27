@@ -26,7 +26,7 @@ the library pin numbers and Q10 keeps its base Value / Footprint under ALT; `a7e
   escapes (read as `[1\,2,3]`, `[A\-1,B]`, `[7-9]`, `[X\\,Y]`). Truth: `stk11_n.xml`, kicad-cli
   nightly netlist.
 - `stacked-k10/stk.kicad_sch`: the same file at format 20260306 (KiCad 10), where the escapes do
-  not apply. Truth: `stk_10.xml`, kicad-cli 10.0.8 netlist. `stk_n.xml` is the nightly's reading
+  not apply. Truth: `stk_10.xml`, kicad-cli 10.0.9 netlist. `stk_n.xml` is the nightly's reading
   of the same KiCad 10 file, which we do not follow (the escapes start at format 20260622).
 
 Expected result: `stk11` matches `stk11_n.xml` (`16113275` keeps the KiCad 10 reading there);
@@ -36,3 +36,5 @@ Source: `pm.*` and `stk.kicad_sch` come from the product's generator `mkfix_k11.
 is `stk.kicad_sch` with `(version 20261025)` and `(generator_version "10.99")`. The netlists are
 kicad-cli output (untracked product scratch, compared with its `pincmp.py`); the files here are the
 record.
+
+Stored files were written by kicad-cli 10.0.8; 10.0.9, the reference now, gives the same content.

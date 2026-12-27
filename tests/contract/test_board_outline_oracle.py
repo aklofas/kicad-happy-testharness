@@ -5,7 +5,7 @@
 height of kicad-cli nightly ``pcb export stats``.
 
 The nine squares: four Edge.Cuts lines whose ends leave one or two gaps at or near KiCad's
-0.01 mm chaining epsilon. Truth is kicad-cli 10.0.8 ``pcb drc``: an ``invalid_outline``
+0.01 mm chaining epsilon. Truth is kicad-cli 10.0.9 ``pcb drc``: an ``invalid_outline``
 violation means the outline does not close.
 
 See ``tests/fixtures/pcb-board-outline/README.md``.
