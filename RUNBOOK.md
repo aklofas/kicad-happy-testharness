@@ -2912,7 +2912,12 @@ dry-run it with `du` sizes, then delete, and write the list and the result to
 `<label>_gate_aux/cleanup_<date>.log`.
 - First record per-unit digests of every slot (`snap_digests.py`, `match_digests.py`: copy them from the last
   wave's aux dir), so a pruned tree can still be compared. A one-sided unit is acceptable only when it is a
-  known timeout that the long-tail rerun shows identical.
+  known timeout that the long-tail rerun shows identical. Digest the trees side by side, not one after another
+  (a std tree takes about 5 minutes at 8 jobs). The baseline side must equal the last wave's candidate digests.
+- Hash the files of the `so/`, `step/out*` and `*_full` trees too (`files_sha256*.txt`).
+- Do any check that still needs the outputs first. The next gate cannot reuse a candidate tree as its baseline:
+  `--resume` needs the same SHAs, harness commit and arguments.
+- `prune.py` in the Wave 13b aux dir does the list, the checks, the dry run and the log: copy it and edit the paths.
 - Remove: `<label>_gate{,_fc}/{baseline,candidate}`; the step trees `step/sNN` with
   `step/out*` and `step/probe*`; the spice-offline mirrors `so/{base,cand}` and
   `so_moved/{base,cand}` with their fakegate / lockgate dirs; any `--full` A/B output dirs
