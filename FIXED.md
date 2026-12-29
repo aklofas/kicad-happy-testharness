@@ -11,6 +11,26 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-28 — KH-1502: `check_instance_consistency` passes two unit-1 placements of one reference (more instances than distinct units reads as fine) (`ref-collision-unit-check`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-13, product v3.0.3 Wave 12h handoff (`kh-filings-wave12h.md` A item 9 `ref-collision-unit-check`; v3.0.4; R-SN6, KH-1277 residue); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+`check_instance_consistency` (`schematic/audits.py:1404-1418`) treats "more instances than distinct units" as fine, so two unit-1 placements of one reference pass. A reader default of unit 1 for a symbol with no `(unit)` (KiCad's reading; `components[].unit` stays `null` today on 1,108 components / 44 u) would remove the one true warning on PySpice electrolab U5301 unless this check counts placements per unit first. Fix both together.
+
+**Harness check (`a7ede805`):** Tip schematic/audits.py:1345 check_instance_consistency; the collision block is :1399-1423, with 'if len(uuids) > len(units) and len(units) > 0: pass' at :1414-1415 and a warning only when no unit is set (:1416). Base the same (:1412-1413). Gate schematic snaps, base and tip, PySpice-org/kicad-rw electrolab-cta-control-board_Analog_inputs: instance_consistency_warnings 'U5301: appears on 2 sheets with different UUIDs (reference collision?)'. U5301 (NCS2325D) has 6 component rows, all unit null, 3 uuids x _sheet 1/2. A unit-1 default gives units {1} and 3 uuids > 1, so the check passes and the warning is lost, as claimed. 1,108 components / 44 u with null unit: not measured (a 28 GB schematic walk). Not a duplicate: the KH-1277 FIXED.md entry (2026-12-11) names exactly this residue for the 12h list.
+
+**Addendum 2026-12-22 (v3.0.4 rulings handoff):** skip refs already in `annotation_issues.duplicate_references`, or 1,667 refs in 296 units are reported twice.
+
+---
+
+- **Root cause / fix:** nothing to add. `check_annotation_completeness` puts every such reference in `annotation_issues.duplicate_references`; a second warning would repeat it.
+- **Fixed:** no change (closed on the product's proposal, 2026-12-28)
+- **Verification:** all 42,325 schematic outputs at `e38ecc29`: 8,186 references (plus 4,226 unannotated `?` ones) with two placements of one unit, on 1,415 units; none is missing from the list. PySpice U5301 is listed as well, so its list entry does not depend on the unit default: a default of 1 would drop only the second message.
+- **Gate:** none (no code change). Check: `results/v304_w13b_gate_aux/kh1502/`.
+
 ## 2026-12-27 — KH-1239: the full-prefix `A` map types `A_`-prefixed passives on `Device` R/C symbols as ic (jotego twin16 A_C43 100 nF, A_R52 / A_R53 3.3 k), so they count as ICs …
 
 **Severity:** LOW
