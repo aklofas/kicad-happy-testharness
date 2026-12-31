@@ -109,17 +109,39 @@ def test_a_divider_stays_always_conducting_when_en_source_always_on():
         assert e["realistic_uA"] == e["current_uA"]
 
 
-def test_b_divider_zeroed_when_en_source_controlled():
+def _switched_regulator_fixture(other_pin, other_type):
+    """The divider fixture fed by U1, whose EN net also reaches one pin of U2."""
     ctx, signal_analysis = _divider_on_3v3_fixture()
+    components = ctx.components + [
+        {"reference": "U1", "value": "XC6206", "type": "ic", "lib_id": "Regulator_Linear:XC6206",
+         "pins": [{"number": "2", "name": "EN", "type": "input", "x": 0.0, "y": 0.0}]},
+        {"reference": "U2", "value": "U2", "type": "ic", "lib_id": "Test:U2",
+         "pins": [{"number": "7", "name": other_pin, "type": other_type, "x": 0.0, "y": 0.0}]},
+    ]
+    nets = dict(ctx.nets, REG_EN={"pins": [_pin("U1", "2", "input", "EN"),
+                                           _pin("U2", "7", other_type, other_pin)]})
+    signal_analysis["power_regulators"] = [
+        {"ref": "U1", "value": "XC6206", "output_rail": "+3V3", "topology": "LDO"}]
     power_sequencing = {"dependencies": [
-        {"regulator": "U1", "output_rail": "+3V3", "en_source": "controlled"},
+        {"regulator": "U1", "output_rail": "+3V3", "en_net": "REG_EN", "en_source": "controlled"},
     ]}
+    return _ctx(components, nets), signal_analysis, power_sequencing
+
+
+def test_b_divider_zeroed_when_en_source_controlled():
+    ctx, signal_analysis, power_sequencing = _switched_regulator_fixture("PA7", "bidirectional")
     result = analyze_sleep_current(ctx, signal_analysis, power_sequencing)
     entries = _divider_entries(result)
     assert entries, "expected a divider entry on +3V3"
     for e in entries:
         assert e["likely_state"] == "rail disabled during sleep"
         assert e["realistic_uA"] == 0.0
+
+
+def test_b_divider_stays_when_the_enable_net_reaches_only_another_enable():
+    ctx, signal_analysis, power_sequencing = _switched_regulator_fixture("EN", "input")
+    entries = _divider_entries(analyze_sleep_current(ctx, signal_analysis, power_sequencing))
+    assert entries and all(e["realistic_uA"] == e["current_uA"] for e in entries), entries
 
 
 # --- (c): regulator_iq entry gated by en_source, not EN-pin presence -----

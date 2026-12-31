@@ -207,7 +207,9 @@ def test_transient_current_from_config():
         er.find_anti_resonances = orig
 
 
-def test_transient_current_from_output_cap_proxy():
+def test_load_known_only_from_output_caps_is_not_judged():
+    """The capacitors are not a load: more of them would raise the assumed transient and
+    lower the target they are judged against. A configured transient still judges it."""
     def fake_peaks(sweep, z_target=None):
         return _one_in_band_peak()
     import emc_rules as er
@@ -216,11 +218,10 @@ def test_transient_current_from_output_cap_proxy():
     try:
         schematic = _schematic_with_reg(
             power_dissipation={"estimated_iout_A": 0.3})
-        findings = er.check_pdn_impedance(None, schematic, spice_backend=None)
-        pd001 = _pd001_findings(findings)
-        assert len(pd001) == 1
-        assert pd001[0]["transient_a"] == 0.6
-        assert pd001[0]["transient_source"] == "output_cap_proxy"
+        assert _pd001_findings(er.check_pdn_impedance(None, schematic, spice_backend=None)) == []
+        configured = _pd001_findings(er.check_pdn_impedance(
+            None, schematic, spice_backend=None, pdn_transient_a=0.2))
+        assert [f["transient_source"] for f in configured] == ["config"]
     finally:
         er.find_anti_resonances = orig
 

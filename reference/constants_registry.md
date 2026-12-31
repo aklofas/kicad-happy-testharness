@@ -2,17 +2,17 @@
 
 *Auto-generated from `constants_registry.json` — do not edit manually.*
 
-**Last scan:** 2026-12-27T07:06:08.930034+00:00
+**Last scan:** 2026-12-31T04:30:33.518866+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Total constants | 1332 |
-| Verified | 201 |
-| Unverified | 1089 |
-| Stale (changed since verification) | 42 |
-| Critical risk | 9 |
+| Total constants | 1404 |
+| Verified | 199 |
+| Unverified | 1162 |
+| Stale (changed since verification) | 43 |
+| Critical risk | 10 |
 | High risk | 17 |
 
 ## skills/bom/scripts/bom_fields.py
@@ -36,8 +36,6 @@
 | CONST-052 | `DNP_FIELDS` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-188 | `_BOM_COMMENT_NAMES` | keyword_classification | 16 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-189 | `_REF_TYPE` | keyword_classification | 24 | unverified | 0.4 | 0.0 | **medium** (0.4) |
-| CONST-400 | `_VERSION` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
-| CONST-401 | `_SYMBOL_INSTANCES_BEFORE` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-785 | `stats` | keyword_classification | 10 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-283 | `_CSV_BASE_COLUMNS` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-284 | `_CSV_TAIL_COLUMNS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -67,6 +65,8 @@
 | CONST-874 | `head` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-875 | `_SHEET_FILE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-876 | `_AT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-400 | `_VERSION` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-401 | `_SYMBOL_INSTANCES_BEFORE` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
 ## skills/bom/scripts/sync_datasheet_urls.py
 
@@ -502,6 +502,7 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
+| CONST-1367 | `_DRIVER_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-023 | `_ISOLATED_RAIL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-301 | `_ISOLATION_RAIL_EVIDENCE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1190 | `_TRACO_NON_ISOLATED` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -515,6 +516,8 @@
 | CONST-1161 | `_CENTRE_TAP_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1162 | `_ETH_PAIR_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1163 | `_ETH_PHY_WORDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1368 | `_ETH_JACK_WORDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1369 | `_ETH_MAGNETICS_WORDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-475 | `eth_phy_keywords` | keyword_classification | 16 | verified | 0.4 | 0.0 | **low** (0.0) |
 | CONST-476 | `magnetics_keywords` | keyword_classification | 9 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-167 | `detect_ethernet_interfaces:kw1` | keyword_classification | 3 | unverified | 0.3 | 0.2 | **medium** (0.3) |
@@ -585,6 +588,7 @@
 | CONST-536 | `_RESET_ALIASES` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-537 | `_DEBUG_CONNECTOR_KEYWORDS` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1322 | `_DEBUG_UNNAMED_PIN_LIMIT` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1370 | `_DEBUG_CLOCK_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-538 | `required` | keyword_classification | 4 | unverified | 0.3 | 0.1 | **medium** (0.3) |
 | CONST-540 | `_IDEAL_DIODE_KEYWORDS` | keyword_classification | 10 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-542 | `_POWER_IN_PINS` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -630,8 +634,10 @@
 | CONST-578 | `_VCCA_PINS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-579 | `_VCCB_PINS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-580 | `_LS_ENABLE_PINS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-581 | `_BIDIR_KEYWORDS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-582 | `_UNIDIR_KEYWORDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-581 | `_BIDIR_KEYWORDS` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-582 | `_UNIDIR_KEYWORDS` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1371 | `_DIR_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1372 | `_DIR_PART` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1165 | `_DUAL_SUPPLY_PART` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-182 | `detect_level_shifters:kw1` | keyword_classification | 3 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-585 | `_AUDIO_AMP_KEYWORDS` | keyword_classification | 18 | unverified | 0.4 | 0.0 | **medium** (0.4) |
@@ -662,6 +668,13 @@
 | CONST-613 | `_EN_PIN_NAMES` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-614 | `_PG_PIN_NAMES` | keyword_classification | 11 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-026 | `tree_entry` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1373 | `_RELAY_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1374 | `_SWITCH_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1375 | `_RELAY_COIL_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1376 | `_LINE_WORDS` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1377 | `_CAN_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1378 | `_CAN_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1379 | `_TRASH_CAN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-560 | `radio_words` | keyword_classification | 19 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-617 | `_WIFI_BLE_KEYWORDS` | keyword_classification | 36 | unverified | 0.5 | 0.0 | **high** (0.5) |
 | CONST-618 | `_LORA_KEYWORDS` | keyword_classification | 16 | unverified | 0.4 | 0.0 | **medium** (0.4) |
@@ -822,6 +835,8 @@
 | CONST-1342 | `_NOT_CLOSED` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1343 | `_SOLDERED_FOOTPRINT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1344 | `_REMOVABLE_JUMPER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1380 | `_ZERO_OHM_VALUE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1381 | `_CHIP_RESISTOR_PADS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 
 ## skills/kicad/scripts/kicad_core/cli.py
 
@@ -921,7 +936,7 @@
 | CONST-1203 | `POWER_MUX_KEYWORDS` | keyword_classification | 13 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1204 | `_POWER_MUX_PREFIX` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-800 | `_LOAD_SWITCH_WORDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
-| CONST-833 | `_REGULATOR_VREF` | datasheet_lookup | 160 | stale | 1.0 | 0.0 | **medium** (0.3) |
+| CONST-833 | `_REGULATOR_VREF` | datasheet_lookup | 164 | stale | 1.0 | 0.0 | **medium** (0.4) |
 | CONST-834 | `_LOAD_TYPE_KEYWORDS` | keyword_classification | 10 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-967 | `_PACKAGE_TOKEN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-968 | `_AMBIGUOUS_SUFFIXES` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -947,6 +962,7 @@
 | CONST-1112 | `_ST78_CODES` | keyword_classification | 6 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-1113 | `_NEGATIVE_79XX` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-1114 | `_NEGATIVE_79XX_CODES` | keyword_classification | 8 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1382 | `_NEGATIVE_OUTPUT_PART` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1053 | `_R78_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1054 | `_R78_CODE` | standard | 1 | stale | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1205 | `_OKI78_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -964,6 +980,8 @@
 | CONST-1217 | `_STATED_VOLTAGE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1218 | `_INPUT_BEFORE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1219 | `_INPUT_AFTER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1383 | `_BARE_PART_NUMBER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1384 | `_NEGATIVE_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-801 | `_LABEL_WORDS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1055 | `_X_OPTION_KEYS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-835 | `_KNOWN_FREQS` | datasheet_lookup | 107 | stale | 0.8 | 0.0 | **low** (0.0) |
@@ -974,7 +992,7 @@
 | CONST-1005 | `LED_VF_DEFAULT` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-1006 | `_LED_IR_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1056 | `_WORD_TOKEN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
-| CONST-1057 | `_PCHANNEL_FET_PARTS` | keyword_classification | 100 | unverified | 0.5 | 0.0 | **high** (0.5) |
+| CONST-1057 | `_PCHANNEL_FET_PARTS` | keyword_classification | 101 | unverified | 0.5 | 0.0 | **high** (0.5) |
 | CONST-1058 | `_PCHANNEL_FET_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1059 | `_NPN_BJT_PARTS` | keyword_classification | 50 | unverified | 0.5 | 0.0 | **high** (0.5) |
 | CONST-1060 | `_NPN_BJT_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -993,6 +1011,7 @@
 | CONST-838 | `_CAP_ESR_TABLE` | unknown | 16 | verified | 0.0 | 0.0 | **low** (0.0) |
 | CONST-840 | `eia_to_imperial` | keyword_classification | 7 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-841 | `_DC_BIAS_DERATING` | keyword_classification | 11 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1385 | `_MPN_CAPACITORS` | unknown | 3 | unverified | 0.0 | 0.0 | **low** (0.0) |
 | CONST-842 | `_SHIELDED_PATTERNS` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-843 | `_SEMI_SHIELDED_PATTERNS` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-844 | `_UNSHIELDED_PATTERNS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -1082,6 +1101,7 @@
 | CONST-855 | `multipliers` | standard | 10 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-848 | `_E_SERIES` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-849 | `_RATED_V_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1386 | `_DIELECTRIC_END_RE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 
 ## skills/kicad/scripts/kicad_types.py
 
@@ -1339,6 +1359,7 @@
 | CONST-859 | `_MARKUP` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-403 | `_EPSILON` | physics | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-860 | `_DRIVER_RANK` | datasheet_lookup | 3 | unverified | 0.7 | 0.0 | **critical** (0.7) |
+| CONST-1387 | `_BUS_HALF_WIDTH_IU` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-764 | `_NEAR_MISS_CAP` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-765 | `_NEAR_MISS_IU` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-001 | `_WIRE_GRID_SIZE` | heuristic_threshold | 1 | verified | 0.4 | 0.1 | **low** (0.1) |
@@ -1508,6 +1529,11 @@
 | CONST-1125 | `_CELL_COUNT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1126 | `_EXPLICIT_V` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1127 | `_LI_ION_NOMINAL_V` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1388 | `_HOLDING_TYPES` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
+| CONST-1389 | `_PASSING_TYPES` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1390 | `_READING_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1391 | `_OUTPUT_PIN_TYPES` | standard | 6 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1392 | `_CONTROL_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-372 | `_battery_rail_re` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-056 | `_iq_estimates_uA` | datasheet_lookup | 16 | verified | 0.9 | 0.0 | **low** (0.0) |
 | CONST-120 | `_DERATING_PROFILES` | keyword_classification | 3 | verified | 0.3 | 0.0 | **low** (0.0) |
@@ -1549,10 +1575,17 @@
 | CONST-1134 | `_USB_DUAL_ROLE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1135 | `_USB_DATA_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1136 | `_USB_DEVICE_VBUS_MAX_UF` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1393 | `_USB_VBUS_PINS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1394 | `_USB_TYPE_A` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1395 | `_USB_PLUG` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1396 | `_USB3_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1397 | `_USB_SWITCH_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1398 | `_USB_SWITCH_RATED_MA` | datasheet_lookup | 12 | unverified | 0.7 | 0.0 | **critical** (0.7) |
+| CONST-1399 | `_USB_SERIES_R_MAX` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
+| CONST-1400 | `_USB_DATA_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-073 | `conn_checks` | heuristic_threshold | 4 | verified | 0.4 | 0.0 | **low** (0.0) |
 | CONST-1137 | `analyze_usb_compliance:kw1` | keyword_classification | 3 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-115 | `r_info` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-075 | `esd_keywords` | keyword_classification | 10 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-1173 | `analyze_usb_compliance:kw2` | keyword_classification | 3 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-381 | `_uc_specs` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-076 | `all_checks` | heuristic_threshold | 3 | stale | 0.4 | 0.0 | **medium** (0.4) |
@@ -1650,6 +1683,7 @@
 | CONST-1179 | `_STRAP_OUTPUT_PIN` | keyword_classification | 15 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-1180 | `_DATA_OUTPUT_PIN` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1140 | `_REF_NET_SUPPLY_PINS` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1401 | `_PROGRAM_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-265 | `detect_design_observations:kw1` | keyword_classification | 4 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-175 | `obs` | keyword_classification | 10 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-268 | `detect_design_observations:kw2` | keyword_classification | 5 | unverified | 0.3 | 0.2 | **medium** (0.3) |
@@ -1660,11 +1694,23 @@
 | CONST-1245 | `_DEBUG_SYMBOL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-771 | `_MODULE_INTERNAL_RAIL_PATTERNS` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1141 | `_INTERNAL_REG_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
-| CONST-1246 | `_INTERNAL_REG_PART_PINS` | unknown | 8 | unverified | 0.0 | 0.0 | **low** (0.0) |
+| CONST-1246 | `_INTERNAL_REG_PART_PINS` | unknown | 31 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1247 | `_CA_CC_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1248 | `_OWN_GROUND_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1249 | `_SUPPLY_NAMED_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1402 | `_FLYING_CAP_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1403 | `_PUMP_RESERVOIR_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1404 | `_RS232_RESERVOIR_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1405 | `_OLED_PANEL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1236 | `_DC_FEED_PART_TYPES` | keyword_classification | 10 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1406 | `_GROUND_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1407 | `_NEGATIVE_SUPPLY_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1408 | `_NEGATIVE_REGULATOR` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1409 | `_HIGH_SIDE_RETURN_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1410 | `_DIODE_END` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1411 | `_BRIDGE_END` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1412 | `_COMMON_CATHODE_PAIR` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1413 | `_CHANNEL_END` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-458 | `MAX_HOPS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 
 ## skills/kicad/scripts/summarize_findings.py
@@ -1686,10 +1732,14 @@
 | CONST-779 | `_PULLUP_MIN_OHMS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-780 | `_PULLUP_MAX_OHMS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-781 | `_INTERNAL_EN_PULLUP_REGULATOR_PREFIXES` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1414 | `_SHORT_PULLUP_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1415 | `_OTHER_WORD_TAIL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1416 | `_CONTROL_INPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-677 | `validate_pullups:kw1` | keyword_classification | 6 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-783 | `_VOLTAGE_THRESHOLDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1250 | `_NON_FPGA_IO_SUPPLY_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1181 | `_IO_SUPPLY_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1417 | `_FURTHER_IO_SUPPLY_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1182 | `_SIDE_SUPPLY_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1183 | `_SUPPLY_INPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1184 | `_SUPPLY_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -1698,6 +1748,10 @@
 | CONST-1252 | `_FPGA_PN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1253 | `_MODULE_IO_LEVELS` | unknown | 3 | unverified | 0.0 | 0.0 | **low** (0.0) |
 | CONST-1254 | `_MODULE_5V_TOLERANT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1418 | `_FIXED_3V3_BOARDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1419 | `_BOARD_ACCESSORY` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1420 | `_ESP32_CHIP_BOARDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1421 | `_UNREAD_IO_BOARDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-911 | `_EN_PIN_PATTERNS` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-912 | `_PG_PIN_PATTERNS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1255 | `_POWER_MODULE_PN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -1705,18 +1759,36 @@
 | CONST-1256 | `_SSR_WORDS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-976 | `_DATA_PAIR_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1015 | `_OD_STATUS_NAMES` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1422 | `_OD_ST_PARTS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1186 | `_TRISTATE_STAT_PARTS` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-1257 | `_OPTO_LOGIC_PN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1258 | `_OPTO_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1187 | `_DRIVING_PIN_TYPES` | standard | 5 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1188 | `_SERIAL_OUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1423 | `_INPUT_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1424 | `_OUTPUT_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1425 | `_OUTPUT_ENABLE_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1426 | `_PORT_PIN_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1427 | `_I2C_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1428 | `_SINK_ARRAY` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1429 | `_SINK_ARRAY_OUTPUT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1259 | `_VIH_CMOS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1260 | `_VIH_TTL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1261 | `_VIH_4000` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1262 | `_VIH_4000_BARE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1263 | `_VT_LVC_SCHMITT` | standard | 1 | verified | 0.1 | 0.0 | **low** (0.0) |
 | CONST-1264 | `_VT_LVC_SCHMITT_POINTS` | unknown | 5 | verified | 0.0 | 0.0 | **low** (0.0) |
-| CONST-1265 | `_SWITCH_CONTROL_PINS` | unknown | 3 | verified | 0.0 | 0.0 | **low** (0.0) |
+| CONST-1265 | `_SWITCH_CONTROL_PINS` | unknown | 3 | stale | 0.0 | 0.0 | **low** (0.0) |
+| CONST-1430 | `_INPUT_LIMITS` | unknown | 6 | unverified | 0.0 | 0.0 | **low** (0.0) |
+| CONST-1431 | `_INPUT_LIMIT_4000_BARE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1432 | `_CPLD_INPUT_LIMIT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1433 | `_CPLD_INPUT_LIMIT_AT_3V3` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1434 | `_LOGIC_NUMBER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1435 | `_LOGIC_DATA_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1436 | `_LOGIC_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1437 | `_BUFFER_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1438 | `_TRANSCEIVER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1439 | `_HEX_BUFFER_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1266 | `sibling` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-786 | `_I2C_IC_KEYWORDS` | keyword_classification | 51 | unverified | 0.5 | 0.0 | **high** (0.5) |
 | CONST-787 | `_I2C_SDA_NAMES` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |

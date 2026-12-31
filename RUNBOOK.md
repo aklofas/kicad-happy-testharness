@@ -3263,6 +3263,8 @@ locate and judge every moved record. The current tools are in `results/v303_w12h
    cross the same way: the gate's schematic snaps + the corpus `results/outputs/pcb/` outputs on
    the moved schematic units (12d-2: `results/v303_w12d2_gate_aux/cross_full_ab.py`). Units with no
    PCB stay in the std lane. Approximate-count emc SEED locks also move with the PCB input mode.
+   When the range changes cross or EMC code itself, also run the boards whose schematic does not move
+   (`cross_full_ab.py --units`, `results/v304_w13c_gate_aux/`): rules can move there too.
 6. Lock previews: measure them yourself on the gate's moved units at the tip (`lock_preview.py`,
    emc / thermal keyed by the schematic unit), then attribute each flip to its step
    (`lock_by_step.py`, which evaluates the assertion on the stepwise snapshots). A product preview

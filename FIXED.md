@@ -11,6 +11,437 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-30 — KH-1676: PP-001 'no supply path' errors on supplies fed by a MOSFET, jumper, charge pump or VMID pin (`pp001-exposed-supply-paths`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, 13c (proposed by the product)
+**Discovered:** 2026-12-27, product v3.0.4 Wave 13b handoff; numbered and checked by the harness at `e38ecc29`
+**Symptom (product):** Correct part types expose 11 PP-001 errors "no supply path" on 7 units, all false: a supply through a MOSFET (4), a jumper (1), a module sheet read alone (2), a charge-pump pin (3) or a VMID pin (1). Example: EmilEmilchen RC522 `U1` pin 16 is VMID, an output for a capacitor, not a supply. Newly visible. Units in `known-false-wave13b.md`. Near: KH-1460 (charge-pump pin list), KH-1404 (VMID).
+
+**Harness check (`e38ecc29`):** Confirmed on stored outputs: exactly these 11 errors on 7 units, none at the base. The RC522 unit is the bundled `Reference_Sample…MFRC522 RFID NFC` sheet, not the chess board's own sheets. The charge-pump kind is not new: CUSail `ElectronicsPCB_untitled` U1.2 and U1.6 have the same errors at the base.
+
+---
+
+- **Root cause / fix:** Each of the 11 named errors has its own rule: MOSFET channel, sheet read alone, charge pump, selector jumper, VMID. PP-001 over the three tasks: -686 on 259 units, -890 on 541 units, 487 on 228 units.
+- **Fixed:** 441a651a, 1991268d, df7f7950 (v3.0.4, wave 13c)
+- **Verification:** all 11 errors on the 7 units are gone (EmilEmilchen U1.16 `VMID` is info), and the two older CUSail errors with them.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1463: a jumper's state is read from its symbol; the footprint can disagree (`jumper-symbol-vs-footprint-state`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` A item 10 `jumper-symbol-vs-footprint-state`); checked by the harness at `16113275`
+**Target:** v3.0.4, needs a policy
+
+A jumper's state is read from its symbol; the footprint can disagree: a `0R` on an R_0402 footprint under a `SolderJumper_2_Open` symbol (review-S-rs002 `[3]`, `[64]`), and a Bridged symbol on an Open footprint (alexander-armitage AURA-Hardware JP101; cormoran PMW3610-breakout JP1) (`W3/reviews/review-S-rs002.md`).
+
+**Harness check (`16113275`):** Tip components: alexander-armitage/AURA-Hardware MCU_AURA_MCU_AURA + MCU_AURA_Power JP101 lib Jumper:SolderJumper_2_Bridged on footprint Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm. cormoran/PMW3610-breakout v3 JP1 Jumper:Jumper_2_Bridged on ..._Open_RoundedPad (v2 uses the Bridged2Bar footprint, consistent). CIRCUITSTATE/Mitayi-Pico-D1 and vishnumaiea/KiExport Mitayi-Pico-RP2040 JP1 Jumper:SolderJumper_2_Open, value 0R, footprint R_0402. AREF: base RS-002 error 'no source unless user solders a jumper (+3V3 via JP1)' -> tip RS-001 warning 'AREF has no declared source', still false. No duplicate in ISSUES / FIXED (KH-1300 / KH-1405 are the RS-002 rule, not the jumper-state reader).
+
+---
+
+- **Root cause / fix:** A fitted 0 ohm part on chip pads reads closed; the footprint goes before the symbol, as ruled. 26 units: 77 closed states, 7 RS-001 to RS-003, 3 PP-001 errors and 4 SJ-DET warnings go.
+- **Fixed:** e1754c8f (v3.0.4, wave 13c)
+- **Verification:** CIRCUITSTATE and KiExport Mitayi JP1 read bridged. AURA JP101 and PMW3610 v3 JP1 (bridged symbol, open footprint) read open: the footprint goes first, on purpose.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1540: RS-001's open-jumper sentence stays singular when several jumpers reach a source (`rs001-open-jumper-text-singular`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-18, product v3.0.3 Wave 12k handoff (`12k/handoff-wave12k.md` §4 `rs001-open-jumper-text-singular`; found by the CHANGELOG pass, reviewer slice 2); checked by the harness at `52746413`
+**Target:** v3.0.4 (text only)
+
+The RS-001 description reads "An open solder jumper also reaches a source (+1V8 via JP4, +3V3 via JP5)", singular with two jumpers (`signal_detectors.py:5702`; `tools/tests/test_bridge_audits.py:97` asserts the text). Text only.
+
+**Harness check (`52746413`):** Code at `52746413`: `signal_detectors.py:5700-5706` writes the head sentence for any jumper count; only the tail switches to "one of these jumpers". **Precision:** the test that pins the two-jumper text is `test_bridge_audits.py:112-114` (`test_two_open_jumpers_ask_for_one_of_them`); :97 is the one-jumper case. Tip corpus: 67 RS-001 records carry the sentence, 2 of them on 1 unit name two jumpers: CRImier MyKiCad `Breakouts_ptn3222_breakout` "(+3V3 via JP9, +1V8 via JP8)".
+
+---
+
+- **Root cause / fix:** The open-jumper sentence has a plural; 65 RS-001 texts change for all causes of A5.
+- **Fixed:** da9eb624 (v3.0.4, wave 13c)
+- **Verification:** ptn3222 `Veusb` and `Vi2c` read "Open solder jumpers also reach a source"; one jumper stays singular.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1334: RS-001's wording split (`signal_detectors.py:5301`) finds power symbols by a `#` reference prefix (`power-symbol-identified-two-ways`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-11-19, product v3.0.3 Wave 12c handoff (`kh-filings-wave12c.md` B item 52 `power-symbol-identified-two-ways`); checked by the harness at `ea5f7fd1`
+
+ - Symptom: RS-001's wording split (`signal_detectors.py:5301`) finds power symbols by a `#` reference prefix; the PWR_FLAG audit finds them by `type == "power_symbol"`. A power symbol whose reference does not start with `#` counts in RS-001 as a part's power input ("carries power_in pins", deterministic). Pre-existing.
+ - Fix direction: test the component type in RS-001 too (12j predicate consolidation).
+ - Evidence: `D/reviews/final-S.md` M3.
+
+**Harness check (`ea5f7fd1`):** signal_detectors.py:5309-5311 part_power_in excludes components whose ref starts with '#'; audits.py:139 uses type == 'power_symbol'. This is the residue of the KH-1024 close (b58da404 keyed the fix on the '#' prefix); cite KH-1024 in the filing. Note: Line :5311 (part_power_in filter), not :5301.
+
+---
+
+- **Root cause / fix:** One test for power symbols in the wording split. Corpus reach 0.
+- **Fixed:** da9eb624 (v3.0.4, wave 13c)
+- **Verification:** code read (`_power_symbol_pin`, `signal_detectors.py:6340`); no corpus record.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1444: `_divider_tap` (`signal_detectors.py` ~:5425, Task 11) takes a resistor whose two pins share the net as "≥ 1 kΩ to a rail" (its far end is the net itself) (`divider-tap-self-looped-resistor`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-08, product v3.0.3 Wave 12d-2 handoff (`kh-filings-wave12d-2.md` B item 61 `divider-tap-self-looped-resistor` (close A/B, `reconcile-wave12d-2.md` "Two hand-checked moves"; controller ruling 2026-12-08)); checked by the harness at `02768499`
+
+ - Severity: LOW (right outcome, wrong reason; 4 records).
+ - Symptom: `_divider_tap` (`signal_detectors.py` ~:5425, Task 11) takes a resistor whose two pins share the net as "≥ 1 kΩ to a rail" (its far end is the net itself). OLIMEX ESP32-PoE legacy `.sch` ×4 (Rev E BackupFiles, Rev M, Rev M1, ISO Rev D BackupFiles): the legacy parse puts both pins of R39 (10 k) on `+3.3V` (the KiCad twin `Rev_M.kicad_sch` has R39 `+3.3V` → `GPIO15`); with R29 to GND the net reads as a bias tap and RS-001 "`+3.3V` has no declared source" is removed. The removal is right only because the base warning was itself a legacy-parse artefact (the twin's U7 TPS62A02 sources `+3.3V`). These are the only self-looped cases among lane S's 213 RS-001 removals. `sk-rail-divider-tap` restated −194 (−190 + these 4).
+ - Fix direction: skip a resistor whose two pins are on the same net.
+ - Wave: v3.0.4 (was 12d-3; fixed together with the legacy reader: alone it brings back 4 false RS-001 on the OLIMEX ESP32-PoE legacy units).
+**Count:** A 25 + B 36 = **61 new open KHs** (the harness may fold the notes 54-59 into fewer).
+
+**Harness check (`02768499`):** Gate units.jsonl: RS-001 '+3.3V has no declared source' disappears on OLIMEX/ESP32-POE HARDWARE_ESP32-PoE-hardware-revision-E_BackupFiles_ESP32-PoE_Rev_E.sch, -revision-M_ESP32-PoE_Rev_M.sch, -revision-M1_ESP32-PoE_Rev_M1.sch and OLIMEX/ESP32-POE-ISO HARDWARE_ESP32-PoE-ISO-Rev.D_BackupFiles_ESP32-PoE-ISO_Rev_D.sch. Tip snaps: legacy R39 pins 1 and 2 both on +3.3V; the KiCad twins Rev_M.kicad_sch / Rev_M1.kicad_sch have R39 +3.3V -> GPIO15\HS2_CMD. Code signal_detectors.py:5425-5452 _divider_tap: with n1 == n2 == net_name, far = the net itself, a power net, so to_rail = True. Tip walk over every RS-001 disappearance in the gate (262 records / 231 u, all lanes): a resistor with both pins on the removed rail occurs only on these 4 (R39), so 'the only self-looped cases' holds wave-wide. No existing KH.
+
+**2026-12-11 addendum (Wave 12d-3, untouched):** the code moved: the tap test is now `_divider_tap_net` (`signal_detectors.py` ~:4470) at `16113275`; the self-looped resistor shape is unchanged.
+  Harness check (`16113275`): No fix in 1974fa1d..16113275, but the code moved: the nested _divider_tap (base signal_detectors.py:5425) is now module-level _divider_tap_net (tip :4470, commit 79277308) and gained the _lower_named_voltage / _sense_node exception (18f18319). The self-loop shape is unchanged (n1 == n2 == net_name -> far = the net, a power net -> to_rail). OLIMEX ESP32-PoE / -ISO legacy x4 RS-001 '+3.3V' absent at base and tip.
+
+**Addendum (2026-12-25, v3.0.4 Wave 12e, `bd61b912`):** Placement: wave 13c (product, 12e plan).
+
+---
+
+- **Root cause / fix:** A resistor with both pins on the net is no tap leg.
+- **Fixed:** d20402e0 (v3.0.4, wave 13c)
+- **Verification:** the four OLIMEX legacy sheets read R39 as `+3.3V` to `GPIO15`, and RS-001 on `+3.3V` does not come back.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1677: a boost regulator's `output_rail` names the net on the input side of its inductor (`regulator-boost-output-is-input`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, 13c (proposed by the product)
+**Discovered:** 2026-12-27, product v3.0.4 Wave 13b handoff; numbered and checked by the harness at `e38ecc29`
+**Symptom (product):** 42 boost records name the net on the inductor's input side as `output_rail` (FP6291, FP6296, LM5122, LT1618, LM5158, MAX5026, MT3608B, HX3608, LN2220, TPS61040); right is the net after the diode. A 4-line change in `_inductor_output_net` (`signal_detectors.py`) removes 34 RS-001, 7 PS-001 and 6 PP-001, but adds 4 RS-002 and 2 PP-001 errors and 5 RS-001 warnings, so it needs its own survey. List: `runs/A9/wo.txt`, RECT rows. Near: KH-1261 (closed here).
+
+**Harness check (`e38ecc29`):** Confirmed: all 43 RECT rows of `wo.txt` (43 units; the filing says 42) still name the input side (`_inductor_output_net`, `signal_detectors.py:2420`). A probe patch on a scratch copy moved all 43: RS-001 -33, PS-001 -8, PP-001 -6, but RS-001 +7 warnings, RS-002 +3 and PP-001 +3 errors, VD-004 +60. The added errors were not judged, so the survey is needed.
+
+---
+
+- **Root cause / fix:** A boost's output is the net behind its rectifier. RS-001 +7 / -32, RS-002 +2, PS-001 -8, PP-001 -6; every added error and warning is true.
+- **Fixed:** 11233c80 (v3.0.4, wave 13c)
+- **Verification:** all 43 listed records name the net behind the rectifier (FP6291 `BOOST` to `5OT`, LM5158 `+BATT` to `+48VOUT`).
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1488: the same pin-name sets live in separate copies (enable names, the CE tuple, two `_SUPPLY_NAMED_PIN` patterns) (`name-list-copies`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 18 `name-list-copies`); checked by the harness at `16113275`
+**Target:** v3.0.4, code hygiene; final-TD Minor 4, final-LM M4
+
+The same name sets live in separate copies: enable names in a third copy at `signal_detectors.py` ~:2052 (not `ACTIVE_LOW_ENABLE_NAMES`; `nEN` / `CE#` do not match there), the CE tuple literal at `system_analyses.py` ~:1987, and two module-private `_SUPPLY_NAMED_PIN` patterns with different spellings (`validation_detectors.py` ~:536 `VSUP` / `VPWR` vs `signal_detectors.py` ~:5920 `VM` / `PVIN`). No behaviour change measured.
+
+**Harness check (`16113275`):** Tip: signal_detectors.py:2054-2055 enable names ('EN', 'ENABLE', 'ON', '~{SHDN}', 'SHDN', '~{EN}') or pn_base == 'EN' (pn_base strips only trailing digits / '_', so NEN, CE#, EN# miss); schematic/system_analyses.py:1987 CE tuple ('~{CE}', 'CE#', 'CE_N', '/CE', 'NCE') beside kicad_core/classify.py:40 ACTIVE_LOW_ENABLE_NAMES; validation_detectors.py:536 _SUPPLY_NAMED_PIN (= _SUPPLY_INPUT_PIN | _SUPPLY_PIN_NAME) vs signal_detectors.py:5924 (own pattern with VM / PVIN). Lines match (~:2052 -> :2054, ~:5920 -> :5924). Related open KH-1432 (regulator-role-pins-copies, v3.0.4) is a neighbouring copy (_REGULATOR_ROLE_PINS / the screen's VIN set at :2056), not these sets; KH-1376 / KH-1377 close. Target v3.0.4.
+
+---
+
+- **Root cause / fix:** The CE list is derived from `ACTIVE_LOW_ENABLE_NAMES`; the unread enable branch is gone. 0 of 8,868 units change. The two `_SUPPLY_NAMED_PIN` patterns stay apart on purpose: they answer different questions.
+- **Fixed:** 85919013 (v3.0.4, wave 13c)
+- **Verification:** the third enable list is gone; the CE test derives from `ACTIVE_LOW_ENABLE_NAMES`. The two `_SUPPLY_NAMED_PIN` patterns stay apart on purpose, they answer different questions.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1461: PU-001 asks for a pull-up on a lone open-drain pin (no other pin on the net, no no-connect flag) (`pu001-lone-pin`)
+
+**Severity:** MEDIUM (7,640 of 18,123 PU-001 records / 3,698 u at base sit on lone-pin nets)
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` A item 4 `pu001-lone-pin`); checked by the harness at `16113275`
+**Target:** v3.0.4
+
+PU-001 trusts a lone open-drain pin (no other pin on the net, no no-connect flag) and asks for a pull-up. At `$BEFORE` 7,626 of 18,084 PU-001 records (3,690 u) sit on lone-pin nets (survey TG, `census/pu001-lone-before.json`). This wave exposes 2 more (esden mcHF U10 MCP9801 `Alert`, known-false). Fix needs a policy: an unused open-drain output needs no pull-up.
+
+**Harness check (`16113275`):** Corpus walk (PU-001 whose net has exactly one pin and no no_connect): base 02768499 = 18,123 PU-001, of them 7,640 lone / 3,698 u (filing at $BEFORE: 18,084 / 7,626 / 3,690 u; my test is slightly looser); tip 17,670 / 7,535 / 3,650 u. The 2 exposures reproduce: esden/mcHF-kicad v0.6.3_rf_rf_lo and v0.6.3_rf_rf_main PU-001 0 -> 1 'U10 pin Alert (__unnamed_6 / __unnamed_79) missing pull-up'; net __unnamed_6 holds only U10.3 Alert (output), no_connect false. No duplicate in ISSUES / FIXED (KH-556, KH-1314, KH-1378, KH-1413 are other PU-001 mechanisms).
+
+---
+
+- **Root cause / fix:** 7,231 lone-pin warnings go. Narrowed by ruling: 516 lone control inputs on 345 units stay, because no other rule reports them.
+- **Fixed:** f2661e45 (v3.0.4, wave 13c)
+- **Verification:** missing pull-ups on one-pin nets 7,936 to 516. The 516 lone control inputs on 345 units stay by ruling, because no other rule reports them.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1493: PU-001's open-drain suffix test matches `FORCE-` because it ends in `CE` (MAX31865) (`pu001-force-suffix`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, harness agent verifying the Wave 12d-3 close of KH-1314 at `16113275`
+**Target:** v3.0.4
+
+**Symptom:** the pin-name suffix test in `validation_detectors.py` ~:321-324 reads `FORCE-` as an enable (`…CE`), so PU-001 asks for a pull-up on the MAX31865 RTD force pin: 22 false PU-001 / 13 u, base = tip. Same mechanism as KH-1314's `…OD` clause; no open KH names it.
+**Harness check (`16113275`):** corpus walk of both gate trees: 22 PU-001 records / 13 u on MAX31865 `FORCE-`, identical at `02768499` and `16113275`.
+
+**2026-12-18 addendum (GitHub triage filing `pu001-int-suffix-supply-name` (found while checking #77), `kh-filings-triage.md` A item 13, folded in by the harness: this KH already covers it):**
+PU-001 reads the supply net `VCCINT` as an interrupt line by its `INT` suffix and asks for a pull-up (ehbc-project, EPF6016). Reach not counted; it sits inside the 377 PU-001 records / 254 units whose net also carries the same part's supply pin (`G/runs/i77/pu_same_part.py`).
+
+Harness check (`a7ede805`): Fold into KH-1493: the same suffix test, validation_detectors.py:321-324 `pin_upper.endswith(pn)` over `_PULLUP_PIN_NAMES` (:173-184, which holds `INT`), reads `VCCINT` as `…INT` the way it reads `FORCE-` as `…CE`. **Correction:** it is the pin name, not the net: EPF6016QC240 pins named `VCCINT`, typed `power_in`, on unnamed single-pin nets ('U29 pin VCCINT (__unnamed_15) missing pull-up resistor'). Tip outputs: 54 PU-001 records / 8 u, all ehbc-project ehbc-proto1-board, all EPF6016QC240.
+
+**2026-12-18 addendum (product → harness, reach of the `VCCINT` case at the tip; corrects the 54 / 8 u in the addendum above):**
+Over the product's tip run `W3/corpus-tip-a7ede80` (`a7ede805`): 82 PU-001 "missing pull-up" records / 13 u / 5 repos on pins named `VCCINT*`: ehbc-project 54 / 8, hdlguy 16 / 2 (incl. `VCCINT_1` / `VCCINT_2`), tpecar 9 / 1, Hyiger-Designs 2 / 1, es-ude 1 / 1. Also es-ude elastic-ai.hardware `v6_board_main_env`: "U8 pin VCCINT: pull-up R21 value too low (1R)" on `FPGA_VCC_1V`.
+  Harness check (`a7ede805`, same run): 102 "missing pull-up" records / 15 u / 6 repos. The product's five repos match one for one; the product's count misses arsanysamir AES-HW 20 / 2 u (U4 XC7S50-FTGB196, units `Hardware Engneering_Project_schematic_FPGA.kicad_sch` and `…_schematic_calculator.kicad_sch`, both rc 0 in the run's `rows.jsonl`). The value-too-low record is the only other `VCCINT` PU-001 (1 / 1 u; its `pins` list is empty, so a walk on `pins[].pin` misses it). Its R21 is not a pull-up: Value `0.82R`, from `VCC_1V` (also on U5 `SENSE3+`, so a current-sense shunt) to `FPGA_VCC_1V`, the net of U8's ten `VCCINT` pins (SPARTAN7-LX15). PU-001 reads the supply shunt as a pull-up and prints 0.82 Ω as "1R". The 54 / 8 u in the addendum above counted the ehbc board only.
+
+---
+
+- **Root cause / fix:** 753 records on look-alike names go. `VCCINT` in es-ude (with the R21 shunt record), arsanysamir, hdlguy, tpecar and Hyiger: gone.
+- **Fixed:** f2661e45 (v3.0.4, wave 13c)
+- **Verification:** `FORCE-` 22 to 0; no `VCCINT` left on the named repositories; the es-ude R21 record is gone.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1238: PU-001 reads a 0 Ω strap to a rail (Board-Folk NeoGeoAES PAL1 tying INT to VCC) as a "pull-up value too low (0R)"
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 32 `pu001-zero-ohm-tie`); checked by the harness at `7ed10f3e`
+
+- Symptom: PU-001 reads a 0 Ω strap to a rail (Board-Folk NeoGeoAES PAL1 tying INT to VCC) as a "pull-up value too low (0R)".
+- Reach: 4 records.
+- Evidence: `E/task-6-report.md` Minor 2.
+- Wave: 12d.
+
+**Harness check (`7ed10f3e`):** validation_detectors.py:366-372: pu['ohms'] < pu_min with ohms 0 gives 'value too low (0R)'; no zero-ohm skip.
+
+---
+
+- **Root cause / fix:** 58 info on 0 ohm straps go, with the 4 Board-Folk records of the text.
+- **Fixed:** f2661e45 (v3.0.4, wave 13c)
+- **Verification:** Board-Folk 4 to 0; records printing "(0R)" 62 to 4, the 4 are real 0.4 ohm parts.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1466: an input typed passive or unspecified by its symbol (ADS1256, DAC8814, AD5626) is read as a driver of the net (`passive-input-driver`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` A item 13 `passive-input-driver`); checked by the harness at `16113275`
+**Target:** v3.0.4, from R-M1
+
+An input typed passive by its symbol (ADS1256, DAC8814, AD5626) is read as a driver of the module's net: 8 false VM-001 errors (K-Eckert15 ADS1256 ×4, annegautham DAC8814 ×3, BlueJayRacing AD5626 ×1; annegautham `CS_DAC` is true and stays) (L217).
+
+**Harness check (`16113275`):** VM-001 base -> tip: K-Eckert15/RockSAT LMP_Circuit 0 -> 4 errors (CS, MISO, MOSI, SCLK, 5.0V / 3.3V); annegautham IEEE_TechnicalProgram_2026 KiCAD_Example_PCB_2_Mainboard +4 (CS_DAC, LDAC_DAC, MOSI_DAC, SCK_ADC = 3 false + CS_DAC, which has R39 10k); BlueJayRacing 23xt_kicad 05-shock dyno +1 (!LDAC). That is 8 false, as stated. Pin types: DAC8814 ~{CS} / ~{LDAC} / SDI / CLK passive, AD5626 LDAC* passive, but ADS1256 CS / DOUT pins are typed 'unspecified', not passive (RULINGS M1 says 'passive / unspecified-typed'). No duplicate: KH-1347 (cross-domain pass), KH-1401 (display modules typed passive) and KH-735 (SPI passive CS) are other mechanisms. **Correction:** 'An input typed passive by its symbol' -> 'an input typed passive or unspecified by its symbol (DAC8814 and AD5626 passive, ADS1256 unspecified)'.
+
+**2026-12-18 addendum (GitHub #76, `kh-filings-triage.md` C):** size at the tip: 612 VM-001 errors take their top level from a passive (350) or unspecified (262) pin, of 850 / 214 u with no typed driver at the top level. The generated all-passive symbol of GitHub #76 ("also seen") is this KH; KH-1525 (`vm001-sink-array-com-level`) is its sink-array case.
+
+---
+
+- **Root cause / fix:** An input typed passive no longer drives the net. VM-001 for all of B2: -669 errors on 215 units, 2 errors to warnings, 0 added.
+- **Fixed:** ab9a5f51 (v3.0.4, wave 13c)
+- **Verification:** 7 of the 8 named errors are gone. K-Eckert15 `MISO` stays and is true (the ADS1256's `DOUT` at 5 V into a Pico), so the entry's 8 should read 7.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1467: an output-enable pin typed bidirectional is read as a driver (VM-001) (`typed-bidirectional-oe`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` A item 14 `typed-bidirectional-oe`); checked by the harness at `16113275`
+**Target:** v3.0.4, from R-M1
+
+An output-enable pin typed bidirectional is read as a driver: Jack-p-hammer 2.009-Green-Team ×2 false VM-001 errors.
+
+**Harness check (`16113275`):** Jack-p-hammer/2.009-Green-Team 'M6_CPR Machine Single-Pager' VM-001 0 -> 3 errors at the tip. Two of them are SPI_CS2 and SPI_CS3, where IC1 'SPI Tri-State Buffer' 1OE / 2OE are typed bidirectional beside Teensy4.1 pins and U9 / U10 CS inputs. The third (SDO) is a different net (1Y / 2Y + MCP2517FD SDO). That is x2, as stated. No duplicate found.
+
+---
+
+- **Root cause / fix:** An output enable typed bidirectional is no driver. Jack-p-hammer `SPI_CS2` / `SPI_CS3` are now true warnings.
+- **Fixed:** ab9a5f51 (v3.0.4, wave 13c)
+- **Verification:** Jack-p-hammer `SPI_CS2` and `SPI_CS3` go from error to warning.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1527: VM-001 reads bidirectional pins on a net pulled up to the lower rail (an open-drain I2C bus) at their own supply, so a 5 V + 3.3 V bus is an over-voltage error (`vm001-bidirectional-pulled-to-lower-rail`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-18, the product's GitHub triage of #76 / #77 / #78 / PR #74 / PR #75 (`kh-filings-triage.md` A item 3 `vm001-bidirectional-pulled-to-lower-rail`; GitHub #76, "also seen"; placement ruled by the user 2026-12-18); checked by the harness at `a7ede805`
+**Target:** v3.0.4
+
+Bidirectional pins of a 5 V part and a 3.3 V part on a net pulled up to the lower rail (an open-drain I2C bus) give the over-voltage error; nothing drives 5 V. Base and tip alike. Corpus at the tip: 48 errors / 32 units on I2C-named nets (71 / 44 for any bidirectional pin pulled to the lower level). KH-1348's remainder (a) is the VIH side of the same nets; nothing covers the over-voltage wording.
+
+**Harness check (`a7ede805`):** Code: the pull level replaces a pin's level only for `_is_open_drain_endpoint` pins (validation_detectors.py:886-908: `open_collector` type, opto outputs, status / PG / fault names) at :1239-1247; a `bidirectional` SDA / SCL is none of these, so it keeps its IC's supply and the net's v_max is the higher supply. Corpus (tip outputs): eylolaycan stm32-f042f6-board `I2C_SDA`: U7 MCP23008 SDA (bidirectional, 5 V), U1 STM32F042 PF0 and U4 ICM-20602 SDA/SDI (bidirectional, 3.3 V), R9 4.7k to 3.3 V, error '5.0V / 3.3V'. Re-count over the tip VM-001 errors with my own filter (a top-level pin typed bidirectional, every pull-up on the lower level): 43 / 29 u on I2C-named nets, 67 / 42 u on any net; the filing's 48 / 32 and 71 / 44 come from a slightly wider filter, same order. Not a duplicate: KH-1348 (open; its remainder (a) is the VIH side of these nets), KH-1484 (cross-domain pass, open-drain pull level), KH-1457 (FIXED; an optocoupler open-collector output pulled to the lower rail).
+
+**Addendum (harness, 2026-12-20, v3.0.3 tag `84dd153f`):** new cases from the product's v3.0.3 README-search candidates (`12k/kh-candidates-readme.md` item 3).
+- hackclub/OnBoard MiniMorse SCL / SDA: ATmega328P at +5V, OLED DS1 at 3.3 V, 4.7k to +3.3V.
+- AlexSniper/ATmega328_control_Board IC_SDA / IC_SCL: ATmega328PB at 5VDC, MCP23017 at 3.3VDC, 4K7 to 3.3VDC.
+- Insight-Wisconsin/FES_Hardware ESP32_SDA / SCL: also KH-1468, since the DevKitC is read at 5 V from EXT_5V.
+- The real issue on these nets is the KH-1348 (a) under-drive side. The ATmega328P TWI VIH is 0.7 VCC = 3.5 V at 5 V (Atmel-42735B §32.7 p372), above the 3.3 V pull-up.
+
+---
+
+- **Root cause / fix:** A bus pulled up to the lower rail is judged there: eylolaycan, MiniMorse x2, AlexSniper x2, FES x2.
+- **Fixed:** ab9a5f51 (v3.0.4, wave 13c)
+- **Verification:** all 7 named records are gone; errors pulled to the lower rail on I2C nets 58 to 3. The 3 left share a resistor reference (KH-483).
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1478: the SDA / SCL pairing takes the first SCL that shares a device with the SDA, so buses on one MCU cross (`i2c-sda-scl-first-shared-device`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 8 `i2c-sda-scl-first-shared-device`); checked by the harness at `16113275`
+**Target:** v3.0.4
+
+The pre-existing pairing takes the first SCL that shares a device with the SDA: of Task 28's 89 re-keyed entries, ≥ 25 pair with another bus's SCL on the same MCU, and 5 of its 24 new pairs cross buses (~30 info records, no issues on them) (Task 28 I-1, L254).
+
+**Harness check (`16113275`):** Tip schematic/system_analyses.py:1193-1203: each SDA takes the first SCL entry sharing any device, then break. freudenthal/I2CTCA9548Multiplexer TCA9548AI2CMultiplexer.kicad_sch at the tip: 9 SDA nets (the mux channels and the upstream SDA) all paired with one SCL (/bb50843c-.../SCL). Pre-existing; no existing KH (searched first SCL / scl_net / pairing). Target v3.0.4.
+
+**Addendum 2026-12-22 (v3.0.4 rulings handoff):** 1,169-1,302 mispaired SDA records in 653-748 units (two scans, different denominators).
+
+---
+
+- **Root cause / fix:** The clock of a bus follows the data line's name, then its channel: 1,528 rows on 862 units. freudenthal's multiplexer: 9 data lines, now 9 clocks, was 1.
+- **Fixed:** be4d87dd (v3.0.4, wave 13c)
+- **Verification:** freudenthal, both sheets: 9 data lines with 9 clocks, was 1; rows that took another clock than their own 1,154 to 0.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1476: PP-DET `power_mux` reads only `IN` / `VIN*`, so TPS2112A / TPS2113A `IN1` / `IN2` give empty `input_rails` (`power-mux-numbered-inputs`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 6 `power-mux-numbered-inputs`); checked by the harness at `16113275`
+**Target:** v3.0.4
+
+PP-DET `power_mux` reads only `IN` / `VIN*`; TPS2112A / TPS2113A name their inputs `IN1` / `IN2`, so the new records on Foalyy silver-kicad U6 and etrommer ultramote U2 ×2 have empty `input_rails` (Task 15, L213).
+
+**Harness check (`16113275`):** Foalyy/silver-kicad silver.sch U6, etrommer/ultramote pcb_ultramote.kicad_sch U2 and pcb_power.kicad_sch U2: PP-DET power_mux new at the tip (none at base), input_rails [] (output LDO_IN / __unnamed_32 / __unnamed_0). Tip domain_detectors.py:3031-3043 takes inputs only from _POWER_IN_PINS (:2931 VIN, IN, V_IN, VINA, VINB, VIN1, VIN2, SUP, VS) or VIN*; IN1 / IN2 are not read. No duplicate (KH-1420 closes: RS-001 sourcing; KH-1313 FIXED). Target v3.0.4.
+
+**Addendum (2026-12-27, v3.0.4 Wave 13b, `e38ecc29`):** PP-DET does not read `OUT_1` and `V_{IN}` either. mighty-mppt IC1502 (TPS2121) names `+12C` as output, right is `+12V`; 2 units.
+
+---
+
+- **Root cause / fix:** 65 PP-DET change. silver-kicad U6 and both ultramote U2 have two inputs; mighty-mppt IC1502 gives `+12V` on both units.
+- **Fixed:** c2916032 (v3.0.4, wave 13c)
+- **Verification:** silver-kicad U6 and ultramote U2 x2 have two inputs, mighty-mppt IC1502 gives `+12V` on both units.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1485: BZ-DET sets `direct_gpio_drive` for a buzzer driven by an audio amplifier's output (`bzdet-amp-output-direct-gpio`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 15 `bzdet-amp-output-direct-gpio`); checked by the harness at `16113275`
+**Target:** v3.0.4; final-LM M5
+
+BZ-DET sets `direct_gpio_drive` for a buzzer driven by an audio amplifier's output: galopago iot-badge ×3 (SSM2211S `VoutB`) and mentalDetector Quansheng (LN4898), 4 of Task 18's 8 records. Info grade, no code consumer.
+
+**Harness check (`16113275`):** galopago/iot-badge-legacy x3 (iot-badge, old_iot-badge-433, old_iot-badge-915) LS1 and mentalDetector Quansheng UV-K5 SP1: BZ-DET direct_gpio_drive absent (base) -> true (tip); iot-badge driver_ic U8 SSM2211S, the speaker net holds only LS1.2 and U8 VoutB. Continues from KH-1374 (closes with Task 18); no other KH. Target v3.0.4.
+
+---
+
+- **Root cause / fix:** 96 BZ-DET records on 88 units lose the flag, with the 4 named ones.
+- **Fixed:** c2916032 (v3.0.4, wave 13c)
+- **Verification:** iot-badge x3 `LS1` and Quansheng `SP1` lose the flag.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1557: the sleep audit's always-on total counts loads on rails it marks as off in sleep, and never treats a load-switched rail as switchable (`sleep-audit-always-on-total`)
+
+**Severity:** LOW (an estimate section)
+**Placement:** v3.0.4, wave 13c
+**File:** At `84dd153f`.
+- `skills/kicad/scripts/schematic/system_analyses.py:763-778`: every non-pull-up entry goes into `always_on_uA`, `total_estimated_sleep_uA` and the "Always-on current" line, whatever its `likely_state`.
+- `:676-685`: a regulator-EN-switched rail counts only in the realistic figure, and only when EN reads `controlled`.
+- `:705-709`: pull-ups on a disabled rail stay worst-case.
+- Load switches:
+  - PR-DET drops them (`signal_detectors.py:2164-2176`);
+  - `build_power_sequencing_graph` knows them (`domain_detectors.py:5508`), but the sleep audit does not read it (`schematic/pipeline.py:1299-1301`).
+
+**Discovered:** 2026-12-20, harness, verifying the product's v3.0.3 soak candidates (`12k/soak-14-15.md` item 8: "always-on" includes +5V, which is off in sleep). The sacmap-rev2 board was not re-run.
+**Target:** v3.0.4
+
+**Observed:**
+- Insight-Wisconsin FES_Hardware: "Always-on current: 20020.6 uA". That includes D6 (20 mA) and R9, both "rail disabled during sleep", and U2 (15 µA, "can be disabled via EN"), while `realistic_total_uA` is 1454.
+- Bergi84/GrowOMatic +3V3: the same pattern.
+- On both boards EN is in fact tied to VIN (the KH-439 2026-12-08 addendum). The contradiction between the headline and the entries is this KH.
+
+**Related:** KH-439.
+**Fix direction:**
+- Build the always-on total from the entries that still conduct.
+- Add load-switch outputs with a controlled enable to the switchable rails.
+- Zero the pull-ups on a disabled rail.
+
+**Gate budget (when fixed):** `sleep_current_audit` totals and observations.
+
+---
+
+- **Root cause / fix:** The always-on total is the sum of what still conducts; load-switched rails and pull-ups on an off rail are read. On FES_Hardware and GrowOMatic the total no longer exceeds the realistic figure.
+- **Fixed:** 8ec4ea59 (v3.0.4, wave 13c)
+- **Verification:** the always-on total exceeds the realistic figure on 0 of 13,485 units; FES_Hardware 20,020.57 / 21,474.83 uA.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1654: PS-001 reports a regulator enabled from its own output as a circular dependency, at error (`ps001-self-enable`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-25, product v3.0.4 Wave 12e handoff; numbered and checked by the harness at `bd61b912`
+**Symptom (product):** PS-001 calls a regulator enabled from its own output a circular dependency (mangoh-red U600, tmk HHKB U3). Evidence: `survey-12e-LR.md:244`, `:284`.
+
+**Harness check (`bd61b912`):** Confirmed; raised from LOW. Both boards get an error marked deterministic ("U600 -> U600"). In a random sample of 11,502 outputs all 12 circular records are such self-loops. Code: `validation_detectors.py:1712`.
+
+**Addendum (2026-12-27, v3.0.4 Wave 13b, `e38ecc29`):** Placement: v3.0.4, wave 13c (product).
+
+---
+
+- **Root cause / fix:** 26 errors go. 11 kept by the task, 10 of them true; the false one (ch570sao9v U4) goes with `11233c80`. mangoh-red U600 and HHKB U3 are gone.
+- **Fixed:** b429f256 (v3.0.4, wave 13c)
+- **Verification:** mangoh-red U600 and HHKB U3 x2 are gone; 10 self-loop errors stay on 10 units, as the product lists.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1555: UC-001 gives the device-side VBUS capacitor advice on USB host ports (a Type-A receptacle fed from a rail) (`uc001-host-port-role`)
+
+**Severity:** LOW (wrong advice on a warning)
+**Placement:** v3.0.4, wave 13c
+**File:** At `84dd153f`.
+- `skills/kicad/scripts/schematic/system_analyses.py:3019-3065`: UC-001 looks only for capacitors on the connector's VBUS net and never decides host or device. Wording at `:3119-3126`.
+- `is_device_port` (`:2722`) and `vbus_driven` (`:3029`) feed only UC-004 (`:3081-3092`).
+
+**Discovered:** 2026-12-20, harness, verifying the product's v3.0.3 soak candidates (`12k/soak-14-15.md` item 4, a USB-A host port). The sacmap-rev2 board was not re-run.
+**Target:** v3.0.4
+
+**Observed:**
+- CapnKernel/openkayo J6 / J7 (USB_A, VBUS from +5V through F2 / F1): "USB 2.0 recommends >=1uF bulk + 100nF…", "Add bulk (>=1uF) + 100nF".
+- Twisted-Fields/acorn-robot-electronics J7 "USB HOSTING OUT": the same advice.
+
+**Expected:** on a downstream port, the host-side bulk rule (USB 2.0 §7.2.4.1, 120 µF low-ESR; per port vs per hub is read differently), or role-neutral wording.
+**Fix direction:**
+- Decide the port role first:
+  - host: a Type-A receptacle, or VBUS fed from a rail through a fuse / switch / regulator;
+  - device: B, micro-B or a sink;
+  - otherwise unknown.
+- Word UC-001 and UC-004 by role.
+
+**Reach:** UC-001 on Type-A connectors: 177 records / 119 units (regex, includes some plugs); 15 have a fuse on VBUS.
+**Gate budget (when fixed):** UC-001 text / severity on host ports.
+
+---
+
+- **Root cause / fix:** 85 UC-001 and 9 UC-004 texts speak of a host port; ids and severities stay.
+- **Fixed:** c165de4d (v3.0.4, wave 13c)
+- **Verification:** openkayo J6 / J7 and acorn cm4-robot J7 speak of a host port; 85 UC-001 and 9 UC-004 texts change.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1771: `sync_datasheet_urls` gives one part's datasheet link to every part with the same reference (`sync-datasheet-shared-reference`)
+
+**Severity:** MEDIUM
+**Placement:** v3.0.4, wave 13c (placed by the product, 2026-12-28)
+**Discovered:** 2026-12-27, harness, v3.0.4 Wave 13b gate at `e38ecc29`
+**Symptom:** `extract_symbols` (`bom/scripts/sync_datasheet_urls.py:92`) keeps parts in a dictionary by reference, so of several unannotated `U?` parts the last one stands for all, and `apply_updates` writes its link to each of them.
+**Evidence:** Reproduced at `e38ecc29` and `898a60d5` with two `U?` parts, LM317 with a link and NE555 without: a normal run, **without** `--overwrite`, replaces the LM317's link by the NE555's and reports "Filled 1 empty Datasheet field". Real file, with `--overwrite`: barisdinc `13cmPico_ADF8349.kicad_sch`, the LM4562 link also goes to RP2040, CR2013-MI2120 and AD8132ARMZ. Reading `symbol_instances` does not fix it. Near: `bom-edit-symbol-instances`.
+
+---
+
+- **Root cause / fix:** Where a reference stands for different parts nothing is written, and the message says so. 131 write runs on copies.
+- **Fixed:** a1909b2b (v3.0.4, wave 13c)
+- **Verification:** runs on copies, read back with kicad-cli 10.0.9: two `U?` parts leave the file unchanged and are both named; barisdinc `13cmPico_ADF8349` writes only the two LM4562.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1596: a CRLF schematic is written back with LF line ends (`edit-properties-crlf`)
+
+**Severity:** LOW
+**Placement:** v3.0.5 (harness default; the product places it)
+**Discovered:** 2026-12-22, product v3.0.4 Wave 13a handoff; numbered and checked by the harness at `d77d869d`
+**File:** `skills/bom/scripts/edit_properties.py:486`, `skills/bom/scripts/sync_datasheet_urls.py:303`
+**Harness check:** `edit_properties.py` on a CRLF schematic: 0 CRLF left in 1,097 lines after a one-property edit.
+
+---
+
+- **Root cause / fix:** the BOM tools keep a file's CRLF line ends.
+- **Fixed:** a1909b2b (v3.0.4, wave 13c)
+- **Verification:** a CRLF sheet with 35 line ends keeps them (`edit_properties.py` 0 to 43 CRLF, `sync_datasheet_urls.py` 0 to 35, no bare LF). In a file with mixed line ends new lines take CRLF and old ones are kept.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
 ## 2026-12-28 — KH-1502: `check_instance_consistency` passes two unit-1 placements of one reference (more instances than distinct units reads as fine) (`ref-collision-unit-check`)
 
 **Severity:** LOW
