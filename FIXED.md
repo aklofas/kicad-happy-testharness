@@ -11,6 +11,41 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2026-12-30 — KH-1475: the Ethernet detector does not recognise a 1000BASE-T1 jack, a plain RJ45 such as the RJCSE-5381-01, or a discrete transformer named only in its description (`eth-jack-not-recognised`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, product v3.0.3 Wave 12d-3 handoff (`kh-filings-wave12d-3.md` B item 5 `eth-jack-not-recognised`); checked by the harness at `16113275`
+**Target:** v3.0.4
+
+The Ethernet detector does not recognise a 1000BASE-T1 jack or the MagJack RJCSE-5381-01 (4 moved units of Task 27; the old "no magnetics" warning was false there too). With B-R3 (no advisory without a connector) a PHY whose MDI leaves on a plain header gets no advisory (E 0-5) (Task 27 review, L182).
+
+**Harness check (`16113275`):** getpwnam/diseqc_cntrl x3 (hardware_kicad-project_diseqc_cntrl, _mcu, _w5500): ET-DET IC6 W5500 magnetics [] connectors [] at base and tip; impedance_advisory 'No magnetics' warning (base) -> omitted (tip). J8 RJCSE538101 (lib diseqc_cntrl:RJCSE-5381-01, description 'Modular Connectors / Ethernet Connectors RJ45;8 contacts;sh RA TH;SMT w/LEDs') is a plain RJ45, not a MagJack; the board's magnetics are a discrete T1 H1102NL ('PULSE ELECTRONICS - H1102NL - TRANSFORMER, 1:1, 1PORT, 100BASE-TX'), wired J8 pins 1/2/3/6 -> T1 16/14/11/9, T1 TD+-/RD+- -> W5500. Neither is found: domain_detectors.py:560-563 (magnetics keywords) and :582-584 (connector keywords) read value + lib_id only; 'RJ45' and 'PULSE' sit in the description. ben5049 MSPE-J2L0-x00 (1000BASE-T1) moves on 4 units (cm-carrier-hardware cm5-carrier-v1 pcie-to-1000base-t1, cm5-carrier-v2 1000base-t1-phy, jabr-cm5-carrier jabr-control-v1 pcie-to-1000base-t1, jabr-control-v2 1000base-t1-phy): advisory warning -> omitted. So 7 moved units, not 4 (the review counted one ben5049 unit). No duplicate: KH-545 (FIXED) is integrated-magnetics jacks, KH-1355 (closes) the no-connector status. Target v3.0.4, no RULINGS conflict (B-R3 cost E 0-5 as stated). **Correction:** The Ethernet detector recognises neither a 1000BASE-T1 connector (ben5049 MSPE-J2L0, 4 moved units) nor the plain RJ45 jack Amphenol RJCSE-5381-01 (getpwnam diseqc_cntrl x3; no integrated magnetics, 'RJ45' only in its description), nor that design's discrete Pulse H1102NL transformer T1 ('PULSE' only in its description): the magnetics and connector keywords (domain_detectors.py:560-563, :582-584) read value + lib_id only, so magnetics [] and connectors []. 7 moved units (advisory warning -> omitted under B-R3); the old 'No magnetics' warning was false on getpwnam (T1 is wired between W5500 and J8) and does not apply to 1000BASE-T1 (no transformer). With B-R3 a PHY whose MDI leaves on a plain header gets no advisory (E 0-5).
+
+**Addendum (2026-12-30, v3.0.4 Wave 13c, `ffaca4f4`):** PARTIAL (7e60174a). Jack or transformer named only in the description: 15 ET-DET change, 0 new "no magnetics". **Open:** The 1000BASE-T1 jack MSPE-J2L0 stays unnamed on purpose: close that part if you agree. Transformers known only by part number (H1102NL). H1102NL on getpwnam is found now (T1 and J8, `pass` on 3 units), so transformers known only by part number are a new wish, not this entry. Only the unnamed MSPE-J2L0 is left of the text, and it gives no false finding: can close on the product's word.
+
+- **Root cause / fix:** A jack or transformer named only in its description is found. The 1000BASE-T1 jack MSPE-J2L0 stays unnamed on purpose (product ruling, 2026-12-30): it needs no transformer, and leaving it unnamed gives no false finding.
+- **Fixed:** 7e60174a (v3.0.4, wave 13c)
+- **Verification:** 15 ET-DET change, 0 new "no magnetics"; getpwnam diseqc_cntrl finds T1 H1102NL and J8, `pass` on 3 units. What is left of the magnetics is KH-1802.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
+## 2026-12-30 — KH-1492: PU-001 still asks for a pull-up on an MCP73831 `STAT` pin whose Value does not name the part (`pu001-tristate-stat-by-value`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 13c
+**Discovered:** 2026-12-11, harness agent verifying the Wave 12d-3 close of KH-1378 at `16113275`
+**Target:** v3.0.4
+
+**Symptom:** `_is_tristate_status` (`validation_detectors.py` ~:858-861) reads the Value / MPN only, so an MCP73831 drawn with Value "Charge Mgmt. IC" keeps its PU-001 on the tri-state `STAT` pin: skysedge RUST ×12 units, base = tip. KH-1378's fix covers the 194 records / 181 u whose Value names the part.
+**Harness check (`16113275`):** 74th/74th-oshw-projects TEST-test-lipo_battery 'U2 pin STAT (__unnamed_8) missing pull-up' 1 -> 0. Corpus PU-001 on STAT of an MCP7383x part (Value / lib), base -> tip: 194 / 181 u removed (the KH's census, exact); PU-001 STAT overall 405 -> 211. Code at tip: validation_detectors.py:343 (validate_pullups now asks _is_tristate_status). Residue at the tip, not in the KH's 194 (base = tip): 12 PU-001 / 12 u on skysedge/RUST_Hardware (Value 'Charge Mgmt. IC' on Battery_Management:MCP73831-2-OT, *_PowerManagement / *_Mainboard sheets) because _is_tristate_status (:858-861) reads Value / MPN only, not the lib symbol; plus Apoll011 / mohamedboubaker 'MCP73031' (typo Value on an MCP73831/2 symbol, ambiguous) x2. pfork MCP73832-2 x2 are right (MCP73832 STAT is open drain).
+
+**Addendum (2026-12-30, v3.0.4 Wave 13c, `ffaca4f4`):** PARTIAL (f2661e45). The 12 skysedge records are gone. Open: the two `MCP73031` boards of the harness check. Apoll011 and mohamedboubaker `Hardware_ORBIT` U1 `STAT` still warn; `_is_tristate_status` (`validation_detectors.py:1018`) reads the symbol only when the Value holds no part number, and `MCP73031` looks like one. The check calls them ambiguous, so a ruling can close this.
+
+- **Root cause / fix:** When the Value holds no part number, `_is_tristate_status` reads the symbol. The two `MCP73031` boards keep their warning, and that is right (product ruling, 2026-12-30): their symbol is MCP73831/2, which covers the tri-state MCP73831 and the open-drain MCP73832, and the Value does not say which.
+- **Fixed:** f2661e45 (v3.0.4, wave 13c)
+- **Verification:** the 12 skysedge RUST records are gone. Apoll011 and mohamedboubaker `Hardware_ORBIT` U1 `STAT` still warn at `ffaca4f4`, both with symbol `MCP73831/2` and Value `MCP73031`.
+- **Gate:** `results/v304_w13c_gate` at `ffaca4f4`.
+
 ## 2026-12-30 — KH-1676: PP-001 'no supply path' errors on supplies fed by a MOSFET, jumper, charge pump or VMID pin (`pp001-exposed-supply-paths`)
 
 **Severity:** MEDIUM
