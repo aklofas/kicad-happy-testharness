@@ -11,6 +11,193 @@ regressions, understanding analyzer evolution, and onboarding collaborators.
 
 ---
 
+## 2027-01-01 — KH-739: RC/high-pass residue — caps to different grounds merge onto one R, reversed high-pass nets, `claimed_components` inconsistency
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12j
+**File:** RC-DET / high-pass records (`signal_detectors.py`)
+**Discovered:** 2026-10-28, product 3.0.x Wave 4 Part A handoff (R21, R22); filed by the harness
+
+**Symptom:** caps to different grounds or far nodes still merge onto one R (unlabelled since R21); high-pass `input_net`/`output_net` read reversed when the resistor sits source-side; `claimed_components` is inconsistent between RC records (R22).
+
+**Fix direction / budget:** budget RC-DET records.
+
+---
+
+- **Root cause / fix:** Capacitors to different far nets do not add up in RC networks.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** on 2,500 random units claimed parts differ from components on 0 of 2,534 records (275 of 2,958 at the base), capacitors to more than one far net 140 to 3 (to two supplies, by ruling), and no high-pass has ground as its input. Capacitors to different grounds, supplies or earths still add up, by ruling. The same fault in dividers: KH-1880 (`vd-parallel-claimed-components`).
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-757: a TVS on an unclassified VBUS rail clears IO-001
+
+**Severity:** LOW (reach 0)
+**Placement:** v3.0.4, wave 12j
+**File:** `emc/scripts/emc_rules.py` (IO-001)
+**Discovered:** 2026-10-29, product 3.0.x Wave 4 Part B handoff; filed by the harness
+
+**Symptom:** a TVS on a VBUS rail that is not classified clears IO-001. Reach 0 in the sample.
+
+**Fix direction / budget:** see Symptom; no corpus budget expected.
+
+---
+
+- **Root cause / fix:** By KH-959.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** a TVS from `VUSB`, `V_USB` or `VBUS1` to GND no longer clears IO-001 (probe), and RoomSensorV2 J1 gets its IO-001 info. Other spellings (`V_BUS`, `USBVBUS`, `VBUSC`, `VUSB1`): KH-1846 (`io001-clamp-on-supply-pin`).
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-919: topology rails: a single cap/bias `power_out` pin makes a rail; net ties ignored; motor-driver break and bridge-name rule over-reach
+
+**Severity:** LOW (rail set: DC-DET / DO-DET / rail-dependent detectors)
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/schematic/net_analysis.py:324-382` (`topology_rail_nets`): `:356-364` (any `power_out` IC pin not excluded by name counts as a supply; a part classed `motor_driver` breaks the net; the bridge-name exemption depends on `_ic_function`), `:367-368` (`power_in` by supply name, so a VBUS / VBAT pin behind an RC counts), `:375-380` (only capacitor / resistor neighbours are read; net ties are not consulted), at `8c42799`
+**Discovered:** 2026-11-04, product 3.0.x Waves 9b + 9c handoff (`L9B/progress.md` Task 8 minors; `task-8-report.md` :213-221, :268-273; `task-8-rereview-1.md` :42, :51)
+
+**Symptom:**
+- a sensor or DSP with one `power_out` cap/bias pin makes that net a rail: LIS2MDL `C1` (set/reset cap; gains DC-DET and DO-DET "Decoupling on C1") and FV-1 `MID`.
+- a rail reached only through a net tie is missed.
+- `VBUS_DET` / `VBAT_SENSE` `power_in` pins behind an RC become rails (ruling P5; none in the sample).
+- the bridge-name rule depends on the IC classifier: a regulator described as sensor/display first falls under it.
+- the `motor_driver` break also disqualifies a real supply output on a motor-driver part, e.g. DRV83xx VREG feeding an MCU VDD.
+
+**Fix direction / budget:** require two or more supply-input pins (or a power_management part) before a lone `power_out` makes a rail; read net-tie conductors (`conductor_of`); break on bridge-named outputs only, not on every `power_out` of a motor driver. Output-changing; measure on the Task 8 sample before budgeting.
+
+---
+
+- **Root cause / fix:** (a) by a pin-name list, (b) supplies over a tie; (c), (d), (e) closed by ruling.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** (a) all 21 units lose the false rail (`C1`, `3_MID`, `COMP` / `SS`, `VQ`, `CNEG` / `CPOS`); (b) the false PP-001 on Custom_BMS `BAT` is gone; (c), (d), (e) closed by ruling without a code change, with one real supply lost under (e) accepted (DRV8874 `GVDD`, product survey). **Text corrected 2027-01-01:** the proposed fix (two or more supply-input pins before a lone `power_out` makes a rail) would drop 589 rails, nearly all real supplies (product's count; a 1-in-10 sample by the harness gives about 660). Other pin names: KH-1861 (`capacitor-pin-names`).
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1005: a chained feedback divider's pre-chain sub-pair stays in `feedback_networks`; only the presentation dedupe hides it
+
+**Severity:** LOW (latent: output is right today because the belt drops the copy; any in-run consumer of `feedback_networks` sees the wrong top net and ratio)
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/signal_detectors.py:391-485` `_merge_series_dividers` (`:458` `new_vd = dict(vd)` replaces the record in `voltage_dividers` only); `schematic/pipeline.py:394-397`; mask `schematic/presentation.py:59-98` (`_vkey` = detector + components, `:94`)
+**Discovered:** 2026-11-07, product v3.0.2 Wave 11b-1 handoff (new-KH candidates); verified by the harness at `f53d107e` (code read)
+
+**Symptom:** for a divider extended through a series resistor (R10 3300 + R11 47 Ω, R133 51k + R144 3.9k, R2 3k + R30 210k …), `voltage_dividers` holds the chain record. `feedback_networks` keeps the original sub-pair, whose top is the junction between the chained resistors, with the sub-pair ratio. Output flattening drops the sub-pair only because the chain record still carries the sub-pair's two-ref `components` list, so the (detector, components) key collides. The product reverted a belt change after it restored 15 such duplicates (F6ITU PSU, piHPSDR, stmbl ×3, Beamer, alarmbuddy, Capibator ×2, …).
+
+**Fix direction:** have `_merge_series_dividers` replace the matching `feedback_networks` record too (or rebuild `feedback_networks` from the merged list). Put the chain resistors in the chain record's `components`.
+
+**Addendum 2026-11-13 (v3.0.2 Wave 11c, verified at `db551674`):** the KH-717 local-label chain merge (3ade0bb8) keeps the first resistor's `r_top.value` string ("47k") beside the summed `ohms` 147000 and lists only R221 (bluesatunsw/owr-502 U220). Same class: the merged record's resistor fields describe one part, the numbers the chain.
+
+---
+
+- **Root cause / fix:** A resistor chain is one divider in both lists.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** piHPSDR `PSU.sch` `feedback_networks` now equals the `voltage_dividers` record (3347 Ω, ratio 0.156289, R10 / R11 / R9); every chain resistor of the named designs is in `components` and `claimed_components`.
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1085: a virtual-ground pour (VGND, HP_VGND) is no longer a reference plane on the PCB side, so GP-001 checks traces over it as a plane split
+
+**Severity:** LOW (GP-001 error moves on ~8 full-chain units, E 12-16 corpus fc units, accepted under ruling P-G2)
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/pcb/routing.py:418-421` (return-path `ref_idxs`: ground or power by name only), `:437`; `skills/kicad/scripts/kicad_core/netnames.py:341-342` (virtual ground is not ground); divergent EMC rule `skills/emc/scripts/emc_rules.py:130` (`is_emc_ground_name` still takes `*gnd`)
+**Discovered:** 2026-11-13, harness, verifying the Wave 11c handoff at db551674 (survey G §3b, ruling P-G2)
+
+**Symptom:** after P-G2, `VGND` / `HP_VGND` zones leave the PCB reference-plane set (`analyze_return_path_continuity`), and VGND tracks are checked as signals. Survey G measured fc GP-001 +32 / −27 errors on 8 units. The EMC ground rule still calls VGND ground, so the PCB and EMC sides now disagree on the same net.
+**Fix direction:** a PCB-only rule: a zone on a virtual-ground net that fills like a plane (the `_reference_plane_layers` fill test) and connects to bypass capacitors is a reference plane. Keep the schematic reading (neither ground nor power). Make `is_emc_ground_name` follow the shared rule for virtual grounds. Same family as the plane-identity half of KH-717.
+**Gate budget (when fixed):** full-chain GP-001 / RP-001 / RP-002 moves on VGND boards (the survey's 8 units restored); PCB `reference_plane_changes` entries.
+
+---
+
+- **Root cause / fix:** Virtual ground is a signal unless its pour is bypassed.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** opamp-vos GP-001 "major gap" errors 44 to 26, LittleSixteen 133 to 124, no GP-002 added; both sides now call `VGND` no ground. Pours without a bypass capacitor do not change, as ruled.
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1125: `power_budget` ignores net ties (GitHub #50 gaps A + B)
+
+**Severity:** LOW-MEDIUM
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/system_analyses.py:1462-1507`, at `6b9767e1`
+**Discovered:** 2026-11-15, product v3.0.3 triage survey (issue #50)
+**Symptom:** (A) a regulator is not attributed across a net tie: 20 regulators / 18 units / 11 repos; (B) an IC is counted on every tied rail: 30 units / 18 repos.
+**Fix direction:** treat a net-tie group as one rail through the shared `conductor_of` predicate (ruling R3 (a)).
+**Gate budget (when fixed):** `power_budget` values on ≤ 48 units.
+
+---
+
+- **Root cause / fix:** One power-budget row per group of tied nets.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** conductors with more than one budget row 39 to 2, units that count an IC on several tied rails 15 to 0; minuet's three 10 mA rows are one `+12V` row of 30 mA. The 2 left are two LT3045 in parallel, one row per regulator, as intended.
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1126: rail voltages are not shared across a net tie (GitHub #50 gap C)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/schematic/pipeline.py:323-375` (`build_rail_map`), at `6b9767e1`
+**Discovered:** 2026-11-15, product v3.0.3 triage survey (issue #50)
+**Symptom:** 180 tie groups / 156 units / 74 repos, 376 nets miss the voltage of their tied rail; 13 groups conflict.
+**Fix direction:** propagate a rail voltage across a tie group; report the 13 conflicting groups instead of picking one.
+**Gate budget (when fixed):** `rail_voltages` gains on 376 nets / 156 units.
+
+---
+
+- **Root cause / fix:** Tied rails take the known voltage.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** 55 tied nets on 32 units gain a voltage. The only tied rail without one is `Earth` on 2 catompiler/vfd units, by design. Conductors with two voltages stay unreported, by ruling. **Text corrected 2027-01-01:** 19 conductors / 19 units / 8 repositories have two voltages, not 13 (the other 6 are FE_UFPR_4_0, added to the corpus a day after the count), and "376 nets / 156 units" was far too high.
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1139: the no-underscore power-name branch (`5VEN`, `5VPGOOD`) still uses the old suffix set
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12j
+**File:** `skills/kicad/scripts/kicad_core/netnames.py:229-231` (`_VOLTAGE_SIGNAL_SUFFIXES`)
+**Discovered:** 2026-10-26, product 3.0.x Wave 3 (handoff §Asks 4 a-l, r); split from KH-674 item (b) on 2026-11-15 (tracker edit approved by the user 2026-11-15; product v3.0.3 survey at `6b9767e1`)
+**Symptom:** the no-underscore branch uses the old suffix set, so `5VPGOOD` reads as a rail.
+**Fix direction:** share `RAIL_SIGNAL_SUFFIXES` in the no-underscore branch.
+**Status at `6b9767e1`:** probe `is_power_net_name('5VPGOOD')` True.
+
+---
+
+- **Root cause / fix:** Glued suffixes (`3V3EN`, `5VPGOOD`) are signals.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** `5VPGOOD`, `3V3EN` and `3V3PGOOD` read as signals (`5VEN` already did); RS-001 on glued names 34 records / 18 units to 0. `5VFAULT` and `5VFLT` still read as rails; the entry names neither.
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1242: RC-DET pairs a gate resistor with a cap whose far node is not ground (SOLENOIDR4/C1 "5.3 MHz")
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12j
+**Discovered:** 2026-11-17, product v3.0.3 Wave 12b handoff (`kh-filings-wave12b.md` B item 36 `rcdet-nonground-cap`); checked by the harness at `7ed10f3e`
+
+- Symptom: RC-DET pairs a gate resistor with a cap whose far node is not ground (SOLENOIDR4/C1 "5.3 MHz").
+- Related: KH-1108 and H1's output-pin guard.
+- Evidence: `E/task-6-report.md` known-false 8.
+- Wave: v3.0.4 (was 12j).
+
+**Harness check (`7ed10f3e`):** detect_rc_filters emits a cap with a non-ground far end on purpose as filter_type 'RC-network' (signal_detectors.py:713-719). The R4/C1 record is not in the 365aea9 solenoid outputs (candidate-side only). **Correction:** A non-ground far node alone is by design; the KH must say what is wrong (a gate resistor paired with a gate-to-drain/source cap) and give the repo and file (SOLENOIDR4 reads like a run-together repo + ref). Frame it as the 'RC-network' branch accepting any non-ground cap far node (gate R + cap, op-amp output), not as a missing ground check in the low-pass path.
+
+---
+
+- **Root cause / fix:** Gate-to-drain and base-to-collector capacitors.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** DerSpatz heat plate v1.0 / v1.1 R11 / C1 are gone and hackclub 2s 40A R8 pairs C6, not C5. **Text corrected 2027-01-01:** the entry's own example (robocup-2022 SOLENOIDR4 / SOLENOIDC1) is a drain-source snubber, R4 is no gate resistor; it is still reported and moves to the KH-1878 (`rc-series-pair-free-node`). A gate-source capacitor is a real slew limit and stays. The mirrored case: KH-1854 (`rc-miller-cap-mirrored`).
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
+## 2027-01-01 — KH-1403: a GND net whose power symbols carry no name is not read as ground (alocsong) (`unnamed-ground-power-symbol`)
+
+**Severity:** LOW
+**Placement:** v3.0.4, wave 12j
+**Discovered:** 2026-12-08, product v3.0.3 Wave 12d-2 handoff (`kh-filings-wave12d-2.md` A item 14 `unnamed-ground-power-symbol` (the SK-P1 review)); checked by the harness at `02768499`
+
+ - Severity: LOW.
+ - Symptom: a GND net whose power symbols carry no name is not read as ground (alocsong); PP-001's switch rule treats the net as a rail.
+ - Wave: v3.0.4 (was 12d-3).
+
+**Harness check (`02768499`):** alocsong/6502-board crtc.kicad_sch at tip: power_symbols with lib_id power:GNDREF and net_name '' (112 instances). Their net is __unnamed_230 (U6/U3/U30/U4/U5 GND pins, U29 VSS) and is not named or read as ground. SW3 PW_ON (Switch:SW_SPDT) pin 3 is on __unnamed_230, and pin 1 on U51 VIN's net __unnamed_368. No existing KH: KH-925 is is_ground_name holes, not empty power-symbol names. Wave 12d-3 is valid, though the fix may sit with connectivity / net naming.
+
+---
+
+- **Root cause / fix:** Cleared ground symbols, where only ground symbols are cleared.
+- **Fixed:** v3.0.4, wave 12j
+- **Verification:** alocsong `crtc` `__unnamed_230` goes from no voltage to 0 V, and its 38 false DO-DET records are gone. Declared loss: one CG-AUD warning on `J2` (addendum to KH-483).
+- **Gate:** `results/v304_w12j_gate` at `ad1cc9f2`.
+
 ## 2026-12-30 — KH-1475: the Ethernet detector does not recognise a 1000BASE-T1 jack, a plain RJ45 such as the RJCSE-5381-01, or a discrete transformer named only in its description (`eth-jack-not-recognised`)
 
 **Severity:** LOW

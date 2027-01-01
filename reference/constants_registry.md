@@ -2,15 +2,15 @@
 
 *Auto-generated from `constants_registry.json` — do not edit manually.*
 
-**Last scan:** 2026-12-31T04:30:33.518866+00:00
+**Last scan:** 2027-01-01T07:07:06.393451+00:00
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
-| Total constants | 1404 |
-| Verified | 199 |
-| Unverified | 1162 |
+| Total constants | 1430 |
+| Verified | 197 |
+| Unverified | 1190 |
 | Stale (changed since verification) | 43 |
 | Critical risk | 10 |
 | High risk | 17 |
@@ -247,8 +247,25 @@
 
 | ID | Name | Category | # | Status | Impact | Overfit | Risk |
 |---|---|---|---|---|---|---|---|
-| CONST-263 | `clock_patterns` | keyword_classification | 18 | verified | 0.4 | 0.0 | **low** (0.0) |
-| CONST-264 | `hs_patterns` | keyword_classification | 11 | verified | 0.3 | 0.0 | **low** (0.0) |
+| CONST-1440 | `_SUPPLY_LABEL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1441 | `_SUPPLY_NAMED_DATA` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1442 | `_PIN_NET` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1443 | `_CLOCK_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1444 | `_BUS_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1445 | `_SLOW_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1446 | `_SLOW_BUS_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1447 | `_BUS_SUPPLY` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1448 | `_LEVEL_CLOCK` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1449 | `_USB_DATA_PAIR` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1450 | `_SLOW_PAIR_BUS` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1451 | `_PAIR_HALF` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1452 | `_PAD_TAIL` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1453 | `_LVDS_LANE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1454 | `_PAIR_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1455 | `_BUS_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1456 | `_CLOCK_LINE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1457 | `_CLOCK_SEGMENT` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1458 | `_UNNAMED_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-155 | `suggested` | keyword_classification | 3 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-015 | `_SUPERSPEED_LANE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-113 | `_TX_RX_LANE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -898,13 +915,16 @@
 | CONST-831 | `_RAIL_TAILS_GATED` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-897 | `_NEGATIVE_SUPPLY_NAMES` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-832 | `_VOLTAGE_SIGNAL_SUFFIXES` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1459 | `_PROGRAM_PIN_TAILS` | keyword_classification | 12 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1018 | `_SUPPLY_TAIL_CONTROL_PREFIXES` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
-| CONST-1019 | `_V_NUMBER_RAIL_WORDS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1019 | `_V_NUMBER_RAIL_WORDS` | keyword_classification | 16 | unverified | 0.4 | 0.0 | **medium** (0.4) |
 | CONST-1020 | `_V_NUMBER_VOLTAGE_SUFFIXES` | keyword_classification | 8 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1021 | `_V_NUMBER` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1090 | `_RAIL_MONITOR_TAILS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1091 | `_RAIL_SENSE_TAILS` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1092 | `_ADC_TAP_RAILS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1460 | `_ABOVE_ADC_SUPPLY` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1461 | `_GLUED_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-1093 | `_SPACED_NOT_RAIL_WORDS` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1094 | `_POWER_LED_NODE` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-809 | `_USB_D_SUFFIX` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -1442,6 +1462,7 @@
 | CONST-933 | `_SUPPLY_PIN_NAMES` | keyword_classification | 14 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-934 | `_NOT_SUPPLY_PIN_NAMES` | keyword_classification | 6 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-935 | `_NOT_SUPPLY_PIN_PREFIXES` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1462 | `_CAPACITOR_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-936 | `_SUPPLY_RETURN_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-972 | `_SUPPLY_PIN_FULL_NAME` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-973 | `_BRIDGE_OUTPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
@@ -1553,6 +1574,7 @@
 | CONST-1130 | `_MIN_LED_SERIES_OHMS` | heuristic_threshold | 1 | unverified | 0.4 | 0.1 | **medium** (0.4) |
 | CONST-1131 | `_LED_DATA_PINS` | keyword_classification | 10 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1172 | `_NAME_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1463 | `_FEEDBACK_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-057 | `ic_current_estimates` | datasheet_lookup | 48 | verified | 1.0 | 0.0 | **low** (0.0) |
 | CONST-1132 | `_die_color` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1231 | `_color_word` | keyword_classification | 7 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -1610,6 +1632,7 @@
 | CONST-124 | `divider` | keyword_classification | 6 | stale | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1178 | `_SOURCE_LIKE_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-909 | `part` | keyword_classification | 3 | unverified | 0.3 | 0.0 | **medium** (0.3) |
+| CONST-1464 | `_LOOP_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-125 | `rc_entry` | keyword_classification | 8 | stale | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-126 | `lc_entry` | keyword_classification | 5 | stale | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1233 | `_OSC_WORDS` | keyword_classification | 5 | unverified | 0.3 | 0.0 | **medium** (0.3) |
@@ -1684,6 +1707,9 @@
 | CONST-1180 | `_DATA_OUTPUT_PIN` | keyword_classification | 4 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1140 | `_REF_NET_SUPPLY_PINS` | keyword_classification | 9 | unverified | 0.3 | 0.0 | **medium** (0.3) |
 | CONST-1401 | `_PROGRAM_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1465 | `_NEGATIVE_INPUT_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1466 | `_PAD_PIN` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
+| CONST-1467 | `_SUPPLY_WORD` | standard | 1 | unverified | 0.1 | 0.0 | **low** (0.1) |
 | CONST-265 | `detect_design_observations:kw1` | keyword_classification | 4 | unverified | 0.3 | 0.2 | **medium** (0.3) |
 | CONST-175 | `obs` | keyword_classification | 10 | verified | 0.3 | 0.0 | **low** (0.0) |
 | CONST-268 | `detect_design_observations:kw2` | keyword_classification | 5 | unverified | 0.3 | 0.2 | **medium** (0.3) |

@@ -3249,6 +3249,8 @@ locate and judge every moved record. The current tools are in `results/v303_w12h
 2. `moved_units.py ANALYZER OUT.jsonl` per analyzer, then `stepwise.py ANALYZER OUT.jsonl --jobs 16`:
    per unit, bisect the range (only located steps are kept, gzipped). Every unit must end at the gate
    candidate (`end_ok`); a step that fails to run is a run failure, not a change.
+   Commits that touch no analyzer file are left out of the bisect; when the last commit is one of
+   them, the bisect ends at the last one that is not.
 3. `judge12d.py ANALYZER PREFIX`: each located step must be claimed by a class whose task's commits
    (or the class's own `commit`) include that step, by kind, rule and top-level key. Rollups and
    derived blocks ride with a claimed record of the same unit-step; chained analyzers fall back to
