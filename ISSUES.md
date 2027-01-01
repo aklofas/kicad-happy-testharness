@@ -82,11 +82,13 @@ KHPA finding ID). Next TH number: **TH-131** (TH-128 filed 2026-12-22 — the so
 ### KH-1885: the MOSFET bench takes its supply from the voltage in a signal name and then warns that the FET does not conduct (`mosfet-bench-supply-from-signal-name`)
 
 **Severity:** LOW
-**Placement:** v3.0.5 (harness default; the product places it)
+**Placement:** v3.0.4, wave 12g
 **Discovered:** 2027-01-01, harness, Wave 12j gate
 **Symptom:** Spice-offline lane (quick_200): 6 new `transistor_circuit` warnings "Very low on-state current", i_on 0.0 mA, all false.
 
 **Harness check (`ad1cc9f2`):** azonenberg/starshipraider MAXWELL Q1 and Q2 (SSM6N58NU), each on `1v-rails`, `psu` and the root sheet: open-drain inverters with a pull-up on an enable net. `_generate_mosfet_testbench` (`skills/spice/scripts/spice_templates.py:1062`) reads the supply from the drain net's name (`1V5_EN_SHIFT` 1.5 V, `1V0_EN_SHIFT` 1.0 V) and sweeps the gate only that far, so the generic model (Vth 1.5 V) never turns on. New in Wave 12j: until then `drain_is_power` was true for these names and no bench was made. The supply should come from the pull-up's rail, or from the default when the drain net is a signal.
+
+**Ruling (product, 2027-01-01):** placed in v3.0.4, wave 12g.
 
 ### KH-1884: a return tied to ground keeps the voltage of its name (`VBUS_RTN` 5.0 V) (`tied-return-keeps-name-voltage`)
 
@@ -190,11 +192,13 @@ KHPA finding ID). Next TH number: **TH-131** (TH-128 filed 2026-12-22 — the so
 ### KH-1873: a net tie beside a plane split does not count as a bridge in GP-001 (`gp001-net-tie-bridge`)
 
 **Severity:** LOW
-**Placement:** v3.0.5, product to rule on the ferrite
+**Placement:** v3.0.5
 **Discovered:** 2027-01-01, product v3.0.4 Wave 12j handoff (filing 42); numbered and checked by the harness at `ad1cc9f2`
 **Symptom (product):** GP-001 split rule: a ferrite bead or net tie between two pours does not count as a bridge (older).
 
 **Harness check (`ad1cc9f2`):** Confirmed by a probe: `_split_crossing_findings` (`emc_rules.py:707`) accepts capacitors only, so C1 clears the crossing and FB1 and NT1 do not. **Correction:** filed for the net tie only. The docstring leaves ferrites out on purpose, and a bead has a high impedance at the frequencies this rule is about, so counting it as a bridge would hide true findings.
+
+**Ruling (product, 2027-01-01):** net ties only. A ferrite bead does not count as a bridge.
 
 ### KH-1872: EMC and cross analysis do not know all earth names (`earth-names-emc-cross`)
 
